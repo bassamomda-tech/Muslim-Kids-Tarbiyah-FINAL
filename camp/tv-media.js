@@ -12,6 +12,7 @@
   /* ── تحليل الروابط ── */
   function parse(u) {
     u = String(u || '').trim(); if (!u) return null;
+    if (/\s/.test(u)) { var many = u.split(/\s+/).filter(function (x) { return /\.(mp3|m4a|aac|ogg|wav)(\?|$)/i.test(x); }); if (many.length > 1) return { k: 'audio', src: many[0], list: many }; }
     if (!/^https?:\/\//i.test(u)) u = 'https://' + u;
     var m, list = (/[?&]list=([\w-]+)/.exec(u) || [])[1];
     if ((m = /youtu\.be\/([\w-]{11})/.exec(u)) || (m = /[?&]v=([\w-]{11})/.exec(u)) || (m = /youtube\.com\/(?:shorts|live|embed)\/([\w-]{11})/.exec(u))) return { k: 'yt', id: m[1], list: list || '' };
@@ -39,10 +40,15 @@
       var src = p.ch ? 'https://www.youtube.com/embed/live_stream?channel=' + p.ch + '&' + q : 'https://www.youtube-nocookie.com/embed/' + (p.id || 'videoseries') + '?' + q;
       html = '<iframe class="yt" src="' + src + '" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>';
     } else if (p.k === 'video') html = '<video src="' + esc(p.src) + '" autoplay controls playsinline' + (m.loop ? ' loop' : '') + '></video>';
-    else if (p.k === 'audio') html = '<div class="aud"><div style="font-size:6rem">🎧</div><h1>' + esc(m.n || tx('يُشغَّل الآن', 'Now playing')) + '</h1><audio src="' + esc(p.src) + '" autoplay controls' + (m.loop ? ' loop' : '') + '></audio></div>';
+    else if (p.k === 'audio') html = '<div class="aud"><div style="font-size:6rem">🎧</div><h1>' + esc(m.n || tx('يُشغَّل الآن', 'Now playing')) + '</h1>' + (p.list ? '<p class="soft" id="aud-i"></p>' : '') + '<audio src="' + esc(p.src) + '" autoplay controls' + (m.loop && !p.list ? ' loop' : '') + '></audio></div>';
     else html = '<iframe class="pg" src="' + esc(p.src) + '" allow="autoplay; fullscreen"></iframe><div class="pgnote">' + tx('إن ظهرت الصفحة فارغة فالموقع يمنع العرض داخل صفحة أخرى — استعمل رابط يوتيوب أو رابط ملف فيديو', 'If this page is blank, the site blocks embedding — use a YouTube link or a direct video link') + '</div>';
     b.innerHTML = html + (m.n ? '<div class="mcap">▶ ' + esc(m.n) + '</div>' : '');
     b.style.display = 'block';
+    if (p.list) {   // قائمة ملفات صوتية: تُشغَّل واحدًا بعد الآخر
+      var au = b.querySelector('audio'), ix = 0, lab = b.querySelector('#aud-i');
+      var showIx = function () { if (lab) lab.textContent = N(ix + 1) + ' / ' + N(p.list.length) + ' — ' + decodeURIComponent(p.list[ix].split('/').pop()).replace(/\.mp3$/i, ''); };
+      showIx(); au.addEventListener('ended', function () { ix++; if (ix >= p.list.length) { if (!m.loop) return; ix = 0; } au.src = p.list[ix]; au.play().catch(function () { }); showIx(); });
+    }
     setTimeout(function () { ytCmd('setVolume', [r.vol == null ? 80 : r.vol]); }, 2500);
   }
   function runCmd() {
@@ -149,9 +155,31 @@
 
 
   /* جاهز وبدون إعلانات: ملفات صوت مباشرة من archive.org */
+  var SLEEP = [
+      'https://archive.org/download/20260111_20260111_2315/%D8%AA%D9%88%D8%B6%D8%A3%20%D9%88%D8%B6%D9%88%D8%A1%D9%83%20%D9%84%D9%84%D8%B5%D9%84%D8%A7%D8%A9.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A2%D9%8A%D8%A9%20%D8%A7%D9%84%D9%83%D8%B1%D8%B3%D9%8A.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%AE%D9%88%D8%A7%D8%AA%D9%8A%D9%85%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%82%D8%B1%D8%A9.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D8%A7%D8%AE%D9%84%D8%A7%D8%B5%20%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%88%D8%B0%D8%AA%D9%8A%D9%86.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A8%D8%A7%D8%B3%D9%85%D9%83%20%D8%B1%D8%A8%D9%8A%20%D9%88%D8%B6%D8%B9%D8%AA%20%D8%AC%D9%86%D8%A8%D9%8A.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A8%D8%A5%D8%B3%D9%85%D9%83%20%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D9%86%D9%85%D9%88%D8%AA%20%D9%88%D9%86%D8%AD%D9%8A%D8%A7.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D9%82%D9%86%D9%8A%20%D8%B9%D8%B0%D8%A7%D8%A8%D9%83%20%D9%8A%D9%88%D9%85%20%D8%AA%D8%A8%D8%B9%D8%AB%20%D8%B9%D8%A8%D8%A7%D8%AF%D9%83%20%D8%AB%D9%84%D8%A7%D8%AB%D8%A7.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A7%D9%86%D9%83%20%D8%AE%D9%84%D9%82%D8%AA%20%D9%86%D9%81%D8%B3%D9%8A%20%D9%88%D8%A7%D9%86%D8%AA%20%D8%AA%D9%88%D9%81%D8%A7%D9%87%D8%A7.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D9%88%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%20%D9%88%D8%B1%D8%A8%20%D8%A7%D9%84%D8%A7%D8%B1%D8%B6%20%D9%88%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B9%D8%B1%D8%B4%20%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%B9%D8%A7%D9%84%D9%85%20%D8%A7%D9%84%D8%BA%D9%8A%D8%A8%20%D9%88%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A9.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A7%D9%86%D9%8A%20%D8%A3%D8%B3%D9%84%D9%85%D8%AA%20%D9%86%D9%81%D8%B3%D9%8A%20%D8%A5%D9%84%D9%8A%D9%83.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D8%AD%D9%85%D8%AF%20%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%B0%D9%8A%20%D8%A3%D8%B7%D8%B9%D9%85%D9%86%D8%A7%20%D9%88%D8%B3%D9%81%D8%A7%D9%86%D8%A7.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D8%AD%D9%85%D8%AF%20%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%B0%D9%8A%20%D9%83%D9%81%D8%A7%D9%86%D9%8A%20%D9%88%D8%A2%D9%88%D8%A7%D9%86%D9%8A.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A3%D9%86%D8%AA%20%D8%B1%D8%A8%D9%8A%20%D9%84%D8%A7%20%D8%A7%D9%84%D9%87%20%D8%A7%D9%84%D8%A7%20%D8%A7%D9%86%D8%AA.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A7%D9%86%D9%8A%20%D8%A3%D8%B9%D9%88%D8%B0%20%D8%A8%D9%88%D8%AC%D9%87%D9%83%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D9%84%D8%A7%20%D8%A7%D9%84%D9%87%20%D8%A7%D9%84%D8%A7%20%D8%A7%D9%84%D9%84%D9%87%20%D9%88%D8%AD%D8%AF%D9%87%20%D9%84%D8%A7%20%D8%B4%D8%B1%D9%8A%D9%83%20%D9%84%D9%87.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%B3%D8%A8%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%84%D9%87%20%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%20%D9%88%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D9%86.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D8%AD%D9%85%D8%AF%20%D9%84%D9%84%D9%87%20%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%20%D9%88%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D9%86.mp3',
+      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%20%D8%A3%D9%83%D8%A8%D8%B1%20%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%20%D9%88%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D9%86.mp3'
+  ];
   var READY = [
     { n: ['📿 أذكار الصباح — مشاري العفاسي', '📿 Morning adhkar — Mishary Alafasy'], u: 'https://archive.org/download/adhkar-sabah-wa-masa-efassi/AdhkarSabah_Efassi.mp3', rel: 'fajr', off: 10, dur: 20 },
-    { n: ['🌙 أذكار المساء — مشاري العفاسي', '🌙 Evening adhkar — Mishary Alafasy'], u: 'https://archive.org/download/adhkar-sabah-wa-masa-efassi/AdhkarMasa_Efassi.mp3', rel: 'asr', off: 10, dur: 20 }
+    { n: ['🌙 أذكار المساء — مشاري العفاسي', '🌙 Evening adhkar — Mishary Alafasy'], u: 'https://archive.org/download/adhkar-sabah-wa-masa-efassi/AdhkarMasa_Efassi.mp3', rel: 'asr', off: 10, dur: 20 },
+    { n: ['😴 أذكار النوم كاملة', '😴 Bedtime adhkar (complete)'], u: SLEEP.join(' '), rel: 'isha', off: 30, dur: 15 }
   ];
   A.rdPlay = function (el) { var x = READY[+el.dataset.i]; setR('media', { u: x.u, n: L(x.n), loop: false, t: Date.now() }); setR('v', 'media'); toast('▶ 📺'); };
   A.rdSched = function (el) { var x = READY[+el.dataset.i]; S.set(['sched', C.uid()], { n: L(x.n), u: x.u, at: '', rel: x.rel, off: x.off, dur: x.dur, days: '0123456', on: true, t: Date.now() }); toast('⏰ ✓ ' + tx('كل يوم بعد', 'Daily after') + ' ' + prName(x.rel)); };
