@@ -97,7 +97,7 @@
   function syncTab() {
     var ar = !h.lang(), status = S.sync === 'on' ? '<span class="pill g">☁️ ' + T('syncOn') + '</span>' : S.sync === 'error' ? '<span class="pill r">⚠️ ' + T('syncErr') + '</span>' : '<span class="pill o">📱 ' + T('syncOff') + '</span>';
     return '<div class="card"><p>' + status + '</p><div style="margin-top:.7rem">' + (S.canSync() ? h.authForm() : '<p class="muted">Firebase ✕</p>') + '</div></div>' +
-      '<h2>📺 ' + T('tv') + '</h2><div class="card"><p>' + T('install') + ': <b dir="ltr">' + esc(location.origin + location.pathname) + '#/tv</b></p></div>' +
+      '<h2>📺 ' + T('tv') + '</h2><div class="card"><div class="row" style="justify-content:center;margin-bottom:.6rem"><a class="btn gold" href="#/remote">📱 ' + (C.h.lang() ? 'Open the TV remote' : 'افتح ريموت التلفاز') + '</a><a class="btn ghost" href="#/tv">📺 ' + (C.h.lang() ? 'Show the display here' : 'اعرض الشاشة هنا') + '</a></div><p>' + T('install') + ': <b dir="ltr">' + esc(location.origin + location.pathname) + '#/tv</b></p></div>' +
       '<h2>🛠️ ' + (ar ? 'تفعيل المزامنة (مرة واحدة)' : 'Enable sync (one time)') + '</h2><div class="card"><ol style="padding-inline-start:1.2rem;line-height:2">' +
       (ar ? '<li>انشر قواعد Firestore المحدّثة: <code dir="ltr">firebase deploy --only firestore:rules</code></li><li>سجّل الدخول هنا بحساب موقعك (أو أنشئ حسابًا للأسرة).</li><li>على كل جهاز آخر: افتح المعسكر وسجّل الدخول بالحساب نفسه؛ فتُحمَّل بيانات الأسرة تلقائيًا.</li>'
         : '<li>Deploy the updated Firestore rules: <code dir="ltr">firebase deploy --only firestore:rules</code></li><li>Sign in here with your site account (or create a family account).</li><li>On every other device: open the camp and sign in with the same account; the family data loads automatically.</li>') + '</ol></div>';
@@ -107,7 +107,7 @@
     var tab = view.ptab || 'approvals', tabs = [['approvals', '✅'], ['requests', '🎁'], ['teacher', '🦉'], ['adhan', '📢'], ['kids', '🧒'], ['settings', '⚙️'], ['sync', '☁️']];
     var body = tab === 'approvals' ? approvalsTab() : tab === 'requests' ? requestsTab() : tab === 'teacher' ? C.teacherReport() : tab === 'adhan' ? C.adhanTab() : tab === 'kids' ? kidsTab() : tab === 'settings' ? settingsTab() : syncTab();
     var nReq = Object.keys(st().red || {}).filter(function (i) { return st().red[i].st === 'p'; }).length + Object.keys(st().bank || {}).filter(function (i) { return st().bank[i].st === 'p'; }).length;
-    return '<div class="shell" style="grid-template-columns:1fr"><main class="main"><div class="row"><h1>🔓 ' + T('parent') + '</h1><a class="btn ghost sm sp" href="#/who">' + T('back') + '</a></div>' +
+    return '<div class="shell" style="grid-template-columns:1fr"><main class="main"><div class="row"><h1>🔓 ' + T('parent') + '</h1><a class="btn gold sm sp" href="#/remote">📱 ' + (C.h.lang() ? 'TV remote' : 'الريموت') + '</a><a class="btn ghost sm" href="#/who">' + T('back') + '</a></div>' +
       '<div class="seg">' + tabs.map(function (t) { return '<button class="' + (t[0] === tab ? 'on' : '') + '" data-act="ptab" data-id="' + t[0] + '">' + t[1] + ' ' + T(t[0]) + (t[0] === 'requests' && nReq ? ' (' + N(nReq) + ')' : '') + '</button>'; }).join('') + '</div>' + body + '</main></div>';
   };
   A.ptab = function (el) { view.ptab = el.dataset.id; C.render(); };
