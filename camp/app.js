@@ -105,7 +105,16 @@
   }
   function authForm() {
     if (S.user) return '<p><span class="pill g">☁️ ' + T('syncOn') + '</span> ' + esc(S.user.email || '') + ' <button class="btn sm ghost" data-act="signout">' + T('signOut') + '</button></p>';
-    return '<div class="form"><label>' + T('email') + '<input type="email" data-k="em" autocomplete="username"></label><label>' + T('pass') + '<input type="password" data-k="pw" autocomplete="current-password"></label></div><div class="row" style="margin-top:.6rem"><button class="btn sm" data-act="signin">' + T('signIn') + '</button><button class="btn sm ghost" data-act="signup">' + T('signUp') + '</button></div>';
+    return '<div class="form"><label>' + T('email') + '<input type="email" data-k="em" autocomplete="username"></label><label>' + T('pass') + '<input type="password" data-k="pw" autocomplete="current-password"></label></div><div class="row" style="margin-top:.6rem"><button class="btn sm" data-act="signin">' + T('signIn') + '</button><button class="btn sm ghost" data-act="signup">' + T('signUp') + '</button><button class="btn sm ghost" data-act="forgot">' + (lang ? 'Forgot password?' : 'نسيت كلمة المرور؟') + '</button></div>';
+  }
+  function authErr(c) {
+    var m = { 'empty': ['اكتب البريد وكلمة المرور', 'Type your email and password'],
+      'auth/invalid-credential': ['البريد أو كلمة المرور غير صحيحة — جرّب «نسيت كلمة المرور»', 'Wrong email or password — try "Forgot password"'],
+      'auth/wrong-password': ['كلمة المرور غير صحيحة', 'Wrong password'], 'auth/user-not-found': ['لا يوجد حساب بهذا البريد', 'No account with this email'],
+      'auth/invalid-email': ['صيغة البريد غير صحيحة', 'The email looks wrong'], 'auth/too-many-requests': ['محاولات كثيرة — انتظر دقائق ثم أعد', 'Too many tries — wait a few minutes'],
+      'auth/network-request-failed': ['لا يوجد اتصال بالإنترنت', 'No internet connection'], 'auth/email-already-in-use': ['هذا البريد له حساب — اضغط «دخول»', 'This email already has an account — tap Sign in'],
+      'auth/weak-password': ['كلمة المرور قصيرة (٦ أحرف على الأقل)', 'Password too short (6+ characters)'] };
+    return (m[c] || ['تعذّر الدخول: ' + (c || ''), 'Could not sign in: ' + (c || '')])[lang];
   }
   function val(k) { var e = app.querySelector('[data-k="' + k + '"]'); return e ? e.value.trim() : ''; }
   function tierOf(age) { return age >= 8 ? 'big' : age >= 4 ? 'mid' : 'small'; }
@@ -151,7 +160,18 @@
 
   /* ── التوجيه والرسم ── */
   function route() { return (location.hash.replace(/^#\//, '') || 'home').split('?')[0]; }
+  /* أي إعادة رسم (ساعة، طقس، مزامنة، مواقيت) تحفظ ما كُتب في الحقول ومكان المؤشر — حتى لا تختفي بيانات الدخول أثناء الكتابة */
   function render() {
+    var keep = {}, f = document.activeElement, fk = null, ss = null, se = null;
+    if (Date.now() - lastAct > 600) app.querySelectorAll('input[data-k], textarea[data-k]').forEach(function (e) { if (!/^(file|checkbox|radio|button|submit)$/.test(e.type)) keep[e.dataset.k] = e.value; });
+    if (f && app.contains(f) && f.dataset && f.dataset.k) { fk = f.dataset.k; try { ss = f.selectionStart; se = f.selectionEnd; } catch (e) {} }
+    draw();
+    Object.keys(keep).forEach(function (k) { var e = app.querySelector('input[data-k="' + k + '"], textarea[data-k="' + k + '"]'); if (e && e.value !== keep[k] && keep[k] !== '') e.value = keep[k]; });
+    if (fk && Date.now() - lastAct > 600) { var e = app.querySelector('[data-k="' + fk + '"]'); if (e) { try { e.focus({ preventScroll: true }); if (ss != null) e.setSelectionRange(ss, se); } catch (x) {} } }
+  }
+  var lastAct = 0;   // بعد ضغط زر (دخول، إرسال…) نترك الشاشة كما يرسمها الزر
+  document.addEventListener('click', function (ev) { if (ev.target.closest && ev.target.closest('[data-act]')) lastAct = Date.now(); }, true);
+  function draw() {
     var fl = (S.state.family || {}).lang;          // اللغة إعداد للأسرة كلها: تتبع ما في الحساب
     if (fl) { lang = fl === 'en' ? 1 : 0; try { localStorage.setItem('camp-lang', fl); } catch (e) {} }
     setLang();
@@ -199,10 +219,12 @@
       S.set(['family'], { name: val('fname') || T('appName'), pin: C.pinHash(pin), city: { name: c[0], lat: c[1], lng: c[2] }, method: 'MWL', lang: lang ? 'en' : 'ar', start: C.dkey(sat), starValue: 2, sadaqaPct: 20, causes: lang ? 'Our local mosque\nOrphans\nPalestine relief' : 'مسجد الحي\nكفالة يتيم\nإغاثة فلسطين' });
       location.hash = '#/who';
     },
-    signin: function () { S.signIn(val('em'), val('pw')).catch(function (e) { toast(e.message); }); },
-    signup: function () { S.signUp(val('em'), val('pw')).catch(function (e) { toast(e.message); }); },
+    signin: function () { if (!val('em') || !val('pw')) return toast(authErr('empty')); toast('…'); S.signIn(val('em'), val('pw')).catch(function (e) { toast(authErr(e && e.code)); }); },
+    signup: function () { if (!val('em') || !val('pw')) return toast(authErr('empty')); S.signUp(val('em'), val('pw')).catch(function (e) { toast(authErr(e && e.code)); }); },
+    forgot: function () { if (!val('em')) return toast(lang ? 'Type your email first' : 'اكتب بريدك أولًا'); firebase.auth().sendPasswordResetEmail(val('em')).then(function () { toast(lang ? '✓ Reset link sent — check your email (and spam)' : '✓ أرسلنا رابط تعيين كلمة المرور — افحص بريدك (والرسائل غير المرغوبة)'); }, function (e) { toast(authErr(e && e.code)); }); },
     signout: function () { S.signOut(); }
   };
+  document.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target && /^(em|pw)$/.test((e.target.dataset || {}).k || '') ) { e.preventDefault(); ACT.signin(); } });
   document.addEventListener('click', function (e) {
     var el = e.target.closest('[data-act]'); if (!el) return;
     var f = ACT[el.dataset.act]; if (f) { e.preventDefault(); f(el); }
