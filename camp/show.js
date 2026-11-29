@@ -12,9 +12,10 @@
   var SLIDES = [
     ['home', '🏠', ['اللوحة', 'Dashboard']], ['prayer', '🕌', ['الصلاة', 'Prayer']], ['week', '🌿', ['خُلق الأسبوع', 'Value of the week']], ['team', '🤝', ['فريق الأسرة', 'Family team']],
     ['kid', '🧒', ['القائد', 'Leader']], ['lesson', '🍎', ['درس على الشاشة', 'Lesson on screen']], ['quran', '📖', ['القرآن', 'Quran']], ['adhkar', '📿', ['الأذكار', 'Adhkar']],
+    ['now', '🧭', ['ماذا الآن؟', 'What now?']], ['dyk', '💡', ['هل تعلم؟', 'Did you know?']], ['challenge', '🏆', ['تحدي اليوم', "Today's challenge"]], ['countdown', '⏳', ['العدّ التنازلي', 'Countdowns']], ['msg', '📣', ['رسالة من الوالدين', 'Message from parents']],
     ['curr', '📘', ['المنهج', 'Curriculum']], ['banner', '🚩', ['رايتنا', 'Our banner']], ['calm', '🌙', ['شاشة هادئة', 'Calm screen']]
   ];
-  var ROTATE = ['home', 'prayer', 'week', 'team'];
+  var ROTATE = ['home', 'now', 'dyk', 'prayer', 'challenge', 'week', 'team', 'countdown'];
 
   /* ══════════ التلفاز ══════════ */
   var tvHome = V.tv;                       // اللوحة الأصلية
@@ -105,7 +106,7 @@
   SL.curr = function () {
     var k = kidById(rm().k), CU = C.CURR, SC = C.SCHOOL; if (!k || !CU) return SL.home();
     var lv = SC.levelOf(k), ti = CU.termNow(), rows = CU.LEVELS[lv].terms[ti];
-    return '<div class="show"><h1 class="huge">📘 ' + esc(k.avatar) + ' ' + esc(k.name) + ' — ' + L(CU.TERMS[ti].n) + '</h1><div class="grid g3 wide">' + rows.map(function (r) {
+    return '<div class="show"><h1 class="huge">📘 ' + esc(k.avatar) + ' ' + esc(k.name) + ' — ' + L(CU.TERMS[ti].n) + '</h1><div class="grid wide currg">' + rows.map(function (r) {
       var sj = CU.SUBJ[r.s]; return '<div class="panel"><h2>' + sj[0] + ' ' + L(sj[1]) + '</h2>' + r.o.map(function (o) { var en = !/[؀-ۿ]/.test(o); return '<div class="srow"' + (en ? ' dir="ltr" style="text-align:left"' : '') + '>• ' + esc(o) + '</div>'; }).join('') + '</div>';
     }).join('') + '</div></div>';
   };
@@ -117,6 +118,75 @@
     var lines = [['سُبْحَانَ اللَّهِ وَبِحَمْدِهِ', 'Glory be to Allah and praise Him'], ['لَا إِلَهَ إِلَّا اللَّهُ', 'There is no god but Allah'], ['اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ', 'O Allah, send blessings upon Muhammad'], ['أَسْتَغْفِرُ اللَّهَ', 'I seek Allah’s forgiveness']];
     var l = lines[Math.floor(Date.now() / 60000) % lines.length];
     return '<div class="show calm"><div class="tvclock big">' + h.hm(new Date()) + '</div><div class="ay huge" style="color:var(--gold2)">' + l[0] + '</div><p class="soft">' + l[1] + '</p></div>';
+  };
+  /* ── ماذا الآن؟ دليل اليوم ── */
+  function dayPlan() {
+    var t = C.times ? C.times(new Date()) : null, d = new Date(), wd = d.getDay(), schoolDay = wd >= 1 && wd <= 5;
+    return (C.TVDATA ? C.TVDATA.DAY : []).filter(function (b) { return (!b.school || schoolDay) && (!(b.home) || !schoolDay); }).map(function (b) {
+      var at = null;
+      if (b.at.p) at = t && t[b.at.p]; else { var m = /^(\d+):(\d+)$/.exec(b.at.h); at = new Date(d.getFullYear(), d.getMonth(), d.getDate(), +m[1], +m[2]); }
+      if (b.school && wd === 5) b = Object.assign({}, b, { n: [b.n[0] + ' (حتى ١:٠٠)', b.n[1] + ' (until 1:00)'] });
+      return at ? { at: at, b: b } : null;
+    }).filter(Boolean).sort(function (x, y) { return x.at - y.at; });
+  }
+  SL.now = function () {
+    var plan = dayPlan(), now = new Date(), cur = -1;
+    plan.forEach(function (x, i) { if (x.at <= now) cur = i; });
+    var c = plan[cur], n = plan[cur + 1];
+    return '<div class="show"><div class="pill big">🧭 ' + tx('ماذا الآن؟', 'What now?') + ' · ' + h.hm(now) + '</div>' +
+      (c ? '<div style="font-size:clamp(4rem,9vw,8rem)">' + c.b.ic + '</div><h1 class="huge">' + L(c.b.n) + '</h1>' : '<h1 class="huge">🌙 ' + tx('وقت النوم', 'Bedtime') + '</h1>') +
+      (n ? '<h2 class="mid" style="justify-content:center">' + tx('التالي', 'Next') + ': ' + n.b.ic + ' ' + L(n.b.n) + ' — ' + h.hm(n.at) + '</h2>' : '') +
+      '<div class="tline wide">' + plan.map(function (x, i) { return '<div class="' + (i === cur ? 'on' : i < cur ? 'done' : '') + '"><b>' + h.hm(x.at) + '</b><span>' + x.b.ic + '</span><small>' + L(x.b.n) + '</small></div>'; }).join('') + '</div></div>';
+  };
+  /* ── هل تعلم؟ ── */
+  var dykLoading = false;
+  function dykList() { return (window.DYK || []).filter(function (x) { return x.ar.indexOf('العبوس') < 0; }); }
+  SL.dyk = function () {
+    var list = dykList();
+    if (!list.length) { if (!dykLoading) { dykLoading = true; loadScript('../corners/competitions/didyouknow.js').then(C.render, function () { }); } return '<div class="show"><h1>💡 …</h1></div>'; }
+    var i = (Math.floor(Date.now() / 36e5) + (rm().dyk || 0)) % list.length, x = list[(i + list.length) % list.length];
+    var cats = { quran: ['📖', ['آيات ومعجزات', 'Signs and miracles']], hayawan: ['🐾', ['عالم الحيوان', 'Animal world']], jism: ['🫀', ['جسمي العجيب', 'My amazing body']], kawn: ['🌍', ['الكون والطبيعة', 'Universe and nature']], amal: ['🌟', ['فضائل الأعمال', 'Good deeds']] }, ct = cats[x.cat] || ['💡', ['', '']];
+    return '<div class="show"><div class="pill big">💡 ' + tx('هل تعلم؟', 'Did you know?') + ' · ' + ct[0] + ' ' + L(ct[1]) + '</div><div style="font-size:clamp(5rem,12vw,10rem);line-height:1">' + x.ic + '</div>' +
+      '<div class="panel wide" style="text-align:center"><div style="font-size:clamp(1.5rem,3.2vw,3rem);font-weight:900;line-height:1.6;color:var(--night)">' + esc(h.lang() ? x.en : x.ar) + '</div>' + (h.lang() ? '' : '<p class="muted" dir="ltr" style="font-size:clamp(.9rem,1.4vw,1.3rem);margin-top:.6rem">' + esc(x.en) + '</p>') + '</div><p class="soft">' + tx('سبحان الله! شارك هذه المعلومة على العشاء 🍽️', 'SubhanAllah! Share this fact at dinner 🍽️') + '</p></div>';
+  };
+  /* ── تحدي اليوم ── */
+  function challenge() { var L0 = (C.TVDATA || {}).CHALLENGES || []; var n = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5) + (rm().ch || 0); return L0.length ? L0[((n % L0.length) + L0.length) % L0.length] : null; }
+  SL.challenge = function () {
+    var c = challenge(); if (!c) return SL.home();
+    var ty = C.TVDATA.TYPES[c.t], rev = rm().rev === C.dkey();
+    return '<div class="show"><div class="pill big">🏆 ' + tx('تحدي اليوم', "Today's challenge") + '</div><div style="font-size:clamp(5rem,11vw,9rem);line-height:1">' + ty[0] + '</div><h2 class="mid" style="justify-content:center;color:var(--gold2)">' + L(ty[1]) + '</h2>' +
+      '<div class="panel wide" style="text-align:center"><div style="font-size:clamp(1.6rem,3.6vw,3.4rem);font-weight:900;line-height:1.5;color:var(--night)">' + esc(L(c.n)) + '</div>' +
+      (c.a ? (rev ? '<div class="fb g big" style="margin-top:1rem">✅ ' + esc(L(c.a)) + '</div>' : '<p class="muted" style="margin-top:.8rem;font-size:1.2rem">🤫 ' + tx('الحل يكشفه بابا من الهاتف…', 'Dad reveals the answer from the phone…') + '</p>') : '') + '</div>' +
+      '<p class="soft">⭐ ' + tx('من ينجز التحدي يخبر الوالدين ليأخذ نجومه', 'Finish the challenge and tell a parent to earn your stars') + '</p></div>';
+  };
+  /* ── العدّ التنازلي للمناسبات ── */
+  var hjF = null;
+  function hj(d) { try { hjF = hjF || new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', { day: 'numeric', month: 'numeric', year: 'numeric' }); var p = {}; hjF.formatToParts(d).forEach(function (x) { p[x.type] = +x.value; }); return p; } catch (e) { return null; } }
+  var evCache = { k: '', v: [] };
+  function events() {
+    var dk = C.dkey(); if (evCache.k === dk) return evCache.v;
+    var want = [[9, 1, '🌙', ['رمضان', 'Ramadan']], [10, 1, '🎉', ['عيد الفطر', 'Eid al-Fitr']], [12, 9, '🏔️', ['يوم عرفة', 'Day of Arafah']], [12, 10, '🐑', ['عيد الأضحى', 'Eid al-Adha']], [1, 1, '📅', ['رأس السنة الهجرية', 'Islamic New Year']], [1, 10, '🌊', ['يوم عاشوراء', 'Ashura']], [0, 13, '⚪', ['الأيام البيض', 'The White Days']]];
+    var found = {}, d = new Date(); d.setHours(12, 0, 0, 0);
+    for (var i = 0; i < 400 && Object.keys(found).length < want.length; i++) {
+      var p = hj(d); if (!p) break;
+      want.forEach(function (w, j) { if (found[j] == null && (w[0] === 0 || p.month === w[0]) && p.day === w[1]) found[j] = i; });
+      d.setDate(d.getDate() + 1);
+    }
+    var fri = (5 - new Date().getDay() + 7) % 7;
+    var out = [{ ic: '🕌', n: ['الجمعة', "Jumu'ah"], d: fri }].concat(want.map(function (w, j) { return found[j] == null ? null : { ic: w[2], n: w[3], d: found[j] }; }).filter(Boolean)).sort(function (a, b) { return a.d - b.d; });
+    evCache = { k: dk, v: out }; return out;
+  }
+  SL.countdown = function () {
+    var ev = events().slice(0, 6);
+    return '<div class="show"><h1 class="huge">⏳ ' + tx('كم بقي على…؟', 'How long until…?') + '</h1><div class="grid g3 wide">' + ev.map(function (e) {
+      return '<div class="panel" style="text-align:center"><div style="font-size:3.4rem">' + e.ic + '</div><b style="font-size:clamp(1.2rem,2.2vw,2rem)">' + L(e.n) + '</b><div style="font-size:clamp(2.2rem,4.5vw,4rem);font-weight:900;color:var(--fire)">' + (e.d === 0 ? tx('اليوم!', 'Today!') : N(e.d)) + '</div><div class="muted">' + (e.d === 0 ? '' : e.d === 1 ? tx('يوم', 'day') : tx('يومًا', 'days')) + '</div></div>';
+    }).join('') + '</div><p class="soft">' + tx('المواعيد الهجرية تقريبية حسب تقويم أم القرى، وقد تختلف يومًا برؤية الهلال.', 'Hijri dates are approximate (Umm al-Qura) and may differ by a day with the moon sighting.') + '</p></div>';
+  };
+  /* ── رسالة من الوالدين ── */
+  SL.msg = function () {
+    var m = rm().msg || {};
+    return '<div class="show"><div class="pill big">📣 ' + tx('رسالة من بابا وماما', 'A message from Mum and Dad') + '</div><div style="font-size:clamp(5rem,11vw,9rem);line-height:1">' + esc(m.ic || '💌') + '</div>' +
+      '<div class="panel wide" style="text-align:center"><div style="font-size:clamp(1.8rem,4.2vw,4rem);font-weight:900;line-height:1.5;color:var(--night)">' + esc(m.t || tx('نحبكم في الله ❤️', 'We love you for the sake of Allah ❤️')) + '</div></div></div>';
   };
   SL.quran = function () {
     var q = rm().q || {}, slug = Qs.slug || q.slug || 'fatihah', su = window.SURAHS && window.SURAHS[slug];
@@ -149,7 +219,7 @@
     var bar = '<div class="tvbar"><button data-act="tvFull" title="fullscreen">⛶</button>' + (soundOK ? '' : '<button class="gold" data-act="tvSound">🔊 ' + tx('فعّل الصوت', 'Enable sound') + '</button>') + '<span>' + (S.sync === 'on' ? '☁️' : '📱 ' + tx('سجّل الدخول ليعمل الريموت', 'Sign in for the remote')) + '</span></div>';
     return '<div class="tvwrap">' + bar + body + '</div>';
   };
-  setInterval(function () { if (onTV()) { var v = tvSlide || rm().v || 'home'; if (v === 'home' || v === 'prayer' || v === 'calm' || v === 'team') C.render(); } }, 30e3);
+  setInterval(function () { if (onTV()) { var v = tvSlide || rm().v || 'home'; if (v === 'home' || v === 'prayer' || v === 'calm' || v === 'team' || v === 'now' || v === 'dyk') C.render(); } }, 30e3);
 
   /* ══════════ إرسال الدرس من الجهاز إلى التلفاز ══════════ */
   var lastCast = '';
@@ -205,6 +275,9 @@
       ctx = '<h2>📿 ' + tx('الأذكار على التلفاز', 'Adhkar on the TV') + '</h2><div class="seg">' + C.ADHKAR.map(function (g) { return '<button class="' + (g.id === z.g ? 'on' : '') + '" data-act="rmZg" data-id="' + g.id + '">' + g.icon + ' ' + L(g.n) + '</button>'; }).join('') + '</div>' +
         '<div class="card" style="text-align:center"><div class="ay" style="font-size:1.2rem">' + esc(it.ar).slice(0, 140) + '</div><div class="row" style="justify-content:center;margin-top:.7rem"><button class="btn ghost" data-act="rmZ" data-d="-1">' + (ar ? '→' : '←') + '</button><button class="btn gold" data-act="rmZc">＋١ (' + N(z.c || 0) + '/' + N(it.n || 1) + ')</button><button class="btn ghost" data-act="rmZ" data-d="1">' + (ar ? '←' : '→') + '</button><button class="btn ' + (z.say ? 'gold' : 'ghost') + '" data-act="rmZs">🗣️</button></div></div>';
     }
+    if (v === 'dyk') ctx = '<div class="row" style="justify-content:center"><button class="btn gold" data-act="rmDyk">💡 ' + tx('معلومة أخرى', 'Another fact') + '</button></div>';
+    if (v === 'challenge') { var chl = challenge(); ctx = '<div class="card"><p><b>' + (chl ? esc(L(chl.n)) : '') + '</b></p>' + (chl && chl.a ? '<p class="muted">🤫 ' + esc(L(chl.a)) + '</p>' : '') + '<div class="row" style="margin-top:.6rem">' + (chl && chl.a ? '<button class="btn gold" data-act="rmRev">👁 ' + tx('اكشف الحل على التلفاز', 'Reveal on the TV') + '</button>' : '') + '<button class="btn ghost" data-act="rmCh">🔀 ' + tx('تحدٍّ آخر', 'Another challenge') + '</button></div></div>'; }
+    if (v === 'msg') { var mm = r.msg || {}; ctx = '<h2>📣 ' + tx('اكتب رسالة تظهر على التلفاز', 'Write a message for the TV') + '</h2><div class="card"><div class="form"><label>' + tx('الرسالة', 'Message') + '<input type="text" maxlength="120" data-k="rm-msg" value="' + esc(mm.t || '') + '" placeholder="' + tx('أحسنتم اليوم يا أبطال! نزهة السبت إن شاء الله 🎉', 'Well done today, heroes! Saturday trip in sha Allah 🎉') + '"></label><label>' + tx('رمز', 'Icon') + '<select data-k="rm-ic">' + ['💌', '🎉', '🏆', '🌟', '🕌', '🍕', '🏞️', '📚', '❤️', '⚽'].map(function (x) { return '<option' + (x === mm.ic ? ' selected' : '') + '>' + x + '</option>'; }).join('') + '</select></label></div><div class="row" style="margin-top:.6rem"><button class="btn gold" data-act="rmMsg">📣 ' + tx('اعرض على التلفاز', 'Show on the TV') + '</button></div></div>'; }
     if (v === 'lesson') {
       var SC = C.SCHOOL;
       ctx = '<h2>🍎 ' + tx('ابدأ درسًا على التلفاز — الهاتف لوحة الإجابة', 'Start a lesson on the TV — this phone is the answer pad') + '</h2>' + kids.map(function (k) {
@@ -219,6 +292,10 @@
   };
   A.rmSlide = function (el) { var v = el.dataset.v; setR('v', v); if ((v === 'kid' || v === 'curr') && !rm().k && C.kids()[0]) setR('k', C.kids()[0].id); if (v === 'quran' && !rm().q) setR('q', { slug: 'fatihah', rc: C.RECITERS[0][0], rep: 1, cmd: 'load', t: Date.now() }); };
   A.rmStep = function (el) { var i = SLIDES.map(function (s) { return s[0]; }).indexOf(rm().v || 'home'), n = SLIDES.length; setR('v', SLIDES[(i + +el.dataset.d + n) % n][0]); };
+  A.rmDyk = function () { setR('dyk', (rm().dyk || 0) + 1); };
+  A.rmCh = function () { setR('ch', (rm().ch || 0) + 1); setR('rev', ''); };
+  A.rmRev = function () { setR('rev', C.dkey()); };
+  A.rmMsg = function () { setR('msg', { t: h.val('rm-msg'), ic: h.val('rm-ic') || '💌', at: Date.now() }); setR('v', 'msg'); toast('📣 ✓'); };
   A.rmAuto = function () { setR('auto', !rm().auto); };
   A.rmKid = function (el) { setR('k', el.dataset.id); };
   function qset(patch) { var q = Object.assign({ slug: 'fatihah', rc: C.RECITERS[0][0], rep: 1 }, rm().q || {}, patch); q.t = Date.now(); setR('q', q); }

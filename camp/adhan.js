@@ -9,6 +9,32 @@
   var KEYS = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'], ALL = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'];
   var DUA = ['اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ، وَالصَّلَاةِ الْقَائِمَةِ، آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ', 'O Allah, Lord of this perfect call and the prayer to be established, grant Muhammad al-Wasilah and virtue, and raise him to the praised station You promised him (al-Bukhari).'];
 
+  /* ── مواقيت المسجد المتزامنة من masjidbox (مستند عام mosques/{slug} تكتبه دالة mosqueTimes) ── */
+  var TOWFIIQ = { slug: 'masjid-at-towfiiq', city: { name: 'Bolton — Masjid At-Towfiiq', lat: 53.5712, lng: -2.4372 }, method: 'ISNA', hanafi: true, offsets: { fajr: -1, dhuhr: 5, asr: 0, maghrib: 3, isha: -3 } };
+  try { C.MOSQUE = JSON.parse(localStorage.getItem('camp-mosque')) || null; } catch (e) { C.MOSQUE = null; }
+  var mSlug = null, mUnsub = null;
+  function watchMosque() {
+    var slug = (S.state.family || {}).mosque || null;
+    if (slug === mSlug) return; mSlug = slug;
+    if (mUnsub) { mUnsub(); mUnsub = null; }
+    if (!slug) { C.MOSQUE = null; return; }
+    if (C.MOSQUE && C.MOSQUE.slug !== slug) C.MOSQUE = null;
+    try {
+      if (!window.firebase || !firebase.apps.length) return;
+      mUnsub = firebase.firestore().collection('mosques').doc(slug).onSnapshot(function (snap) {
+        if (!snap.exists) return; C.MOSQUE = Object.assign({ slug: slug }, snap.data());
+        try { localStorage.setItem('camp-mosque', JSON.stringify(C.MOSQUE)); } catch (e) { }
+        C.render();
+      }, function (e) { console.warn('mosque times', e && e.code); });
+    } catch (e) { }
+  }
+  S.on(watchMosque); setTimeout(watchMosque, 1500);
+  A.useTowfiiq = function () {
+    S.set(['family', 'mosque'], TOWFIIQ.slug); S.set(['family', 'city'], TOWFIIQ.city); S.set(['family', 'method'], TOWFIIQ.method);
+    S.set(['family', 'hanafi'], TOWFIIQ.hanafi); S.set(['family', 'offsets'], TOWFIIQ.offsets); toast('🕌 ✓');
+  };
+  A.noMosque = function () { S.set(['family', 'mosque'], null); };
+
   function cfg() { var a = (S.state.family || {}).adhan || {}; return { on: a.on !== false, p: a.p || { fajr: true, dhuhr: true, asr: true, maghrib: true, isha: true }, vol: a.vol == null ? .8 : a.vol }; }
   function devOn() { var v = localStorage.getItem('camp-adhan-dev'); return v === '1' || (v === null && /^#\/tv/.test(location.hash)); }
 
@@ -97,7 +123,9 @@
     var c = cfg(), tt = S.state.tt || {}, days = Object.keys(tt).sort(), today = C.times && C.times(new Date()), now = new Date();
     var months = (h.lang() ? ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] : ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر']);
     var chk = function (k, on, label) { return '<label style="display:flex;align-items:center;gap:.4rem;font-weight:800"><input type="checkbox" data-k="' + k + '"' + (on ? ' checked' : '') + ' style="width:auto"> ' + label + '</label>'; };
-    var src = days.length ? '🕌 ' + tx('جدول المسجد: ' + N(days.length) + ' يومًا (' + days[0] + ' ← ' + days[days.length - 1] + ')', 'Mosque timetable: ' + days.length + ' days (' + days[0] + ' → ' + days[days.length - 1] + ')') : '🧮 ' + tx('محسوبة فلكيًا من المدينة والطريقة في الإعدادات', 'Calculated from the city and method in Settings');
+    var md = C.MOSQUE && C.MOSQUE.days && C.MOSQUE.days[C.dkey()], fm = (S.state.family || {}).mosque;
+    var src = days.length ? '🕌 ' + tx('جدول المسجد: ' + N(days.length) + ' يومًا (' + days[0] + ' ← ' + days[days.length - 1] + ')', 'Mosque timetable: ' + days.length + ' days (' + days[0] + ' → ' + days[days.length - 1] + ')') : md ? '🕌 ' + esc(C.MOSQUE.name || fm) + ' — masjidbox · ' + tx('آخر تحديث', 'updated') + ' ' + new Date(C.MOSQUE.updated).toLocaleString(h.lang() ? 'en-GB' : 'ar-EG') : fm ? '🕌 ' + tx('مسجد التوفيق: بانتظار أول مزامنة — نستعمل الآن حسابًا مطابقًا لتوقيته', 'Masjid At-Towfiiq: waiting for the first sync — using a matching calculation meanwhile') : '🧮 ' + tx('محسوبة فلكيًا من المدينة والطريقة في الإعدادات', 'Calculated from the city and method in Settings');
+    var iq = md && md.iq ? '<p class="muted" style="margin-top:.4rem">' + tx('الإقامة', 'Iqamah') + ': ' + KEYS.map(function (k) { return md.iq[k] ? L(C.I18N.prayers[k]) + ' <b dir="ltr">' + md.iq[k] + '</b>' : ''; }).filter(Boolean).join(' · ') + (md.jum && md.jum.length ? ' · ' + tx('الجمعة', 'Jumuah') + ' <b dir="ltr">' + md.jum.join(', ') + '</b>' : '') + '</p>' : '';
     var todayRow = today ? '<div class="pray" style="margin-top:.5rem">' + ALL.map(function (k) { return '<div>' + L(C.I18N.prayers[k]) + '<b>' + h.hm(today[k]) + '</b></div>'; }).join('') + '</div>' : '';
     var prev = preview ? '<div class="card" style="margin-top:.7rem"><b>' + tx('معاينة', 'Preview') + ': ' + N(Object.keys(preview).length) + ' ' + tx('يومًا', 'days') + '</b><table style="margin-top:.4rem">' + Object.keys(preview).sort().slice(0, 4).map(function (d) { return '<tr><td>' + d + '</td>' + preview[d].map(function (x) { return '<td dir="ltr">' + x + '</td>'; }).join('') + '</tr>'; }).join('') + '</table><div class="row" style="margin-top:.6rem"><button class="btn" data-act="ttSave">✓ ' + tx('احفظ الجدول', 'Save timetable') + '</button></div></div>' : '';
     return '<h2>📢 ' + tx('الأذان بصوت الشيخ الحصري', 'Adhan by Shaykh al-Husary') + '</h2><div class="card">' +
@@ -107,7 +135,7 @@
       '<label style="margin-top:.5rem;display:block">' + tx('مستوى الصوت', 'Volume') + ' <input type="range" min="10" max="100" data-k="ad-vol" value="' + Math.round(c.vol * 100) + '"></label>' +
       '<div class="row" style="margin-top:.7rem"><button class="btn" data-act="adhanSave">' + h.T('save') + '</button><button class="btn ghost" data-act="adhanTest">▶ ' + tx('جرّب الأذان', 'Test the adhan') + '</button></div>' +
       '<p class="muted" style="margin-top:.5rem">' + tx('الأذان يعمل ما دامت صفحة المعسكر مفتوحة والشاشة غير نائمة. على التلفاز اضغط «فعّل الصوت» مرة بعد فتح الصفحة.', 'The adhan plays while the camp page is open and the screen is awake. On the TV, press «Enable sound» once after opening the page.') + '</p></div>' +
-      '<h2>🕌 ' + tx('مواقيت المسجد', 'Mosque prayer times') + '</h2><div class="card"><p><b>' + tx('المصدر الآن', 'Current source') + ':</b> ' + src + '</p>' + todayRow +
+      '<h2>🕌 ' + tx('مواقيت المسجد', 'Mosque prayer times') + '</h2><div class="card"><div class="row" style="margin-bottom:.6rem">' + (fm ? '<span class="pill g">✓ ' + tx('مضبوط على مسجد التوفيق — بولتون', 'Set to Masjid At-Towfiiq, Bolton') + '</span><button class="btn sm ghost" data-act="noMosque">' + tx('إلغاء الربط', 'Unlink') + '</button>' : '<button class="btn gold" data-act="useTowfiiq">🕌 ' + tx('اضبط على مسجد التوفيق — بولتون', 'Use Masjid At-Towfiiq, Bolton') + '</button>') + '</div><p><b>' + tx('المصدر الآن', 'Current source') + ':</b> ' + src + '</p>' + todayRow + iq +
       '<p class="muted" style="margin-top:.6rem">' + tx('لتطابق مسجد التوفيق في بولتون: انسخ جدول الشهر من المسجد (أو من صورته) والصقه هنا، كل يوم في سطر. يكفي أن يحوي السطر رقم اليوم والأوقات.', 'To match Masjid At-Towfiiq in Bolton: copy the month’s timetable from the mosque and paste it here, one day per line. Each line needs the day number and the times.') + '</p>' +
       '<div class="form" style="margin-top:.5rem"><label>' + tx('الشهر', 'Month') + '<select data-k="tt-m">' + months.map(function (m, i) { return '<option value="' + i + '"' + (i === (form ? form.m : now.getMonth()) ? ' selected' : '') + '>' + m + '</option>'; }).join('') + '</select></label><label>' + tx('السنة', 'Year') + '<input type="number" data-k="tt-y" value="' + (form ? form.y : now.getFullYear()) + '"></label>' +
       '<label>' + tx('شكل الجدول', 'Timetable layout') + '<select data-k="tt-p">' + Object.keys(PRESETS).map(function (k) { return '<option value="' + k + '"' + (form && form.p === k ? ' selected' : '') + '>' + L(PRESETS[k].n) + '</option>'; }).join('') + '</select></label></div>' +

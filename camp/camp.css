@@ -227,7 +227,7 @@ th{font-weight:900;color:var(--soft);font-size:.8rem}
 .tvopt{font-size:clamp(1.3rem,2.6vw,2.2rem);min-height:6rem}.tvopt .emo{font-size:clamp(3rem,6vw,5rem)}.tvopt .gr{font-size:clamp(2.6rem,5vw,4.5rem)}
 .fb.big{font-size:clamp(1.4rem,3vw,2.6rem)}
 .show .ring{width:9rem;height:9rem}.show .ring b{font-size:1.6rem}
-.calm{background:#06161B}
+.calm{background:#06161B}.currg{grid-template-columns:repeat(4,1fr)}.currg .panel{padding:1rem}.currg .srow{font-size:clamp(.85rem,1.15vw,1.15rem)}@media (max-width:900px){.currg{grid-template-columns:1fr 1fr}}
 .rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(6.6rem,1fr));gap:.55rem}
 .rbtn{background:#fff;border:2px solid var(--line);border-radius:1rem;padding:.6rem .3rem;font-weight:900;font-size:.85rem;display:flex;flex-direction:column;align-items:center;gap:.15rem}
 .rbtn b{font-size:1.7rem}.rbtn.on{background:var(--night);color:var(--gold2);border-color:var(--night)}
@@ -236,6 +236,11 @@ th{font-weight:900;color:var(--soft);font-size:.8rem}
 .adhan-ov{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;background:radial-gradient(120% 100% at 50% 0%,#1B5560,#06161B 70%);color:#fff;text-align:center;padding:2rem}
 .adhan-in{max-width:60rem}.adhan-ov h1{color:#fff;font-size:clamp(2rem,5vw,4.5rem)}.adhan-ov .soft{color:#BFD6D0;font-weight:700}
 .adhan-ov .adua{font-size:clamp(1.3rem,2.8vw,2.4rem);color:var(--gold2);margin-top:1.4rem;line-height:2}
+
+.tline{display:flex;gap:.4rem;overflow:hidden;justify-content:center;flex-wrap:wrap}
+.tline div{background:rgba(255,255,255,.08);border-radius:1rem;padding:.5rem .6rem;min-width:7.2rem;display:flex;flex-direction:column;align-items:center;gap:.1rem;opacity:.75}
+.tline div b{color:var(--gold2);font-size:1.05rem}.tline div span{font-size:1.6rem}.tline div small{font-size:.78rem;line-height:1.3;text-align:center}
+.tline div.done{opacity:.35}.tline div.on{opacity:1;background:var(--gold2);color:#3B2B00;transform:scale(1.12)}.tline div.on b{color:#3B2B00}
 @media (max-width:860px){
   .shell{grid-template-columns:1fr}
   .side{display:none}

@@ -43,7 +43,8 @@
   function times(date) {
     date = date || new Date();
     var f = S.state.family || {}, c = f.city, calc = (c && c.lat != null) ? C.prayerTimes(date, +c.lat, +c.lng, { method: f.method || 'MWL', hanafi: !!f.hanafi, offsets: f.offsets || {} }) : null;
-    var row = (S.state.tt || {})[C.dkey(date)];          // جدول المسجد المستورد يتقدّم على الحساب الفلكي
+    var dk = C.dkey(date), md = C.MOSQUE && C.MOSQUE.days && C.MOSQUE.days[dk];
+    var row = (S.state.tt || {})[dk] || (md && md.t);   // الجدول المستورد ثم مواقيت المسجد المتزامنة ثم الحساب الفلكي
     if (!row) return calc;
     var out = {}; ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'].forEach(function (k, i) {
       var m = /^(\d{1,2}):(\d{2})$/.exec(row[i] || '');
