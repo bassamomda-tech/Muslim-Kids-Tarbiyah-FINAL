@@ -193,9 +193,10 @@
     if (!su) { ensureSurah(slug).then(C.render, function () { }); return '<div class="show"><h1>📖 …</h1></div>'; }
     var idx = (window.SURAH_INDEX || []).filter(function (s) { return s.slug === slug; })[0] || {}, i = Qs.i, lo = Math.max(0, i - 1), hi = Math.min(su.verses.length, lo + 4);
     if (i < 0) { lo = 0; hi = Math.min(su.verses.length, 4); }
-    return '<div class="show"><h1>📖 ' + esc(idx.nameAr || '') + ' <small class="soft">' + esc(idx.nameEn || '') + '</small></h1><div class="wide quran">' + su.verses.slice(lo, hi).map(function (v, n) {
-      var j = lo + n; return '<div class="qv' + (j === i ? ' on' : '') + '"><div class="ay">' + esc(v.ar) + ' ﴿' + N(j + 1) + '﴾</div><small>' + esc(v.trans ? L([v.trans.ar, v.trans.en]) : '') + '</small></div>';
-    }).join('') + '</div><p class="soft">' + (Qs.playing ? '🔊 ' + tx('تلاوة', 'Reciting') : '⏸') + ' · ' + N(Math.max(0, i) + 1) + '/' + N(su.verses.length) + '</p></div>';
+    var vs = su.verses.slice(lo, hi), cur = i >= lo && i < hi ? su.verses[i] : null;
+    return '<div class="show">' + mushaf({ name: (idx.nameAr || '').replace(/^سورة\s*/, ''), verses: vs, from: lo + 1, on: i - lo, slug: slug }) +
+      (cur && cur.trans ? '<p class="soft" style="max-width:70rem">' + esc(L([cur.trans.ar, cur.trans.en])) + '</p>' : '') +
+      '<p class="soft">' + (Qs.playing ? '🔊 ' + tx('تلاوة', 'Reciting') : '⏸') + ' · ' + N(Math.max(0, i) + 1) + '/' + N(su.verses.length) + ' · ' + esc(idx.nameEn || '') + '</p></div>';
   };
   SL.adhkar = function () {
     var z = rm().z || { g: C.ADHKAR[0].id, i: 0, c: 0 }, g = C.ADHKAR.filter(function (x) { return x.id === z.g; })[0] || C.ADHKAR[0], it = adhkarItem(z), n = it.n || 1;
@@ -228,6 +229,16 @@
   };
   window.addEventListener('resize', function () { if (onTV()) C.fitTV(); });
   document.addEventListener('load', function (e) { if (onTV() && e.target && e.target.tagName === 'IMG') C.fitTV(); }, true);
+
+
+  /* ══════════ عرض الآيات كصفحة المصحف: خط «أميري قرآن»، إطار مزخرف، ترويسة السورة، علامة نهاية الآية ۝ ══════════ */
+  function arNum(n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; }); }
+  var mushaf = function (o) {   // o: { name, verses:[{ar}], from (رقم أول آية), on (فهرس الآية الحالية أو -1), slug }
+    var head = '<div class="msura"><span>سُورَةُ ' + esc(o.name || '') + '</span></div>';
+    var bas = o.from === 1 && o.slug !== 'fatihah' && o.slug !== 'tawbah' ? '<div class="mbas">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>' : '';
+    var body = o.verses.map(function (v, i) { return '<span class="mv' + (i === o.on ? ' on' : '') + '">' + esc(v.ar) + ' <span class="mend">\u06DD' + arNum(o.from + i) + '</span></span>'; }).join(' ');
+    return '<div class="mushaf"><div class="mpage">' + head + bas + '<div class="mtext">' + body + '</div></div></div>';
+  };
 
   var lastTvV = null;
   V.tv = function () {
@@ -337,4 +348,5 @@
   });
   /* واجهة للإضافات (tv-plus.js) */
   C.TV = { SL: SL, SLIDES: SLIDES, ROTATE: ROTATE, CTX: {}, setR: setR, rm: rm, loadScript: loadScript, ensureSurah: ensureSurah, onTV: onTV, tx: tx };
+  C.TV.mushaf = mushaf;
 })();

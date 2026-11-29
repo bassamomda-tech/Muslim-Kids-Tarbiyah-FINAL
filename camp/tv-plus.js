@@ -69,9 +69,9 @@
     if (!su) { TV.ensureSurah(a[0]).then(C.render, function () { }); return show('<h1>📖 …</h1>'); }
     var idx = (window.SURAH_INDEX || []).filter(function (s) { return s.slug === a[0]; })[0] || {};
     var vs = su.verses.slice(a[1] - 1, a[2]);
-    return show(pill('📖 ' + tx('آية اليوم · تفكّر', 'Ayah of the day · Reflect') + ' — ' + L(a[4])) + '<div style="font-size:clamp(4rem,9vw,7.5rem);line-height:1">' + a[3] + '</div>' +
-      '<div class="panel wide" style="text-align:center"><div class="ay" style="font-size:clamp(1.6rem,3.4vw,3.1rem);line-height:2.1;color:var(--pine)">' + vs.map(function (v, i) { return esc(v.ar) + ' ﴿' + N(a[1] + i) + '﴾'; }).join(' ') + '</div>' +
-      '<p style="font-size:clamp(1rem,1.7vw,1.5rem);font-weight:700;color:var(--soft);margin-top:.5rem">' + vs.map(function (v) { return esc(v.trans ? L([v.trans.ar, v.trans.en]) : ''); }).join(' ') + '</p><p class="muted">' + esc(idx.nameAr || '') + ' · ' + esc(idx.nameEn || '') + ' ' + N(a[1]) + (a[2] > a[1] ? '–' + N(a[2]) : '') + '</p></div>');
+    return show(pill('📖 ' + tx('آية اليوم · تفكّر', 'Ayah of the day · Reflect') + ' — ' + L(a[4])) +
+      TV.mushaf({ name: (idx.nameAr || '').replace(/^سورة\s*/, ''), verses: vs, from: a[1], on: -1, slug: a[0] }) +
+      '<p style="font-size:clamp(1rem,1.7vw,1.5rem);font-weight:700;color:#DCEBE6;margin-top:.3rem;max-width:70rem">' + vs.map(function (v) { return esc(v.trans ? L([v.trans.ar, v.trans.en]) : ''); }).join(' ') + '</p>');
   };
   var hadLoading = {};
   SL.hadith = function () {
