@@ -72,11 +72,18 @@
 
 
   /* ══════════ جدول القنوات: في أوقات محددة يتحوّل التلفاز وحده إلى بثّ أو درس (مكة، المدينة، درس…) ثم يعود ══════════ */
-  function scheds() { var x = S.state.sched || {}; return Object.keys(x).map(function (id) { return Object.assign({ id: id }, x[id]); }).sort(function (a, b) { return String(a.at).localeCompare(String(b.at)); }); }
+  function scheds() { var x = S.state.sched || {}; return Object.keys(x).map(function (id) { return Object.assign({ id: id }, x[id]); }).sort(function (a, b) { return String(a.rel ? PR.indexOf(a.rel) : a.at).localeCompare(String(b.rel ? PR.indexOf(b.rel) : b.at)); }); }
+  function prName(k) { return L((C.I18N.prayers || {})[k] || [k, k]); }
+  function whenOf(e) { return e.rel ? tx('بعد', 'After') + ' ' + prName(e.rel) + (+e.off ? ' +' + N(e.off) + ' ' + tx('د', 'min') : '') : esc(e.at); }
+  var PR = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'];
   function winOf(e, now) {
-    var hm = String(e.at || '').split(':'), st = new Date(now); st.setHours(+hm[0] || 0, +hm[1] || 0, 0, 0);
+    var st = new Date(now);
+    if (e.rel) {   // بعد صلاة: الفجر + ١٥ دقيقة مثلًا — يتبع مواقيت المسجد كل يوم
+      var t = C.times && C.times(st), at = t && t[e.rel]; if (!at) return null;
+      st = new Date(+at + (+e.off || 0) * 60e3);
+    } else { var hm = String(e.at || '').split(':'); st.setHours(+hm[0] || 0, +hm[1] || 0, 0, 0); }
     var en = st.getTime() + (+e.dur || 60) * 60e3;
-    if (now < st.getTime()) { st.setDate(st.getDate() - 1); en = st.getTime() + (+e.dur || 60) * 60e3; }   // بثّ بدأ أمس وما زال (بعد منتصف الليل)
+    if (now < st.getTime() && !e.rel) { st.setDate(st.getDate() - 1); en = st.getTime() + (+e.dur || 60) * 60e3; }   // بثّ بدأ أمس وما زال (بعد منتصف الليل)
     var days = String(e.days == null ? '0123456' : e.days);
     if (days.indexOf(String(st.getDay())) < 0) return null;
     return now >= st.getTime() && now < en ? { key: e.id + '@' + C.dkey(st), end: en } : null;
@@ -120,12 +127,15 @@
       '</div><label style="display:block;margin-top:.7rem;font-weight:800">🔊 ' + tx('صوت المقطع', 'Video volume') + ' <span id="md-vv">' + N(vol) + '</span><input type="range" min="0" max="100" step="5" data-chg="mdVol" value="' + vol + '"></label></div>';
     html += '<h2>⭐ ' + tx('مفضّلة الأسرة', 'Family favourites') + '</h2>' + (fv.length ? '<div class="card">' + fv.map(function (x) { return '<div class="row" style="border-bottom:1px dashed var(--line);padding:.35rem 0"><b style="flex:1">' + esc(x.n || x.u) + '</b><button class="btn sm gold" data-act="mdFavPlay" data-id="' + x.id + '">▶</button><button class="btn sm ghost" data-act="mdFavDel" data-id="' + x.id + '">🗑</button></div>'; }).join('') + '</div>' : '<p class="muted">' + tx('احفظ تلاواتكم وأناشيدكم ودروسكم المفضّلة لتشغّلها بلمسة.', 'Save your favourite recitations, nasheeds and lessons to play them in one tap.') + '</p>');
 
+    html += '<h2>✨ ' + tx('جاهز وبدون إعلانات', 'Ready and ad-free') + '</h2><div class="card">' + READY.map(function (x, i) { return '<div class="row" style="border-bottom:1px dashed var(--line);padding:.35rem 0"><b style="flex:1">' + esc(L(x.n)) + '<br><small class="muted">' + tx('مقترح: كل يوم بعد', 'Suggested: daily after') + ' ' + prName(x.rel) + ' +' + N(x.off) + ' ' + tx('د', 'min') + '</small></b><button class="btn sm gold" data-act="rdPlay" data-i="' + i + '">▶</button><button class="btn sm ghost" data-act="rdSched" data-i="' + i + '">⏰ ' + tx('أضف للجدول', 'Schedule') + '</button></div>'; }).join('') + '</div>';
     var sc = scheds(), DN = [['أحد', 'Sun'], ['اثنين', 'Mon'], ['ثلاثاء', 'Tue'], ['أربعاء', 'Wed'], ['خميس', 'Thu'], ['جمعة', 'Fri'], ['سبت', 'Sat']];
     html += '<h2>⏰ ' + tx('جدول القنوات والدروس', 'Channel and lesson schedule') + '</h2><div class="card"><p class="muted">' + tx('في الوقت المحدد يتحوّل التلفاز وحده إلى البثّ أو الدرس، ثم يعود للشاشة بعد المدة. الأذان يوقفه وقت الصلاة.', 'At the set time the TV switches by itself to the stream or lesson, then returns to the display after the duration. The adhan pauses it at prayer time.') + '</p>' +
-      (sc.length ? sc.map(function (e) { return '<div class="row" style="border-bottom:1px dashed var(--line);padding:.35rem 0;opacity:' + (e.on === false ? '.45' : '1') + '"><b style="flex:1">🕒 ' + esc(e.at) + ' · ' + N(e.dur || 60) + ' ' + tx('د', 'min') + ' — ' + esc(e.n || e.u) + '<br><small class="muted">' + (String(e.days == null ? '0123456' : e.days).length === 7 ? tx('كل يوم', 'Every day') : String(e.days).split('').map(function (d) { return L(DN[+d]); }).join('، ')) + '</small></b><button class="btn sm gold" data-act="scNow" data-id="' + e.id + '">▶</button><button class="btn sm ghost" data-act="scTog" data-id="' + e.id + '">' + (e.on === false ? '⏸' : '✅') + '</button><button class="btn sm ghost" data-act="scDel" data-id="' + e.id + '">🗑</button></div>'; }).join('') : '') +
+      (sc.length ? sc.map(function (e) { return '<div class="row" style="border-bottom:1px dashed var(--line);padding:.35rem 0;opacity:' + (e.on === false ? '.45' : '1') + '"><b style="flex:1">🕒 ' + whenOf(e) + ' · ' + N(e.dur || 60) + ' ' + tx('د', 'min') + ' — ' + esc(e.n || e.u) + '<br><small class="muted">' + (String(e.days == null ? '0123456' : e.days).length === 7 ? tx('كل يوم', 'Every day') : String(e.days).split('').map(function (d) { return L(DN[+d]); }).join('، ')) + '</small></b><button class="btn sm gold" data-act="scNow" data-id="' + e.id + '">▶</button><button class="btn sm ghost" data-act="scTog" data-id="' + e.id + '">' + (e.on === false ? '⏸' : '✅') + '</button><button class="btn sm ghost" data-act="scDel" data-id="' + e.id + '">🗑</button></div>'; }).join('') : '') +
       '<div class="form" style="margin-top:.6rem"><label>' + tx('الاسم', 'Name') + '<input type="text" data-k="sc-n" maxlength="50" placeholder="' + tx('بثّ الحرم المكي', 'Makkah live') + '"></label><label>' + tx('الرابط (بثّ مباشر أو فيديو أو قناة)', 'Link (live stream, video or channel)') + '<input type="url" data-k="sc-u" dir="ltr" placeholder="https://youtube.com/live/…"></label>' +
       (fv.length ? '<label>' + tx('أو من المفضّلة', 'Or from favourites') + '<select data-k="sc-fav"><option value="">—</option>' + fv.map(function (x) { return '<option value="' + x.id + '">' + esc(x.n || x.u) + '</option>'; }).join('') + '</select></label>' : '') +
-      '<label>' + tx('يبدأ الساعة', 'Starts at') + '<input type="time" data-k="sc-at" value="' + esc(sdraft.at) + '"></label><label>' + tx('المدة', 'Duration') + '<select data-k="sc-dur">' + [15, 30, 45, 60, 90, 120, 180, 240].map(function (d) { return '<option value="' + d + '"' + (d === +sdraft.dur ? ' selected' : '') + '>' + N(d) + ' ' + tx('دقيقة', 'min') + '</option>'; }).join('') + '</select></label></div>' +
+      '<label>' + tx('يبدأ', 'Starts') + '<select data-k="sc-rel"><option value="">' + tx('في ساعة محددة ⬇️', 'At a set time ⬇️') + '</option>' + PR.map(function (k) { return '<option value="' + k + '"' + (sdraft.rel === k ? ' selected' : '') + '>' + tx('بعد', 'After') + ' ' + prName(k) + '</option>'; }).join('') + '</select></label>' +
+      '<label>' + tx('الساعة (للوقت المحدد)', 'Time (for a set time)') + '<input type="time" data-k="sc-at" value="' + esc(sdraft.at) + '"></label>' +
+      '<label>' + tx('بعد الصلاة بـ', 'Minutes after the prayer') + '<select data-k="sc-off">' + [0, 5, 10, 15, 20, 30, 45, 60].map(function (d) { return '<option value="' + d + '"' + (d === +sdraft.off ? ' selected' : '') + '>' + N(d) + ' ' + tx('دقيقة', 'min') + '</option>'; }).join('') + '</select></label><label>' + tx('المدة', 'Duration') + '<select data-k="sc-dur">' + [15, 30, 45, 60, 90, 120, 180, 240].map(function (d) { return '<option value="' + d + '"' + (d === +sdraft.dur ? ' selected' : '') + '>' + N(d) + ' ' + tx('دقيقة', 'min') + '</option>'; }).join('') + '</select></label></div>' +
       '<div class="row" style="flex-wrap:wrap;gap:.3rem;margin-top:.4rem">' + DN.map(function (d, i) { return '<label style="font-weight:800;display:flex;gap:.2rem;align-items:center"><input type="checkbox" data-sd="' + i + '" style="width:auto"' + (sdraft.days.indexOf(String(i)) >= 0 ? ' checked' : '') + '>' + L(d) + '</label>'; }).join('') + '</div>' +
       '<div class="row" style="justify-content:center;margin-top:.6rem"><button class="btn gold" data-act="scAdd">➕ ' + tx('أضف إلى الجدول', 'Add to schedule') + '</button></div>' +
       '<p class="muted" style="margin-top:.4rem">' + tx('رابط البثّ: افتح البثّ المباشر في يوتيوب ← مشاركة ← نسخ الرابط. وإن تغيّر رابط البثّ يومًا فاحذفه وأضفه من جديد، أو استعمل رابط القناة youtube.com/channel/UC… ليعرض بثّها الحالي دائمًا.', 'Stream link: open the live stream in YouTube → Share → Copy link. If a stream link changes one day, delete and re-add it — or use the channel link youtube.com/channel/UC… to always show its current live stream.') + '</p></div>';
@@ -137,20 +147,30 @@
     return html;
   };
 
-  var sdraft = { at: '', dur: 60, days: '0123456' };
+
+  /* جاهز وبدون إعلانات: ملفات صوت مباشرة من archive.org */
+  var READY = [
+    { n: ['📿 أذكار الصباح — مشاري العفاسي', '📿 Morning adhkar — Mishary Alafasy'], u: 'https://archive.org/download/adhkar-sabah-wa-masa-efassi/AdhkarSabah_Efassi.mp3', rel: 'fajr', off: 10, dur: 20 },
+    { n: ['🌙 أذكار المساء — مشاري العفاسي', '🌙 Evening adhkar — Mishary Alafasy'], u: 'https://archive.org/download/adhkar-sabah-wa-masa-efassi/AdhkarMasa_Efassi.mp3', rel: 'asr', off: 10, dur: 20 }
+  ];
+  A.rdPlay = function (el) { var x = READY[+el.dataset.i]; setR('media', { u: x.u, n: L(x.n), loop: false, t: Date.now() }); setR('v', 'media'); toast('▶ 📺'); };
+  A.rdSched = function (el) { var x = READY[+el.dataset.i]; S.set(['sched', C.uid()], { n: L(x.n), u: x.u, at: '', rel: x.rel, off: x.off, dur: x.dur, days: '0123456', on: true, t: Date.now() }); toast('⏰ ✓ ' + tx('كل يوم بعد', 'Daily after') + ' ' + prName(x.rel)); };
+
+  var sdraft = { at: '', dur: 60, days: '0123456', rel: '', off: 15 };
   document.addEventListener('change', function (e) {
     var t = e.target, d = t.dataset || {};
     if (d.sd != null) { var set = sdraft.days.split('').filter(function (x) { return x !== d.sd; }); if (t.checked) set.push(d.sd); sdraft.days = set.sort().join(''); }
-    if (d.k === 'sc-at') sdraft.at = t.value; if (d.k === 'sc-dur') sdraft.dur = +t.value;
+    if (d.k === 'sc-at') sdraft.at = t.value; if (d.k === 'sc-dur') sdraft.dur = +t.value; if (d.k === 'sc-rel') sdraft.rel = t.value; if (d.k === 'sc-off') sdraft.off = +t.value;
   });
   A.scAdd = function () {
     var u = h.val('sc-u'), n = h.val('sc-n'), fid = (document.querySelector('[data-k="sc-fav"]') || {}).value, at = h.val('sc-at') || sdraft.at, dur = +((document.querySelector('[data-k="sc-dur"]') || {}).value || sdraft.dur);
     if (!u && fid && (S.state.fav || {})[fid]) { var f = S.state.fav[fid]; u = f.u; n = n || f.n; }
     if (!parse(u)) return toast(tx('الصق رابطًا أو اختر من المفضّلة', 'Paste a link or pick a favourite'));
-    if (!/^\d{1,2}:\d{2}$/.test(at)) return toast(tx('اختر وقت البدء', 'Choose a start time'));
+    var rel = (document.querySelector('[data-k="sc-rel"]') || {}).value || sdraft.rel || '', off = +((document.querySelector('[data-k="sc-off"]') || {}).value || sdraft.off || 0);
+    if (!rel && !/^\d{1,2}:\d{2}$/.test(at)) return toast(tx('اختر وقت البدء أو «بعد صلاة»', 'Choose a start time or «After a prayer»'));
     if (!sdraft.days) return toast(tx('اختر يومًا واحدًا على الأقل', 'Choose at least one day'));
-    S.set(['sched', C.uid()], { n: n || '', u: u, at: at, dur: dur || 60, days: sdraft.days, on: true, t: Date.now() });
-    sdraft = { at: '', dur: 60, days: '0123456' }; toast('⏰ ✓');
+    S.set(['sched', C.uid()], { n: n || '', u: u, at: rel ? '' : at, rel: rel, off: rel ? off : 0, dur: dur || 60, days: sdraft.days, on: true, t: Date.now() });
+    sdraft = { at: '', dur: 60, days: '0123456', rel: '', off: 15 }; toast('⏰ ✓');
   };
   A.scDel = function (el) { if (confirm('🗑?')) S.del(['sched', el.dataset.id]); };
   A.scTog = function (el) { var e = (S.state.sched || {})[el.dataset.id]; if (e) S.set(['sched', el.dataset.id, 'on'], e.on === false); };
