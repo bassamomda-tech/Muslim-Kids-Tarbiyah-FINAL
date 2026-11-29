@@ -323,6 +323,7 @@
     return 'th-' + period() + occ;
   };
   TV.pick = function (v, r) {
+    if (v === 'media' || v === 'lesson' || v === 'timer' || v === 'quran') return v;   // ما يشغّله الأب لا يُقاطَع بالوضع الليلي
     var f = S.state.family || {}, manual = r.at && Date.now() - r.at < 15 * 60e3, t = C.times && C.times(new Date()); if (!t || manual) return v;
     var n = new Date(), late = new Date(n.getFullYear(), n.getMonth(), n.getDate(), 20, 30), isha1 = new Date(t.isha.getTime() + 60 * 60e3), nightStart = isha1 > late ? isha1 : late;
     if (f.night !== false && (n >= nightStart || n < t.fajr.getTime() - 30 * 60e3)) return 'calm';

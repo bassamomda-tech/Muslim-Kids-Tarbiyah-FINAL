@@ -52,6 +52,7 @@
   }
   function play(k, test) {
     playing = k;
+    try { window.dispatchEvent(new CustomEvent('camp-adhan')); } catch (e) { }   // يوقف فيديو «شغّل على التلفاز»
     document.querySelectorAll('audio').forEach(function (a) { try { a.pause(); } catch (e) { } });   // نوقف التلاوة أثناء الأذان
     try { speechSynthesis.cancel(); } catch (e) { }
     au.src = HUSARY; au.volume = cfg().vol;

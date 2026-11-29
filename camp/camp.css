@@ -280,6 +280,14 @@ th{font-weight:900;color:var(--soft);font-size:.8rem}
 .remind span{font-size:3rem}.remind b{display:block;font-size:clamp(1.4rem,2.8vw,2.4rem)}.remind small{font-size:clamp(1rem,1.8vw,1.5rem);font-weight:800}
 .chip.on{background:#E1F2EA;color:#1D6B4F}
 .phlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(6rem,1fr));gap:.5rem;margin-top:.6rem}.phlist div{position:relative}.phlist img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:.6rem}.phlist button{position:absolute;top:.2rem;inset-inline-end:.2rem}
+
+/* ── شغّل على التلفاز ── */
+#tvmedia{position:fixed;inset:0;z-index:70;background:#000;display:none}
+#tvmedia iframe,#tvmedia video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+#tvmedia .aud{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;color:#fff;background:radial-gradient(120% 100% at 50% 0%,#1B5560,#06161B 70%)}
+#tvmedia .aud h1{color:#fff;font-size:clamp(1.6rem,4vw,3.4rem)}#tvmedia .aud audio{width:min(80%,40rem)}
+#tvmedia .mcap{position:absolute;top:.8rem;inset-inline-start:.8rem;background:rgba(0,0,0,.55);color:#fff;border-radius:2rem;padding:.3rem 1rem;font-weight:800;pointer-events:none;opacity:.8}
+#tvmedia .pgnote{position:absolute;bottom:.6rem;inset-inline:0;text-align:center;color:#999;font-size:.8rem;pointer-events:none}
 @media (max-width:860px){
   .shell{grid-template-columns:1fr}
   .side{display:none}
