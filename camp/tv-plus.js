@@ -331,6 +331,31 @@
     return v;
   };
 
+  /* ══════════ صمود الشاشة: منع النوم، نبض الاتصال، العودة بعد الانقطاع ══════════ */
+  var lock = null;
+  function wake() { try { if (onTV() && navigator.wakeLock && document.visibilityState === 'visible' && !lock) navigator.wakeLock.request('screen').then(function (l) { lock = l; l.addEventListener('release', function () { lock = null; }); }, function () { }); } catch (e) { } }
+  document.addEventListener('visibilitychange', wake); window.addEventListener('hashchange', wake); setInterval(wake, 60e3); setTimeout(wake, 3000);
+  function beat() { if (onTV() && S.user && S.sync === 'on') S.set(['tvbeat'], { t: Date.now(), v: (rm().v || 'home') }); }   // نبض كل ٥ دقائق ليعرف الهاتف أن الشاشة تعمل
+  setInterval(beat, 5 * 60e3); setTimeout(beat, 20e3);
+  window.addEventListener('online', function () { if (onTV()) setTimeout(function () { location.reload(); }, 5000); });   // عاد الإنترنت: نعيد التحميل لنضمن الاتصال
+  setInterval(function () { var n = new Date(); if (onTV() && n.getHours() === 3 && n.getMinutes() < 6 && !celeb) location.reload(); }, 5 * 60e3);   // تحديث يومي هادئ الساعة ٣ فجرًا لالتقاط أي تحديث للموقع
+  TV.status = function () {
+    var b = S.state.tvbeat; if (!b || !b.t) return '<span class="pill">📺 ' + tx('لم تتصل الشاشة بعد', 'The TV has not connected yet') + '</span>';
+    var m = Math.round((Date.now() - b.t) / 60e3);
+    return m <= 7 ? '<span class="pill g">📺 ' + tx('الشاشة تعمل الآن', 'The TV is on') + '</span>' : '<span class="pill r">📺 ' + tx('الشاشة غير متصلة منذ', 'The TV has been offline for') + ' ' + (m < 120 ? N(m) + ' ' + tx('دقيقة', 'min') : N(Math.round(m / 60)) + ' ' + tx('ساعة', 'h')) + '</span>';
+  };
+
+  /* اختصار على الشاشة الرئيسية: الريموت والتلفاز لكلٍّ أيقونته واسمه */
+  function headFor() {
+    var r = /^#\/(remote|tv)/.exec(location.hash), k = r && r[1];
+    function link(rel, href) { var e = document.querySelector('link[rel="' + rel + '"]'); if (!href) { if (e) e.remove(); return; } if (!e) { e = document.createElement('link'); e.rel = rel; document.head.appendChild(e); } e.href = href; }
+    function meta(n, c) { var e = document.querySelector('meta[name="' + n + '"]'); if (!e) { e = document.createElement('meta'); e.name = n; document.head.appendChild(e); } e.content = c; }
+    link('manifest', k ? k + '.webmanifest' : null); link('apple-touch-icon', k ? 'icon-' + k + '-192.png' : null);
+    meta('apple-mobile-web-app-capable', 'yes'); meta('mobile-web-app-capable', 'yes');
+    meta('apple-mobile-web-app-title', k === 'remote' ? tx('الريموت', 'Remote') : k === 'tv' ? tx('شاشة البيت', 'Home screen') : tx('معسكر القادة', 'Leaders’ Camp'));
+  }
+  window.addEventListener('hashchange', headFor); headFor();
+
   /* «أفتخر بنفسي» في مقرّ الطفل */
   var prevAfter = C.afterRender;
   C.afterRender = function (route, kid) {
