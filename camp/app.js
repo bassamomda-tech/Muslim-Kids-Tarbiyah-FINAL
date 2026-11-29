@@ -63,7 +63,7 @@
   function greg() { return new Intl.DateTimeFormat(lang ? 'en-GB' : 'ar-EG', { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date()).replace(/\d+/g, N); }
 
   /* ── الهيكل ── */
-  var NAV = [['home', '⛺'], ['missions', '🎯'], ['plan', '🗓️'], ['goals', '🏅'], ['rewards', '💰'], ['radio', '📻'], ['library', '📚'], ['shura', '🏛️'], ['banner', '🚩']];
+  var NAV = [['home', '⛺'], ['school', '🍎'], ['missions', '🎯'], ['plan', '🗓️'], ['goals', '🏅'], ['rewards', '💰'], ['radio', '📻'], ['library', '📚'], ['shura', '🏛️'], ['banner', '🚩']];
   function shell(route, kid, body) {
     var links = NAV.map(function (n) { return '<a href="#/' + n[0] + '" class="' + (route === n[0] ? 'on' : '') + '"><b>' + n[1] + '</b><span>' + T(n[0]) + '</span></a>'; }).join('');
     var st = C.stats(kid.id), syncIc = S.sync === 'on' ? '☁️' : S.sync === 'error' ? '⚠️' : '📱';
@@ -113,6 +113,7 @@
       '<div class="bar"><i style="width:' + r.pct + '%"></i></div><div class="muted" style="color:#CFE0DB">' + (r.next ? T('nextRank') + ': ' + N(r.left) + ' ⭐' : '👑') + '</div>' +
       '<div class="stats"><div class="stat"><b>' + N(st.balance) + '</b><span>' + T('balance') + '</span></div><div class="stat"><b>' + N(st.today) + '</b><span>' + T('todayStars') + '</span></div><div class="stat"><b>' + N(doneN) + '/' + N(ms.length) + '</b><span>' + T('missions') + '</span></div><div class="stat"><b>' + N(st.streak) + '</b><span>' + T('streak') + '</span></div></div></section>' +
       '<h2>🕌 ' + (np ? T('nextPrayer') + ': ' + L(C.I18N.prayers[np.k]) + ' — ' + T('after') + ' ' + countdown(np.at) : T('nextPrayer')) + '</h2>' + prayStrip() + '<p class="muted">' + greg() + ' · ' + hijri() + '</p>' +
+      (C.schoolToday ? (function () { var sc = C.schoolToday(kid); return '<a class="card sch-cta" href="#/school"><span style="font-size:2rem">🦉</span><span><b>' + T('school') + '</b><small>' + (sc.done >= sc.total ? (lang ? 'Today’s lessons are done — well done!' : 'أنهيت دروس اليوم، أحسنت!') : (lang ? sc.done + ' of ' + sc.total + ' lessons done today — let’s learn!' : 'أنجزت ' + N(sc.done) + ' من ' + N(sc.total) + ' دروس اليوم — هيا نتعلّم!')) + '</small></span><span class="btn sm gold">' + (lang ? 'Go' : 'هيا') + '</span></a>'; })() : '') +
       '<div class="grid g2" style="margin-top:1rem"><div><h2>🎯 ' + T('missions') + '</h2>' + (left.length ? left.map(function (m) { return missionRow(kid, m, day[m.id], C.dkey()); }).join('') : '<div class="card">🎉 ' + T('allDone') + '</div>') + '<a class="btn ghost sm" href="#/missions">' + T('missions') + (lang ? ' →' : ' ←') + '</a></div>' +
       '<div><h2>🌿 ' + T('weekKhuluq') + ': ' + esc(lang ? we[1] : w.k) + '</h2><div class="pw"><div class="pill">🔑 ' + T('password') + '</div><div class="ay">' + esc(w.p[0]) + '</div><div class="muted">' + T('childSays') + ': <b class="ay" style="color:var(--pine)">' + esc(w.p[1]) + '</b></div></div>' +
       '<div class="card" style="margin-top:.7rem"><h3>🎯 ' + T('myGoal') + '</h3>' + esc(nm(goal)) + '</div><div class="card" style="margin-top:.7rem"><h3>' + L(C.THEMES[new Date().getDay()]) + '</h3><span class="muted">' + T('tonight') + ':</span> ' + esc(nm(w.d[new Date().getDay()])) + '</div></div></div>';

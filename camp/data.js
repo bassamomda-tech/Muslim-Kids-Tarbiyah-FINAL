@@ -51,6 +51,7 @@
     starValue: ['قيمة النجمة بالبنس', 'Pence per star'], sadaqaPct: ['نسبة الصدقة ٪', 'Charity share %'], causes: ['جهات الصدقة (سطر لكل جهة)', 'Charity causes (one per line)'],
     sync: ['المزامنة بين الأجهزة', 'Sync across devices'], signIn: ['دخول', 'Sign in'], signUp: ['حساب جديد', 'Create account'], signOut: ['خروج', 'Sign out'],
     email: ['البريد', 'Email'], pass: ['كلمة المرور', 'Password'],
+    school: ['مدرستي', 'My school'], teacher: ['تقرير المعلّم', 'Teacher report'],
     syncOn: ['المزامنة تعمل', 'Sync is on'], syncOff: ['هذا الجهاز يعمل محليًا — سجّل الدخول لتتزامن الأجهزة', 'This device is local only — sign in to sync devices'],
     syncErr: ['تعذّرت المزامنة: تأكد من نشر قواعد Firestore (انظر الإعدادات)', 'Sync failed: check that the Firestore rules are deployed (see Settings)'],
     give: ['منح نجوم', 'Give stars'], take: ['خصم نجوم', 'Remove stars'], reason: ['السبب', 'Reason'],
