@@ -179,7 +179,8 @@
   var READY = [
     { n: ['📿 أذكار الصباح — مشاري العفاسي', '📿 Morning adhkar — Mishary Alafasy'], u: 'https://archive.org/download/adhkar-sabah-wa-masa-efassi/AdhkarSabah_Efassi.mp3', rel: 'fajr', off: 10, dur: 20 },
     { n: ['🌙 أذكار المساء — مشاري العفاسي', '🌙 Evening adhkar — Mishary Alafasy'], u: 'https://archive.org/download/adhkar-sabah-wa-masa-efassi/AdhkarMasa_Efassi.mp3', rel: 'asr', off: 10, dur: 20 },
-    { n: ['😴 أذكار النوم كاملة', '😴 Bedtime adhkar (complete)'], u: SLEEP.join(' '), rel: 'isha', off: 30, dur: 15 }
+    { n: ['😴 أذكار النوم — مشاري العفاسي', '😴 Bedtime adhkar — Mishary Alafasy'], u: 'https://archive.org/download/Moath_a4_hotmail_20130508_1123/%25D8%25A3%25D8%25B0%25D9%2583%25D8%25A7%25D8%25B1%20%25D8%25A7%25D9%2584%25D9%2586%25D9%2588%25D9%2585%20-%20%25D9%2585%25D8%25B4%25D8%25A7%25D8%25B1%25D9%258A%20%25D8%25A7%25D9%2584%25D9%2585%25D8%25B9%25D9%2581%25D8%25A7%25D8%25B3%25D9%258A.mp3', rel: 'isha', off: 30, dur: 15 },
+    { n: ['🌙 أذكار النوم ذكرًا ذكرًا (١٩ ذكر — مجموعة «قلب الأسد»)', '🌙 Bedtime adhkar one by one (19 — «Qalb al-Asad» group)'], u: SLEEP.join(' '), rel: 'isha', off: 30, dur: 15 }
   ];
   A.rdPlay = function (el) { var x = READY[+el.dataset.i]; setR('media', { u: x.u, n: L(x.n), loop: false, t: Date.now() }); setR('v', 'media'); toast('▶ 📺'); };
   A.rdSched = function (el) { var x = READY[+el.dataset.i]; S.set(['sched', C.uid()], { n: L(x.n), u: x.u, at: '', rel: x.rel, off: x.off, dur: x.dur, days: '0123456', on: true, t: Date.now() }); toast('⏰ ✓ ' + tx('كل يوم بعد', 'Daily after') + ' ' + prName(x.rel)); };
