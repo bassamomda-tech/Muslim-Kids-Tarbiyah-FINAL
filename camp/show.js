@@ -7,7 +7,7 @@
   var L = h.L, T = h.T, N = h.N, esc = h.esc, toast = h.toast, view = h.view;
   function tx(a, e) { return h.lang() ? e : a; }
   function rm() { return S.state.remote || {}; }
-  function setR(k, v) { S.set(['remote', k], v); }
+  function setR(k, v) { S.set(['remote', k], v); if (k !== 'qnow' && k !== 'cast') S.set(['remote', 'at'], Date.now()); }   // at: آخر لمسة من الهاتف (تُلغي الوضع الليلي مؤقتًا)
 
   var SLIDES = [
     ['home', '🏠', ['اللوحة', 'Dashboard']], ['prayer', '🕌', ['الصلاة', 'Prayer']], ['week', '🌿', ['خُلق الأسبوع', 'Value of the week']], ['team', '🤝', ['فريق الأسرة', 'Family team']],
@@ -28,7 +28,7 @@
 
   function tvPlay(i) {
     var q = rm().q || {}, su = window.SURAHS && window.SURAHS[Qs.slug], idx = (window.SURAH_INDEX || []).filter(function (s) { return s.slug === Qs.slug; })[0];
-    if (!su || !idx || i >= su.verses.length) { Qs.playing = false; Qs.i = -1; setR('qnow', { slug: Qs.slug, i: -1 }); C.render(); return; }
+    if (!su || !idx || i >= su.verses.length || (q.end != null && i > q.end)) { Qs.playing = false; Qs.i = -1; setR('qnow', { slug: Qs.slug, i: -1 }); C.render(); return; }
     Qs.i = i; Qs.playing = true; qRep = 0;
     tvA.src = 'https://everyayah.com/data/' + (q.rc || C.RECITERS[0][0]) + '/' + pad(idx.num) + pad(i + 1) + '.mp3';
     if (soundOK) tvA.play().catch(function () { soundOK = false; C.render(); });
@@ -214,12 +214,16 @@
     return '<div class="show">' + head + dots + '<div class="panel wide tvq"><div class="qp big"' + (c.en ? ' dir="ltr"' : '') + '>' + c.p + '</div>' + (opts ? '<div class="opts">' + opts + '</div>' : c.typed != null ? '<div class="ans">' + esc(c.typed || '…') + '</div>' : '') + fb + '</div></div>';
   };
 
+  var lastTvV = null;
   V.tv = function () {
-    var r = rm(), v = tvSlide || r.v || 'home', body = (SL[v] || SL.home)();
+    var r = rm(), v = tvSlide || r.v || 'home';
+    if (C.TV.pick) v = C.TV.pick(v, r) || v;                     // الوضع الليلي وغيره
+    var body = (SL[v] || SL.home)();
     var bar = '<div class="tvbar"><button data-act="tvFull" title="fullscreen">⛶</button>' + (soundOK ? '' : '<button class="gold" data-act="tvSound">🔊 ' + tx('فعّل الصوت', 'Enable sound') + '</button>') + '<span>' + (S.sync === 'on' ? '☁️' : '📱 ' + tx('سجّل الدخول ليعمل الريموت', 'Sign in for the remote')) + '</span></div>';
-    return '<div class="tvwrap">' + bar + body + '</div>';
+    var enter = v !== lastTvV; lastTvV = v;                  // الحركة عند تغيّر الشريحة فقط، لا عند كل تحديث
+    return '<div class="tvwrap ' + (C.TV.theme ? C.TV.theme(v) : '') + '" data-v="' + v + '">' + bar + '<div class="tvin' + (enter ? ' enter' : '') + '">' + body + '</div>' + (C.TV.overlay ? C.TV.overlay() : '') + '</div>';
   };
-  setInterval(function () { if (onTV()) { var v = tvSlide || rm().v || 'home'; if (v === 'home' || v === 'prayer' || v === 'calm' || v === 'team' || v === 'now' || v === 'dyk') C.render(); } }, 30e3);
+  setInterval(function () { if (onTV()) { var v = tvSlide || rm().v || 'home'; if (['home', 'prayer', 'calm', 'team', 'now', 'dyk', 'timer', 'morning', 'bed'].indexOf(v) >= 0 || C.TV.pick) C.render(); } }, 30e3);
 
   /* ══════════ إرسال الدرس من الجهاز إلى التلفاز ══════════ */
   var lastCast = '';
@@ -285,6 +289,7 @@
         return '<div class="card" style="margin-bottom:.6rem"><b>' + esc(k.avatar) + ' ' + esc(k.name) + '</b><div style="margin-top:.4rem">' + ids.map(function (id) { return '<button class="chip" data-act="rmLesson" data-k="' + k.id + '" data-id="' + id + '">▶ ' + L(SC.LESSONS[id].n) + '</button>'; }).join('') + '</div></div>';
       }).join('');
     }
+    if (C.TV.CTX[v]) ctx = C.TV.CTX[v](r);
     var how = '<details class="card" style="margin-top:1rem"><summary><b>📺 ' + tx('كيف أفتح الشاشة على التلفاز؟', 'How do I open the screen on the TV?') + '</b></summary><ol style="padding-inline-start:1.2rem;line-height:2;margin-top:.5rem">' +
       tx('<li>افتح متصفح التلفاز (أو جهاز Fire TV / Google TV / لابتوب موصول بالـHDMI).</li><li>اكتب العنوان: <b dir="ltr">' + esc(location.origin + location.pathname) + '#/tv</b></li><li>سجّل الدخول مرة واحدة بحساب الأسرة، ثم اضغط «فعّل الصوت» و«⛶» لملء الشاشة.</li><li>تحكّم من هذه الصفحة على هاتفك.</li>',
         '<li>Open the TV’s browser (or a Fire TV / Google TV stick / a laptop on HDMI).</li><li>Go to: <b dir="ltr">' + esc(location.origin + location.pathname) + '#/tv</b></li><li>Sign in once with the family account, then press «Enable sound» and «⛶» for full screen.</li><li>Control it from this page on your phone.</li>') + '</ol></details>';
@@ -315,4 +320,6 @@
     if (k === 'rmRc') qset({ rc: e.target.value, cmd: 'none' });
     if (k === 'rmRep') qset({ rep: +e.target.value, cmd: 'none' });
   });
+  /* واجهة للإضافات (tv-plus.js) */
+  C.TV = { SL: SL, SLIDES: SLIDES, ROTATE: ROTATE, CTX: {}, setR: setR, rm: rm, loadScript: loadScript, ensureSurah: ensureSurah, onTV: onTV, tx: tx };
 })();

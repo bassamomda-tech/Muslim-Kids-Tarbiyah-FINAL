@@ -115,7 +115,9 @@
   A.ttClear = function () { if (confirm(tx('حذف جدول المسجد والعودة إلى الحساب الفلكي؟', 'Delete the mosque timetable and go back to calculated times?'))) S.set(['tt'], {}); };
   A.adhanSave = function () {
     var p = {}; KEYS.forEach(function (k) { p[k] = !!(document.querySelector('[data-k="ad-' + k + '"]') || {}).checked; });
-    S.set(['family', 'adhan'], { on: !!(document.querySelector('[data-k="ad-on"]') || {}).checked, p: p, vol: +h.val('ad-vol') / 100 });
+    var ck = function (k) { return !!(document.querySelector('[data-k="' + k + '"]') || {}).checked; };
+    S.set(['family', 'adhan'], { on: ck('ad-on'), p: p, vol: +h.val('ad-vol') / 100, remind: ck('ad-rem') });
+    S.set(['family', 'night'], ck('ad-night')); S.set(['family', 'morning'], ck('ad-morn'));
     localStorage.setItem('camp-adhan-dev', (document.querySelector('[data-k="ad-dev"]') || {}).checked ? '1' : '0'); toast('✓');
   };
 
@@ -131,6 +133,9 @@
     return '<h2>📢 ' + tx('الأذان بصوت الشيخ الحصري', 'Adhan by Shaykh al-Husary') + '</h2><div class="card">' +
       chk('ad-on', c.on, tx('شغّل الأذان في وقت كل صلاة', 'Play the adhan at each prayer time')) +
       '<div class="row" style="gap:1rem;margin:.5rem 0">' + KEYS.map(function (k) { return chk('ad-' + k, c.p[k], L(C.I18N.prayers[k])); }).join('') + '</div>' +
+      chk('ad-rem', ((S.state.family || {}).adhan || {}).remind !== false, tx('تذكير على التلفاز قبل كل صلاة بـ١٠ دقائق «استعدوا، الوضوء الآن»', 'A TV reminder 10 minutes before each prayer: «Get ready, time for wudu»')) +
+      chk('ad-night', (S.state.family || {}).night !== false, tx('الوضع الليلي: بعد العشاء بساعة (أو ٨:٣٠) تتحوّل الشاشة إلى الشاشة الهادئة', 'Night mode: an hour after Isha (or 8:30pm) the TV switches to the calm screen')) +
+      chk('ad-morn', (S.state.family || {}).morning !== false, tx('وضع الصباح في أيام المدرسة من الفجر حتى ٨:٠٠ (الطقس والحقيبة وذكر الصباح)', 'Morning mode on school days from Fajr to 8:00 (weather, bag, morning dhikr)')) +
       chk('ad-dev', devOn(), tx('هذا الجهاز يؤذّن (فعّله على التلفاز أو الجهاز الذي يبقى مفتوحًا في البيت)', 'This device plays the adhan (turn on for the TV or the device that stays open at home)')) +
       '<label style="margin-top:.5rem;display:block">' + tx('مستوى الصوت', 'Volume') + ' <input type="range" min="10" max="100" data-k="ad-vol" value="' + Math.round(c.vol * 100) + '"></label>' +
       '<div class="row" style="margin-top:.7rem"><button class="btn" data-act="adhanSave">' + h.T('save') + '</button><button class="btn ghost" data-act="adhanTest">▶ ' + tx('جرّب الأذان', 'Test the adhan') + '</button></div>' +

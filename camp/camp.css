@@ -241,6 +241,45 @@ th{font-weight:900;color:var(--soft);font-size:.8rem}
 .tline div{background:rgba(255,255,255,.08);border-radius:1rem;padding:.5rem .6rem;min-width:7.2rem;display:flex;flex-direction:column;align-items:center;gap:.1rem;opacity:.75}
 .tline div b{color:var(--gold2);font-size:1.05rem}.tline div span{font-size:1.6rem}.tline div small{font-size:.78rem;line-height:1.3;text-align:center}
 .tline div.done{opacity:.35}.tline div.on{opacity:1;background:var(--gold2);color:#3B2B00;transform:scale(1.12)}.tline div.on b{color:#3B2B00}
+
+/* ── فقرات التلفاز الإضافية ── */
+.tvin.enter{animation:tvfade .6s ease}
+@keyframes tvfade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.tvwrap.th-dawn{background:radial-gradient(120% 100% at 50% 0%,#3D6E9E,#16324F 70%)}
+.tvwrap.th-day{background:radial-gradient(120% 100% at 50% 0%,#2C7DA0,#0E3B53 70%)}
+.tvwrap.th-asr{background:radial-gradient(120% 100% at 50% 0%,#6C8E3E,#1F3B2A 70%)}
+.tvwrap.th-sunset{background:radial-gradient(120% 100% at 50% 0%,#C0612B,#3B1E2E 70%)}
+.tvwrap.th-night{background:radial-gradient(120% 100% at 50% 0%,#1B2E4A,#070D18 70%)}
+.tvwrap.th-night[data-v=calm] .tvin{filter:brightness(.7)}
+.tvwrap.th-ramadan::after{content:'🏮 🌙 🏮 ⭐ 🏮 🌙 🏮 ⭐ 🏮 🌙 🏮';position:fixed;top:.2rem;inset-inline:0;text-align:center;font-size:1.6rem;letter-spacing:.6rem;opacity:.85;pointer-events:none}
+.tvwrap.th-eid::after{content:'🎉 🎈 ✨ 🎁 🎉 🎈 ✨ 🎁 🎉';position:fixed;top:.2rem;inset-inline:0;text-align:center;font-size:1.6rem;letter-spacing:.6rem;pointer-events:none}
+.show .clue{font-size:clamp(1.2rem,2.4vw,2.1rem);font-weight:800;transition:all .4s}.show .clue.hid{opacity:.35}
+.bedg{display:grid;grid-template-columns:minmax(9rem,1.4fr) repeat(6,1fr);gap:.4rem;align-items:stretch}
+.bedg .bh{background:rgba(255,255,255,.1);border-radius:.8rem;padding:.4rem;font-weight:800;font-size:clamp(.8rem,1.3vw,1.1rem)}.bedg .bh span{display:block;font-size:2rem}
+.bedg .bk{background:rgba(255,255,255,.1);border-radius:.8rem;padding:.6rem;font-weight:900;font-size:clamp(1rem,1.8vw,1.5rem);display:flex;align-items:center}
+.bedg .bc{background:rgba(255,255,255,.06);border-radius:.8rem;display:grid;place-items:center;font-size:2rem;min-height:3.4rem}.bedg .bc.on{background:rgba(67,165,116,.35)}
+.medal{font-size:clamp(6rem,13vw,11rem);line-height:1;animation:swing 2.4s ease-in-out infinite;transform-origin:top center}
+@keyframes swing{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+.treesvg{width:min(46vh,30rem);height:auto}
+.jpath{display:flex;justify-content:space-between;gap:.3rem;position:relative}
+.jpath::before{content:'';position:absolute;top:1.6rem;inset-inline:2rem;border-top:4px dashed rgba(255,255,255,.35)}
+.jpath div{position:relative;display:flex;flex-direction:column;align-items:center;gap:.1rem;min-width:5rem;opacity:.55}
+.jpath div span{font-size:2.4rem;background:var(--night);border-radius:50%;width:3.4rem;height:3.4rem;display:grid;place-items:center;border:3px solid rgba(255,255,255,.3)}
+.jpath div b{font-size:clamp(.8rem,1.3vw,1.1rem)}.jpath div small{opacity:.8}
+.jpath div.done{opacity:.85}.jpath div.done span{border-color:#43A574}.jpath div.on{opacity:1}.jpath div.on span{border-color:var(--gold2);transform:scale(1.35);background:var(--gold2)}
+.photo{position:fixed;inset:0;background:#000;display:grid;place-items:center;overflow:hidden}
+.photo img{max-width:100%;max-height:100%;object-fit:contain;animation:kb 12s ease-in-out forwards}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.06)}}
+.photo .cap{position:absolute;bottom:2.5rem;inset-inline:0;text-align:center;font-size:clamp(1.3rem,2.6vw,2.4rem);font-weight:900;text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.celeb{position:fixed;inset:0;z-index:90;pointer-events:none;overflow:hidden;background:rgba(6,22,27,.55);display:grid;place-items:center}
+.celeb i{position:absolute;top:-5%;width:.8rem;height:1.3rem;border-radius:.2rem;animation:fall 3.2s linear infinite}
+@keyframes fall{to{transform:translateY(115vh) rotate(720deg)}}
+.celeb-in{text-align:center;animation:pop .6s cubic-bezier(.2,1.6,.4,1)}.celeb{background:rgba(6,22,27,.82)}.celeb h1,.celeb h2{color:#fff;text-shadow:0 4px 20px rgba(0,0,0,.6)}.celeb h1{font-size:clamp(2.6rem,7vw,6rem)}.celeb h2{font-size:clamp(1.5rem,3.4vw,3rem);color:var(--gold2)}
+@keyframes pop{from{transform:scale(.3);opacity:0}to{transform:scale(1);opacity:1}}
+.remind{position:fixed;bottom:1.5rem;inset-inline:1.5rem;z-index:80;background:var(--gold2);color:#3B2B00;border-radius:1.4rem;padding:1rem 1.6rem;display:flex;align-items:center;gap:1rem;box-shadow:0 10px 40px rgba(0,0,0,.4);animation:pop .5s ease}
+.remind span{font-size:3rem}.remind b{display:block;font-size:clamp(1.4rem,2.8vw,2.4rem)}.remind small{font-size:clamp(1rem,1.8vw,1.5rem);font-weight:800}
+.chip.on{background:#E1F2EA;color:#1D6B4F}
+.phlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(6rem,1fr));gap:.5rem;margin-top:.6rem}.phlist div{position:relative}.phlist img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:.6rem}.phlist button{position:absolute;top:.2rem;inset-inline-end:.2rem}
 @media (max-width:860px){
   .shell{grid-template-columns:1fr}
   .side{display:none}
