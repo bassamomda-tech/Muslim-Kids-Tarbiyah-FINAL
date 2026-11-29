@@ -119,6 +119,12 @@ service cloud.firestore {
       allow read, write: if isOwner(uid);
     }
 
+    // مواقيت المساجد العامة (تكتبها دالة mosqueTimes فقط) — للقراءة لكل أحد
+    match /mosques/{slug} {
+      allow read: if true;
+      allow write: if false;
+    }
+
     // Personal block lists — owner only
     match /blocks/{uid} {
       allow read, write: if isOwner(uid);

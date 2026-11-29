@@ -473,3 +473,46 @@ exports.warmVoices = onSchedule(
     console.log('warm: made', made, 'skipped', skipped, '· at', i, '/', list.length, restUntil ? '· daily limit reached' : '');
   }
 );
+
+/* ════════════════════════════════════════════════════════════════
+   mosqueTimes — مواقيت مسجد التوفيق في بولتون من صفحته العامة على masjidbox
+   كل ٦ ساعات: يقرأ أوقات الأسبوع المنشورة (الأذان والإقامة والجمعة) ويحفظها في
+   Firestore: mosques/{slug}.days[YYYY-MM-DD] = { t:[فجر،شروق،ظهر،عصر،مغرب،عشاء], iq:{…}, jum }
+   «معسكر القادة» يقرأ هذا المستند ليؤذّن في وقت المسجد. لا يحتاج مفتاحًا.
+   لإضافة مسجد آخر من masjidbox: أضف اسمه المختصر (slug) إلى MOSQUES.
+   ════════════════════════════════════════════════════════════════ */
+const MOSQUES = ['masjid-at-towfiiq'];
+function hhmm(iso, tz) {
+  if (!iso) return null;
+  return new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: tz }).format(new Date(iso));
+}
+async function syncMosque(slug) {
+  const res = await fetch('https://masjidbox.com/prayer-times/' + slug, { headers: { 'user-agent': 'Mozilla/5.0 (compatible; family-timetable)' } });
+  if (!res.ok) throw new Error('masjidbox ' + res.status);
+  const html = await res.text(), m = /window\.REDUX_STATE = '([^']+)'/.exec(html);
+  if (!m) throw new Error('no state');
+  const raw = m[1].replace(/%u([0-9A-Fa-f]{4})/g, (x, h) => encodeURIComponent(String.fromCharCode(parseInt(h, 16))));   // الصفحة تخلط %uXXXX مع ترميز URI
+  const a = ((JSON.parse(decodeURIComponent(raw)).masjidbox || {}).masjidboxAthany) || {};
+  const tz = (a.settings || {}).timezone || 'Europe/London', days = {};
+  (a.timetable || []).forEach((r) => {
+    const d = String(r.date).slice(0, 10), t = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'].map((k) => hhmm(r[k], tz));
+    if (t.some((x) => !x)) return;
+    const iq = {}; Object.keys(r.iqamah || {}).forEach((k) => { if (typeof r.iqamah[k] === 'string') iq[k] = hhmm(r.iqamah[k], tz); });
+    days[d] = { t, iq, jum: (r.jumuah || []).map((x) => hhmm(x, tz)) };
+  });
+  if (!Object.keys(days).length) throw new Error('empty timetable');
+  const ref = admin.firestore().collection('mosques').doc(slug), old = ((await ref.get()).data() || {}).days || {};
+  const keep = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10), merged = {};
+  Object.keys(old).forEach((k) => { if (k >= keep) merged[k] = old[k]; });
+  Object.assign(merged, days);
+  await ref.set({ name: a.name || slug, address: a.address || '', source: 'https://masjidbox.com/prayer-times/' + slug, updated: Date.now(), days: merged });
+  return Object.keys(days).length;
+}
+exports.mosqueTimes = onSchedule(
+  { schedule: 'every 6 hours', timeZone: 'Europe/London', region: 'us-central1', memory: '256MiB', timeoutSeconds: 60, maxInstances: 1 },
+  async () => {
+    for (const slug of MOSQUES) {
+      try { console.log('mosqueTimes', slug, await syncMosque(slug), 'days'); } catch (e) { console.error('mosqueTimes', slug, e.message); }
+    }
+  }
+);

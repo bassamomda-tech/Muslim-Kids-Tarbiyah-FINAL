@@ -355,6 +355,14 @@
     meta('apple-mobile-web-app-title', k === 'remote' ? tx('الريموت', 'Remote') : k === 'tv' ? tx('شاشة البيت', 'Home screen') : tx('معسكر القادة', 'Leaders’ Camp'));
   }
   window.addEventListener('hashchange', headFor); headFor();
+  /* فتح الجهاز على شاشة العرض: tv.html ⇐ ‎#/tv?auto‎ يبدأ العرض المتنقّل تلقائيًا عند كل تشغيل */
+  var autoDone = false;
+  S.on(function () {
+    if (autoDone || !/^#\/tv\?auto/.test(location.hash) || !(S.state.family || {}).pin) return;
+    autoDone = true; var r = rm();
+    if (!r.auto) S.set(['remote', 'auto'], true);
+    if (!r.v || r.v === 'lesson' || r.v === 'msg' || r.v === 'timer') S.set(['remote', 'v'], 'home');
+  });
 
   /* «أفتخر بنفسي» في مقرّ الطفل */
   var prevAfter = C.afterRender;
