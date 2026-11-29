@@ -203,6 +203,34 @@ th{font-weight:900;color:var(--soft);font-size:.8rem}
 .shp{width:4.2rem;height:4.2rem;fill:var(--sky)}
 .ql{padding-inline-start:1.2rem;line-height:2;font-weight:700}
 .stats.lite .stat{background:#F3EEDD}.stats.lite .stat b{color:var(--night)}
+
+/* ── شاشة العرض والريموت ── */
+.tvwrap{min-height:100vh;background:radial-gradient(120% 100% at 50% 0%,#1B5560,var(--night) 65%);color:#fff;position:relative}
+.tvwrap>.full{min-height:100vh}
+.tvbar{position:fixed;top:.6rem;inset-inline-start:.6rem;z-index:20;display:flex;gap:.4rem;align-items:center;opacity:.55}
+.tvbar:hover{opacity:1}.tvbar button{background:rgba(255,255,255,.14);color:#fff;border-radius:2rem;padding:.35rem .9rem;font-weight:900}.tvbar button.gold{background:var(--gold2);color:#3B2B00;opacity:1}.tvbar span{font-size:.85rem}
+.show{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.3rem;padding:3rem 3vw;text-align:center}
+.show h1{color:#fff}.show .huge{font-size:clamp(2rem,5.5vw,5rem);line-height:1.2;color:#fff}.show .mid{font-size:clamp(1.3rem,3vw,2.4rem);color:#fff}
+.show .tvclock.big{font-size:clamp(4rem,14vw,11rem)}
+.show .wide{width:min(100%,90rem)}.show .soft{color:#BFD6D0;font-size:clamp(1rem,1.8vw,1.5rem)}
+.show .light{color:var(--ink)}.show .light .pray{font-size:1.3rem}
+.show .panel{width:auto;text-align:start}.show .panel.wide{width:min(100%,90rem)}.show .tvq{width:min(100%,70rem)}.show .tvq .opts{grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}.show .panel h2{font-size:clamp(1.1rem,2vw,1.6rem)}
+.show .pill.big{font-size:clamp(1rem,2vw,1.6rem);padding:.3rem 1.2rem}
+.who-big{display:flex;align-items:center;gap:1.2rem;text-align:start}.who-big .av{width:7rem;height:7rem;font-size:4rem;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center}.who-big .rk{color:var(--gold2);font-weight:900;font-size:clamp(1rem,2vw,1.6rem)}
+.bar.thick{height:1.4rem}
+.srow{font-size:clamp(1rem,1.7vw,1.4rem);font-weight:700;padding:.25rem 0;border-bottom:1px dashed var(--line)}
+.quran .qv{background:rgba(255,255,255,.06);border-radius:1rem;padding:1rem 1.4rem;margin-bottom:.7rem;opacity:.55}
+.quran .qv.on{background:var(--card);color:var(--ink);opacity:1;box-shadow:0 0 0 4px var(--gold2)}
+.quran .ay{font-size:clamp(1.5rem,3.4vw,3rem)}.quran small{display:block;font-size:clamp(.9rem,1.5vw,1.3rem);opacity:.85}
+.dots.big{display:flex;gap:.4rem;flex-wrap:wrap;justify-content:center}.dots.big i{width:1rem;height:1rem;border-radius:50%;background:#E6DCC6}.dots.big i.g{background:#43A574}.dots.big i.r{background:#D9533F}.dots.big i.on{background:var(--gold2);transform:scale(1.4)}
+.tvq{padding:2rem}.tvq .qp.big{font-size:clamp(2.2rem,6vw,5.5rem)}.tvq .emo{font-size:clamp(4rem,10vw,8rem)}.tvq .en-word.xl{font-size:clamp(3rem,9vw,7rem)}
+.tvopt{font-size:clamp(1.3rem,2.6vw,2.2rem);min-height:6rem}.tvopt .emo{font-size:clamp(3rem,6vw,5rem)}.tvopt .gr{font-size:clamp(2.6rem,5vw,4.5rem)}
+.fb.big{font-size:clamp(1.4rem,3vw,2.6rem)}
+.show .ring{width:9rem;height:9rem}.show .ring b{font-size:1.6rem}
+.calm{background:#06161B}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(6.6rem,1fr));gap:.55rem}
+.rbtn{background:#fff;border:2px solid var(--line);border-radius:1rem;padding:.6rem .3rem;font-weight:900;font-size:.85rem;display:flex;flex-direction:column;align-items:center;gap:.15rem}
+.rbtn b{font-size:1.7rem}.rbtn.on{background:var(--night);color:var(--gold2);border-color:var(--night)}
 @media (max-width:860px){
   .shell{grid-template-columns:1fr}
   .side{display:none}

@@ -79,7 +79,7 @@
     var kids = C.kids(), f = S.state.family || {};
     return '<div class="full"><div style="font-size:3.5rem">⛺</div><h1>' + esc(f.name || T('appName')) + '</h1><p class="sub">' + esc(f.motto || T('tagline')) + '</p><h2 style="color:#fff">' + T('who') + '</h2><div class="whos">' +
       kids.map(function (k) { var r = C.rankOf(C.stats(k.id).life); return '<button class="whoc" data-act="pick" data-id="' + k.id + '"><div class="av">' + esc(k.avatar) + '</div>' + esc(k.name) + '<small>' + r.rank.icon + ' ' + L(r.rank.n) + '</small></button>'; }).join('') +
-      '</div><div class="row" style="justify-content:center"><button class="btn gold" data-act="parent">🔒 ' + T('parent') + '</button><a class="btn ghost" href="#/tv">📺 ' + T('tv') + '</a><button class="btn ghost" data-act="lang">🌐 ' + T('lang') + '</button></div></div>';
+      '</div><div class="row" style="justify-content:center"><button class="btn gold" data-act="parent">🔒 ' + T('parent') + '</button><a class="btn ghost" href="#/tv">📺 ' + T('tv') + '</a><a class="btn ghost" href="#/remote">📱 ' + (lang ? 'TV remote' : 'ريموت التلفاز') + '</a><button class="btn ghost" data-act="lang">🌐 ' + T('lang') + '</button></div></div>';
   }
 
   /* ── الإعداد الأول ── */
@@ -150,6 +150,7 @@
     var r = route(), st = S.state, hasKids = C.kids().length > 0;
     if (!hasKids || !(st.family || {}).pin) { app.innerHTML = setupView(); return; }
     if (r === 'tv') { app.innerHTML = V.tv(); return; }
+    if (r === 'remote') { if (!parentOpen()) { app.innerHTML = whoView(); if (!document.getElementById('pinv')) askPin(render); return; } app.innerHTML = V.remote(); return; }
     if (r === 'parent') { if (!parentOpen()) { location.hash = '#/who'; return; } app.innerHTML = V.parent(); return; }
     var kid = curKid();
     if (r === 'who' || !kid) { app.innerHTML = whoView(); return; }
