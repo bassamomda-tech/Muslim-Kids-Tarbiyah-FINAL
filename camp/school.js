@@ -117,7 +117,9 @@
     var bank = L0.bank, m = rec(kid).qz || {}, all = SC.BANKS[bank].map(function (q, i) { return i; });
     var missed = all.filter(function (i) { var s = m[bank + ':' + i]; return s && s[1] > s[0]; });
     var n = /^rec/.test(bank) ? 6 : 8;
-    var list = shuffle(missed).slice(0, 3); shuffle(all).forEach(function (i) { if (list.length < n && list.indexOf(i) < 0) list.push(i); });
+    var list = shuffle(missed).slice(0, 3), F = C.CURR && C.CURR.FOCUS && C.CURR.FOCUS.y4[C.CURR.termNow()];
+    if (bank === 'y4-sci' && F) shuffle(all.filter(function (i) { return i >= F.sci[0] && i < F.sci[1]; })).forEach(function (i) { if (list.length < 6 && list.indexOf(i) < 0) list.push(i); });   // موضوع نصف الفصل أولًا
+    shuffle(all).forEach(function (i) { if (list.length < n && list.indexOf(i) < 0) list.push(i); });
     return shuffle(list).map(function (i) { return quizItem(bank, i); });
   };
   function phonItem(e) {
@@ -220,7 +222,12 @@
 
   /* ── الجلسة ── */
   function lesson(id) { return SC.LESSONS[id]; }
-  function rot(L0) { var r = L0.rot || []; return r.length ? r[weekNo() % r.length] : null; }
+  /* روابط الدرس: من منهج نصف الفصل الحالي إن وُجد، وإلا من القائمة الدورية */
+  function curRow(lv, s) { var CU = C.CURR; if (!CU || !CU.LEVELS[lv]) return null; return CU.LEVELS[lv].terms[CU.termNow()].filter(function (r) { return r.s === s; })[0] || null; }
+  function rot(L0) {
+    var row = L0.cur && curRow(L0.lv, L0.cur), links = row ? row.site.filter(function (x) { return x[1][0] !== '#'; }).map(function (x) { return [x[1], [x[0], x[0]]]; }) : [];
+    var r = links.length ? links : (L0.rot || []); return r.length ? r[weekNo() % r.length] : null;
+  }
   function poolItem(L0) { var p = SC.OFFLINE[L0.pool] || []; return p.length ? p[(weekNo() * 3 + new Date().getDay()) % p.length] : null; }
   A.scStart = function (el) {
     var kid = h.curKid(), id = el.dataset.id, L0 = lesson(id); if (!kid || !L0) return;
@@ -360,6 +367,14 @@
   }
   function greet() { var hr = new Date().getHours(); return hr < 12 ? tx('صباح الخير', 'Good morning') : hr < 17 ? tx('مساء النور', 'Good afternoon') : tx('مساء الخير', 'Good evening'); }
 
+  function termCard(kid) {
+    var CU = C.CURR, lv = lvl(kid); if (!CU || !CU.LEVELS[lv]) return '';
+    var ti = CU.termNow(), t = CU.TERMS[ti], rows = CU.LEVELS[lv].terms[ti];
+    return '<h2>📘 ' + tx('منهجي هذا النصف', 'My curriculum this half-term') + ' — ' + L(t.n) + '</h2><div class="card"><div class="grid g2">' + rows.map(function (r) {
+      var sj = CU.SUBJ[r.s], o = r.o[0], en = !/[\u0600-\u06FF]/.test(o);
+      return '<div><b>' + sj[0] + ' ' + L(sj[1]) + '</b><div class="muted"' + (en ? ' dir="ltr" style="text-align:start"' : '') + '>' + esc(o) + '</div></div>';
+    }).join('') + '</div><div class="row" style="margin-top:.7rem"><a class="btn sm ghost" href="curriculum.html#' + lv + '" target="_blank" rel="noopener">📘 ' + tx('المنهج الكامل للسنة', 'Full year curriculum') + ' ↗</a></div></div>';
+  }
   function home(kid) {
     var lv = lvl(kid), LV = SC.LEVELS[lv], ids = todayIds(kid), d = doneOn(kid), dn = ids.filter(function (i) { return d[i]; }).length, rc = reviewCount(kid), stk = learnStreak(kid);
     var msg = dn === ids.length ? tx('أنهيت دروس اليوم، بارك الله فيك! يمكنك أن تتدرّب أكثر إن أحببت.', 'You finished today’s lessons — barakAllahu feek! You can practise more if you like.') : dn ? tx('بداية رائعة! بقي ' + N(ids.length - dn) + ' من دروس اليوم.', 'Great start! ' + (ids.length - dn) + ' more to go today.') : tx('جاهز؟ دروس اليوم قصيرة وممتعة، نبدأ بسم الله.', 'Ready? Today’s lessons are short and fun. Bismillah!');
@@ -370,6 +385,7 @@
       '<div class="stats"><div class="stat"><b>' + N(dn) + '/' + N(ids.length) + '</b><span>' + tx('دروس اليوم', 'Today') + '</span></div><div class="stat"><b>' + N(stk) + '</b><span>' + tx('أيام تعلّم متتالية', 'Learning streak') + '</span></div><div class="stat"><b>' + N(teacherStarsToday(kid.id)) + '</b><span>' + tx('نجوم المعلّم اليوم', 'Teacher stars today') + '</span></div></div></section>' +
       '<h2>📅 ' + tx('دروس اليوم', 'Today’s lessons') + ' — ' + C.I18N.days[h.lang()][new Date().getDay()] + '</h2>' + ids.map(function (id) { return card(kid, id, d); }).join('') +
       (rc ? '<div class="card rv"><b>🔁 ' + tx('ركن المراجعة', 'Review corner') + '</b><span>' + tx(N(rc) + ' سؤالًا أخطأت فيها من قبل تنتظرك — كل مراجعة تجعلك أقوى.', rc + ' questions you missed before are waiting — every review makes you stronger.') + '</span><button class="btn sm" data-act="scStart" data-id="' + lv + '-review">' + tx('راجع الآن', 'Review now') + '</button></div>' : '') +
+      termCard(kid) +
       '<h2>🌟 ' + tx('تقدّمي', 'My progress') + '</h2>' + progress(kid) +
       '<h2>🧩 ' + tx('تدرّب أكثر', 'More practice') + '</h2><div class="grid g2">' + Object.keys(bySubj).map(function (s) { var sj = subj(s); return '<div class="card"><h3>' + sj[0] + ' ' + L(sj[1]) + '</h3>' + bySubj[s].map(function (id) { return '<button class="chip" data-act="scStart" data-id="' + id + '">' + L(SC.LESSONS[id].n) + (d[id] ? ' ✓' : '') + '</button>'; }).join('') + '</div>'; }).join('') + '</div>';
   }
@@ -477,6 +493,7 @@
   C.teacherReport = function () {
     var f = S.state.family || {};
     return '<div class="card" style="margin-bottom:1rem"><p>🦉 ' + tx('المعلّم حكيم يعطي كل طفل دروسًا قصيرة يومية حسب مرحلته في المنهج الإنجليزي، مع الدين والعربية من الموقع، ويراجع معه ما أخطأ فيه. اختر مرحلة كل طفل من القائمة بجانب اسمه.', 'Teacher Hakim gives each child short daily lessons for their stage of the English curriculum, plus Islamic studies and Arabic from the site, and reviews what they got wrong. Choose each child’s stage from the menu next to their name.') + '</p>' +
+      '<div class="row" style="margin-top:.6rem">' + ['y4', 'rec', 'nur'].map(function (k) { return '<a class="btn sm ghost" href="curriculum.html#' + k + '" target="_blank" rel="noopener">📘 ' + L(SC.LEVELS[k].n) + '</a>'; }).join('') + '</div>' +
       '<div class="form" style="margin-top:.6rem"><label>' + tx('حدّ نجوم المعلّم في اليوم لكل طفل', 'Daily teacher-star limit per child') + '<input type="number" min="0" max="50" data-chg="teachCap" value="' + (f.teachCap == null ? 10 : f.teachCap) + '"></label></div></div>' +
       C.kids().map(kidReport).join('');
   };

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>منهج مدرستي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Nunito:wght@400;700;800;900&display=swap">
+<style>
+:root{--night:#0E2A33;--pine:#1D5C4D;--gold:#E0A526;--gold2:#F6CF6B;--sand:#F7F1E3;--card:#FFFDF7;--ink:#1E2B33;--soft:#5C6B73;--line:#E6DCC6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Tajawal','Nunito',sans-serif;background:var(--sand);color:var(--ink);line-height:1.65}
+a{color:var(--pine);font-weight:800;text-decoration:none}
+.top{position:sticky;top:0;z-index:5;background:var(--night);color:#fff;padding:.7rem 1rem;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.top b{font-size:1.1rem;margin-inline-end:auto}
+.top button,.top a{border:none;border-radius:2rem;padding:.4rem .95rem;font:inherit;font-weight:900;background:rgba(255,255,255,.12);color:#fff;cursor:pointer}
+.top button.on{background:var(--gold2);color:#3B2B00}
+.wrap{max-width:62rem;margin:0 auto;padding:1rem}
+.page{background:var(--card);border:1px solid var(--line);border-radius:1.2rem;padding:1.4rem 1.6rem;margin-bottom:1.2rem}
+.cover{background:radial-gradient(120% 140% at 80% 0%,#1B5560,var(--night) 60%);color:#fff;text-align:center;padding:2.4rem 1.4rem}
+.cover h1{font-size:2rem;font-weight:900}.cover .lv{font-size:3.4rem}.cover p{color:#CFE0DB;font-weight:700}
+.cover .who{display:inline-block;margin-top:.7rem;background:rgba(246,207,107,.18);color:var(--gold2);border-radius:2rem;padding:.2rem 1rem;font-weight:900}
+h2{font-size:1.25rem;font-weight:900;color:var(--night);margin-bottom:.6rem;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+h2 small{font-size:.85rem;color:var(--soft);font-weight:700}
+.now{background:var(--gold2);color:#3B2B00;border-radius:2rem;padding:.05rem .7rem;font-size:.8rem}
+ul.goals{padding-inline-start:1.3rem;line-height:2;font-weight:700}
+ul.goals small{display:block;color:var(--soft);font-weight:600;line-height:1.4;margin-top:-.3rem;font-family:'Nunito',sans-serif;direction:ltr;text-align:start}
+table{width:100%;border-collapse:collapse;font-size:.88rem}
+th{background:#F3EEDD;color:var(--night);font-weight:900;padding:.45rem .5rem;text-align:start;border:1px solid var(--line)}
+td{border:1px solid var(--line);padding:.45rem .55rem;vertical-align:top}
+td.sj{width:8.5rem;font-weight:900;color:var(--night);background:#FBF7EC}
+td.sj span{display:block;font-size:1.3rem}
+td.ob ul{list-style:none}
+td.ob li{padding:.1rem 0}
+td.ob li.en{direction:ltr;text-align:left;font-family:'Nunito',sans-serif;font-weight:700;font-size:.84rem}
+td.ob li.en::before{content:'• ';color:var(--gold)}
+td.ob li.ar::before{content:'◂ ';color:var(--gold)}
+td.st{width:11rem}
+td.st a{display:block;font-size:.84rem}
+td.st a::before{content:'🔗 '}
+td.hm{width:12rem;font-size:.84rem}
+.checks li{margin-bottom:.4rem}
+.note{color:var(--soft);font-size:.85rem;margin-top:.6rem}
+@media (max-width:760px){table,tbody,tr,td{display:block;width:100%!important}thead{display:none}tr{border:1px solid var(--line);border-radius:.8rem;margin-bottom:.6rem;overflow:hidden}td{border:none;border-bottom:1px dashed var(--line)}td.sj{display:flex;gap:.5rem;align-items:center}td.sj span{display:inline}.page{padding:1rem}}
+@page{size:A4;margin:12mm}
+@media print{
+  .top{display:none}body{background:#fff}.wrap{max-width:none;padding:0}
+  .page{border:none;border-radius:0;padding:0;margin:0;page-break-after:always}
+  .cover{color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact;min-height:250mm;display:flex;flex-direction:column;justify-content:center;border-radius:6mm}
+  th,td.sj,.now{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  table{font-size:8pt;line-height:1.35}tr{page-break-inside:avoid}td,th{padding:3px 5px}td.sj{width:24mm}td.sj span{font-size:12pt}td.st{width:34mm}td.hm{width:36mm;font-size:7.6pt}td.st a{font-size:7.6pt}td.ob li.en{font-size:7.8pt}h2{font-size:13pt;margin-bottom:3mm}
+  td.st a::after{content:''}
+}
+</style>
+</head>
+<body>
+<div class="top"><b>📘 منهج مدرستي</b><span id="tabs"></span><button onclick="print()">🖨️ طباعة</button><a href="./#/school">⛺ رجوع إلى المعسكر</a></div>
+<div class="wrap" id="out"></div>
+<script src="curriculum-data.js"></script>
+<script>
+(function () {
+  var CU = window.CAMP.CURR, NAMES = { y4: 'السنة الرابعة — Year 4', rec: 'الاستقبال — Reception', nur: 'الحضانة — Nursery' }, ICON = { y4: '🎒', rec: '🧸', nur: '🐣' };
+  var AGE = { y4: 'المنهج الوطني الإنجليزي (National Curriculum) + الموقع', rec: 'مرحلة الطفولة المبكرة (EYFS) + الموقع', nur: 'مرحلة الطفولة المبكرة (EYFS) + الموقع' };
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  /* أسماء الأبناء من بيانات المعسكر على هذا الجهاز فقط (لا تُكتب في الملف) */
+  var who = {};
+  try {
+    var st = JSON.parse(localStorage.getItem('camp-state-v1')) || {}, kids = st.kids || {};
+    Object.keys(kids).forEach(function (id) { var k = kids[id], lv = k.school || { big: 'y4', mid: 'rec', small: 'nur' }[k.tier]; (who[lv] = who[lv] || []).push(k.name); });
+  } catch (e) { }
+  var now = CU.termNow(), lv = (location.hash.slice(1) || 'y4'); if (!CU.LEVELS[lv]) lv = 'y4';
+  function isAr(s) { return /[؀-ۿ]/.test(s); }
+  function render() {
+    document.getElementById('tabs').innerHTML = Object.keys(CU.LEVELS).map(function (k) { return '<button class="' + (k === lv ? 'on' : '') + '" data-lv="' + k + '">' + ICON[k] + ' ' + NAMES[k].split(' — ')[1] + '</button>'; }).join(' ');
+    var L = CU.LEVELS[lv], h = '';
+    h += '<section class="page cover"><div class="lv">' + ICON[lv] + '</div><h1>منهج ' + NAMES[lv] + '</h1><p>' + AGE[lv] + ' · السنة الدراسية كاملة في ستة أنصاف فصول</p>' + (who[lv] ? '<div class="who">' + who[lv].map(esc).join(' · ') + '</div>' : '') + '</section>';
+    h += '<section class="page"><h2>🎯 أهداف السنة</h2><ul class="goals">' + L.goals.map(function (g) { return '<li>' + esc(g[0]) + '<small>' + esc(g[1]) + '</small></li>'; }).join('') + '</ul>' +
+      '<h2 style="margin-top:1rem">📋 محطات التقييم</h2><ul class="goals checks">' + L.checks.map(function (g) { return '<li>' + esc(g[0]) + '</li>'; }).join('') + '</ul>' +
+      '<h2 style="margin-top:1rem">🦉 كيف نستعمل هذا المنهج؟</h2><ul class="goals"><li>المدرسة تعلّم المنهج الإنجليزي؛ ونحن في البيت نثبّته بخمس عشرة دقيقة يوميًا في «مدرستي» ونشاط بيتي واحد في الأسبوع.</li><li>الدين والقرآن والعربية مسؤوليتنا: الأهداف هنا من صفحات الموقع، والقرآن بحسب خطة الشيخ.</li><li>أهداف المدرسة مكتوبة بالإنجليزية كما ترد في رسائل المدرسة، لتسهل متابعتها مع المعلّمة.</li><li>ترتيب الموضوعات يختلف قليلًا بين المدارس؛ عدّل حسب خطة مدرسة طفلك (Curriculum letter) التي تصلك كل نصف فصل.</li></ul></section>';
+    L.terms.forEach(function (rows, i) {
+      var t = CU.TERMS[i];
+      h += '<section class="page"><h2>' + (i + 1) + '. ' + t.n[0] + ' <small>' + t.n[1] + ' · ' + t.m[0] + '</small>' + (i === now ? '<span class="now">نحن هنا الآن</span>' : '') + '</h2>' +
+        '<table><thead><tr><th>المادة</th><th>ماذا يتعلّم</th><th>من الموقع</th><th>في البيت</th></tr></thead><tbody>' +
+        rows.map(function (r) {
+          var sj = CU.SUBJ[r.s];
+          return '<tr><td class="sj"><span>' + sj[0] + '</span>' + sj[1][0] + '</td><td class="ob"><ul>' + r.o.map(function (o) { return '<li class="' + (isAr(o) ? 'ar' : 'en') + '">' + esc(o) + '</li>'; }).join('') + '</ul></td>' +
+            '<td class="st">' + r.site.map(function (s) { return '<a href="' + esc(s[1][0] === '#' ? './' + s[1] : encodeURI(s[1])) + '" target="_blank" rel="noopener">' + esc(s[0]) + '</a>'; }).join('') + '</td><td class="hm">' + esc(r.home) + '</td></tr>';
+        }).join('') + '</tbody></table></section>';
+    });
+    document.getElementById('out').innerHTML = h;
+    var cur = document.querySelector('.now'); if (cur && !location.hash.includes('all')) setTimeout(function () { cur.closest('.page').scrollIntoView({ block: 'start' }); window.scrollBy(0, -60); }, 50);
+  }
+  document.addEventListener('click', function (e) { var b = e.target.closest('[data-lv]'); if (b) { lv = b.dataset.lv; history.replaceState(null, '', '#' + lv); render(); window.scrollTo(0, 0); } });
+  render();
+})();
+</script>
+</body>
+</html>
