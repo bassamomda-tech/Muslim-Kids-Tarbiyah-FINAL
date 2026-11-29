@@ -207,6 +207,7 @@ th{font-weight:900;color:var(--soft);font-size:.8rem}
 /* ── شاشة العرض والريموت ── */
 .tvwrap{min-height:100vh;background:radial-gradient(120% 100% at 50% 0%,#1B5560,var(--night) 65%);color:#fff;position:relative}
 .tvwrap>.full{min-height:100vh}
+.tvwrap .tvin>.show{min-height:0;padding:2.2rem 3vw 1.4rem}
 .tvbar{position:fixed;top:.6rem;inset-inline-start:.6rem;z-index:20;display:flex;gap:.4rem;align-items:center;opacity:.55}
 .tvbar:hover{opacity:1}.tvbar button{background:rgba(255,255,255,.14);color:#fff;border-radius:2rem;padding:.35rem .9rem;font-weight:900}.tvbar button.gold{background:var(--gold2);color:#3B2B00;opacity:1}.tvbar span{font-size:.85rem}
 .show{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.3rem;padding:3rem 3vw;text-align:center}

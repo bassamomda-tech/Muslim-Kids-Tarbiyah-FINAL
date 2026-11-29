@@ -67,7 +67,7 @@
       return '<div class="' + (k === np.k && np.at === np.t[k] ? 'next' : '') + '">' + L(C.I18N.prayers[k]) + '<b>' + hm(np.t[k]) + '</b></div>';
     }).join('') + '</div>';
   }
-  function hijri() { try { return new Intl.DateTimeFormat((lang ? 'en' : 'ar') + '-u-ca-islamic-umalqura', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()).replace(/\d+/g, N); } catch (e) { return ''; } }
+  function hijri() { try { return C.hijriText(lang).replace(/\d+/g, N); } catch (e) { return ''; } }
   function greg() { return new Intl.DateTimeFormat(lang ? 'en-GB' : 'ar-EG', { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date()).replace(/\d+/g, N); }
 
   /* ── الهيكل ── */
@@ -166,6 +166,7 @@
     if (Date.now() - lastAct > 600) app.querySelectorAll('input[data-k], textarea[data-k]').forEach(function (e) { if (!/^(file|checkbox|radio|button|submit)$/.test(e.type)) keep[e.dataset.k] = e.value; });
     if (f && app.contains(f) && f.dataset && f.dataset.k) { fk = f.dataset.k; try { ss = f.selectionStart; se = f.selectionEnd; } catch (e) {} }
     draw();
+    if (C.fitTV) try { C.fitTV(); } catch (e) { }
     Object.keys(keep).forEach(function (k) { var e = app.querySelector('input[data-k="' + k + '"], textarea[data-k="' + k + '"]'); if (e && e.value !== keep[k] && keep[k] !== '') e.value = keep[k]; });
     if (fk && Date.now() - lastAct > 600) { var e = app.querySelector('[data-k="' + fk + '"]'); if (e) { try { e.focus({ preventScroll: true }); if (ss != null) e.setSelectionRange(ss, se); } catch (x) {} } }
   }

@@ -214,6 +214,21 @@
     return '<div class="show">' + head + dots + '<div class="panel wide tvq"><div class="qp big"' + (c.en ? ' dir="ltr"' : '') + '>' + c.p + '</div>' + (opts ? '<div class="opts">' + opts + '</div>' : c.typed != null ? '<div class="ans">' + esc(c.typed || '…') + '</div>' : '') + fb + '</div></div>';
   };
 
+
+  /* ══════════ ملاءمة الشاشة: تصغير الشريحة تلقائيًا حتى تظهر كاملة على أي تلفاز (مع هامش للحواف المقصوصة) ══════════ */
+  C.fitTV = function () {
+    var w = document.querySelector('.tvwrap'), t = w && w.querySelector('.tvin');
+    if (!t) return;
+    t.style.zoom = ''; w.style.paddingTop = '';
+    var H = window.innerHeight * 0.95, W = window.innerWidth * 0.97;
+    var h = t.scrollHeight, ww = t.scrollWidth;
+    var z = Math.min(1, H / h, W / ww);
+    if (z < 0.995) t.style.zoom = z.toFixed(3); else z = 1;
+    w.style.paddingTop = Math.max(0, (window.innerHeight - h * z) / 2) + 'px';
+  };
+  window.addEventListener('resize', function () { if (onTV()) C.fitTV(); });
+  document.addEventListener('load', function (e) { if (onTV() && e.target && e.target.tagName === 'IMG') C.fitTV(); }, true);
+
   var lastTvV = null;
   V.tv = function () {
     var r = rm(), v = tvSlide || r.v || 'home';

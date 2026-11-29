@@ -313,7 +313,7 @@
 
   /* ══════════ المظهر حسب الوقت والمناسبة، والوضع الليلي والصباحي ══════════ */
   var hjF = null;
-  function hijri() { try { hjF = hjF || new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', { day: 'numeric', month: 'numeric' }); var p = {}; hjF.formatToParts(new Date()).forEach(function (x) { p[x.type] = +x.value; }); return p; } catch (e) { return {}; } }
+  function hijri() { try { return C.hijri(); } catch (e) { return {}; } }
   function period() {
     var t = C.times && C.times(new Date()), n = Date.now(); if (!t) return 'day';
     if (n < t.fajr) return 'night'; if (n < t.sunrise.getTime() + 30 * 60e3) return 'dawn'; if (n < t.asr) return 'day'; if (n < t.maghrib.getTime() - 20 * 60e3) return 'asr'; if (n < t.maghrib.getTime() + 40 * 60e3) return 'sunset'; return 'night';

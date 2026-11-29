@@ -78,6 +78,28 @@
   S.signOut = function () { return firebase.auth().signOut(); };
   S.canSync = function () { return !!(window.firebase && window.firebaseConfig); };
 
+
+  /* ── التاريخ الهجري: Intl (أم القرى) إن كان يعمل، وإلا حساب جدولي — بعض شاشات أندرويد القديمة تعرض «1448 BC» ── */
+  var HM = [['محرم', 'Muharram'], ['صفر', 'Safar'], ['ربيع الأول', 'Rabi al-Awwal'], ['ربيع الآخر', 'Rabi al-Akhir'], ['جمادى الأولى', 'Jumada al-Ula'], ['جمادى الآخرة', 'Jumada al-Akhirah'], ['رجب', 'Rajab'], ['شعبان', 'Shaban'], ['رمضان', 'Ramadan'], ['شوال', 'Shawwal'], ['ذو القعدة', 'Dhul Qadah'], ['ذو الحجة', 'Dhul Hijjah']];
+  var hjOK = null;
+  C.hijri = function (d) {
+    d = d || new Date();
+    if (hjOK !== false) {
+      try {
+        var p = {}; new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', { day: 'numeric', month: 'numeric', year: 'numeric' }).formatToParts(d).forEach(function (x) { p[x.type] = parseInt(x.value, 10); });
+        if (p.year > 1400 && p.year < 1600 && p.month >= 1 && p.month <= 12) { hjOK = true; return { day: p.day, month: p.month, year: p.year }; }
+      } catch (e) { }
+      hjOK = false;
+    }
+    var jd = Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 864e5) + 2440588;   // يوم جولياني محلي
+    var l = jd - 1948440 + 10632, n = Math.floor((l - 1) / 10631); l = l - 10631 * n + 354;
+    var j = Math.floor((10985 - l) / 5316) * Math.floor(50 * l / 17719) + Math.floor(l / 5670) * Math.floor(43 * l / 15238);
+    l = l - Math.floor((30 - j) / 15) * Math.floor(17719 * j / 50) - Math.floor(j / 16) * Math.floor(15238 * j / 43) + 29;
+    var m = Math.floor(24 * l / 709), day = l - Math.floor(709 * m / 24), y = 30 * n + j - 30;
+    return { day: day, month: m, year: y };
+  };
+  C.hijriText = function (lg, d) { var h = C.hijri(d); return h.day + ' ' + HM[h.month - 1][lg ? 1 : 0] + ' ' + h.year + (lg ? ' AH' : ' هـ'); };
+
   /* ── أدوات ── */
   C.uid = function () { return Date.now().toString(36) + Math.random().toString(36).slice(2, 6); };
   C.dkey = function (d) { d = d || new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
