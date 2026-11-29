@@ -196,6 +196,7 @@
 
   /* ── الأحداث ── */
   var ACT = C.actions = {
+    langSet: function (el) { var l = el.dataset.l === 'en' ? 'en' : 'ar'; lang = l === 'en' ? 1 : 0; localStorage.setItem('camp-lang', l); if ((S.state.family || {}).pin) S.set(['family', 'lang'], l); else render(); toast('🌐 ✓'); },
     lang: function () {
       lang = lang ? 0 : 1; localStorage.setItem('camp-lang', lang ? 'en' : 'ar');
       if ((S.state.family || {}).pin) S.set(['family', 'lang'], lang ? 'en' : 'ar'); else render();
