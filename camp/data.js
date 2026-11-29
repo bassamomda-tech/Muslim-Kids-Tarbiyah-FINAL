@@ -51,6 +51,7 @@
     starValue: ['قيمة النجمة بالبنس', 'Pence per star'], sadaqaPct: ['نسبة الصدقة ٪', 'Charity share %'], causes: ['جهات الصدقة (سطر لكل جهة)', 'Charity causes (one per line)'],
     sync: ['المزامنة بين الأجهزة', 'Sync across devices'], signIn: ['دخول', 'Sign in'], signUp: ['حساب جديد', 'Create account'], signOut: ['خروج', 'Sign out'],
     email: ['البريد', 'Email'], pass: ['كلمة المرور', 'Password'],
+    adhan: ['الأذان والمواقيت', 'Adhan & times'],
     school: ['مدرستي', 'My school'], teacher: ['تقرير المعلّم', 'Teacher report'],
     syncOn: ['المزامنة تعمل', 'Sync is on'], syncOff: ['هذا الجهاز يعمل محليًا — سجّل الدخول لتتزامن الأجهزة', 'This device is local only — sign in to sync devices'],
     syncErr: ['تعذّرت المزامنة: تأكد من نشر قواعد Firestore (انظر الإعدادات)', 'Sync failed: check that the Firestore rules are deployed (see Settings)'],
@@ -255,7 +256,7 @@
   C.CITIES = [
     ['London', 51.5074, -0.1278], ['Birmingham', 52.4862, -1.8904], ['Manchester', 53.4808, -2.2426], ['Leeds', 53.8008, -1.5491], ['Bradford', 53.795, -1.759],
     ['Leicester', 52.6369, -1.1398], ['Sheffield', 53.3811, -1.4701], ['Liverpool', 53.4084, -2.9916], ['Glasgow', 55.8642, -4.2518], ['Cardiff', 51.4816, -3.1791],
-    ['Luton', 51.8787, -0.42], ['Cairo', 30.0444, 31.2357], ['Makkah', 21.4225, 39.8262]
+    ['Luton', 51.8787, -0.42], ['Bolton — Masjid At-Towfiiq', 53.5712, -2.4372], ['Cairo', 30.0444, 31.2357], ['Makkah', 21.4225, 39.8262]
   ];
   C.AVATARS = ['🦁', '🐯', '🦅', '🐎', '🦊', '🐬', '🌟', '🚀', '⚽', '🏹', '🧭', '🌙', '🐣', '🐻', '🦉', '🐪'];
 

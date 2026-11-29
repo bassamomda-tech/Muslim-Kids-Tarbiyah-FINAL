@@ -41,10 +41,17 @@
 
   /* ── مواقيت الصلاة ── */
   function times(date) {
-    var f = S.state.family || {}, c = f.city;
-    if (!c || c.lat == null) return null;
-    return C.prayerTimes(date || new Date(), +c.lat, +c.lng, { method: f.method || 'MWL', hanafi: !!f.hanafi, offsets: f.offsets || {} });
+    date = date || new Date();
+    var f = S.state.family || {}, c = f.city, calc = (c && c.lat != null) ? C.prayerTimes(date, +c.lat, +c.lng, { method: f.method || 'MWL', hanafi: !!f.hanafi, offsets: f.offsets || {} }) : null;
+    var row = (S.state.tt || {})[C.dkey(date)];          // جدول المسجد المستورد يتقدّم على الحساب الفلكي
+    if (!row) return calc;
+    var out = {}; ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'].forEach(function (k, i) {
+      var m = /^(\d{1,2}):(\d{2})$/.exec(row[i] || '');
+      out[k] = m ? new Date(date.getFullYear(), date.getMonth(), date.getDate(), +m[1], +m[2]) : (calc ? calc[k] : null);
+    });
+    out.mosque = true; return out;
   }
+  C.times = times;
   function nextPrayer() {
     var t = times(); if (!t) return null;
     var now = new Date(), order = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'];

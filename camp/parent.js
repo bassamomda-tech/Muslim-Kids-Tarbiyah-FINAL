@@ -104,8 +104,8 @@
   }
 
   V.parent = function () {
-    var tab = view.ptab || 'approvals', tabs = [['approvals', '✅'], ['requests', '🎁'], ['teacher', '🦉'], ['kids', '🧒'], ['settings', '⚙️'], ['sync', '☁️']];
-    var body = tab === 'approvals' ? approvalsTab() : tab === 'requests' ? requestsTab() : tab === 'teacher' ? C.teacherReport() : tab === 'kids' ? kidsTab() : tab === 'settings' ? settingsTab() : syncTab();
+    var tab = view.ptab || 'approvals', tabs = [['approvals', '✅'], ['requests', '🎁'], ['teacher', '🦉'], ['adhan', '📢'], ['kids', '🧒'], ['settings', '⚙️'], ['sync', '☁️']];
+    var body = tab === 'approvals' ? approvalsTab() : tab === 'requests' ? requestsTab() : tab === 'teacher' ? C.teacherReport() : tab === 'adhan' ? C.adhanTab() : tab === 'kids' ? kidsTab() : tab === 'settings' ? settingsTab() : syncTab();
     var nReq = Object.keys(st().red || {}).filter(function (i) { return st().red[i].st === 'p'; }).length + Object.keys(st().bank || {}).filter(function (i) { return st().bank[i].st === 'p'; }).length;
     return '<div class="shell" style="grid-template-columns:1fr"><main class="main"><div class="row"><h1>🔓 ' + T('parent') + '</h1><a class="btn ghost sm sp" href="#/who">' + T('back') + '</a></div>' +
       '<div class="seg">' + tabs.map(function (t) { return '<button class="' + (t[0] === tab ? 'on' : '') + '" data-act="ptab" data-id="' + t[0] + '">' + t[1] + ' ' + T(t[0]) + (t[0] === 'requests' && nReq ? ' (' + N(nReq) + ')' : '') + '</button>'; }).join('') + '</div>' + body + '</main></div>';
