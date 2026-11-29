@@ -338,7 +338,8 @@
   document.addEventListener('visibilitychange', wake); window.addEventListener('hashchange', wake); setInterval(wake, 60e3); setTimeout(wake, 3000);
   function beat() { if (onTV() && S.user && S.sync === 'on') S.set(['tvbeat'], { t: Date.now(), v: (rm().v || 'home') }); }   // نبض كل ٥ دقائق ليعرف الهاتف أن الشاشة تعمل
   setInterval(beat, 5 * 60e3); setTimeout(beat, 20e3);
-  window.addEventListener('online', function () { if (onTV()) setTimeout(function () { location.reload(); }, 5000); });   // عاد الإنترنت: نعيد التحميل لنضمن الاتصال
+  var wasOff = false; window.addEventListener('offline', function () { wasOff = true; });
+  window.addEventListener('online', function () { if (onTV() && wasOff && C.kids().length && !document.querySelector('#app input:focus')) setTimeout(function () { location.reload(); }, 5000); wasOff = false; });   // عاد الإنترنت: نعيد التحميل لنضمن الاتصال
   setInterval(function () { var n = new Date(); if (onTV() && n.getHours() === 3 && n.getMinutes() < 6 && !celeb) location.reload(); }, 5 * 60e3);   // تحديث يومي هادئ الساعة ٣ فجرًا لالتقاط أي تحديث للموقع
   TV.status = function () {
     var b = S.state.tvbeat; if (!b || !b.t) return '<span class="pill">📺 ' + tx('لم تتصل الشاشة بعد', 'The TV has not connected yet') + '</span>';
