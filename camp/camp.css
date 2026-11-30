@@ -72,6 +72,7 @@ label{font-weight:800;font-size:.88rem;color:var(--soft);display:flex;flex-direc
 .pray div{background:#F3ECDA;border-radius:.7rem;padding:.35rem .2rem;font-weight:800;font-size:.82rem}
 .pray div b{display:block;font-size:.98rem;color:var(--night)}
 .pray div.next{background:var(--night);color:#fff}.pray div.next b{color:var(--gold2)}
+.pray div small.jam{display:block;font-size:.7em;opacity:.75;font-weight:700}
 
 /* missions */
 .blk{margin-top:1rem}
@@ -314,3 +315,19 @@ th{font-weight:900;color:var(--soft);font-size:.8rem}
 .mv{border-radius:.5rem;padding:0 .1em;transition:background .4s}
 .mv.on{background:rgba(200,160,74,.28)}
 .mend{color:#8A6A1F;white-space:nowrap}
+/* ── تقييم الأسرة ── */
+.famrow{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;width:min(100%,90rem)}
+.famc{flex:1;min-width:11rem;max-width:16rem;background:rgba(255,255,255,.08);border-radius:1.4rem;padding:1rem .8rem;text-align:center;color:#fff;position:relative}
+.famc.win{background:linear-gradient(180deg,rgba(243,201,105,.35),rgba(255,255,255,.08));box-shadow:0 0 0 3px #F3C969}
+.famc .crown{font-size:2.6rem;height:2.8rem;line-height:1}
+.famc .av{font-size:4rem;line-height:1.1}
+.famc h2{color:#fff;justify-content:center;margin:.2rem 0}
+.fbar{height:.8rem;background:rgba(255,255,255,.15);border-radius:1rem;overflow:hidden;margin:.4rem 0}
+.fbar i{display:block;height:100%;background:linear-gradient(90deg,#7FD1A8,#F3C969);border-radius:1rem}
+.fpts{font-size:1.6rem;color:#F3C969;display:block}
+.famc small{color:#CFE3DC}
+.famq{border-bottom:1px dashed var(--line);padding:.45rem 0}
+.famq b{display:block;margin-bottom:.3rem}
+.famo{display:grid;grid-template-columns:repeat(3,1fr);gap:.3rem}
+.famo button{border:1px solid var(--line);background:#fff;border-radius:.8rem;padding:.4rem .2rem;font-weight:800;font-size:.85rem;color:var(--ink)}
+.famo button.on.v0{background:#EEE;border-color:#BBB}.famo button.on.v1{background:#FFF1C2;border-color:#E7B95A}.famo button.on.v2{background:#D7F2E3;border-color:#3FA36B}
