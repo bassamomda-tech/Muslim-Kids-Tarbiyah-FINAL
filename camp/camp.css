@@ -72,6 +72,7 @@ label{font-weight:800;font-size:.88rem;color:var(--soft);display:flex;flex-direc
 .pray div{background:#F3ECDA;border-radius:.7rem;padding:.35rem .2rem;font-weight:800;font-size:.82rem}
 .pray div b{display:block;font-size:.98rem;color:var(--night)}
 .pray div.next{background:var(--night);color:#fff}.pray div.next b{color:var(--gold2)}
+.pray div small.jam{display:block;font-size:.7em;opacity:.75;font-weight:700}
 
 /* missions */
 .blk{margin-top:1rem}

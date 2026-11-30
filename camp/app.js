@@ -44,13 +44,17 @@
     date = date || new Date();
     var f = S.state.family || {}, c = f.city, calc = (c && c.lat != null) ? C.prayerTimes(date, +c.lat, +c.lng, { method: f.method || 'MWL', hanafi: !!f.hanafi, offsets: f.offsets || {} }) : null;
     var dk = C.dkey(date), md = C.MOSQUE && C.MOSQUE.days && C.MOSQUE.days[dk];
-    var row = (S.state.tt || {})[dk] || (md && md.t);   // الجدول المستورد ثم مواقيت المسجد المتزامنة ثم الحساب الفلكي
+    var zk = f.msrc !== 'towfiiq' && f.msrc !== 'calc' && C.ZAKARIYYA ? C.ZAKARIYYA.day(dk) : null;   // مسجد زكريا هو المصدر الافتراضي
+    if (f.msrc === 'calc') md = null;
+    var row = (S.state.tt || {})[dk] || (zk && zk.t) || (f.msrc === 'towfiiq' ? md && md.t : null);   // الجدول المستورد ثم مسجد زكريا ثم مسجد التوفيق ثم الحساب الفلكي
+    if (!calc && zk === null && C.ZAKARIYYA && f.msrc !== 'towfiiq' && f.msrc !== 'calc') calc = C.prayerTimes(date, C.ZAKARIYYA.lat, C.ZAKARIYYA.lng, { method: 'ISNA', hanafi: true, offsets: {} });
     if (!row) return calc;
     var out = {}; ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'].forEach(function (k, i) {
       var m = /^(\d{1,2}):(\d{2})$/.exec(row[i] || '');
       out[k] = m ? new Date(date.getFullYear(), date.getMonth(), date.getDate(), +m[1], +m[2]) : (calc ? calc[k] : null);
     });
-    out.mosque = true; return out;
+    out.mosque = true; if (zk && row === zk.t) { out.jam = {}; ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'].forEach(function (k, i) { var m = /^(\d{1,2}):(\d{2})$/.exec(zk.j[i] || ''); if (m) out.jam[k] = new Date(date.getFullYear(), date.getMonth(), date.getDate(), +m[1], +m[2]); }); out.src = 'zak'; }
+    return out;
   }
   C.times = times;
   function nextPrayer() {
@@ -64,7 +68,7 @@
   function prayStrip() {
     var np = nextPrayer(); if (!np) return '<p class="muted">' + T('city') + ' — ' + T('settings') + '</p>';
     return '<div class="pray">' + ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'].map(function (k) {
-      return '<div class="' + (k === np.k && np.at === np.t[k] ? 'next' : '') + '">' + L(C.I18N.prayers[k]) + '<b>' + hm(np.t[k]) + '</b></div>';
+      return '<div class="' + (k === np.k && np.at === np.t[k] ? 'next' : '') + '">' + L(C.I18N.prayers[k]) + '<b>' + hm(np.t[k]) + '</b>' + (np.t.jam && np.t.jam[k] ? '<small class="jam">' + (lang ? 'Jamaat ' : 'الجماعة ') + hm(np.t.jam[k]) + '</small>' : '') + '</div>';
     }).join('') + '</div>';
   }
   function hijri() { try { return C.hijriText(lang).replace(/\d+/g, N); } catch (e) { return ''; } }
