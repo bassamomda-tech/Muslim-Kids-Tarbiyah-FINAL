@@ -133,11 +133,11 @@
       '</div><label style="display:block;margin-top:.7rem;font-weight:800">🔊 ' + tx('صوت المقطع', 'Video volume') + ' <span id="md-vv">' + N(vol) + '</span><input type="range" min="0" max="100" step="5" data-chg="mdVol" value="' + vol + '"></label></div>';
     html += '<h2>⭐ ' + tx('مفضّلة الأسرة', 'Family favourites') + '</h2>' + (fv.length ? '<div class="card">' + fv.map(function (x) { return '<div class="row" style="border-bottom:1px dashed var(--line);padding:.35rem 0"><b style="flex:1">' + esc(x.n || x.u) + '</b><button class="btn sm gold" data-act="mdFavPlay" data-id="' + x.id + '">▶</button><button class="btn sm ghost" data-act="mdFavDel" data-id="' + x.id + '">🗑</button></div>'; }).join('') + '</div>' : '<p class="muted">' + tx('احفظ تلاواتكم وأناشيدكم ودروسكم المفضّلة لتشغّلها بلمسة.', 'Save your favourite recitations, nasheeds and lessons to play them in one tap.') + '</p>');
 
-    html += '<h2>✨ ' + tx('جاهز وبدون إعلانات', 'Ready and ad-free') + '</h2><div class="card">' + READY.map(function (x, i) { return '<div class="row" style="border-bottom:1px dashed var(--line);padding:.35rem 0"><b style="flex:1">' + esc(L(x.n)) + '<br><small class="muted">' + tx('مقترح: كل يوم بعد', 'Suggested: daily after') + ' ' + prName(x.rel) + ' +' + N(x.off) + ' ' + tx('د', 'min') + '</small></b><button class="btn sm gold" data-act="rdPlay" data-i="' + i + '">▶</button><button class="btn sm ghost" data-act="rdSched" data-i="' + i + '">⏰ ' + tx('أضف للجدول', 'Schedule') + '</button></div>'; }).join('') + '</div>';
+    html += '<h2>✨ ' + tx('جاهز وبدون إعلانات', 'Ready and ad-free') + '</h2><div class="card">' + READY.map(function (x, i) { return '<div class="row" style="border-bottom:1px dashed var(--line);padding:.35rem 0"><b style="flex:1">' + esc(L(x.n)) + '</b><button class="btn sm gold" data-act="rdPlay" data-i="' + i + '">▶</button><button class="btn sm ghost" data-act="rdSched" data-i="' + i + '">⏰ ' + tx('أضف للجدول', 'Schedule') + '</button></div>'; }).join('') + '</div>';
     var sc = scheds(), DN = [['أحد', 'Sun'], ['اثنين', 'Mon'], ['ثلاثاء', 'Tue'], ['أربعاء', 'Wed'], ['خميس', 'Thu'], ['جمعة', 'Fri'], ['سبت', 'Sat']];
     html += '<h2>⏰ ' + tx('جدول القنوات والدروس', 'Channel and lesson schedule') + '</h2><div class="card"><p class="muted">' + tx('في الوقت المحدد يتحوّل التلفاز وحده إلى البثّ أو الدرس، ثم يعود للشاشة بعد المدة. الأذان يوقفه وقت الصلاة.', 'At the set time the TV switches by itself to the stream or lesson, then returns to the display after the duration. The adhan pauses it at prayer time.') + '</p>' +
       (sc.length ? sc.map(function (e) { return '<div class="row" style="border-bottom:1px dashed var(--line);padding:.35rem 0;opacity:' + (e.on === false ? '.45' : '1') + '"><b style="flex:1">🕒 ' + whenOf(e) + ' · ' + N(e.dur || 60) + ' ' + tx('د', 'min') + ' — ' + esc(e.n || e.u) + '<br><small class="muted">' + (String(e.days == null ? '0123456' : e.days).length === 7 ? tx('كل يوم', 'Every day') : String(e.days).split('').map(function (d) { return L(DN[+d]); }).join('، ')) + '</small></b><button class="btn sm gold" data-act="scNow" data-id="' + e.id + '">▶</button><button class="btn sm ghost" data-act="scTog" data-id="' + e.id + '">' + (e.on === false ? '⏸' : '✅') + '</button><button class="btn sm ghost" data-act="scDel" data-id="' + e.id + '">🗑</button></div>'; }).join('') : '') +
-      '<div class="form" style="margin-top:.6rem"><label>' + tx('الاسم', 'Name') + '<input type="text" data-k="sc-n" maxlength="50" placeholder="' + tx('بثّ الحرم المكي', 'Makkah live') + '"></label><label>' + tx('الرابط (بثّ مباشر أو فيديو أو قناة)', 'Link (live stream, video or channel)') + '<input type="url" data-k="sc-u" dir="ltr" placeholder="https://youtube.com/live/…"></label>' +
+      '<div class="form" style="margin-top:.6rem"><label>' + tx('الاسم', 'Name') + '<input type="text" data-k="sc-n" maxlength="50" value="' + esc(sdraft.n || '') + '" placeholder="' + tx('بثّ الحرم المكي', 'Makkah live') + '"></label><label>' + tx('الرابط (بثّ مباشر أو فيديو أو قناة)', 'Link (live stream, video or channel)') + '<input type="url" data-k="sc-u" dir="ltr" value="' + esc(sdraft.u || '') + '" placeholder="https://youtube.com/live/…"></label>' +
       (fv.length ? '<label>' + tx('أو من المفضّلة', 'Or from favourites') + '<select data-k="sc-fav"><option value="">—</option>' + fv.map(function (x) { return '<option value="' + x.id + '">' + esc(x.n || x.u) + '</option>'; }).join('') + '</select></label>' : '') +
       '<label>' + tx('يبدأ', 'Starts') + '<select data-k="sc-rel"><option value="">' + tx('في ساعة محددة ⬇️', 'At a set time ⬇️') + '</option>' + PR.map(function (k) { return '<option value="' + k + '"' + (sdraft.rel === k ? ' selected' : '') + '>' + tx('بعد', 'After') + ' ' + prName(k) + '</option>'; }).join('') + '</select></label>' +
       '<label>' + tx('الساعة (للوقت المحدد)', 'Time (for a set time)') + '<input type="time" data-k="sc-at" value="' + esc(sdraft.at) + '"></label>' +
@@ -155,40 +155,23 @@
 
 
   /* جاهز وبدون إعلانات: ملفات صوت مباشرة من archive.org */
-  var SLEEP = [
-      'https://archive.org/download/20260111_20260111_2315/%D8%AA%D9%88%D8%B6%D8%A3%20%D9%88%D8%B6%D9%88%D8%A1%D9%83%20%D9%84%D9%84%D8%B5%D9%84%D8%A7%D8%A9.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A2%D9%8A%D8%A9%20%D8%A7%D9%84%D9%83%D8%B1%D8%B3%D9%8A.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%AE%D9%88%D8%A7%D8%AA%D9%8A%D9%85%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%82%D8%B1%D8%A9.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D8%A7%D8%AE%D9%84%D8%A7%D8%B5%20%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%88%D8%B0%D8%AA%D9%8A%D9%86.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A8%D8%A7%D8%B3%D9%85%D9%83%20%D8%B1%D8%A8%D9%8A%20%D9%88%D8%B6%D8%B9%D8%AA%20%D8%AC%D9%86%D8%A8%D9%8A.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A8%D8%A5%D8%B3%D9%85%D9%83%20%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D9%86%D9%85%D9%88%D8%AA%20%D9%88%D9%86%D8%AD%D9%8A%D8%A7.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D9%82%D9%86%D9%8A%20%D8%B9%D8%B0%D8%A7%D8%A8%D9%83%20%D9%8A%D9%88%D9%85%20%D8%AA%D8%A8%D8%B9%D8%AB%20%D8%B9%D8%A8%D8%A7%D8%AF%D9%83%20%D8%AB%D9%84%D8%A7%D8%AB%D8%A7.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A7%D9%86%D9%83%20%D8%AE%D9%84%D9%82%D8%AA%20%D9%86%D9%81%D8%B3%D9%8A%20%D9%88%D8%A7%D9%86%D8%AA%20%D8%AA%D9%88%D9%81%D8%A7%D9%87%D8%A7.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D9%88%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%20%D9%88%D8%B1%D8%A8%20%D8%A7%D9%84%D8%A7%D8%B1%D8%B6%20%D9%88%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B9%D8%B1%D8%B4%20%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%B9%D8%A7%D9%84%D9%85%20%D8%A7%D9%84%D8%BA%D9%8A%D8%A8%20%D9%88%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A9.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A7%D9%86%D9%8A%20%D8%A3%D8%B3%D9%84%D9%85%D8%AA%20%D9%86%D9%81%D8%B3%D9%8A%20%D8%A5%D9%84%D9%8A%D9%83.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D8%AD%D9%85%D8%AF%20%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%B0%D9%8A%20%D8%A3%D8%B7%D8%B9%D9%85%D9%86%D8%A7%20%D9%88%D8%B3%D9%81%D8%A7%D9%86%D8%A7.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D8%AD%D9%85%D8%AF%20%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%B0%D9%8A%20%D9%83%D9%81%D8%A7%D9%86%D9%8A%20%D9%88%D8%A2%D9%88%D8%A7%D9%86%D9%8A.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A3%D9%86%D8%AA%20%D8%B1%D8%A8%D9%8A%20%D9%84%D8%A7%20%D8%A7%D9%84%D9%87%20%D8%A7%D9%84%D8%A7%20%D8%A7%D9%86%D8%AA.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%D9%85%20%D8%A7%D9%86%D9%8A%20%D8%A3%D8%B9%D9%88%D8%B0%20%D8%A8%D9%88%D8%AC%D9%87%D9%83%20%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D9%84%D8%A7%20%D8%A7%D9%84%D9%87%20%D8%A7%D9%84%D8%A7%20%D8%A7%D9%84%D9%84%D9%87%20%D9%88%D8%AD%D8%AF%D9%87%20%D9%84%D8%A7%20%D8%B4%D8%B1%D9%8A%D9%83%20%D9%84%D9%87.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%B3%D8%A8%D8%AD%D8%A7%D9%86%20%D8%A7%D9%84%D9%84%D9%87%20%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%20%D9%88%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D9%86.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D8%AD%D9%85%D8%AF%20%D9%84%D9%84%D9%87%20%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%20%D9%88%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D9%86.mp3',
-      'https://archive.org/download/20260111_20260111_2315/%D8%A7%D9%84%D9%84%D9%87%20%D8%A3%D9%83%D8%A8%D8%B1%20%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%20%D9%88%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D9%86.mp3'
-  ];
   var READY = [
     { n: ['📿 أذكار الصباح — مشاري العفاسي', '📿 Morning adhkar — Mishary Alafasy'], u: 'https://archive.org/download/adhkar-sabah-wa-masa-efassi/AdhkarSabah_Efassi.mp3', rel: 'fajr', off: 10, dur: 20 },
     { n: ['🌙 أذكار المساء — مشاري العفاسي', '🌙 Evening adhkar — Mishary Alafasy'], u: 'https://archive.org/download/adhkar-sabah-wa-masa-efassi/AdhkarMasa_Efassi.mp3', rel: 'asr', off: 10, dur: 20 },
-    { n: ['😴 أذكار النوم — مشاري العفاسي', '😴 Bedtime adhkar — Mishary Alafasy'], u: 'https://archive.org/download/Moath_a4_hotmail_20130508_1123/%25D8%25A3%25D8%25B0%25D9%2583%25D8%25A7%25D8%25B1%20%25D8%25A7%25D9%2584%25D9%2586%25D9%2588%25D9%2585%20-%20%25D9%2585%25D8%25B4%25D8%25A7%25D8%25B1%25D9%258A%20%25D8%25A7%25D9%2584%25D9%2585%25D8%25B9%25D9%2581%25D8%25A7%25D8%25B3%25D9%258A.mp3', rel: 'isha', off: 30, dur: 15 },
-    { n: ['🌙 أذكار النوم ذكرًا ذكرًا (١٩ ذكر — مجموعة «قلب الأسد»)', '🌙 Bedtime adhkar one by one (19 — «Qalb al-Asad» group)'], u: SLEEP.join(' '), rel: 'isha', off: 30, dur: 15 }
+    { n: ['😴 أذكار النوم — مشاري العفاسي', '😴 Bedtime adhkar — Mishary Alafasy'], u: 'https://archive.org/download/Moath_a4_hotmail_20130508_1123/%25D8%25A3%25D8%25B0%25D9%2583%25D8%25A7%25D8%25B1%20%25D8%25A7%25D9%2584%25D9%2586%25D9%2588%25D9%2585%20-%20%25D9%2585%25D8%25B4%25D8%25A7%25D8%25B1%25D9%258A%20%25D8%25A7%25D9%2584%25D9%2585%25D8%25B9%25D9%2581%25D8%25A7%25D8%25B3%25D9%258A.mp3', rel: 'isha', off: 30, dur: 15 }
   ];
   A.rdPlay = function (el) { var x = READY[+el.dataset.i]; setR('media', { u: x.u, n: L(x.n), loop: false, t: Date.now() }); setR('v', 'media'); toast('▶ 📺'); };
-  A.rdSched = function (el) { var x = READY[+el.dataset.i]; S.set(['sched', C.uid()], { n: L(x.n), u: x.u, at: '', rel: x.rel, off: x.off, dur: x.dur, days: '0123456', on: true, t: Date.now() }); toast('⏰ ✓ ' + tx('كل يوم بعد', 'Daily after') + ' ' + prName(x.rel)); };
+  A.rdSched = function (el) {   // يملأ نموذج الجدول بالاسم والرابط ويترك للأهل اختيار الوقت والأيام
+    var x = READY[+el.dataset.i]; sdraft = Object.assign(sdraft, { n: L(x.n), u: x.u, rel: x.rel, off: x.off, dur: x.dur });
+    C.render(); setTimeout(function () { var f = document.querySelector('[data-k="sc-rel"]'); if (f) { f.scrollIntoView({ behavior: 'smooth', block: 'center' }); } }, 80);
+    toast(tx('⏰ اختر الوقت والأيام ثم اضغط «أضف إلى الجدول»', '⏰ Choose the time and days, then tap «Add to schedule»'));
+  };
 
-  var sdraft = { at: '', dur: 60, days: '0123456', rel: '', off: 15 };
+  var sdraft = { n: '', u: '', at: '', dur: 60, days: '0123456', rel: '', off: 15 };
   document.addEventListener('change', function (e) {
     var t = e.target, d = t.dataset || {};
     if (d.sd != null) { var set = sdraft.days.split('').filter(function (x) { return x !== d.sd; }); if (t.checked) set.push(d.sd); sdraft.days = set.sort().join(''); }
+    if (d.k === 'sc-n') sdraft.n = t.value; if (d.k === 'sc-u') sdraft.u = t.value;
     if (d.k === 'sc-at') sdraft.at = t.value; if (d.k === 'sc-dur') sdraft.dur = +t.value; if (d.k === 'sc-rel') sdraft.rel = t.value; if (d.k === 'sc-off') sdraft.off = +t.value;
   });
   A.scAdd = function () {
@@ -199,7 +182,7 @@
     if (!rel && !/^\d{1,2}:\d{2}$/.test(at)) return toast(tx('اختر وقت البدء أو «بعد صلاة»', 'Choose a start time or «After a prayer»'));
     if (!sdraft.days) return toast(tx('اختر يومًا واحدًا على الأقل', 'Choose at least one day'));
     S.set(['sched', C.uid()], { n: n || '', u: u, at: rel ? '' : at, rel: rel, off: rel ? off : 0, dur: dur || 60, days: sdraft.days, on: true, t: Date.now() });
-    sdraft = { at: '', dur: 60, days: '0123456', rel: '', off: 15 }; toast('⏰ ✓');
+    sdraft = { n: '', u: '', at: '', dur: 60, days: '0123456', rel: '', off: 15 }; toast('⏰ ✓');
   };
   A.scDel = function (el) { if (confirm('🗑?')) S.del(['sched', el.dataset.id]); };
   A.scTog = function (el) { var e = (S.state.sched || {})[el.dataset.id]; if (e) S.set(['sched', el.dataset.id, 'on'], e.on === false); };
