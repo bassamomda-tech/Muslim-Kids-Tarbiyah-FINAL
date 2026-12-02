@@ -326,6 +326,20 @@ th{font-weight:900;color:var(--soft);font-size:.8rem}
 .fbar i{display:block;height:100%;background:linear-gradient(90deg,#7FD1A8,#F3C969);border-radius:1rem}
 .fpts{font-size:1.6rem;color:#F3C969;display:block}
 .famc small{color:#CFE3DC}
+/* ── ختمة الأسرة ── */
+.kgrid{display:grid;grid-template-columns:repeat(10,1fr);gap:.4rem;width:min(100%,70rem)}
+.kgrid .kj{background:rgba(255,255,255,.08);border-radius:.7rem;padding:.35rem 0;text-align:center;color:#fff;border:1px solid rgba(255,255,255,.15)}
+.kgrid .kj b{display:block;font-size:1.1rem}.kgrid .kj span{font-size:1.3rem;min-height:1.6rem;display:block}
+.kgrid .kj.taken{background:rgba(243,201,105,.25);border-color:#F3C969}.kgrid .kj.done{background:rgba(127,209,168,.3);border-color:#7FD1A8}
+.kgrid.sm{grid-template-columns:repeat(6,1fr)}.kgrid.sm .kj{color:var(--ink);background:#fff;border-color:var(--line)}
+.kgrid.sm .kj.taken{background:#FFF1C2;border-color:#E7B95A}.kgrid.sm .kj.done{background:#D7F2E3;border-color:#3FA36B}
+/* ── جدول الأبطال ── */
+.rtrow{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;width:min(100%,90rem)}
+.rtc{flex:1;min-width:14rem;max-width:26rem;background:rgba(255,255,255,.08);border-radius:1.4rem;padding:1rem;color:#fff;text-align:center}
+.rth{display:flex;gap:.5rem;align-items:center;justify-content:center;font-size:1.3rem}.rth .av{font-size:2.4rem}
+.rtnow{background:rgba(243,201,105,.18);border:2px solid #F3C969;border-radius:1rem;padding:.8rem;margin:.6rem 0;font-size:clamp(1.2rem,2.4vw,2rem);font-weight:900;line-height:1.35}
+.rtnow .ic{font-size:clamp(2.6rem,5vw,4rem);line-height:1.1}
+.rtnx{color:#CFE3DC;font-size:clamp(.95rem,1.6vw,1.3rem);padding:.2rem 0}.rtnx b{color:#F3C969}
 .famq{border-bottom:1px dashed var(--line);padding:.45rem 0}
 .famq b{display:block;margin-bottom:.3rem}
 .famo{display:grid;grid-template-columns:repeat(3,1fr);gap:.3rem}
