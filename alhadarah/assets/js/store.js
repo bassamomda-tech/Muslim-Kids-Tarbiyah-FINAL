@@ -24,6 +24,7 @@ window.ALHStore = (function () {
     return db;
   }
   const save = () => ls.set(KEY, JSON.stringify(db));
+  window.addEventListener('storage', e => { if (e.key === KEY) db = null; });   // another tab changed the demo data: re-read it
   const demo = {
     async ready() { load(); },
     onAuth(cb) { authCb = cb; const u = ls.get(WHO); cb(u && load().users && db.users[u] ? Object.assign({ uid: u }, db.users[u]) : null); },
@@ -34,6 +35,14 @@ window.ALHStore = (function () {
     async set(coll, id, data) { load(); db[coll] = db[coll] || {}; db[coll][id] = Object.assign({}, db[coll][id], data); delete db[coll][id].id; save(); return id; },
     async add(coll, data) { return this.set(coll, newId(), data); },
     async remove(coll, id) { load(); if (db[coll]) delete db[coll][id]; save(); },
+    // live updates for one document (online games). Demo: other tabs of this browser.
+    watch(coll, id, cb) { let last = null; const tick = () => { db = null; const d = (load()[coll] || {})[id], j = JSON.stringify(d || null); if (j !== last) { last = j; cb(d ? Object.assign({ id }, d) : null); } };
+      tick(); const t = setInterval(tick, 700); return () => clearInterval(t); },
+    // files: in the demo, small files are kept in this browser so uploading can be tried out
+    async upload(path, file) { if (file.size > 1.5 * 1024 * 1024) throw new Error('demo-size');
+      const url = await new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = no; r.readAsDataURL(file); });
+      load(); db._files = db._files || {}; db._files[path] = url; try { save(); } catch (e) { delete db._files[path]; throw new Error('demo-size'); } return path; },
+    async fileUrl(path) { return (load()._files || {})[path] || ''; },
     resetDemo() { ls.del(KEY); ls.del(WHO); db = null; }
   };
 
@@ -83,7 +92,8 @@ window.ALHStore = (function () {
     async remove(coll, id) { await this.ready(); await fs.collection(coll).doc(id).delete(); },
     // book files (Reading Clubs) — needs storageBucket in the Firebase config and storage.rules deployed
     async upload(path, file) { await this.ready(); if (!st) throw new Error('No storageBucket configured'); await st.ref(path).put(file, { contentType: file.type || (/\.epub$/i.test(file.name) ? 'application/epub+zip' : 'application/pdf') }); return path; },
-    async fileUrl(path) { await this.ready(); return st ? st.ref(path).getDownloadURL() : ''; }
+    async fileUrl(path) { await this.ready(); return st ? st.ref(path).getDownloadURL() : ''; },
+    watch(coll, id, cb) { let un = () => {}, stop = false; this.ready().then(() => { if (!stop) un = fs.collection(coll).doc(id).onSnapshot(d => cb(d.exists ? out(d) : null), () => cb(null)); }); return () => { stop = true; un(); }; }
   };
 
   return Object.assign(LIVE ? live : demo, { mode: LIVE ? 'live' : 'demo', newId });

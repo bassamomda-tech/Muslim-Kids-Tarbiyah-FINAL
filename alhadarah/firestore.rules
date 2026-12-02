@@ -69,6 +69,31 @@ service cloud.firestore {
       allow delete: if isAdmin();
     }
 
+    // School settings (payment details shown to parents).
+    match /settings/{id} { allow read: if isMember(); allow write: if isAdmin(); }
+
+    // Online games between two students. Only first names + class are stored; there is no chat.
+    //  create: a family opens a game for their own child · join: another family's child takes seat b
+    //  move:   the player whose turn it is appends exactly one move · end: a player resigns / cancels / finishes
+    match /matches/{id} {
+      function same(f) { return request.resource.data[f] == resource.data[f]; }
+      function player() { return myChild(resource.data.a) || myChild(resource.data.b); }
+      function turnOf() { return resource.data.moves.size() % 2 == 0 ? resource.data.a : resource.data.b; }
+      allow read: if isMember();
+      allow create: if myChild(request.resource.data.a) && request.resource.data.status == 'waiting' && request.resource.data.b == ''
+                    && request.resource.data.moves.size() == 0 && request.resource.data.keys().size() < 20;
+      allow update: if same('a') && same('game') && same('code') && (
+                       (resource.data.status == 'waiting' && request.resource.data.status == 'playing' && myChild(request.resource.data.b)
+                          && request.resource.data.moves.size() == 0)
+                    || (resource.data.status == 'playing' && myChild(turnOf()) && same('b') && request.resource.data.status in ['playing', 'done']
+                          && request.resource.data.moves.size() == resource.data.moves.size() + 1)
+                    || (player() && same('b') && request.resource.data.moves == resource.data.moves
+                          && ((resource.data.status == 'playing' && request.resource.data.status == 'done')
+                           || (resource.data.status == 'waiting' && request.resource.data.status == 'cancelled' && myChild(resource.data.a))))
+                    || isAdmin());
+      allow delete: if isStaff();
+    }
+
     // Reading clubs: the office runs the clubs, teachers add books, students log their reading.
     match /clubs/{id} { allow read: if isMember(); allow write: if isAdmin(); }
     match /books/{id} { allow read: if isMember(); allow write: if isStaff(); }

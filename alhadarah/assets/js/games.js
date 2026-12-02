@@ -227,7 +227,46 @@ window.ALHGames = (function () {
       draw(); } });
   }
 
+  /* ---------- online: two students on different devices ----------
+     The match is just the list of moves; each device rebuilds the game from it, so both always agree. */
+  const XL = [[0, 1, 2], [3, 4, 5], [6, 7, 8], [0, 3, 6], [1, 4, 7], [2, 5, 8], [0, 4, 8], [2, 4, 6]];
+  const FW = 7, FH = 6, FL = []; for (let r = 0; r < FH; r++) for (let c = 0; c < FW; c++) [[0, 1], [1, 0], [1, 1], [1, -1]].forEach(([dr, dc]) => { const l = []; for (let k = 0; k < 4; k++) { const rr = r + dr * k, cc = c + dc * k; if (rr < 0 || rr >= FH || cc < 0 || cc >= FW) return; l.push(rr * FW + cc); } FL.push(l); });
+  const fdrop = (b, c) => { for (let r = FH - 1; r >= 0; r--) if (!b[r * FW + c]) return r * FW + c; return -1; };
+  function replay(id, moves) {
+    moves = moves || [];
+    if (id === 'xo') { const b = Array(9).fill(null); moves.forEach((i, k) => { if (!b[i]) b[i] = k % 2 ? 'O' : 'X'; });
+      const l = XL.find(l => b[l[0]] && b[l[0]] === b[l[1]] && b[l[0]] === b[l[2]]);
+      return { b, turn: moves.length % 2 ? 'b' : 'a', end: l ? (b[l[0]] === 'X' ? 'a' : 'b') : b.every(Boolean) ? 'draw' : null, line: l || [] }; }
+    if (id === 'four') { const b = Array(FW * FH).fill(null); let end = null, line = [];
+      moves.forEach((c, k) => { if (end) return; const i = fdrop(b, c); if (i < 0) return; const p = k % 2 ? 'y' : 'r'; b[i] = p; const w = FL.find(l => l.every(j => b[j] === p)); if (w) { end = p === 'r' ? 'a' : 'b'; line = w; } });
+      if (!end && b.every(Boolean)) end = 'draw'; return { b, turn: moves.length % 2 ? 'b' : 'a', end, line }; }
+    let s = chessNew(), last = null; for (const m of moves) { const mv = legal(s).find(x => x.f === m.f && x.t === m.t); if (!mv) break; s = apply(s, mv); last = mv; }
+    const ms = legal(s), end = !ms.length ? (inCheck(s) ? (s.turn === 'w' ? 'b' : 'a') : 'draw') : !s.b.some(p => p && !'Kk'.includes(p)) ? 'draw' : null;
+    return { s, last, turn: s.turn === 'w' ? 'a' : 'b', end, check: inCheck(s) };
+  }
+  // o = { T, side: 'a' | 'b' | null (watching), moves, names: { a, b }, onMove(move) }
+  function mountOnline(root, id, o) { css(); const T = o.T || (x => x), g = replay(id, o.moves), mine = g.turn === o.side && !g.end && o.live !== false;
+    const nm = x => o.names[x] || '—', mark = { xo: { a: 'X', b: 'O' }, four: { a: T('Red'), b: T('Yellow') }, chess: { a: T('White'), b: T('Black') } }[id];
+    const status = g.end ? (g.end === 'draw' ? T('A draw! Well played.') : g.end === o.side ? T('You win! 🎉') : T('{0} wins! 🎉', nm(g.end)))
+      : !o.side ? T('{0} to play', nm(g.turn)) : mine ? T('Your turn') + ' (' + mark[o.side] + ')' + (g.check ? ' · ' + T('Check!') : '') : T('Waiting for {0} to play…', nm(g.turn));
+    const wrap = el('div', { class: 'gm' }), st = el('div', { class: 'gm-status', role: 'status', 'aria-live': 'polite' }, ''); st.textContent = status; wrap.appendChild(st);
+    if (id === 'xo') { const grid = el('div', { class: 'gm-grid', style: 'grid-template-columns:repeat(3,1fr);max-width:320px' });
+      g.b.forEach((v, i) => { const c = el('button', { class: 'gm-cell' + (g.line.includes(i) ? ' win' : ''), type: 'button', 'aria-label': T('Square') + ' ' + (i + 1) }, v || ''); if (v) c.style.color = v === 'X' ? 'var(--purple)' : 'var(--gold)'; c.disabled = !mine || !!v; c.onclick = () => o.onMove(i); grid.appendChild(c); }); wrap.appendChild(grid); }
+    else if (id === 'four') { const grid = el('div', { class: 'gm-grid gm-four', style: 'max-width:440px' });
+      g.b.forEach((v, i) => { const c = el('button', { class: 'gm-cell' + (v ? ' ' + v : ''), type: 'button', 'aria-label': T('Column') + ' ' + (i % FW + 1) }); if (g.line.includes(i)) c.style.boxShadow = '0 0 0 4px #fff inset'; c.disabled = !mine || fdrop(g.b, i % FW) < 0; c.onclick = () => o.onMove(i % FW); grid.appendChild(c); }); wrap.appendChild(grid); }
+    else { const s = g.s, flip = o.side === 'b', files = 'abcdefgh', grid = el('div', { class: 'gm-grid gm-chess', style: 'max-width:480px' }); let sel = -1, targets = [];
+      const draw = () => { grid.innerHTML = ''; const chk = g.check ? s.b.indexOf(s.turn === 'w' ? 'K' : 'k') : -1;
+        for (let n = 0; n < 64; n++) { const i = flip ? 63 - n : n, p = s.b[i], r = i >> 3, c = i & 7, t = targets.find(m => m.t === i);
+          const cls = ['gm-sq', (r + c) % 2 ? 'd' : 'l', i === sel ? 'sel' : '', g.last && (i === g.last.f || i === g.last.t) ? 'last' : '', i === chk ? 'chk' : '', t ? (p || t.epCap != null ? 'cap' : 'tgt') : ''].filter(Boolean).join(' ');
+          const b = el('button', { class: cls, type: 'button', 'aria-label': files[c] + (8 - r) + (p ? ' ' + (isW(p) ? T('white') : T('black')) + ' ' + T({ k: 'king', q: 'queen', r: 'rook', b: 'bishop', n: 'knight', p: 'pawn' }[p.toLowerCase()]) : '') }, p ? `<span class="${isW(p) ? 'gm-w' : 'gm-b'}">${GLYPH[p.toLowerCase()]}︎</span>` : '');
+          b.onclick = () => { if (!mine) return; const tm = targets.find(m => m.t === i); if (tm) return o.onMove({ f: tm.f, t: tm.t });
+            if (p && side(p) === s.turn) { sel = i; targets = legal(s).filter(m => m.f === i); } else { sel = -1; targets = []; } draw(); };
+          grid.appendChild(b); } };
+      draw(); wrap.appendChild(grid); }
+    root.innerHTML = ''; root.appendChild(wrap); return g; }
+
   const RUN = { chess, xo, four, memory, sudoku, slide };
   return { list: LIST, mount(root, id, o) { css(); (RUN[id] || xo)(root, Object.assign({ T: s => s, lang: 'en', onWin() {} }, o)); },
+    online: ['chess', 'xo', 'four'], mountOnline, replay,
     _chess: { chessNew, legal, apply, inCheck, cpuMove } };
 })();

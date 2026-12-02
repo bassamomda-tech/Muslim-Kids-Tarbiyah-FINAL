@@ -148,7 +148,7 @@
     return page(esc(l.title), `<p>${pill(l.subject)} <span class="muted small">${fmt(l.date, 1)} · ${esc(l.author || '')}</span></p>
       <div class="card"><h3>${T('Lesson recap')}</h3><p style="white-space:pre-line">${esc(l.summary)}</p>
         ${yt ? `<div style="position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;margin-top:10px"><iframe src="https://www.youtube-nocookie.com/embed/${yt}" title="${esc(l.title)}" style="position:absolute;inset:0;width:100%;height:100%;border:0" allowfullscreen loading="lazy"></iframe></div>` : safeUrl(l.videoUrl) ? `<a class="btn sm" href="${esc(l.videoUrl)}" target="_blank" rel="noopener">▶ ${T('Watch the video')}</a>` : ''}
-        ${res.length ? `<h3 style="margin-top:16px">${T('Resources')}</h3><ul>${res.map(r => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title || r.url)}</a></li>`).join('')}</ul>` : ''}</div>
+        ${res.length || (l.files || []).length ? `<h3 style="margin-top:16px">${T('Resources')}</h3><ul>${res.map(r => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title || r.url)}</a></li>`).join('')}${fileItems(l.files)}</ul>` : ''}</div>
       ${(l.vocab || []).length ? `<div class="card" style="margin-top:16px"><h3>${T('Words to learn')}</h3><p class="muted small">${T('Tap a card to see the meaning.')}</p><div class="flash">${l.vocab.map(v => `<button class="fc" type="button" data-act="flip" data-ar="${esc(v.ar)}"><span><b lang="ar">${esc(v.ar)}</b><span class="back" hidden><br><i>${esc(v.tr || '')}</i><br>${esc(v.en)}</span></span></button>`).join('')}</div></div>` : ''}
       ${(l.quiz || []).length ? `<div class="card quiz" style="margin-top:16px"><h3>${T('Quick quiz')}</h3>${prev ? `<p class="note ok">${T('Best score so far: {0}/{1}', prev.score, prev.outOf)}</p>` : ''}
         <form data-save="quiz" data-id="${l.id}">${l.quiz.map((qq, i) => `<fieldset><legend>${i + 1}. ${esc(qq.q)}</legend>${shuffle(qq.options.map((o, j) => [o, j])).map(o => `<label><input type="radio" name="q${i}" value="${o[1]}" required> <span>${esc(o[0])}</span></label>`).join('')}</fieldset>`).join('')}
@@ -170,7 +170,7 @@
     const s = await stats(k);
     const item = h => { const sub = s.subs.find(x => x.homeworkId === h.id), late = !sub && h.due < today();
       return `<div class="card" style="margin-bottom:14px"><div class="rowx"><div>${pill(h.subject)} ${sub ? (sub.status === 'marked' ? pill('Marked', 'green') : pill('Handed in', 'gold')) : late ? pill('Overdue', 'red') : pill('To do', 'amber')}</div><span class="small muted">${T('Due')} ${fmt(h.due)}</span></div>
-        <h3 style="margin:.5em 0 .2em">${esc(h.title)}</h3><p style="white-space:pre-line">${esc(h.details)}</p>${safeUrl(h.link) ? `<p><a class="btn sm ghost" href="${esc(h.link)}" target="_blank" rel="noopener">📎 ${T('Worksheet / resource')}</a></p>` : ''}
+        <h3 style="margin:.5em 0 .2em">${esc(h.title)}</h3><p style="white-space:pre-line">${esc(h.details)}</p>${safeUrl(h.link) ? `<p><a class="btn sm ghost" href="${esc(h.link)}" target="_blank" rel="noopener">📎 ${T('Worksheet / resource')}</a></p>` : ''}${(h.files || []).length ? `<ul class="small">${fileItems(h.files)}</ul>` : ''}
         ${sub && sub.status === 'marked' ? `<p class="note ok"><b>${sub.mark}/${h.outOf}</b> — ${esc(sub.feedback || '')}</p>` : ''}
         ${sub ? `<p class="small muted">${T('Handed in')} ${fmt(sub.submittedAt)}: ${esc(sub.text)}</p>` : ''}
         ${!sub || sub.status !== 'marked' ? `<details class="form"><summary>${sub ? T('Change my answer') : T('Hand in')}</summary><form data-save="submit" data-id="${h.id}" style="margin-top:10px">
@@ -254,13 +254,14 @@
   saves.message = async (d, form) => { const k = (await kids()).find(x => x.id === form.dataset.id);
     await write(S.add('messages', { studentId: k.id, classId: k.classId, fromUid: me.uid, fromName: me.name, fromRole: me.role, text: d.text, at: new Date().toISOString() }), T('Sent')); };
 
-  views['parent:fees'] = async () => { const ks = await kids(), fees = (await scoped('fees')).sort(by('due', true)), nm = id => (ks.find(k => k.id === id) || {}).name || '';
+  views['parent:fees'] = async () => { const pay = await paySettings(), ks = await kids(), fees = (await scoped('fees')).sort(by('due', true)), nm = id => (ks.find(k => k.id === id) || {}).name || '';
     const owed = fees.reduce((n, f) => n + Math.max(0, (+f.amount || 0) - (+f.paid || 0)), 0);
     return page(T('Fees'), `<div class="card" style="margin-bottom:16px"><div class="stat">£${owed.toFixed(2)}</div><span class="muted">${T('Balance to pay')}</span></div>
       ${recTable(fees, [['Child', f => esc(nm(f.studentId))], ['Term', f => esc(f.term)], ['Amount', f => '£' + (+f.amount).toFixed(2)], ['Paid', f => '£' + (+f.paid || 0).toFixed(2)], ['Due', f => f.due ? fmt(f.due) : ''], ['Status', f => pill(f.status, f.status === 'paid' ? 'green' : f.status === 'due' ? 'red' : 'amber')], ['Note', f => esc(f.note || '')],
-        ['', f => f.status === 'paid' ? '' : f.claimed ? `<span class="small">${pill('You told us you paid', 'gold')}<br>${fmt(f.claimed)} — ${T('the office will confirm')}</span>` : `<details><summary class="small">${T('I have paid')}</summary><form data-save="claimFee" data-id="${f.id}" style="margin-top:8px;min-width:200px"><input name="claimNote" required placeholder="${T('How and when? e.g. bank transfer 3 Dec')}" aria-label="${T('How did you pay?')}"><button class="btn sm" type="submit" style="margin-top:6px">${T('Tell the office')}</button></form></details>`]])}
-      ${payBox()}<p class="note info" style="margin-top:16px">${T('If fees are a difficulty, please speak to us in confidence — no child is turned away for inability to pay.')}</p>`); };
-  function payBox() { const p = window.ALH.payment || {}, rows = [['Account name', p.accountName], ['Sort code', p.sortCode], ['Account number', p.accountNumber], ['Reference', p.reference && T(p.reference)]].filter(r => r[1]);
+        ['', f => f.status === 'paid' ? '' : (safeUrl(f.payUrl || pay.payUrl) ? `<a class="btn sm" href="${esc(f.payUrl || pay.payUrl)}" target="_blank" rel="noopener" style="margin-bottom:6px">${T('Pay now')} ↗</a><br>` : '') + (f.claimed ? `<span class="small">${pill('You told us you paid', 'gold')}<br>${fmt(f.claimed)} — ${T('the office will confirm')}</span>` : `<details><summary class="small">${T('I have paid')}</summary><form data-save="claimFee" data-id="${f.id}" style="margin-top:8px;min-width:200px"><input name="claimNote" required placeholder="${T('How and when? e.g. bank transfer 3 Dec')}" aria-label="${T('How did you pay?')}"><button class="btn sm" type="submit" style="margin-top:6px">${T('Tell the office')}</button></form></details>`)]])}
+      ${payBox(pay)}<p class="note info" style="margin-top:16px">${T('If fees are a difficulty, please speak to us in confidence — no child is turned away for inability to pay.')}</p>`); };
+  async function paySettings() { let st = null; try { st = await S.get('settings', 'payment'); } catch (e) {} const p = Object.assign({}, window.ALH.payment || {}); if (st) Object.keys(st).forEach(k => { if (k !== 'id' && st[k] !== '') p[k] = st[k]; }); return p; }
+  function payBox(p) { const rows = [['Account name', p.accountName], ['Sort code', p.sortCode], ['Account number', p.accountNumber], ['Reference', p.reference && T(p.reference)]].filter(r => r[1]);
     if (!rows.length && !p.payUrl) return `<p class="note" style="margin-top:16px">${T('Payment details are given by the school office.')}</p>`;
     return `<div class="card" style="margin-top:16px"><h3>${T('How to pay')}</h3>${rows.length ? `<table class="data" style="max-width:460px"><tbody>${rows.map(r => `<tr><th>${T(r[0])}</th><td><b>${esc(r[1])}</b></td></tr>`).join('')}</tbody></table>` : ''}
       ${safeUrl(p.payUrl) ? `<p style="margin-top:12px"><a class="btn" href="${esc(p.payUrl)}" target="_blank" rel="noopener">${T('Pay online')} ↗</a></p>` : ''}${p.note ? `<p class="small muted">${esc(T(p.note))}</p>` : ''}</div>`; }
@@ -400,7 +401,7 @@
   document.addEventListener('submit', async e => { const f = e.target.closest('form[data-save]'); if (!f) return; e.preventDefault();
     const d = {}; new FormData(f).forEach((v, k) => { d[k] = typeof v === 'string' ? v.trim() : v; });
     const b = $('button[type=submit]', f); if (b) b.disabled = true; try { await saves[f.dataset.save](d, f); } catch (x) { console.error(x); toast(T('Could not save — please try again')); } if (b && b.isConnected) b.disabled = false; });
-  window.addEventListener('hashchange', () => { cache = {}; render(); });   // fresh data on every page change
+  window.addEventListener('hashchange', () => { if (window.__alhUnwatch) { window.__alhUnwatch(); window.__alhUnwatch = null; } cache = {}; render(); });   // fresh data on every page change
 
   /* ---------- reading clubs (family side) ---------- */
   const cover = b => `<div aria-hidden="true" style="background:${esc(/^#[0-9a-f]{3,6}$/i.test(b.color || '') ? b.color : '#efe9f6')};border-radius:10px;aspect-ratio:3/4;display:grid;place-items:center;font-size:2.6rem;margin-bottom:10px">${esc(b.emoji || '📘')}</div>`;
@@ -452,8 +453,9 @@
     await write(S.set('reading', b.id + '_' + k.id, { studentId: k.id, classId: k.classId, bookId: b.id, clubId: b.clubId, status: 'finished', page: (b.pages || []).length, pages: (b.pages || []).length, rating: +d.rating, review: d.review || '', date: today(), by: 'online' }), T('Well done — 10 points! 📚')); };
 
   /* ---------- activities club ---------- */
-  views['family:games'] = views['staff:games'] = async id => {
+  views['family:games'] = views['staff:games'] = async (id, arg2) => {
     const G = window.ALHGames; if (!G) return empty(T('Games could not be loaded.'));
+    if (id === 'play' && arg2) return matchView(arg2);
     if (id) { const g = G.list.find(x => x.id === id); if (!g) return empty(T('Not found.'));
       setTimeout(() => { const root = $('#game-root'); if (root) G.mount(root, id, { T, lang, onWin: logWin }); });
       return page(g.icon + ' ' + T(g.name), `<p class="muted">${T(g.blurb)}</p><div id="game-root"></div><p style="margin-top:18px"><a href="#/games">← ${T('All games')}</a></p>`); }
@@ -461,15 +463,67 @@
     return page('♞ ' + T('Activities club'), `<p class="lead">${T('Brain games to play alone or together. Two players can share one device and take turns.')}</p>
       <div class="grid g3">${G.list.map(g => `<a class="card" href="#/games/${g.id}" style="text-decoration:none;color:inherit"><div class="ico" style="font-size:1.8rem">${g.icon}</div><h3>${T(g.name)}</h3><p class="muted small">${T(g.blurb)}</p>
         <div class="chips">${g.modes.map(m => pill(m === 'cpu' ? 'vs computer' : m === 'two' ? '2 players' : 'Solo')).join('')}${wins(g.id) ? pill(T('{0} wins', wins(g.id)), 'green') : ''}</div></a>`).join('')}</div>
-      ${s ? `<p class="muted small" style="margin-top:16px">${T('Wins against the computer and solved puzzles earn points (up to 6 a day per game).')}</p>` : ''}`);
+      ${s ? `<p class="muted small" style="margin-top:16px">${T('Wins against the computer and solved puzzles earn points (up to 6 a day per game).')}</p>` : ''}
+      ${k ? await onlineLobby(k) : await staffMatches()}`);
   };
+  /* uploaded files (lessons, homework): open through the store so private links are made on demand */
+  function fileItems(files) { return (files || []).map(f => `<li><a href="#" data-act="openFile" data-path="${esc(f.path)}">📎 ${esc(f.name)}</a></li>`).join(''); }
+  acts.openFile = async el => { const w = window.open('', '_blank'); try { let u = await S.fileUrl(el.dataset.path); if (!u) throw 0;
+      if (u.startsWith('data:')) u = URL.createObjectURL(await (await fetch(u)).blob()); if (w) w.location = u; else location.href = u; } catch (e) { if (w) w.close(); toast(T('This file could not be opened.')); } };
+
+  /* ---------- online games between students (different devices) ---------- */
+  const first = n => String(n || '').split(' ')[0];
+  async function onlineLobby(k) {
+    const G = window.ALHGames, cs = await classes(), ms = await q('matches'), fresh = m => Date.now() - Date.parse(m.updatedAt || m.createdAt || 0) < 3 * 3600e3;
+    const mine = ms.filter(m => (m.a === k.id || m.b === k.id) && ['waiting', 'playing'].includes(m.status) && fresh(m)).sort(by('updatedAt', true));
+    const open = ms.filter(m => m.status === 'waiting' && m.a !== k.id && fresh(m) && (m.scope === 'school' || m.aClassId === k.classId)).sort(by('createdAt', true));
+    const gname = id => { const g = G.list.find(x => x.id === id) || {}; return (g.icon || '') + ' ' + T(g.name || id); };
+    return `<div class="card" style="margin-top:20px"><h2 style="font-size:1.3rem;margin-top:0">🌐 ${T('Play a classmate online')}</h2>
+      <p class="small muted">${T('Play chess, X / O or four in a row against another Alhadarah student on their own device. Only students of the school can join; you see first names and classes only, and there is no chat.')}</p>
+      ${mine.length ? `<h3 style="font-size:1rem">${T('My games')}</h3><ul class="list">${mine.map(m => `<li class="rowx"><span>${gname(m.game)} — ${m.status === 'waiting' ? T('waiting for a player (code {0})', m.code) : T('vs {0}', esc(m.a === k.id ? m.bName : m.aName))}</span><a class="btn sm" href="#/games/play/${m.id}">${T('Open')}</a></li>`).join('')}</ul>` : ''}
+      ${open.length ? `<h3 style="font-size:1rem">${T('Join a game')}</h3><ul class="list">${open.map(m => `<li class="rowx"><span>${gname(m.game)} — <b>${esc(m.aName)}</b> <span class="small muted">(${esc(className(cs, m.aClassId))})</span></span><button class="btn sm" data-act="joinMatch" data-id="${m.id}">${T('Join')}</button></li>`).join('')}</ul>` : `<p class="small muted">${T('No open games right now — start one and tell a friend your code.')}</p>`}
+      <div class="grid g2" style="margin-top:12px;align-items:end"><form data-save="newMatch" class="chips"><select name="game" aria-label="${T('Game')}" style="width:auto">${G.online.map(id => `<option value="${id}">${gname(id)}</option>`).join('')}</select><select name="scope" aria-label="${T('Who can join?')}" style="width:auto"><option value="class">${T('My class')}</option><option value="school">${T('Whole school')}</option></select><button class="btn sm" type="submit">${T('Start a game')}</button></form>
+      <form data-save="joinCode" class="chips"><input name="code" inputmode="numeric" maxlength="4" placeholder="${T('Code')}" aria-label="${T('Game code')}" style="width:90px" required><button class="btn sm ghost" type="submit">${T('Join with a code')}</button></form></div></div>`;
+  }
+  const me4 = k => ({ name: first(k.name), classId: k.classId });
+  saves.newMatch = async d => { const k = await child(), id = S.newId(), now = new Date().toISOString();
+    await S.set('matches', id, { game: d.game, scope: d.scope === 'school' ? 'school' : 'class', code: String(Math.floor(1000 + Math.random() * 9000)), status: 'waiting', a: k.id, aName: me4(k).name, aClassId: k.classId, b: '', bName: '', bClassId: '', moves: [], result: '', createdAt: now, updatedAt: now });
+    location.hash = '#/games/play/' + id; };
+  async function joinMatch(m) { const k = await child(); if (!m || m.status !== 'waiting') return toast(T('That game has already started or finished.')); if (m.a === k.id) { location.hash = '#/games/play/' + m.id; return; }
+    try { await S.set('matches', m.id, { b: k.id, bName: me4(k).name, bClassId: k.classId, status: 'playing', updatedAt: new Date().toISOString() }); location.hash = '#/games/play/' + m.id; } catch (e) { toast(T('That game has already started or finished.')); } }
+  acts.joinMatch = async el => joinMatch(await S.get('matches', el.dataset.id));
+  saves.joinCode = async d => { const ms = (await q('matches')).filter(m => m.status === 'waiting' && m.code === String(d.code).trim()); if (!ms.length) return toast(T('No waiting game has that code.')); joinMatch(ms.sort(by('createdAt', true))[0]); };
+  async function matchView(mid) {
+    const G = window.ALHGames, k = isFamily() ? await child() : null, cs = await classes(), h = location.hash;
+    setTimeout(() => { if (window.__alhUnwatch) window.__alhUnwatch(); let stop = null;
+      stop = S.watch('matches', mid, m => { if (location.hash !== h) { if (stop) stop(); return; } const root = $('#match-root'), info = $('#match-info'); if (!root) return;
+        if (!m) { root.innerHTML = empty(T('This game no longer exists.')); return; }
+        const side = k ? (m.a === k.id ? 'a' : m.b === k.id ? 'b' : null) : null, names = { a: m.aName, b: m.bName || '…' };
+        info.innerHTML = `<p><b>${esc(m.aName)}</b> <span class="small muted">(${esc(className(cs, m.aClassId))})</span> ${T('vs')} <b>${esc(m.bName || '…')}</b>${m.bClassId ? ` <span class="small muted">(${esc(className(cs, m.bClassId))})</span>` : ''}</p>` +
+          (m.status === 'waiting' ? `<div class="note info"><b>${T('Waiting for a classmate to join…')}</b><br>${T('Tell your friend this code:')} <span style="font:700 1.6rem var(--serif);letter-spacing:.15em">${esc(m.code)}</span><br><span class="small">${T('They can also see your game under “Join a game”.')}</span></div>` : '') +
+          (m.status === 'cancelled' ? `<p class="note">${T('This game was cancelled.')}</p>` : '') + (m.result && m.result.startsWith('resign') ? `<p class="note">${T('{0} resigned.', esc(m.result === 'resign-a' ? m.aName : m.bName))}</p>` : '');
+        if (m.status === 'waiting') { root.innerHTML = ''; } else G.mountOnline(root, m.game, { T, side, moves: m.moves || [], names, live: m.status === 'playing', onMove: mv => {
+          const moves = (m.moves || []).concat([mv]), end = G.replay(m.game, moves).end;
+          S.set('matches', m.id, { moves, status: end ? 'done' : 'playing', result: end || '', updatedAt: new Date().toISOString() }).catch(() => toast(T('That move could not be sent — check your connection.'))); } });
+        const won = m.status === 'done' && side && (m.result === side || m.result === 'resign-' + (side === 'a' ? 'b' : 'a'));
+        if (won) { let seen = null; try { seen = localStorage.getItem('alh.won.' + m.id); localStorage.setItem('alh.won.' + m.id, '1'); } catch (e) {} if (!seen) logWin(m.game, 2); }
+        const btns = $('#match-btns'); if (btns) btns.innerHTML = (side && m.status === 'playing' ? `<button class="btn sm ghost" data-act="resign" data-id="${m.id}" data-side="${side}">🏳 ${T('Resign')}</button>` : '') + (side === 'a' && m.status === 'waiting' ? `<button class="btn sm ghost" data-act="cancelMatch" data-id="${m.id}">${T('Cancel game')}</button>` : '') + (['done', 'cancelled'].includes(m.status) && k ? `<a class="btn sm" href="#/games">${T('Play again')}</a>` : '');
+      }); window.__alhUnwatch = stop; });
+    return page('🌐 ' + T('Online game'), `<div id="match-info"></div><div id="match-root"><p class="muted">${T('Loading…')}</p></div><p class="chips" id="match-btns" style="margin-top:14px"></p><p><a href="#/games">← ${T('All games')}</a></p>`);
+  }
+  acts.resign = el => { if (confirm(T('Resign this game?'))) S.set('matches', el.dataset.id, { status: 'done', result: 'resign-' + el.dataset.side, updatedAt: new Date().toISOString() }); };
+  acts.cancelMatch = el => S.set('matches', el.dataset.id, { status: 'cancelled', updatedAt: new Date().toISOString() }).then(() => { location.hash = '#/games'; });
+
+  async function staffMatches() { const G = window.ALHGames, cs = await classes(), ms = (await q('matches')).sort(by('updatedAt', true)).slice(0, 30);
+    return `<div class="card" style="margin-top:20px"><h2 style="font-size:1.3rem;margin-top:0">🌐 ${T('Online games between students')}</h2><p class="small muted">${T('For safeguarding, staff can see every online game. Students see first names and classes only, and there is no chat.')}</p>
+      ${recTable(ms, [['Date', m => fmt(m.updatedAt || m.createdAt)], ['Game', m => esc(T((G.list.find(x => x.id === m.game) || {}).name || m.game))], ['Players', m => `${esc(m.aName)} (${esc(className(cs, m.aClassId))}) ${T('vs')} ${esc(m.bName || '…')}${m.bClassId ? ' (' + esc(className(cs, m.bClassId)) + ')' : ''}`], ['Status', m => pill(m.status, m.status === 'playing' ? 'green' : '')], ['', m => `<a class="btn sm ghost" href="#/games/play/${m.id}">${T('Watch')}</a>`]])}</div>`; }
   async function logWin(gid, pts) { if (!isFamily()) return toast(T('Well played!')); const k = await child(), id = 'practice_game_' + gid + '_' + today() + '_' + k.id;
     try { const old = await S.get('progress', id).catch(() => null); const score = Math.min(6, (old ? +old.score : 0) + pts);
       await S.set('progress', id, { studentId: k.id, classId: k.classId, type: 'practice', subject: 'Activities club', title: (window.ALHGames.list.find(g => g.id === gid) || {}).name || gid, game: gid, wins: (old ? +old.wins || 0 : 0) + 1, score, outOf: null, date: today(), by: 'online' });
       cache = {}; toast(T('+{0} points!', score - (old ? +old.score : 0)) + ' 🎉'); } catch (e) { toast(T('Well played!')); } }
 
-  window.ALHPortal = { PROFILE, PFIELDS, profileDone, profileAlerts, profileView, formsToDo, answerList, S, T, clubs, cover, bookCard, stars, readState, esc, $, $$, views, acts, saves, page, empty, pill, fmt, today, by, uniq, kids, scoped, classes, className, q, write, toast, stats, threadHTML, recTable, newsList, nextCard, lastSession, nextSession, safeUrl, SUBJECTS, STATUS, CAL, render,
+  window.ALHPortal = { fileItems, paySettings, PROFILE, PFIELDS, profileDone, profileAlerts, profileView, formsToDo, answerList, S, T, clubs, cover, bookCard, stars, readState, esc, $, $$, views, acts, saves, page, empty, pill, fmt, today, by, uniq, kids, scoped, classes, className, q, write, toast, stats, threadHTML, recTable, newsList, nextCard, lastSession, nextSession, safeUrl, SUBJECTS, STATUS, CAL, render,
     get me() { return me; }, get lang() { return lang; }, clear() { cache = {}; } };
-  const start = () => S.onAuth(u => { me = u; cache = {}; if (!u) mode = null; render(); });
+  const start = () => S.onAuth(u => { me = u; cache = {}; if (!u) { mode = null; if (window.__alhUnwatch) { window.__alhUnwatch(); window.__alhUnwatch = null; } } render(); });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

@@ -15,7 +15,7 @@ or upload this folder to any web host (GitHub Pages, Netlify, Cloudflare Pages, 
 | `assets/js/config.js` | **The one file to edit**: contact details, social links, form delivery, live mode |
 | `assets/js/calendar-data.js` | Study days and holidays — edit when dates change |
 | `firestore.rules` | Security rules for live mode (database) |
-| `storage.rules` | Security rules for book uploads (Reading Clubs) |
+| `storage.rules` | Security rules for uploaded files (Reading Club books, lesson & homework resources) |
 
 English and Arabic (right-to-left) throughout; the visitor's choice is remembered.
 
@@ -27,7 +27,8 @@ With an email set, the website forms open the visitor's email app ready to send 
 Also in `config.js`:
 - `subjects` — the subjects used in lessons, homework, the gradebook and progress (Arabic, Islamic Studies, Tafakkur / منهج تفكّر, …). Add, rename or remove freely.
 - `starterClasses` — the six classes the office creates with one click (School office → Classes). More classes can be added there at any time.
-- `payment` — bank details / online payment link shown on every parent's Fees page.
+- `payment` — starting bank details / online payment link shown on every parent's Fees page. Once live, the office can change these
+  in the portal (Fees → *Payment details shown to parents*) without editing files, and can put a different payment link on each fee request.
 
 ## Step 2 — demo mode (how it works today)
 
@@ -43,8 +44,11 @@ Use it to show parents and teachers how the portal works. Nothing is shared betw
    ```js
    firebase: { apiKey: '…', authDomain: '…', projectId: '…', storageBucket: '…', appId: '…' },
    ```
-   For **book uploads** (Reading Clubs) also: Build → **Storage** → Get started (same Europe location) → *Rules* tab → paste
-   `storage.rules` → Publish, and keep `storageBucket` in the config. Without Storage, teachers can still add books as a link or typed story.
+   For **file uploads** (Reading Club books, and the worksheets, slides, pictures and audio teachers attach to lessons and homework) also:
+   Build → **Storage** → Get started (same Europe location) → *Rules* tab → paste `storage.rules` → Publish, and keep `storageBucket`
+   in the config. Files up to 30 MB each. Without Storage, teachers can still paste links (Google Drive, YouTube) and type stories.
+   Note: Firebase now asks for the pay-as-you-go (Blaze) plan to turn on Storage; a small school stays inside the free allowance,
+   and you can set a £1 budget alert.
 5. In Authentication → Settings → *Authorised domains*, add the website's domain.
 6. Open `portal.html`, choose **Create your account** for the office account. Then in the Firebase console open
    Firestore → `users` → that document → change `role` from `pending` to `admin`. (Only this first admin is set by hand.)
@@ -63,6 +67,9 @@ From then on the website forms are saved straight into the portal (School office
   reading and game scores. Cannot change marks, attendance, fees or another child's anything.
 - **Student view**: the same family account, child-friendly screens (lessons, quizzes, **Reading club**, **Activities club** — chess, X/O,
   four in a row, Arabic memory, sudoku, sliding puzzle — letter practice, Qur’an log, points and badges).
+  **Play a classmate online**: chess, X/O or four in a row against another Alhadarah student on a different device — start a game for
+  the class or whole school and share the 4-digit code. Safeguarding: only school members can join, students see first names and
+  classes only, there is no chat, and staff can watch every game (Activities club → *Online games between students*).
 - **Teacher**: only the classes assigned to them — register, **attendance sheet** (whole term, %, print/CSV), **gradebook** (one assessment for the
   whole class), lessons, homework (several classes at once, with a worksheet link) & marking, progress records, reading clubs (add books),
   messages, announcements. Sees each child's allergy / medical / photo-consent flags on the register. No fees, no accounts.
@@ -82,6 +89,6 @@ From then on the website forms are saved straight into the portal (School office
 
 ## Not included (needs an outside service or a decision)
 
-Taking card payments inside the portal (paste a Stripe / SumUp / PayPal link in `payment.payUrl` instead), automatic emails/SMS
-(the “Email to parents” button opens the office's email app with every parent in BCC), file uploads for homework (families paste
-a link), online play between students on different devices, and separate logins for older students. Each can be added later.
+Taking card payments inside the portal itself (use a Stripe / SumUp / PayPal payment link — parents get a “Pay now” button), automatic
+emails/SMS (the “Email to parents” button opens the office's email app with every parent in BCC), families uploading files when handing
+in homework (they paste a link), and separate logins for older students. Each can be added later.
