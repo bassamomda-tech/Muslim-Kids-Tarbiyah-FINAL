@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Alhadarah Go-Live Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--p:#4b2a70;--pl:#f3edf9;--g:#c9a227;--gl:#fbf5e1;--ink:#1f1a26;--muted:#6b6475;--line:#e4ddec;--ok:#1d7a4f;--okl:#e7f5ee;--warn:#9a5b00;--warnl:#fff3dd;--bg:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--p:#c7a6f0;--pl:#2a2136;--g:#e2c25a;--gl:#2f2a1a;--ink:#eee9f3;--muted:#a79fb2;--line:#3a3046;--ok:#6fd3a2;--okl:#1b2e25;--warn:#f0b45a;--warnl:#33280f;--bg:#17131c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 Inter,system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 60px}
+h1,h2,h3{font-family:Lora,Georgia,serif;color:var(--p);line-height:1.5}
+h1{font-size:1.75rem;margin:.2em 0}
+h2{font-size:1.25rem;margin:2.2em 0 .6em;padding-bottom:.3em;border-bottom:2px solid var(--line);break-after:avoid}
+h3{font-size:1.02rem;margin:1.4em 0 .3em;break-after:avoid}
+.cover{background:var(--pl);border-radius:18px;padding:22px 22px 16px;border-inline-start:6px solid var(--g)}
+.cover p{margin:.4em 0}
+.muted{color:var(--muted)}
+.step{display:inline-grid;place-items:center;width:2em;height:2em;border-radius:50%;background:var(--p);color:var(--bg);font:700 .9rem Lora,Georgia,serif;margin-inline-end:.4em;vertical-align:middle}
+ol,ul{padding-inline-start:1.4em;margin:.4em 0}
+li{margin:.25em 0}
+code,.en{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86em;direction:ltr;unicode-bidi:isolate;background:var(--pl);padding:.05em .35em;border-radius:5px}
+pre{direction:ltr;text-align:left;background:var(--pl);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:.82rem;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+.btn{font-family:Lora,Georgia,serif;font-size:.85em;background:var(--gl);border:1px solid var(--g);border-radius:6px;padding:0 .4em;white-space:nowrap}
+.box{border-radius:12px;padding:12px 16px;margin:12px 0;break-inside:avoid}
+.tip{background:var(--okl);border-inline-start:4px solid var(--ok)}
+.warn{background:var(--warnl);border-inline-start:4px solid var(--warn)}
+.box b:first-child{font-family:Lora,Georgia,serif;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.93rem;break-inside:auto}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:start;vertical-align:top;overflow-wrap:anywhere}
+th{background:var(--pl);font-family:Lora,Georgia,serif;font-size:.85rem}
+tr{break-inside:avoid}
+.toc{columns:2;column-gap:28px;font-size:.95rem}
+.toc li{break-inside:avoid}
+.check li{list-style:none;position:relative}
+.check li::before{content:"☐";position:absolute;inset-inline-start:-1.3em}
+.msg{background:var(--pl);border-radius:12px;padding:12px 16px;white-space:pre-line}
+a{color:var(--p)}
+footer{margin-top:40px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+@media (max-width:600px){.toc{columns:1}body{font-size:16px}}
+@media print{body{font-size:12.5pt}main{padding:0}h2{break-before:auto}a{color:inherit;text-decoration:none}.cover{break-inside:avoid}}
+@page{size:A4;margin:16mm 15mm}
+</style>
+</head>
+<body>
+<main>
+
+<section class="cover">
+  <p class="muted">Alhadarah Academy · أكاديمية الحضارة</p>
+  <h1>Going live: the website and portal, step by step</h1>
+  <p>This guide covers everything needed to move the site from <b>demo mode</b> (invented families) to <b>real use</b> with real parents, teachers and students. No coding is needed: every step is clicking in a browser, copying and pasting.</p>
+  <p><b>Time:</b> one sitting of two to three hours for the technical setup, then about a week to get parents signed up.<br>
+  <b>Cost:</b> close to nothing (details in section 12).</p>
+</section>
+
+<h2>Contents</h2>
+<ol class="toc">
+  <li>Where things stand now</li>
+  <li>What you need before starting</li>
+  <li>An official school email</li>
+  <li>Where the website lives</li>
+  <li>The school's details (config.js)</li>
+  <li>Create the database (Firebase)</li>
+  <li>Connect the database to the site</li>
+  <li>File and book uploads (optional)</li>
+  <li>The first office account</li>
+  <li>Setting up the school in the portal</li>
+  <li>Inviting teachers and parents</li>
+  <li>Costs</li>
+  <li>Before-launch checklist (safeguarding and legal)</li>
+  <li>The weekly routine</li>
+  <li>Common problems and fixes</li>
+  <li>Looking after the data</li>
+</ol>
+
+<h2><span class="step">1</span>Where things stand now</h2>
+<ul>
+  <li><b>The public website</b> is ready in Arabic and English: home, the 2026–27 calendar, admissions and policies.</li>
+  <li><b>The portal</b> (<code>portal.html</code>) is ready with all its features for parents, students, teachers and the office: attendance, grades, homework, lessons, reading clubs, the activities club and games, forms, fees, announcements, messages, and children's medical details and consents.</li>
+  <li>The portal is in <b>demo mode</b>: the names and data are invented and are saved only in each visitor's own browser. That is good for showing the committee and teachers, but not for real use, because nothing is shared between devices.</li>
+  <li>To go live you need two things: <b>enter the school's details</b> and <b>connect the portal to a Firebase database</b> (a free Google service). Once connected, the demo data disappears completely.</li>
+</ul>
+<div class="box tip"><b>Current (temporary) address:</b> <span class="en">https://tarbiyahkids.uk/alhadarah/</span>. For Arabic straight away: <span class="en">https://tarbiyahkids.uk/alhadarah/?lang=ar</span></div>
+
+<h2><span class="step">2</span>What you need before starting</h2>
+<ul class="check">
+  <li>A computer. Setup is easier on a computer; day-to-day use works fine on a phone.</li>
+  <li>A school email account (section 3).</li>
+  <li>Contact details: phone, WhatsApp, venue address, and a Google Maps link to the venue.</li>
+  <li>Bank details for fees: account name, sort code, account number.</li>
+  <li>The list of classes and teachers, and the list of students with a parent email for each (a spreadsheet is fine).</li>
+  <li>The name of the Designated Safeguarding Lead.</li>
+</ul>
+
+<h2><span class="step">3</span>An official school email</h2>
+<p>Every technical account (Firebase, GitHub) should belong to the school, not to a person, so nothing is lost when people change roles.</p>
+<ol>
+  <li>Create a new Gmail account such as <span class="en">alhadarah.academy@gmail.com</span>, or use a domain email if you have one.</li>
+  <li>Turn on 2-Step Verification in the account settings, and keep the password with two members of the committee.</li>
+</ol>
+<div class="box tip"><b>Tip:</b> If Aspire Welfare Community Group is a registered charity, it can apply for <b>Google for Nonprofits</b> for free and get email on its own domain (for example <span class="en">info@alhadarah.org.uk</span>).</div>
+
+<h2><span class="step">4</span>Where the website lives</h2>
+<p>The site is plain files that need no server, so it can be hosted anywhere for free. There are three options.</p>
+<h3>Option A: stay at the current address for now (nothing to do)</h3>
+<p>It already runs at <span class="en">tarbiyahkids.uk/alhadarah/</span>. This is fine for testing and for getting started. Changes go through the owner of that GitHub account.</p>
+<h3>Option B: the school's own GitHub account (free, recommended)</h3>
+<ol>
+  <li>Using the school email, create an account at <span class="en">github.com</span> (for example <span class="en">alhadarah-academy</span>).</li>
+  <li>Click <span class="btn">+</span> → <span class="btn">New repository</span>, name it <span class="en">website</span>, choose <span class="btn">Public</span>, then <span class="btn">Create repository</span>.</li>
+  <li>Click the <span class="btn">uploading an existing file</span> link. Unzip <span class="en">alhadarah-website.zip</span> and drag <b>everything inside the folder</b> (not the folder itself) onto the page, then click <span class="btn">Commit changes</span>.</li>
+  <li>Go to <span class="btn">Settings</span> → <span class="btn">Pages</span>. Under <i>Source</i> choose <span class="btn">Deploy from a branch</span>, branch <span class="en">main</span>, folder <span class="en">/ (root)</span>, then <span class="btn">Save</span>.</li>
+  <li>About two minutes later the site is live at <span class="en">https://alhadarah-academy.github.io/website/</span></li>
+</ol>
+<h3>Option C: your own domain (about £10 a year)</h3>
+<ol>
+  <li>Buy a domain such as <span class="en">alhadarah.org.uk</span> from any registrar (for example Namecheap, 123-reg or Cloudflare).</li>
+  <li>In GitHub: <span class="btn">Settings</span> → <span class="btn">Pages</span> → <span class="btn">Custom domain</span>, type the domain, then tick <span class="btn">Enforce HTTPS</span>.</li>
+  <li>In the registrar's control panel, add the records GitHub asks for (four <span class="en">A</span> records and a <span class="en">CNAME</span> for <span class="en">www</span>). GitHub's page explains them, and anyone technical can do this in ten minutes.</li>
+</ol>
+<div class="box warn"><b>Important:</b> wherever you host the site, you will need its final domain in step 7 (adding it to Firebase). If you move the site later, add the new domain there too.</div>
+
+<h2><span class="step">5</span>The school's details: <code>config.js</code></h2>
+<p>All the school's details are in one file, <code>assets/js/config.js</code>. No other file needs editing.</p>
+<h3>Editing it on GitHub</h3>
+<ol>
+  <li>Open the repository → the <span class="en">assets</span> folder → <span class="en">js</span> → <span class="en">config.js</span>.</li>
+  <li>Click the pencil icon ✏️ (Edit this file).</li>
+  <li>Type the details <b>between the quote marks</b> <code>' '</code> only, and don't delete the commas <code>,</code> at the ends of lines.</li>
+  <li>Click <span class="btn">Commit changes</span>. The change shows on the site within a minute or two (you may need to refresh).</li>
+</ol>
+<h3>The fields</h3>
+<table>
+  <tr><th style="width:28%">Field</th><th>What goes in it</th><th style="width:30%">Example</th></tr>
+  <tr><td><code>email</code></td><td>The school email. Website forms arrive here until the portal is live.</td><td><span class="en">info@alhadarah.org.uk</span></td></tr>
+  <tr><td><code>phone</code></td><td>Phone number as it should appear</td><td><span class="en">0161 000 0000</span></td></tr>
+  <tr><td><code>whatsapp</code></td><td>Digits only, with country code, no + and no leading 0</td><td><span class="en">447700900000</span></td></tr>
+  <tr><td><code>address</code></td><td>The venue address</td><td>Community Centre, … Manchester</td></tr>
+  <tr><td><code>mapUrl</code></td><td>The venue's Google Maps link (Share → Copy link)</td><td><span class="en">https://maps.app.goo.gl/…</span></td></tr>
+  <tr><td><code>facebook / instagram / youtube</code></td><td>Links to the school's pages, if any</td><td></td></tr>
+  <tr><td><code>payment</code></td><td>Account name, sort code, account number, and an online payment link if you have one (<code>payUrl</code>). <b>Once live, these can be changed inside the portal</b> without touching the file.</td><td><span class="en">sortCode: '00-00-00'</span></td></tr>
+  <tr><td><code>subjects</code></td><td>The subjects, in English and Arabic. The first three are the core (Arabic, Islamic Studies, Tafakkur). Add or remove freely.</td><td></td></tr>
+  <tr><td><code>starterClasses</code></td><td>The six class names and age ranges. They are created with one click in the portal, and more classes can be added later.</td><td>Buds 5–6 …</td></tr>
+  <tr><td><code>firebase</code></td><td>Leave as <code>null</code> for now; it is filled in at step 7.</td><td></td></tr>
+  <tr><td><code>policiesReviewed</code></td><td>Set to <code>true</code> once the committee has reviewed the policies page (section 13).</td><td></td></tr>
+</table>
+<div class="box tip"><b>Changing the logo:</b> replace <code>assets/img/logo.svg</code> with the original logo file, keeping the same name. The current one is an approximate redraw from the poster.</div>
+
+<h2><span class="step">6</span>Create the database (Firebase)</h2>
+<p>Firebase is a Google service that keeps the accounts and data safe. Sign in with the school email.</p>
+<h3>6.1 Create the project</h3>
+<ol>
+  <li>Open <span class="en">https://console.firebase.google.com</span> → <span class="btn">Create a project</span>.</li>
+  <li>Name: <span class="en">alhadarah-academy</span>. Google Analytics can be turned off (it isn't needed). Then <span class="btn">Create project</span>.</li>
+</ol>
+<h3>6.2 Turn on sign-in</h3>
+<ol>
+  <li>From the side menu: <span class="btn">Build</span> → <span class="btn">Authentication</span> → <span class="btn">Get started</span>.</li>
+  <li>On the <span class="btn">Sign-in method</span> tab choose <span class="btn">Email/Password</span>, turn on the first switch, then <span class="btn">Save</span>.</li>
+  <li>On the <span class="btn">Templates</span> tab you can change the sender name on password-reset emails to <span class="en">Alhadarah Academy</span>.</li>
+</ol>
+<h3>6.3 Create the database</h3>
+<ol>
+  <li><span class="btn">Build</span> → <span class="btn">Firestore Database</span> → <span class="btn">Create database</span>.</li>
+  <li>Location: choose <span class="en">europe-west2 (London)</span>. <b>This matters</b>: children's data should stay in the UK/Europe, and the location can't be changed later.</li>
+  <li>Choose <span class="btn">Start in production mode</span> → <span class="btn">Create</span>.</li>
+  <li>Open the <span class="btn">Rules</span> tab, delete everything there, paste in the whole contents of the <code>firestore.rules</code> file from the website files, then click <span class="btn">Publish</span>.</li>
+</ol>
+<div class="box warn"><b>Don't skip the Rules step.</b> The rules make sure each parent sees only their own children, each teacher sees only their own classes, and visitors see nothing. They have been tested against 79 cases.</div>
+
+<h2><span class="step">7</span>Connect the database to the site</h2>
+<ol>
+  <li>In Firebase, click ⚙️ next to <span class="btn">Project Overview</span> → <span class="btn">Project settings</span>.</li>
+  <li>At the bottom, under <i>Your apps</i>, click the web icon <span class="en">&lt;/&gt;</span>. Give it any name (for example <span class="en">website</span>), <b>don't</b> tick Firebase Hosting, then click <span class="btn">Register app</span>.</li>
+  <li>You'll see code containing <code>const firebaseConfig = { … }</code>. Copy only what is between the braces <code>{ }</code>.</li>
+  <li>In <code>config.js</code>, replace the line <code>firebase: null,</code> with this shape (using your own values):
+<pre>firebase: {
+  apiKey: "AIza....",
+  authDomain: "alhadarah-academy.firebaseapp.com",
+  projectId: "alhadarah-academy",
+  storageBucket: "alhadarah-academy.firebasestorage.app",
+  messagingSenderId: "1234567890",
+  appId: "1:1234567890:web:abcdef"
+},</pre></li>
+  <li>Save it (Commit changes).</li>
+  <li>In Firebase: <span class="btn">Authentication</span> → <span class="btn">Settings</span> → <span class="btn">Authorized domains</span> → <span class="btn">Add domain</span>. Add the site's domain without https, for example <span class="en">tarbiyahkids.uk</span>, <span class="en">alhadarah-academy.github.io</span> or <span class="en">alhadarah.org.uk</span>.</li>
+</ol>
+<div class="box tip"><b>Is this information secret?</b> No. A Firebase <code>apiKey</code> is not a password, and it is normal for it to be visible in the website. The real protection is the Rules you pasted in step 6.3.</div>
+<p>Now open <span class="en">portal.html</span>. The "try as parent / teacher / office" buttons should be gone and a real sign-in form should appear. That means the connection worked.</p>
+
+<h2><span class="step">8</span>File and book uploads (optional)</h2>
+<p>This lets teachers upload worksheets, slides, pictures and audio to lessons and homework, and upload PDF books to the reading clubs.</p>
+<ol>
+  <li>Firebase requires the project to move to the <b>Blaze</b> (pay-as-you-go) plan to turn on Storage, so add a school bank card. A school this size normally stays within the free allowance, so it costs <b>£0</b>.</li>
+  <li><b>First:</b> at <span class="en">console.cloud.google.com/billing</span> → <span class="btn">Budgets &amp; alerts</span>, create a <b>£1</b> budget with an email alert, so you hear straight away if anything is ever charged.</li>
+  <li><span class="btn">Build</span> → <span class="btn">Storage</span> → <span class="btn">Get started</span> → choose the same location (London) → <span class="btn">Production mode</span>.</li>
+  <li>On the <span class="btn">Rules</span> tab, delete what's there, paste in the contents of <code>storage.rules</code>, then click <span class="btn">Publish</span>.</li>
+  <li>Check that <code>storageBucket</code> is in <code>config.js</code> (step 7).</li>
+</ol>
+<p class="muted">Without this step everything still works, but teachers paste <b>links</b> (Google Drive or YouTube) instead of uploading files. Each file can be up to 30 MB; for long videos, use YouTube (Unlisted).</p>
+
+<h2><span class="step">9</span>The first office account</h2>
+<ol>
+  <li>Open <span class="en">portal.html</span> → <span class="btn">New parent? Create your account</span>, sign up with the office name and the school email, then click <span class="btn">Create account</span>.</li>
+  <li>In Firebase: <span class="btn">Firestore Database</span> → <span class="btn">Data</span> → the <code>users</code> collection → open the only document there.</li>
+  <li>Click the <code>role</code> field and change its value from <code>pending</code> to <code>admin</code> → <span class="btn">Update</span>.</li>
+  <li>Go back to the portal and refresh: you are now signed in as the <b>School office</b>.</li>
+</ol>
+<div class="box tip">This is the only time you need to edit Firebase by hand. Every account after this (teachers, parents, other office staff) is activated from inside the portal.</div>
+
+<h2><span class="step">10</span>Setting up the school in the portal</h2>
+<p>Sign in as the office and work through these in order:</p>
+<table>
+  <tr><th style="width:30%">Menu</th><th>What to do</th></tr>
+  <tr><td><span class="btn">Classes</span></td><td>Click <span class="btn">Create 6 classes</span>, then edit the names and ages if needed. More classes can be added later with <span class="btn">Add a class</span>.</td></tr>
+  <tr><td><span class="btn">Students</span></td><td>Add each student: name, class, date of birth and the <b>parent's email</b>. The email matters: it's how the portal links parents to their children automatically.</td></tr>
+  <tr><td><span class="btn">Fees</span></td><td>Check <span class="btn">Payment details shown to parents</span> (bank details and payment link), then create the term's fee request for the whole school or one class, with a sibling rate if you have one.</td></tr>
+  <tr><td><span class="btn">Reading clubs</span></td><td>Create one or more clubs, choose the classes in each, and add books (PDF upload, a link, or a typed story).</td></tr>
+  <tr><td><span class="btn">Forms</span></td><td>Use the ready templates: photo consent, trip, survey, medical information. Parents see the forms in their accounts; you follow the replies, send reminders and download the replies as CSV.</td></tr>
+  <tr><td><span class="btn">Announcements</span></td><td>Post a first welcome announcement. Important announcements can be pinned, and <span class="btn">Email to parents</span> opens your email app with every parent in BCC.</td></tr>
+</table>
+
+<h2><span class="step">11</span>Inviting teachers and parents</h2>
+<h3>Teachers</h3>
+<ol>
+  <li>Send each teacher the portal link and ask them to create an account.</li>
+  <li>In <span class="btn">Accounts</span>, open their account → set the role to <b>Teacher</b> → tick their classes → save.</li>
+  <li>A teacher sees only their own classes: the register, lessons, homework, grades, messages, and allergy and medical flags for their students.</li>
+</ol>
+<h3>Parents</h3>
+<ol>
+  <li>Send the template message below by WhatsApp or email.</li>
+  <li>When a parent signs up with the same email recorded for the student, the portal suggests linking their children automatically. Open <span class="btn">Accounts</span> → their account → choose <b>Parent</b> → confirm the children → save.</li>
+  <li>One parent can be linked to several children in different classes, and one child can be linked to two accounts (mother and father) from the student's page → <span class="btn">Parent accounts</span>.</li>
+  <li>Ask every parent to complete <span class="btn">Child details</span>: emergency contacts, GP, conditions and allergies, medication, photo consent. The <span class="btn">Students</span> list shows who hasn't finished, and you can send a reminder in one click.</li>
+</ol>
+<h3>Template message for parents</h3>
+<div class="msg">As-salāmu ʿalaykum,
+We're pleased to launch the Alhadarah Academy parent portal. You'll find your children's attendance, grades, homework and lessons there, along with messages from teachers, announcements and fees.
+
+1) Open the link: [portal link]
+2) Tap "New parent? Create your account" and sign up <b>with the same email you gave the school</b>.
+3) The office will activate your account and link your children within a day or two.
+4) Once signed in, please complete "Child details" for each child. It's essential for their safety.
+
+Children can also use the portal through your account (student view) for lessons, quizzes, the reading club and games.
+Jazākum Allāhu khayran, Alhadarah Academy office</div>
+<div class="box tip"><b>Tip:</b> ask parents to add the portal to their phone's home screen (browser menu → <span class="en">Add to Home Screen</span>) so it opens like an app.</div>
+
+<h2><span class="step">12</span>Costs</h2>
+<table>
+  <tr><th>Item</th><th style="width:30%">Cost</th><th>Notes</th></tr>
+  <tr><td>Website hosting (GitHub Pages)</td><td>Free</td><td></td></tr>
+  <tr><td>Firebase: accounts and database</td><td>Free</td><td>The free daily allowance (50,000 reads and 20,000 writes) covers a school of several hundred students.</td></tr>
+  <tr><td>Firebase: file uploads (optional)</td><td>Usually £0, in practice under £1 a month</td><td>Needs the Blaze plan and a card. Set a £1 budget alert.</td></tr>
+  <tr><td>Own domain (optional)</td><td>About £10 a year</td><td></td></tr>
+  <tr><td>Online payment link (optional)</td><td>A fee per transaction only</td><td>Stripe, SumUp and PayPal have no monthly fee. Bank transfer is free.</td></tr>
+  <tr><td>ICO registration (data protection)</td><td>About £52 a year</td><td>Some not-for-profits are exempt. Check the self-assessment at <span class="en">ico.org.uk/fee</span>.</td></tr>
+</table>
+
+<h2><span class="step">13</span>Before-launch checklist (safeguarding and legal)</h2>
+<ul class="check">
+  <li><b>Review the policies page</b> (<span class="en">policies.html</span>). It is a draft based on Department for Education guidance for out-of-school settings. The committee must review it and add the names, then set <code>policiesReviewed</code> to <code>true</code> to remove the "draft" notice.</li>
+  <li><b>Name the Designated Safeguarding Lead</b> and a deputy, and add their names and contact details to the policies page.</li>
+  <li><b>Enhanced DBS checks</b> for every teacher and volunteer working with children.</li>
+  <li><b>Register with the ICO</b> as a data controller, because the portal holds children's data, including health data.</li>
+  <li><b>Photo consent:</b> don't post any child's photo online unless their parent has given consent in the portal. Teachers see a 📷 flag on children without consent.</li>
+  <li><b>Let Google list the site:</b> delete the line <code>&lt;meta name="robots" content="noindex"&gt;</code> from the four public pages: <span class="en">index.html</span>, <span class="en">calendar.html</span>, <span class="en">admissions.html</span> and <span class="en">policies.html</span>. Keep it in <span class="en">portal.html</span>.</li>
+  <li><b>Check the content:</b> the programmes, the sample Sunday timetable, the FAQ, and the calendar dates in <span class="en">assets/js/calendar-data.js</span>.</li>
+  <li><b>Real photos</b> of the school (with parents' consent) and the original logo.</li>
+  <li><b>A full test before launch:</b> create a test teacher account and a test parent account (with two other emails) and try attendance, homework, a message, a form and a fee. Then delete or deactivate them.</li>
+</ul>
+
+<h2><span class="step">14</span>The weekly routine</h2>
+<table>
+  <tr><th style="width:22%">When</th><th style="width:20%">Who</th><th>What</th></tr>
+  <tr><td>Sunday morning</td><td>Teacher</td><td>Take the <span class="btn">Register</span> on a phone: present, late or absent. Parents see it straight away.</td></tr>
+  <tr><td>Sunday after class</td><td>Teacher</td><td>Add the lesson summary and files, set homework, enter marks in the <span class="btn">Gradebook</span>.</td></tr>
+  <tr><td>During the week</td><td>Student</td><td>Short lessons and quizzes, the reading club, games, letter practice, the Qur’an log.</td></tr>
+  <tr><td>During the week</td><td>Parent</td><td>Check homework, report absences, message the teacher, answer forms, pay fees.</td></tr>
+  <tr><td>Every two weeks</td><td>Office</td><td>Review new <span class="btn">Applications</span>, waiting accounts, unpaid fees (reminder button), and students with missing details.</td></tr>
+  <tr><td>End of each term</td><td>Office</td><td>Download the attendance and grades as CSV, and issue the next term's fee request.</td></tr>
+</table>
+
+<h2><span class="step">15</span>Common problems and fixes</h2>
+<table>
+  <tr><th style="width:38%">Problem</th><th>Fix</th></tr>
+  <tr><td>A parent says "I signed up but can't get in"</td><td>Their account hasn't been activated yet. Open <span class="btn">Accounts</span>, activate it and link their children.</td></tr>
+  <tr><td>A parent can't see one of their children</td><td>Open the student's page → <span class="btn">Parent accounts</span> and add the parent's account.</td></tr>
+  <tr><td>Forgotten password</td><td>On the sign-in page → "Forgot password?" → they'll get an email (check spam).</td></tr>
+  <tr><td>An error when signing in on a new domain</td><td>The domain isn't added in Firebase → Authentication → Settings → Authorized domains.</td></tr>
+  <tr><td>A teacher can't see the upload button</td><td>The Storage step (section 8) isn't finished, or <code>storageBucket</code> is missing from <code>config.js</code>.</td></tr>
+  <tr><td>I edited <code>config.js</code> and nothing changed</td><td>Wait two minutes, then hard-refresh (Ctrl+Shift+R). Check you didn't delete a comma or a quote mark, because any typo stops the page.</td></tr>
+  <tr><td>The site went blank after an edit</td><td>Almost always a typo in <code>config.js</code>. On GitHub, open the file → <span class="btn">History</span> and go back to the previous version.</td></tr>
+  <tr><td>Adding a second office user</td><td>They create an account → <span class="btn">Accounts</span> → role <b>Admin</b>.</td></tr>
+  <tr><td>A teacher has left</td><td><span class="btn">Accounts</span> → open their account and change the role or remove their classes. Their past records (attendance and marks) are kept.</td></tr>
+</table>
+
+<h2><span class="step">16</span>Looking after the data</h2>
+<ul>
+  <li>The data is held by Google in London, with multiple copies kept automatically.</li>
+  <li>As a simple backup, at the end of each term download the CSV files from the portal (students and their details, the attendance sheet, grades, form replies) and save them in the school's Google Drive.</li>
+  <li>Don't share the office account. Give each office member their own account, and turn on 2-Step Verification on the school email.</li>
+  <li>When a student leaves, keep their data only for as long as the data-protection policy on the policies page says, then delete it.</li>
+</ul>
+
+<footer>
+  Alhadarah Academy, run by Aspire Welfare Community Group (Company No. 14335529).<br>
+  The full technical notes are in <span class="en">SETUP.md</span>. An Arabic version of this guide is in <span class="en">docs/go-live-guide-ar.html</span>.
+</footer>
+</main>
+</body>
+</html>

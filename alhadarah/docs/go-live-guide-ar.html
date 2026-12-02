@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>دليل تشغيل أكاديمية الحضارة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--p:#4b2a70;--pl:#f3edf9;--g:#c9a227;--gl:#fbf5e1;--ink:#1f1a26;--muted:#6b6475;--line:#e4ddec;--ok:#1d7a4f;--okl:#e7f5ee;--warn:#9a5b00;--warnl:#fff3dd;--bg:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--p:#c7a6f0;--pl:#2a2136;--g:#e2c25a;--gl:#2f2a1a;--ink:#eee9f3;--muted:#a79fb2;--line:#3a3046;--ok:#6fd3a2;--okl:#1b2e25;--warn:#f0b45a;--warnl:#33280f;--bg:#17131c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.85 "Noto Naskh Arabic",serif}
+main{max-width:860px;margin:0 auto;padding:28px 16px 60px}
+h1,h2,h3{font-family:"Noto Kufi Arabic",sans-serif;color:var(--p);line-height:1.5}
+h1{font-size:1.75rem;margin:.2em 0}
+h2{font-size:1.25rem;margin:2.2em 0 .6em;padding-bottom:.3em;border-bottom:2px solid var(--line);break-after:avoid}
+h3{font-size:1.02rem;margin:1.4em 0 .3em;break-after:avoid}
+.cover{background:var(--pl);border-radius:18px;padding:22px 22px 16px;border-inline-start:6px solid var(--g)}
+.cover p{margin:.4em 0}
+.muted{color:var(--muted)}
+.step{display:inline-grid;place-items:center;width:2em;height:2em;border-radius:50%;background:var(--p);color:var(--bg);font:700 .9rem "Noto Kufi Arabic",sans-serif;margin-inline-end:.4em;vertical-align:middle}
+ol,ul{padding-inline-start:1.4em;margin:.4em 0}
+li{margin:.25em 0}
+code,.en{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86em;direction:ltr;unicode-bidi:isolate;background:var(--pl);padding:.05em .35em;border-radius:5px}
+pre{direction:ltr;text-align:left;background:var(--pl);border-radius:10px;padding:12px 14px;overflow-x:auto;font-size:.82rem;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+.btn{font-family:"Noto Kufi Arabic",sans-serif;font-size:.85em;background:var(--gl);border:1px solid var(--g);border-radius:6px;padding:0 .4em;white-space:nowrap}
+.box{border-radius:12px;padding:12px 16px;margin:12px 0;break-inside:avoid}
+.tip{background:var(--okl);border-inline-start:4px solid var(--ok)}
+.warn{background:var(--warnl);border-inline-start:4px solid var(--warn)}
+.box b:first-child{font-family:"Noto Kufi Arabic",sans-serif;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.93rem;break-inside:auto}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:start;vertical-align:top;overflow-wrap:anywhere}
+th{background:var(--pl);font-family:"Noto Kufi Arabic",sans-serif;font-size:.85rem}
+tr{break-inside:avoid}
+.toc{columns:2;column-gap:28px;font-size:.95rem}
+.toc li{break-inside:avoid}
+.check li{list-style:none;position:relative}
+.check li::before{content:"☐";position:absolute;inset-inline-start:-1.3em}
+.msg{background:var(--pl);border-radius:12px;padding:12px 16px;white-space:pre-line}
+a{color:var(--p)}
+footer{margin-top:40px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+@media (max-width:600px){.toc{columns:1}body{font-size:16px}}
+@media print{body{font-size:12.5pt}main{padding:0}h2{break-before:auto}a{color:inherit;text-decoration:none}.cover{break-inside:avoid}}
+@page{size:A4;margin:16mm 15mm}
+</style>
+</head>
+<body>
+<main>
+
+<section class="cover">
+  <p class="muted">أكاديمية الحضارة · Alhadarah Academy</p>
+  <h1>دليل تشغيل الموقع والبوابة — خطوة بخطوة</h1>
+  <p>هذا الدليل يشرح كل ما يلزم لينتقل الموقع من <b>وضع التجربة</b> (بيانات وهمية) إلى <b>العمل الفعلي</b> مع أولياء أمور ومعلّمين وطلاب حقيقيين. لا يحتاج أي خبرة برمجية: كل الخطوات نقرات في المتصفح ونسخ ولصق.</p>
+  <p><b>الوقت المتوقّع:</b> جلسة واحدة من ساعتين إلى ثلاث ساعات للإعداد التقني، ثم أسبوع تقريبًا لتسجيل الأهالي.<br>
+  <b>التكلفة:</b> صفر تقريبًا (التفاصيل في القسم 12).</p>
+</section>
+
+<h2>المحتويات</h2>
+<ol class="toc">
+  <li>أين وصلنا الآن؟</li>
+  <li>ما تحتاجه قبل البدء</li>
+  <li>بريد إلكتروني رسمي للمدرسة</li>
+  <li>مكان الموقع على الإنترنت</li>
+  <li>تعديل بيانات المدرسة (config.js)</li>
+  <li>إنشاء قاعدة البيانات (Firebase)</li>
+  <li>ربط قاعدة البيانات بالموقع</li>
+  <li>رفع الملفات والكتب (اختياري)</li>
+  <li>أول حساب للإدارة</li>
+  <li>تجهيز المدرسة داخل البوابة</li>
+  <li>دعوة المعلّمين والأهالي</li>
+  <li>التكاليف</li>
+  <li>قائمة ما قبل الإطلاق (حماية وقانون)</li>
+  <li>العمل الأسبوعي المعتاد</li>
+  <li>مشاكل شائعة وحلولها</li>
+  <li>الحفاظ على البيانات</li>
+</ol>
+
+<h2><span class="step">1</span>أين وصلنا الآن؟</h2>
+<ul>
+  <li><b>الموقع العام</b> جاهز بالعربية والإنجليزية: الرئيسية، التقويم الدراسي 2026–2027، التسجيل، اللوائح.</li>
+  <li><b>البوابة</b> (<code>portal.html</code>) جاهزة بكل خصائصها: الأهالي، الطلاب، المعلّمون، الإدارة — الحضور، الدرجات، الواجبات، الدروس، نوادي القراءة، نادي الأنشطة والألعاب، النماذج، الرسوم، الإعلانات، الرسائل، بيانات الأطفال الطبية والموافقات.</li>
+  <li>البوابة الآن في <b>وضع التجربة</b>: الأسماء والبيانات فيها وهمية، وتُحفظ في متصفح كل زائر فقط. هذا مفيد للعرض على الإدارة والمعلّمين، لكن لا يصلح للعمل الحقيقي لأن البيانات لا تنتقل بين الأجهزة.</li>
+  <li>للعمل الفعلي نحتاج شيئين فقط: <b>إدخال بيانات المدرسة</b> و<b>ربط البوابة بقاعدة بيانات Firebase</b> (خدمة مجانية من Google). عندها تختفي البيانات الوهمية تمامًا.</li>
+</ul>
+<div class="box tip"><b>رابط الموقع الحالي (مؤقت):</b> <span class="en">https://tarbiyahkids.uk/alhadarah/</span> — وبالعربية مباشرة: <span class="en">https://tarbiyahkids.uk/alhadarah/?lang=ar</span></div>
+
+<h2><span class="step">2</span>ما تحتاجه قبل البدء</h2>
+<ul class="check">
+  <li>جهاز كمبيوتر (الإعداد أسهل من الكمبيوتر، أما الاستخدام اليومي فمن الجوال عادي).</li>
+  <li>بريد إلكتروني للمدرسة (القسم 3).</li>
+  <li>بيانات التواصل: رقم الهاتف، واتساب، عنوان المكان، رابط خرائط Google.</li>
+  <li>بيانات الحساب البنكي لدفع الرسوم: اسم الحساب، Sort code، رقم الحساب.</li>
+  <li>قائمة الصفوف وأسماء المعلّمين، وقائمة الطلاب مع بريد ولي الأمر لكل طالب (Excel يكفي).</li>
+  <li>اسم المسؤول عن حماية الأطفال (Designated Safeguarding Lead).</li>
+</ul>
+
+<h2><span class="step">3</span>بريد إلكتروني رسمي للمدرسة</h2>
+<p>كل الحسابات التقنية (Firebase و GitHub) يجب أن تكون باسم المدرسة لا باسم شخص، حتى لا تضيع إذا تغيّر المسؤول.</p>
+<ol>
+  <li>أنشئ حساب Gmail جديدًا، مثل <span class="en">alhadarah.academy@gmail.com</span>، أو استخدم بريد الدومين إن وُجد.</li>
+  <li>فعّل التحقق بخطوتين (2-Step Verification) من إعدادات الحساب، واحفظ كلمة المرور عند شخصين من الإدارة.</li>
+</ol>
+<div class="box tip"><b>نصيحة:</b> إذا كانت Aspire Welfare Community Group مسجّلة كجمعية خيرية، فيمكنها طلب <b>Google for Nonprofits</b> مجانًا، وتحصل على بريد باسم الدومين (مثل <span class="en">info@alhadarah.org.uk</span>).</div>
+
+<h2><span class="step">4</span>مكان الموقع على الإنترنت</h2>
+<p>الموقع ملفات جاهزة لا تحتاج سيرفر، ويمكن وضعه في أي مكان مجاني. ثلاثة خيارات:</p>
+<h3>الخيار أ — يبقى مؤقتًا على الرابط الحالي (لا شيء مطلوب)</h3>
+<p>يعمل الآن على <span class="en">tarbiyahkids.uk/alhadarah/</span>. مناسب للتجربة وللبداية. أي تعديل يتم عن طريق صاحب الحساب الحالي.</p>
+<h3>الخيار ب — حساب GitHub خاص بالمدرسة (مجاني، الموصى به)</h3>
+<ol>
+  <li>بإيميل المدرسة، أنشئ حسابًا على <span class="en">github.com</span> (مثلًا باسم <span class="en">alhadarah-academy</span>).</li>
+  <li>اضغط <span class="btn">+</span> ثم <span class="btn">New repository</span>، اسمه <span class="en">website</span>، اختر <span class="btn">Public</span>، ثم <span class="btn">Create repository</span>.</li>
+  <li>اضغط الرابط <span class="btn">uploading an existing file</span>، ثم فك ضغط ملف <span class="en">alhadarah-website.zip</span> واسحب <b>كل ما بداخل المجلد</b> (وليس المجلد نفسه) إلى الصفحة، ثم <span class="btn">Commit changes</span>.</li>
+  <li>من <span class="btn">Settings</span> ← <span class="btn">Pages</span>: في <i>Source</i> اختر <span class="btn">Deploy from a branch</span>، الفرع <span class="en">main</span> والمجلد <span class="en">/ (root)</span>، ثم <span class="btn">Save</span>.</li>
+  <li>بعد دقيقتين يعمل الموقع على: <span class="en">https://alhadarah-academy.github.io/website/</span></li>
+</ol>
+<h3>الخيار ج — دومين خاص (حوالي 10 جنيهات في السنة)</h3>
+<ol>
+  <li>اشترِ دومين مثل <span class="en">alhadarah.org.uk</span> من أي مزوّد (مثل Namecheap أو 123-reg أو Cloudflare).</li>
+  <li>في GitHub: <span class="btn">Settings</span> ← <span class="btn">Pages</span> ← <span class="btn">Custom domain</span> واكتب الدومين، ثم فعّل <span class="btn">Enforce HTTPS</span>.</li>
+  <li>في لوحة مزوّد الدومين أضف السجلات التي يطلبها GitHub (أربعة سجلات <span class="en">A</span> وسجل <span class="en">CNAME</span> لـ <span class="en">www</span>) — شرحها في صفحة GitHub نفسها، ويمكن لأي شخص تقني إنهاؤها في 10 دقائق.</li>
+</ol>
+<div class="box warn"><b>مهم:</b> أيًّا كان المكان الذي تختاره، ستحتاج اسم الدومين النهائي في الخطوة 7 (إضافته إلى Firebase). إذا غيّرت المكان لاحقًا أضف الدومين الجديد هناك أيضًا.</div>
+
+<h2><span class="step">5</span>تعديل بيانات المدرسة — ملف <code>config.js</code></h2>
+<p>كل بيانات المدرسة في ملف واحد: <code>assets/js/config.js</code>. لا تحتاج تعديل أي ملف آخر.</p>
+<h3>طريقة التعديل من GitHub مباشرة</h3>
+<ol>
+  <li>افتح المستودع ← مجلد <span class="en">assets</span> ← <span class="en">js</span> ← ملف <span class="en">config.js</span>.</li>
+  <li>اضغط أيقونة القلم ✏️ (Edit this file).</li>
+  <li>اكتب البيانات <b>بين علامتي الاقتباس</b> <code>' '</code> فقط، ولا تحذف الفواصل <code>,</code> في نهاية الأسطر.</li>
+  <li>اضغط <span class="btn">Commit changes</span>. يظهر التغيير على الموقع خلال دقيقة أو دقيقتين (قد تحتاج تحديث الصفحة).</li>
+</ol>
+<h3>الحقول</h3>
+<table>
+  <tr><th style="width:28%">الحقل</th><th>ماذا تكتب فيه</th><th style="width:30%">مثال</th></tr>
+  <tr><td><code>email</code></td><td>بريد المدرسة — تصل عليه نماذج الموقع قبل تفعيل البوابة</td><td><span class="en">info@alhadarah.org.uk</span></td></tr>
+  <tr><td><code>phone</code></td><td>رقم الهاتف كما يُكتب</td><td><span class="en">0161 000 0000</span></td></tr>
+  <tr><td><code>whatsapp</code></td><td>أرقام فقط مع رمز الدولة بدون + أو صفر</td><td><span class="en">447700900000</span></td></tr>
+  <tr><td><code>address</code></td><td>عنوان مكان الدراسة</td><td>…Community Centre, Manchester</td></tr>
+  <tr><td><code>mapUrl</code></td><td>رابط المكان من خرائط Google (زر Share ← Copy link)</td><td><span class="en">https://maps.app.goo.gl/…</span></td></tr>
+  <tr><td><code>facebook / instagram / youtube</code></td><td>روابط الصفحات إن وُجدت</td><td></td></tr>
+  <tr><td><code>payment</code></td><td>اسم الحساب، Sort code، رقم الحساب، ورابط دفع إلكتروني إن وُجد (<code>payUrl</code>). <b>بعد التشغيل يمكن تعديلها من داخل البوابة</b> دون لمس الملف.</td><td><span class="en">sortCode: '00-00-00'</span></td></tr>
+  <tr><td><code>subjects</code></td><td>المواد الدراسية بالإنجليزية والعربية. الثلاث الأولى أساسية (العربية، التربية الإسلامية، منهج تفكّر). أضف أو احذف كما تريد.</td><td></td></tr>
+  <tr><td><code>starterClasses</code></td><td>أسماء الصفوف الستة وأعمارها. تُنشأ بضغطة واحدة من البوابة، ويمكن إضافة صفوف أخرى لاحقًا.</td><td>البراعم 5–6 …</td></tr>
+  <tr><td><code>firebase</code></td><td>يبقى <code>null</code> الآن — يُملأ في الخطوة 7.</td><td></td></tr>
+  <tr><td><code>policiesReviewed</code></td><td>اجعله <code>true</code> بعد أن تراجع الإدارة صفحة اللوائح (القسم 13).</td><td></td></tr>
+</table>
+<div class="box tip"><b>تغيير الشعار (اللوجو):</b> استبدل ملف <code>assets/img/logo.svg</code> بالشعار الأصلي بنفس الاسم. الموجود حاليًا إعادة رسم تقريبية من البوستر.</div>
+
+<h2><span class="step">6</span>إنشاء قاعدة البيانات (Firebase)</h2>
+<p>Firebase خدمة من Google تحفظ الحسابات والبيانات بأمان. سجّل الدخول بإيميل المدرسة.</p>
+<h3>6.1 إنشاء المشروع</h3>
+<ol>
+  <li>افتح <span class="en">https://console.firebase.google.com</span> ← <span class="btn">Create a project</span>.</li>
+  <li>الاسم: <span class="en">alhadarah-academy</span>. يمكنك إيقاف Google Analytics (غير مطلوب) ← <span class="btn">Create project</span>.</li>
+</ol>
+<h3>6.2 تفعيل تسجيل الدخول</h3>
+<ol>
+  <li>من القائمة الجانبية: <span class="btn">Build</span> ← <span class="btn">Authentication</span> ← <span class="btn">Get started</span>.</li>
+  <li>في تبويب <span class="btn">Sign-in method</span> اختر <span class="btn">Email/Password</span> ← فعّل الخيار الأول ← <span class="btn">Save</span>.</li>
+  <li>من تبويب <span class="btn">Templates</span> يمكنك تعديل اسم المرسل في رسائل «نسيت كلمة المرور» إلى <span class="en">Alhadarah Academy</span>.</li>
+</ol>
+<h3>6.3 إنشاء قاعدة البيانات</h3>
+<ol>
+  <li><span class="btn">Build</span> ← <span class="btn">Firestore Database</span> ← <span class="btn">Create database</span>.</li>
+  <li>الموقع (Location): اختر <span class="en">europe-west2 (London)</span> — <b>مهم</b> لأن بيانات الأطفال يجب أن تبقى في المملكة المتحدة/أوروبا، ولا يمكن تغييره لاحقًا.</li>
+  <li>اختر <span class="btn">Start in production mode</span> ← <span class="btn">Create</span>.</li>
+  <li>افتح تبويب <span class="btn">Rules</span>، امسح كل ما فيه، والصق محتوى ملف <code>firestore.rules</code> من ملفات الموقع كاملًا، ثم <span class="btn">Publish</span>.</li>
+</ol>
+<div class="box warn"><b>لا تتخطَّ خطوة القواعد (Rules):</b> هي التي تضمن أن كل ولي أمر يرى أبناءه فقط، وأن المعلّم يرى صفوفه فقط، وأن الزائر لا يرى شيئًا. تم اختبارها على 79 حالة.</div>
+
+<h2><span class="step">7</span>ربط قاعدة البيانات بالموقع</h2>
+<ol>
+  <li>في Firebase اضغط ⚙️ بجانب <span class="btn">Project Overview</span> ← <span class="btn">Project settings</span>.</li>
+  <li>في الأسفل عند <i>Your apps</i> اضغط أيقونة الويب <span class="en">&lt;/&gt;</span>، اكتب أي اسم (مثل <span class="en">website</span>)، <b>لا</b> تفعّل Firebase Hosting، ثم <span class="btn">Register app</span>.</li>
+  <li>سيظهر لك كود فيه <code>const firebaseConfig = { … }</code>. انسخ ما بين القوسين <code>{ }</code> فقط.</li>
+  <li>في ملف <code>config.js</code> استبدل السطر <code>firebase: null,</code> بهذا الشكل (بقيمك أنت):
+<pre>firebase: {
+  apiKey: "AIza....",
+  authDomain: "alhadarah-academy.firebaseapp.com",
+  projectId: "alhadarah-academy",
+  storageBucket: "alhadarah-academy.firebasestorage.app",
+  messagingSenderId: "1234567890",
+  appId: "1:1234567890:web:abcdef"
+},</pre></li>
+  <li>احفظ (Commit changes).</li>
+  <li>في Firebase: <span class="btn">Authentication</span> ← <span class="btn">Settings</span> ← <span class="btn">Authorized domains</span> ← <span class="btn">Add domain</span>، وأضف دومين الموقع بدون https، مثل: <span class="en">tarbiyahkids.uk</span> أو <span class="en">alhadarah-academy.github.io</span> أو <span class="en">alhadarah.org.uk</span>.</li>
+</ol>
+<div class="box tip"><b>هل هذه البيانات سرية؟</b> لا. مفتاح <code>apiKey</code> في Firebase ليس كلمة سر، ومن الطبيعي أن يكون ظاهرًا في الموقع. الحماية الحقيقية هي القواعد (Rules) التي لصقتها في الخطوة 6.3.</div>
+<p>افتح الآن <span class="en">portal.html</span>: يجب أن تختفي أزرار «جرّب كولي أمر/معلّم/إدارة» ويظهر نموذج دخول حقيقي. هذا يعني أن الربط نجح.</p>
+
+<h2><span class="step">8</span>رفع الملفات والكتب (اختياري)</h2>
+<p>لتمكين المعلّمين من رفع أوراق العمل والعروض والصور والصوتيات إلى الدروس والواجبات، ورفع كتب PDF إلى نوادي القراءة:</p>
+<ol>
+  <li>Firebase يطلب تحويل المشروع إلى خطة <b>Blaze</b> (الدفع حسب الاستخدام) لتفعيل التخزين. أضف بطاقة بنكية للمدرسة. مدرسة بهذا الحجم تبقى عادة داخل الحد المجاني، أي <b>0 جنيه</b>.</li>
+  <li><b>قبل أي شيء:</b> من <span class="en">console.cloud.google.com/billing</span> ← <span class="btn">Budgets &amp; alerts</span> ← أنشئ ميزانية بقيمة <b>£1</b> مع تنبيه بالإيميل، حتى تعرف فورًا لو حدث أي استهلاك.</li>
+  <li><span class="btn">Build</span> ← <span class="btn">Storage</span> ← <span class="btn">Get started</span> ← اختر نفس الموقع (London) ← <span class="btn">Production mode</span>.</li>
+  <li>تبويب <span class="btn">Rules</span> ← امسح الموجود والصق محتوى ملف <code>storage.rules</code> ← <span class="btn">Publish</span>.</li>
+  <li>تأكد أن <code>storageBucket</code> موجود في <code>config.js</code> (الخطوة 7).</li>
+</ol>
+<p class="muted">بدون هذه الخطوة كل شيء يعمل، لكن المعلّمين يضعون <b>روابط</b> (Google Drive أو YouTube) بدل رفع الملفات. الحد الأقصى لكل ملف 30 ميغابايت؛ للفيديوهات الطويلة استخدموا YouTube (غير مُدرج Unlisted).</p>
+
+<h2><span class="step">9</span>أول حساب للإدارة</h2>
+<ol>
+  <li>افتح <span class="en">portal.html</span> ← <span class="btn">وليّ أمر جديد؟ أنشئ حسابك</span>، وسجّل باسم الإدارة وإيميل المدرسة ← <span class="btn">إنشاء الحساب</span>.</li>
+  <li>في Firebase: <span class="btn">Firestore Database</span> ← <span class="btn">Data</span> ← مجموعة <code>users</code> ← افتح المستند الوحيد الموجود.</li>
+  <li>اضغط على الحقل <code>role</code> وغيّر قيمته من <code>pending</code> إلى <code>admin</code> ← <span class="btn">Update</span>.</li>
+  <li>ارجع للبوابة وحدّث الصفحة، وستدخل كـ <b>إدارة المدرسة</b>.</li>
+</ol>
+<div class="box tip">هذه هي المرة الوحيدة التي تحتاج فيها فتح Firebase يدويًا. كل الحسابات بعد ذلك (معلّمين، أهالي، إداريين آخرين) تُفعَّل من داخل البوابة.</div>
+
+<h2><span class="step">10</span>تجهيز المدرسة داخل البوابة</h2>
+<p>ادخل بحساب الإدارة ونفّذ بالترتيب:</p>
+<table>
+  <tr><th style="width:30%">القائمة</th><th>ماذا تفعل</th></tr>
+  <tr><td><span class="btn">الصفوف</span></td><td>اضغط <span class="btn">أنشئ 6 صفوف</span>، ثم عدّل الأسماء والأعمار إن لزم. يمكن إضافة صفوف لاحقًا من <span class="btn">أضف صفًا</span>.</td></tr>
+  <tr><td><span class="btn">الطلاب</span></td><td>أضف كل طالب: الاسم، الصف، تاريخ الميلاد، و<b>بريد ولي الأمر</b>. الإيميل مهم: به تربط البوابة الأهالي بأبنائهم تلقائيًا.</td></tr>
+  <tr><td><span class="btn">الرسوم</span></td><td>راجع <span class="btn">تفاصيل الدفع التي يراها الأهالي</span> (البنك + رابط الدفع)، ثم أنشئ طلب رسوم الفصل للمدرسة كلها أو لصف معيّن، مع خصم الإخوة إن وُجد.</td></tr>
+  <tr><td><span class="btn">نوادي القراءة</span></td><td>أنشئ ناديًا أو أكثر، واختر الصفوف المشاركة، وأضف الكتب (رفع PDF، أو رابط، أو قصة مكتوبة).</td></tr>
+  <tr><td><span class="btn">النماذج</span></td><td>استخدم القوالب الجاهزة: موافقة التصوير، رحلة، استبيان، معلومات طبية. يرى الأهالي النماذج في حساباتهم، وتتابع أنت الردود وترسل تذكيرات وتنزّل الردود CSV.</td></tr>
+  <tr><td><span class="btn">الإعلانات</span></td><td>أول إعلان ترحيبي. يمكن تثبيت الإعلانات المهمة، وزر <span class="btn">أرسل بالبريد إلى الأهل</span> يفتح بريدك وفيه كل الأهالي في BCC.</td></tr>
+</table>
+
+<h2><span class="step">11</span>دعوة المعلّمين والأهالي</h2>
+<h3>المعلّمون</h3>
+<ol>
+  <li>أرسل لكل معلّم رابط البوابة واطلب منه إنشاء حساب.</li>
+  <li>من <span class="btn">الحسابات</span> افتح حسابه ← اختر الصفة <b>معلّم</b> ← حدّد صفوفه ← احفظ.</li>
+  <li>المعلّم يرى صفوفه فقط: كشف الحضور، الدروس، الواجبات، الدرجات، الرسائل، وتنبيهات الحساسية والأمور الطبية لطلابه.</li>
+</ol>
+<h3>الأهالي</h3>
+<ol>
+  <li>أرسل الرسالة النموذجية أدناه على واتساب أو بالبريد.</li>
+  <li>عندما ينشئ ولي الأمر حسابه بنفس الإيميل المسجّل للطالب، تقترح البوابة ربطه بأبنائه تلقائيًا. افتح <span class="btn">الحسابات</span> ← حسابه ← اختر <b>ولي أمر</b> ← أكّد الأبناء ← احفظ.</li>
+  <li>ولي الأمر الواحد يمكن ربطه بعدّة أبناء في صفوف مختلفة، والطالب يمكن ربطه بحسابين (الأم والأب) من صفحة الطالب ← <span class="btn">حسابات الأهل</span>.</li>
+  <li>اطلب من كل ولي أمر إكمال <span class="btn">بيانات الطفل</span>: جهات الطوارئ، الطبيب، الأمراض والحساسية، الأدوية، موافقة الصور. قائمة <span class="btn">الطلاب</span> تُظهر لك من لم يُكمل، ويمكنك إرسال تذكير بضغطة واحدة.</li>
+</ol>
+<h3>رسالة نموذجية للأهالي</h3>
+<div class="msg">السلام عليكم ورحمة الله،
+يسعدنا إطلاق بوابة أكاديمية الحضارة للأهالي. ستجدون فيها حضور أبنائكم ودرجاتهم وواجباتهم ودروسهم، ورسائل المعلّمين والإعلانات والرسوم.
+
+1) افتحوا الرابط: [رابط البوابة]?lang=ar
+2) اضغطوا «وليّ أمر جديد؟ أنشئ حسابك» وسجّلوا <b>بنفس الإيميل الذي أعطيتموه للمدرسة</b>.
+3) ستفعّل الإدارة الحساب وتربطه بأبنائكم خلال يوم أو يومين.
+4) بعد الدخول، أكملوا «بيانات الطفل» لكل ابن، فهي ضرورية لسلامته.
+
+ويمكن للأبناء استخدام البوابة بحسابكم (عرض الطالب) للدروس والاختبارات ونادي القراءة والألعاب.
+جزاكم الله خيرًا — إدارة أكاديمية الحضارة</div>
+<div class="box tip"><b>نصيحة:</b> اطلبوا من الأهالي إضافة البوابة إلى الشاشة الرئيسية للجوال (من قائمة المتصفح: <span class="en">Add to Home Screen</span>)، فتظهر كتطبيق.</div>
+
+<h2><span class="step">12</span>التكاليف</h2>
+<table>
+  <tr><th>البند</th><th style="width:30%">التكلفة</th><th>ملاحظات</th></tr>
+  <tr><td>استضافة الموقع (GitHub Pages)</td><td>مجاني</td><td></td></tr>
+  <tr><td>Firebase — الحسابات وقاعدة البيانات</td><td>مجاني</td><td>الحد المجاني اليومي (50 ألف قراءة و20 ألف كتابة) يكفي مدرسة بمئات الطلاب.</td></tr>
+  <tr><td>Firebase — رفع الملفات (اختياري)</td><td>غالبًا 0، وعمليًا أقل من £1 شهريًا</td><td>يتطلّب خطة Blaze وبطاقة. ضع تنبيه ميزانية £1.</td></tr>
+  <tr><td>دومين خاص (اختياري)</td><td>حوالي £10 سنويًا</td><td></td></tr>
+  <tr><td>رابط دفع إلكتروني (اختياري)</td><td>نسبة على كل عملية فقط</td><td>Stripe و SumUp و PayPal لا تأخذ اشتراكًا شهريًا. التحويل البنكي مجاني.</td></tr>
+  <tr><td>تسجيل ICO (حماية البيانات)</td><td>حوالي £52 سنويًا</td><td>قد تُعفى المؤسسات غير الربحية — تحقق من الاستبيان في <span class="en">ico.org.uk/fee</span>.</td></tr>
+</table>
+
+<h2><span class="step">13</span>قائمة ما قبل الإطلاق (حماية وقانون)</h2>
+<ul class="check">
+  <li><b>مراجعة صفحة اللوائح</b> (<span class="en">policies.html</span>): هي مسودة مبنية على إرشادات وزارة التعليم للأماكن خارج المدرسة. يجب على الإدارة مراجعتها وإضافة الأسماء، ثم تغيير <code>policiesReviewed</code> إلى <code>true</code> لإخفاء علامة «مسودة».</li>
+  <li><b>تعيين مسؤول حماية الأطفال</b> (DSL) ونائبه، وكتابة اسميهما ووسيلة التواصل في صفحة اللوائح.</li>
+  <li><b>فحص DBS</b> (Enhanced) لكل معلّم ومتطوّع يعمل مع الأطفال.</li>
+  <li><b>تسجيل المدرسة لدى ICO</b> كجهة تتحكّم في البيانات، لأن البوابة تحفظ بيانات أطفال وبيانات صحية.</li>
+  <li><b>موافقة التصوير:</b> لا تنشروا صور طفل على الإنترنت إلا بعد موافقة ولي أمره في البوابة. المعلّم يرى علامة 📷 على من لا يوافق.</li>
+  <li><b>إظهار الموقع في Google:</b> احذف السطر <code>&lt;meta name="robots" content="noindex"&gt;</code> من الصفحات الأربع: <span class="en">index.html</span> و <span class="en">calendar.html</span> و <span class="en">admissions.html</span> و <span class="en">policies.html</span>. اتركه في <span class="en">portal.html</span>.</li>
+  <li><b>مراجعة المحتوى:</b> البرامج، الجدول النموذجي ليوم الأحد، الأسئلة الشائعة، وتواريخ التقويم في <span class="en">assets/js/calendar-data.js</span>.</li>
+  <li><b>صور حقيقية</b> للمدرسة (بموافقة الأهالي)، والشعار الأصلي.</li>
+  <li><b>تجربة كاملة قبل الإطلاق:</b> حساب معلّم تجريبي وحساب ولي أمر تجريبي (بإيميلين آخرين)، وجرّبوا: الحضور، واجب، رسالة، نموذج، رسوم. ثم احذفوهما أو عطّلوهما.</li>
+</ul>
+
+<h2><span class="step">14</span>العمل الأسبوعي المعتاد</h2>
+<table>
+  <tr><th style="width:22%">متى</th><th style="width:20%">من</th><th>ماذا</th></tr>
+  <tr><td>الأحد صباحًا</td><td>المعلّم</td><td><span class="btn">كشف الحضور</span> من الجوال: حاضر / متأخر / غائب. يرى الأهل النتيجة فورًا.</td></tr>
+  <tr><td>الأحد بعد الحصة</td><td>المعلّم</td><td>رفع ملخص الدرس والملفات، تحديد الواجب، تسجيل الدرجات في <span class="btn">سجل الدرجات</span>.</td></tr>
+  <tr><td>خلال الأسبوع</td><td>الطالب</td><td>الدروس القصيرة والاختبارات، نادي القراءة، الألعاب، تمارين الحروف، سجل القرآن.</td></tr>
+  <tr><td>خلال الأسبوع</td><td>ولي الأمر</td><td>متابعة الواجبات، الإبلاغ عن الغياب، مراسلة المعلّم، الرد على النماذج، الدفع.</td></tr>
+  <tr><td>كل أسبوعين</td><td>الإدارة</td><td>مراجعة <span class="btn">طلبات التسجيل</span> الجديدة، الحسابات المنتظرة، الرسوم غير المدفوعة (زر التذكير)، والطلاب الناقصة بياناتهم.</td></tr>
+  <tr><td>نهاية كل فصل</td><td>الإدارة</td><td>تنزيل كشوف الحضور والدرجات (CSV)، وإصدار طلب رسوم الفصل التالي.</td></tr>
+</table>
+
+<h2><span class="step">15</span>مشاكل شائعة وحلولها</h2>
+<table>
+  <tr><th style="width:38%">المشكلة</th><th>الحل</th></tr>
+  <tr><td>ولي أمر يقول: «سجّلت لكن لا أستطيع الدخول»</td><td>حسابه لم يُفعَّل بعد. افتح <span class="btn">الحسابات</span> وفعّله واربطه بأبنائه.</td></tr>
+  <tr><td>ولي أمر لا يرى أحد أبنائه</td><td>افتح صفحة الطالب ← <span class="btn">حسابات الأهل</span> وأضف حساب ولي الأمر.</td></tr>
+  <tr><td>نسي كلمة المرور</td><td>من صفحة الدخول ← «نسيت كلمة المرور» ← تصله رسالة (قد تكون في Spam).</td></tr>
+  <tr><td>رسالة خطأ عند الدخول على دومين جديد</td><td>الدومين غير مضاف في Firebase ← Authentication ← Settings ← Authorized domains.</td></tr>
+  <tr><td>المعلّم لا يرى زر رفع الملفات</td><td>خطوة Storage (القسم 8) لم تكتمل، أو <code>storageBucket</code> غير موجود في <code>config.js</code>.</td></tr>
+  <tr><td>عدّلت <code>config.js</code> ولم يتغيّر شيء</td><td>انتظر دقيقتين ثم حدّث الصفحة بقوة (Ctrl+Shift+R). تأكد أنك لم تحذف فاصلة أو علامة اقتباس — أي خطأ يوقف الصفحة.</td></tr>
+  <tr><td>الموقع ظهر فارغًا بعد تعديل</td><td>غالبًا خطأ كتابة في <code>config.js</code>. من GitHub افتح الملف ← <span class="btn">History</span> وارجع للنسخة السابقة.</td></tr>
+  <tr><td>تريد إضافة إداري ثانٍ</td><td>يُنشئ حسابه ← <span class="btn">الحسابات</span> ← الصفة <b>إدارة</b>.</td></tr>
+  <tr><td>معلّم ترك المدرسة</td><td><span class="btn">الحسابات</span> ← افتح حسابه وغيّر صفته أو أزل صفوفه. بياناته السابقة (الحضور والدرجات) تبقى محفوظة.</td></tr>
+</table>
+
+<h2><span class="step">16</span>الحفاظ على البيانات</h2>
+<ul>
+  <li>البيانات محفوظة عند Google في لندن، مع نسخ متعددة تلقائيًا.</li>
+  <li>كنسخة احتياطية بسيطة: نزّل في نهاية كل فصل ملفات CSV من البوابة (الطلاب وبياناتهم، كشف الحضور، الدرجات، ردود النماذج) واحفظها في Google Drive المدرسة.</li>
+  <li>لا تشارك حساب الإدارة. أعطِ كل إداري حسابًا خاصًا، وفعّل التحقق بخطوتين على إيميل المدرسة.</li>
+  <li>عند انتهاء علاقة طالب بالمدرسة، احتفظ ببياناته فقط المدة التي تحددها سياسة حماية البيانات في صفحة اللوائح، ثم احذفها.</li>
+</ul>
+
+<footer>
+  أكاديمية الحضارة — تديرها Aspire Welfare Community Group (رقم الشركة 14335529).<br>
+  التفاصيل التقنية الكاملة بالإنجليزية في ملف <span class="en">SETUP.md</span>.
+</footer>
+</main>
+</body>
+</html>

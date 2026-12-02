@@ -3,6 +3,8 @@
 Everything is plain HTML/CSS/JavaScript: no build step, no server to maintain. Open `index.html` to view it,
 or upload this folder to any web host (GitHub Pages, Netlify, Cloudflare Pages, the school's own hosting).
 
+**Step-by-step go-live guide for the school** (no coding): [English](docs/go-live-guide-en.html) · [العربية](docs/go-live-guide-ar.html)
+
 ## What is here
 
 | File | What it is |
