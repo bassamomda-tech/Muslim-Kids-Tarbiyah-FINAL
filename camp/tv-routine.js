@@ -18,9 +18,10 @@
     nb: { ic: '🔢', n: ['Numberblocks (BBC)', 'Numberblocks (BBC)'], u: 'https://www.bbc.co.uk/iplayer/episodes/b08bzfnh/numberblocks', m: 5, scr: 1, d: ['حلقة واحدة (٥ دقائق) ثم نعدّ بأشياء حقيقية.', 'One 5-minute episode, then count with real objects.'] },
     ab: { ic: '🔤', n: ['Alphablocks (BBC)', 'Alphablocks (BBC)'], u: 'https://www.bbc.co.uk/iplayer/search?q=alphablocks', m: 5, scr: 1, d: ['حلقة واحدة ثم نكتب الحرف بالإصبع.', 'One episode, then trace the letter with a finger.'] },
     thp: { ic: '👶', n: ['BBC Tiny Happy People', 'BBC Tiny Happy People'], u: 'https://www.bbc.co.uk/tiny-happy-people', m: 10, scr: 0, d: ['للأهل: أنشطة كلام ولعب يومية للصغار (بلا شاشة للطفل).', 'For parents: daily talk and play ideas for little ones (no screen for the child).'] },
+    khatma: { ic: '📗', n: ['تطبيق «ختمة تفسيرية»', '«Khatma Tafseeriya» app'], u: 'https://apps.apple.com/gb/app/id6584512482', m: 15, scr: 1, d: ['مجاني للآيفون والآيباد: مصحف المدينة، ٩ تفاسير، خطة حفظ بالتكرار المتباعد يسمّع لها الطفل والتطبيق يصحّح، وأذكار ومواقيت. لـ Year 4 والوالدين.', 'Free for iPhone/iPad: Madinah Mushaf, 9 tafsirs, a spaced-repetition hifz plan where the child recites and the app corrects, plus adhkar and prayer times. For Year 4 and parents.'] },
     site: { ic: '⛺', n: ['مدرستي — في المعسكر', 'My School — in the camp'], u: '#/school', m: 15, scr: 1, d: ['دروس المعسكر حسب مرحلته: إنجليزي، حساب، علوم، قرآن، عربي.', 'Camp lessons for his level: English, maths, science, Quran, Arabic.'] }
   };
-  var TIERPROG = { big: ['ttrs', 'wr1', 'owl', 'oak', 'bks2', 'site'], mid: ['tym', 'nb', 'ab', 'owl', 'wr1', 'site'], small: ['thp', 'nb', 'site'] };
+  var TIERPROG = { big: ['ttrs', 'wr1', 'owl', 'khatma', 'oak', 'bks2', 'site'], mid: ['tym', 'nb', 'ab', 'owl', 'wr1', 'site'], small: ['thp', 'nb', 'site'] };
   var SCREEN = { big: 60, mid: 30, small: 20 };   // دقائق شاشة تعليمية يوميًا كحد أقصى (توصية الصحة العالمية: أقل من ساعة لمن هم دون ٥ سنوات)
 
   /* ── الجدول الافتراضي لكل مرحلة ── */
