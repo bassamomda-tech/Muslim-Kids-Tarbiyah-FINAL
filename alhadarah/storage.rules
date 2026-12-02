@@ -1,0 +1,19 @@
+// Alhadarah Academy portal — Cloud Storage rules (book uploads for the Reading Clubs).
+// Deploy with:  firebase deploy --only storage      (see SETUP.md)
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    function role() { return request.auth != null
+      && firestore.exists(/databases/(default)/documents/users/$(request.auth.uid))
+      ? firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data.role : 'none'; }
+
+    // Books: any signed-in parent, teacher or office member may read; only staff may upload (PDF / EPUB, up to 30 MB).
+    match /books/{bookId}/{file} {
+      allow read: if role() in ['parent', 'teacher', 'admin'];
+      allow write: if role() in ['teacher', 'admin'] && request.resource.size < 30 * 1024 * 1024
+                   && request.resource.contentType.matches('application/(pdf|epub\\+zip)');
+      allow delete: if role() in ['teacher', 'admin'];
+    }
+    match /{all=**} { allow read, write: if false; }
+  }
+}

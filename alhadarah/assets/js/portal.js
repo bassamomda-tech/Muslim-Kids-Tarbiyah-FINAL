@@ -23,7 +23,8 @@
   const empty = m => `<p class="muted center" style="padding:28px 0">${m}</p>`;
   const pill = (t, cls) => `<span class="pill ${cls || ''}">${esc(T(t))}</span>`;
   const STATUS = { present: 'green', late: 'amber', absent: 'red', authorised: '' };
-  const SUBJECTS = ['Arabic', 'Qur’an', 'Islamic Studies', 'Skills for Life', 'Business Skills', 'Survival Skills', 'Character'];
+  const SUBJECTS = (window.ALH.subjects || []).map(s => s.name);
+  (window.ALH.subjects || []).forEach(s => { if (s.nameAr) (window.ALH_AR = window.ALH_AR || {})[s.name] = s.nameAr; });
   const speak = t => { try { const u = new SpeechSynthesisUtterance(t); u.lang = 'ar-SA'; u.rate = .8; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} };
   const canSpeak = 'speechSynthesis' in window;
 
@@ -38,12 +39,14 @@
     return cache._kids;
   }
   async function scoped(coll) {
-    if (me.role === 'admin') return q(coll);
+    if (me.role === 'admin' || coll === 'books') return q(coll);
     if (me.role === 'teacher') return q(coll, [['classId', 'in', me.classIds || []]]);
-    if (coll === 'lessons' || coll === 'homework') return q(coll, [['classId', 'in', uniq((await kids()).map(k => k.classId))]]);
+    if (coll === 'lessons' || coll === 'homework' || coll === 'books') return q(coll, [['classId', 'in', uniq((await kids()).map(k => k.classId))]]);
     return q(coll, [['studentId', 'in', me.childIds || []]]);
   }
-  const classes = async () => (await q('classes')).sort(by('name'));
+  const classes = async () => (await q('classes')).sort((a, b) => ((+a.order || 99) - (+b.order || 99)) || String(a.name).localeCompare(b.name));
+  const clubs = async () => (await q('clubs')).sort((a, b) => ((+a.order || 99) - (+b.order || 99)) || String(a.name).localeCompare(b.name));
+  const clubsFor = async k => (await clubs()).filter(c => (c.classIds || []).includes(k.classId));
   const className = (cs, id) => { const c = cs.find(x => x.id === id); return c ? (lang === 'ar' && c.nameAr) || c.name : '—'; };
   async function child() { const ks = await kids(); return ks.find(k => k.id === childId) || ks[0] || null; }
   async function write(p, msg) {
@@ -51,28 +54,30 @@
     catch (e) { console.error(e); toast(T('Could not save — please try again')); return false; }
   }
   async function stats(k) {
-    const [att, hw, subs, prog] = await Promise.all(['attendance', 'homework', 'submissions', 'progress'].map(scoped));
+    const [att, hw, subs, prog, rd] = await Promise.all(['attendance', 'homework', 'submissions', 'progress', 'reading'].map(scoped));
     const a = att.filter(x => x.studentId === k.id).sort(by('date', true)), pres = a.filter(x => x.status === 'present' || x.status === 'late').length;
     const myHw = hw.filter(h => h.classId === k.classId).sort(by('due', true)), mySubs = subs.filter(s => s.studentId === k.id);
     const pr = prog.filter(p => p.studentId === k.id).sort(by('date', true));
     const quizzes = pr.filter(p => p.type === 'quiz'), merits = pr.filter(p => p.type === 'merit');
-    const points = pr.filter(p => ['merit', 'quiz', 'practice'].includes(p.type)).reduce((n, p) => n + (+p.score || 0), 0) + mySubs.length * 5 + pres * 2;
-    return { att: a, pres, pct: a.length ? Math.round(pres / a.length * 100) : null, hw: myHw, subs: mySubs, todo: myHw.filter(h => !mySubs.some(s => s.homeworkId === h.id)), prog: pr, quizzes, merits, points };
+    const reads = rd.filter(r => r.studentId === k.id), finished = reads.filter(r => r.status === 'finished'), games = pr.filter(p => p.subject === 'Activities club');
+    const points = pr.filter(p => ['merit', 'quiz', 'practice'].includes(p.type)).reduce((n, p) => n + (+p.score || 0), 0) + mySubs.length * 5 + pres * 2 + finished.length * 10;
+    return { reads, finished, games, att: a, pres, pct: a.length ? Math.round(pres / a.length * 100) : null, hw: myHw, subs: mySubs, todo: myHw.filter(h => !mySubs.some(s => s.homeworkId === h.id)), prog: pr, quizzes, merits, points };
   }
   const BADGES = [
     ['🌱', 'First steps', 'Finish your first online quiz', s => s.quizzes.length >= 1], ['🧠', 'Quiz whizz', 'Finish five online quizzes', s => s.quizzes.length >= 5],
     ['💯', 'Full marks', 'Get every answer right in a quiz', s => s.quizzes.some(q => q.outOf && q.score === q.outOf)], ['✏️', 'Homework hero', 'Hand in three pieces of homework', s => s.subs.length >= 3],
     ['🗓', 'Always here', 'Attend five Sundays', s => s.pres >= 5], ['⭐', 'Star character', 'Earn a merit from your teacher', s => s.merits.length >= 1],
-    ['📖', 'Qur’an keeper', 'Have three Qur’an checks recorded', s => s.prog.filter(p => p.type === 'quran').length >= 3], ['🏆', 'Fifty club', 'Reach 50 points', s => s.points >= 50]
+    ['📖', 'Qur’an keeper', 'Have three Qur’an checks recorded', s => s.prog.filter(p => p.type === 'quran').length >= 3], ['📚', 'Bookworm', 'Finish three books in your reading club', s => s.finished.length >= 3],
+    ['♞', 'Thinker', 'Win five brain games', s => s.games.reduce((n, g) => n + (+g.wins || 1), 0) >= 5], ['🏆', 'Fifty club', 'Reach 50 points', s => s.points >= 50]
   ];
 
   /* ---------- views ---------- */
   const views = {}, acts = {}, saves = {};
   const NAV = {
-    parent: [['home', '🏠', 'Home'], ['lessons', '📚', 'Lessons'], ['homework', '✏️', 'Homework'], ['attendance', '🗓', 'Attendance'], ['progress', '📈', 'Progress'], ['messages', '💬', 'Messages'], ['fees', '💷', 'Fees'], ['account', '👤', 'Account']],
-    student: [['home', '🏠', 'Home'], ['lessons', '📚', 'Lessons'], ['homework', '✏️', 'Homework'], ['practice', '🔤', 'Practice'], ['quran', '📖', 'Qur’an'], ['badges', '🏅', 'Badges']],
-    teacher: [['home', '🏠', 'Home'], ['register', '✅', 'Register'], ['lessons', '📚', 'Lessons'], ['homework', '✏️', 'Homework'], ['records', '📈', 'Progress'], ['messages', '💬', 'Messages'], ['news', '📣', 'Announcements']],
-    admin: [['home', '🏠', 'Dashboard'], ['students', '🧒', 'Students'], ['classes', '🏫', 'Classes'], ['applications', '📥', 'Applications'], ['fees', '💷', 'Fees'], ['news', '📣', 'Announcements'], ['register', '✅', 'Register'], ['lessons', '📚', 'Lessons'], ['homework', '✏️', 'Homework'], ['records', '📈', 'Progress'], ['messages', '💬', 'Messages'], ['people', '🔑', 'Accounts']]
+    parent: [['home', '🏠', 'Home'], ['lessons', '📚', 'Lessons'], ['homework', '✏️', 'Homework'], ['attendance', '🗓', 'Attendance'], ['progress', '📈', 'Progress'], ['reading', '📗', 'Reading'], ['details', '🧾', 'Child details'], ['messages', '💬', 'Messages'], ['forms', '📝', 'Forms'], ['fees', '💷', 'Fees'], ['account', '👤', 'Account']],
+    student: [['home', '🏠', 'Home'], ['lessons', '📚', 'Lessons'], ['homework', '✏️', 'Homework'], ['reading', '📗', 'Reading club'], ['games', '♞', 'Activities club'], ['practice', '🔤', 'Practice'], ['quran', '📖', 'Qur’an'], ['badges', '🏅', 'Badges']],
+    teacher: [['home', '🏠', 'Home'], ['register', '✅', 'Register'], ['sheet', '🗒', 'Attendance sheet'], ['grades', '🎓', 'Gradebook'], ['lessons', '📚', 'Lessons'], ['homework', '✏️', 'Homework'], ['records', '📈', 'Progress'], ['clubs', '📗', 'Reading clubs'], ['games', '♞', 'Activities club'], ['messages', '💬', 'Messages'], ['news', '📣', 'Announcements']],
+    admin: [['home', '🏠', 'Dashboard'], ['students', '🧒', 'Students'], ['classes', '🏫', 'Classes'], ['applications', '📥', 'Applications'], ['fees', '💷', 'Fees'], ['news', '📣', 'Announcements'], ['forms', '📝', 'Forms'], ['register', '✅', 'Register'], ['sheet', '🗒', 'Attendance sheet'], ['grades', '🎓', 'Gradebook'], ['lessons', '📚', 'Lessons'], ['homework', '✏️', 'Homework'], ['records', '📈', 'Progress'], ['clubs', '📗', 'Reading clubs'], ['games', '♞', 'Activities club'], ['messages', '💬', 'Messages'], ['people', '🔑', 'Accounts']]
   };
   const isFamily = () => mode === 'parent' || mode === 'student';
 
@@ -85,8 +90,9 @@
     const ks = isFamily() ? await kids() : [], cls = ks.map(k => k.classId), cs = await classes();
     let a = (await q('announcements')).filter(x => !isFamily() || x.audience === 'all' || cls.includes(x.audience)).sort(by('date', true));
     if (limit) a = a.slice(0, limit);
-    return a.length ? `<ul class="list">${a.map(x => `<li><div class="rowx"><b>${esc(x.title)}</b><span class="small muted">${fmt(x.date)}</span></div><p style="margin:.3em 0">${esc(x.body)}</p><span class="small muted">${esc(x.author || '')} · ${x.audience === 'all' ? T('Whole school') : esc(className(cs, x.audience))}</span>
-      ${!isFamily() ? ` <button class="btn sm ghost" data-act="delNews" data-id="${x.id}">${T('Delete')}</button>` : ''}</li>`).join('')}</ul>` : empty(T('No announcements yet.'));
+    a.sort((x, y) => (!!y.important - !!x.important) || 0);
+    return a.length ? `<ul class="list">${a.map(x => `<li${x.important ? ' style="background:var(--gold-l);border-radius:10px;padding:12px"' : ''}><div class="rowx"><b>${x.important ? '📌 ' : ''}${esc(x.title)}</b><span class="small muted">${fmt(x.date)}</span></div><p style="margin:.3em 0;white-space:pre-line">${esc(x.body)}</p>${safeUrl(x.link) ? `<p style="margin:.3em 0"><a href="${esc(x.link)}" target="_blank" rel="noopener">${T('Open link')} ↗</a></p>` : ''}<span class="small muted">${esc(x.author || '')} · ${x.audience === 'all' ? T('Whole school') : esc(className(cs, x.audience))}</span>
+      ${!isFamily() ? ` <button class="btn sm ghost" data-act="emailNews" data-id="${x.id}">✉ ${T('Email to parents')}</button> <button class="btn sm ghost" data-act="delNews" data-id="${x.id}">${T('Delete')}</button>` : ''}</li>`).join('')}</ul>` : empty(T('No announcements yet.'));
   }
 
   views['parent:home'] = async () => {
@@ -94,13 +100,17 @@
     if (!ks.length) return page(T('Welcome'), `<p class="note info">${T('Your account is active but no child is linked to it yet. Please ask the school office to link your children.')}</p>`);
     const cards = await Promise.all(ks.map(async k => {
       const s = await stats(k);
-      return `<div class="card"><div class="rowx"><h3 style="margin:0">${esc(k.name)}</h3>${pill(className(cs, k.classId), 'gold')}</div>
+      const c = cs.find(x => x.id === k.classId) || {};
+      return `<div class="card"><div class="rowx"><h3 style="margin:0">${esc(k.name)}</h3>${pill(className(cs, k.classId), 'gold')}</div>${c.teacher ? `<p class="small muted" style="margin:.3em 0 0">${T('Teacher')}: ${esc(c.teacher)}</p>` : ''}
         <div class="grid" style="grid-template-columns:repeat(3,1fr);margin:14px 0;text-align:center"><div><div class="stat">${s.pct == null ? '–' : s.pct + '%'}</div><span class="small muted">${T('Attendance')}</span></div>
         <div><div class="stat">${s.todo.length}</div><span class="small muted">${T('Homework to do')}</span></div><div><div class="stat">${s.points}</div><span class="small muted">${T('Points')}</span></div></div>
         <div class="chips"><button class="btn sm" data-act="pick" data-id="${k.id}" data-go="homework">${T('Homework')}</button><button class="btn sm ghost" data-act="pick" data-id="${k.id}" data-go="progress">${T('Progress')}</button>
         <button class="btn sm gold" data-act="studentView" data-id="${k.id}">${T('Open student view')}</button></div></div>`;
     }));
-    return page(T('As-salāmu ʿalaykum, {0}', esc(me.name.split(' ')[0])), `<div class="grid g2">${cards.join('')}</div>
+    const prof = await scoped('profiles'), missing = ks.filter(k => !profileDone(prof.find(p => p.studentId === k.id)));
+    const todo = (await formsToDo(ks)).length, fees = await scoped('fees'), owed = fees.reduce((n, f) => n + Math.max(0, (+f.amount || 0) - (+f.paid || 0)), 0);
+    const alerts = [...missing.map(k => `<button class="btn sm danger" data-act="pick" data-id="${k.id}" data-go="details">🧾 ${T('Complete {0}’s details', esc(k.name.split(' ')[0]))}</button>`), todo ? `<a class="btn sm" href="#/forms">📝 ${T('{0} forms to complete', todo)}</a>` : '', owed > 0 ? `<a class="btn sm gold" href="#/fees">💷 ${T('Fees to pay: £{0}', owed.toFixed(2))}</a>` : ''].filter(Boolean);
+    return page(T('As-salāmu ʿalaykum, {0}', esc(me.name.split(' ')[0])), (alerts.length ? `<div class="card chips" style="margin-bottom:16px;background:var(--purple-l)"><b>${T('Needs your attention')}:</b> ${alerts.join('')}</div>` : '') + `<div class="grid g2">${cards.join('')}</div>
       <div class="grid g2" style="margin-top:20px;align-items:start">${nextCard()}<div class="card"><h3>${T('Quick actions')}</h3><div class="chips"><a class="btn sm ghost" href="#/attendance">${T('Report an absence')}</a><a class="btn sm ghost" href="#/messages">${T('Message the teacher')}</a><a class="btn sm ghost" href="#/fees">${T('Fees')}</a></div></div></div>
       <div class="card" style="margin-top:20px"><h3>${T('Announcements')}</h3>${await newsList(4)}</div>`);
   };
@@ -160,7 +170,7 @@
     const s = await stats(k);
     const item = h => { const sub = s.subs.find(x => x.homeworkId === h.id), late = !sub && h.due < today();
       return `<div class="card" style="margin-bottom:14px"><div class="rowx"><div>${pill(h.subject)} ${sub ? (sub.status === 'marked' ? pill('Marked', 'green') : pill('Handed in', 'gold')) : late ? pill('Overdue', 'red') : pill('To do', 'amber')}</div><span class="small muted">${T('Due')} ${fmt(h.due)}</span></div>
-        <h3 style="margin:.5em 0 .2em">${esc(h.title)}</h3><p style="white-space:pre-line">${esc(h.details)}</p>
+        <h3 style="margin:.5em 0 .2em">${esc(h.title)}</h3><p style="white-space:pre-line">${esc(h.details)}</p>${safeUrl(h.link) ? `<p><a class="btn sm ghost" href="${esc(h.link)}" target="_blank" rel="noopener">📎 ${T('Worksheet / resource')}</a></p>` : ''}
         ${sub && sub.status === 'marked' ? `<p class="note ok"><b>${sub.mark}/${h.outOf}</b> — ${esc(sub.feedback || '')}</p>` : ''}
         ${sub ? `<p class="small muted">${T('Handed in')} ${fmt(sub.submittedAt)}: ${esc(sub.text)}</p>` : ''}
         ${!sub || sub.status !== 'marked' ? `<details class="form"><summary>${sub ? T('Change my answer') : T('Hand in')}</summary><form data-save="submit" data-id="${h.id}" style="margin-top:10px">
@@ -247,14 +257,81 @@
   views['parent:fees'] = async () => { const ks = await kids(), fees = (await scoped('fees')).sort(by('due', true)), nm = id => (ks.find(k => k.id === id) || {}).name || '';
     const owed = fees.reduce((n, f) => n + Math.max(0, (+f.amount || 0) - (+f.paid || 0)), 0);
     return page(T('Fees'), `<div class="card" style="margin-bottom:16px"><div class="stat">£${owed.toFixed(2)}</div><span class="muted">${T('Balance to pay')}</span></div>
-      ${recTable(fees, [['Child', f => esc(nm(f.studentId))], ['Term', f => esc(f.term)], ['Amount', f => '£' + (+f.amount).toFixed(2)], ['Paid', f => '£' + (+f.paid || 0).toFixed(2)], ['Status', f => pill(f.status, f.status === 'paid' ? 'green' : f.status === 'due' ? 'red' : 'amber')], ['Note', f => esc(f.note || '')]])}
-      <p class="note info" style="margin-top:16px">${T('Payment details are given by the school office. If fees are a difficulty, please speak to us in confidence.')}</p>`); };
+      ${recTable(fees, [['Child', f => esc(nm(f.studentId))], ['Term', f => esc(f.term)], ['Amount', f => '£' + (+f.amount).toFixed(2)], ['Paid', f => '£' + (+f.paid || 0).toFixed(2)], ['Due', f => f.due ? fmt(f.due) : ''], ['Status', f => pill(f.status, f.status === 'paid' ? 'green' : f.status === 'due' ? 'red' : 'amber')], ['Note', f => esc(f.note || '')],
+        ['', f => f.status === 'paid' ? '' : f.claimed ? `<span class="small">${pill('You told us you paid', 'gold')}<br>${fmt(f.claimed)} — ${T('the office will confirm')}</span>` : `<details><summary class="small">${T('I have paid')}</summary><form data-save="claimFee" data-id="${f.id}" style="margin-top:8px;min-width:200px"><input name="claimNote" required placeholder="${T('How and when? e.g. bank transfer 3 Dec')}" aria-label="${T('How did you pay?')}"><button class="btn sm" type="submit" style="margin-top:6px">${T('Tell the office')}</button></form></details>`]])}
+      ${payBox()}<p class="note info" style="margin-top:16px">${T('If fees are a difficulty, please speak to us in confidence — no child is turned away for inability to pay.')}</p>`); };
+  function payBox() { const p = window.ALH.payment || {}, rows = [['Account name', p.accountName], ['Sort code', p.sortCode], ['Account number', p.accountNumber], ['Reference', p.reference && T(p.reference)]].filter(r => r[1]);
+    if (!rows.length && !p.payUrl) return `<p class="note" style="margin-top:16px">${T('Payment details are given by the school office.')}</p>`;
+    return `<div class="card" style="margin-top:16px"><h3>${T('How to pay')}</h3>${rows.length ? `<table class="data" style="max-width:460px"><tbody>${rows.map(r => `<tr><th>${T(r[0])}</th><td><b>${esc(r[1])}</b></td></tr>`).join('')}</tbody></table>` : ''}
+      ${safeUrl(p.payUrl) ? `<p style="margin-top:12px"><a class="btn" href="${esc(p.payUrl)}" target="_blank" rel="noopener">${T('Pay online')} ↗</a></p>` : ''}${p.note ? `<p class="small muted">${esc(T(p.note))}</p>` : ''}</div>`; }
+  saves.claimFee = (d, f) => write(S.set('fees', f.dataset.id, { claimed: today(), claimNote: String(d.claimNote).slice(0, 300) }), T('Thank you — the office has been told.'));
+
+  /* ---------- child details, filled in by the parent (admission / registration form) ---------- */
+  const YN = ['Yes', 'No'];
+  const PROFILE = [
+    ['About your child', [['legalName', 'Legal full name', 'text', 1], ['preferredName', 'Preferred name (if different)', 'text'], ['dob', 'Date of birth', 'date', 1], ['sex', 'Sex', ['Male', 'Female'], 1],
+      ['firstLanguage', 'First language at home', 'text', 1], ['otherLanguages', 'Other languages spoken', 'text'], ['mainSchool', 'Main (weekday) school', 'text'], ['yearGroup', 'School year group', 'text']]],
+    ['Home address', [['address', 'Address', 'textarea', 1], ['postcode', 'Postcode', 'text', 1]]],
+    ['Parent / carer 1', [['p1Name', 'Full name', 'text', 1], ['p1Relation', 'Relationship to child', 'text', 1], ['p1Phone', 'Mobile', 'tel', 1], ['p1Email', 'Email', 'email', 1], ['p1PR', 'Has parental responsibility?', YN, 1]]],
+    ['Parent / carer 2', [['p2Name', 'Full name', 'text'], ['p2Relation', 'Relationship to child', 'text'], ['p2Phone', 'Mobile', 'tel'], ['p2Email', 'Email', 'email'], ['p2PR', 'Has parental responsibility?', YN]]],
+    ['Emergency contacts (other than parents)', [['e1Name', 'Contact 1 — name', 'text', 1], ['e1Relation', 'Contact 1 — relationship', 'text', 1], ['e1Phone', 'Contact 1 — phone', 'tel', 1], ['e2Name', 'Contact 2 — name', 'text'], ['e2Relation', 'Contact 2 — relationship', 'text'], ['e2Phone', 'Contact 2 — phone', 'tel']]],
+    ['Collection & safety', [['collectors', 'Who may collect your child? (names & relationship)', 'textarea', 1], ['collectPassword', 'Collection password (for anyone not listed)', 'text'], ['walkHome', 'May your child leave on their own at the end of the day? (age 11+ only)', YN, 1], ['courtOrder', 'Is there any court order or person who must NOT collect your child?', 'textarea']]],
+    ['Health & medical', [['gpName', 'GP surgery name', 'text', 1], ['gpPhone', 'GP phone', 'tel'], ['conditions', 'Medical conditions (e.g. asthma, epilepsy, diabetes) — write “None” if none', 'textarea', 1],
+      ['allergies', 'Allergies (food, medicine, other) — write “None” if none', 'textarea', 1], ['allergyLevel', 'How serious is the allergy?', ['No allergy', 'Mild', 'Severe', 'Severe — carries an adrenaline auto-injector (EpiPen)'], 1], ['medication', 'Regular medication (name, dose, when)', 'textarea'],
+      ['dietary', 'Dietary needs', 'textarea'], ['send', 'Learning, behaviour or special educational needs (SEND) we should know about', 'textarea'], ['otherNeeds', 'Anything else that helps us care for your child', 'textarea']]],
+    ['Consents', [['cPhotoInternal', 'Photos of my child may be used inside the school (displays, portal)', YN, 1], ['cPhotoWeb', 'Photos may be used on the school website and printed leaflets (no names)', YN, 1], ['cPhotoSocial', 'Photos may be used on the school’s social media (no names)', YN, 1],
+      ['cFirstAid', 'Trained staff may give basic first aid', YN, 1], ['cEmergency', 'In an emergency, staff may seek medical treatment if I cannot be reached', YN, 1], ['cTrips', 'My child may join local walks and visits during school hours', YN, 1], ['cData', 'I agree to the school holding this information to care for my child (see the privacy notice)', ['Yes'], 1]]],
+    ['Declaration', [['signedName', 'Type your full name to confirm the information is correct', 'text', 1]]]
+  ];
+  const PFIELDS = [].concat(...PROFILE.map(s => s[1]));
+  const profileDone = p => !!p && PFIELDS.every(f => !f[3] || String(p[f[0]] || '').trim());
+  const profileAlerts = p => { if (!p) return []; const a = [];
+    if (p.allergyLevel && p.allergyLevel !== 'No allergy') a.push(['⚠', T('Allergy') + ': ' + (p.allergies || '') + ' (' + T(p.allergyLevel) + ')', 'red']);
+    if (p.conditions && !/^\s*(none|no|n\/a|-)\s*$/i.test(p.conditions)) a.push(['⚕', p.conditions, 'red']);
+    if (p.medication && !/^\s*(none|no|n\/a|-)\s*$/i.test(p.medication)) a.push(['💊', p.medication, 'amber']);
+    if (p.cPhotoInternal === 'No' || p.cPhotoWeb === 'No' || p.cPhotoSocial === 'No') a.push(['📷', p.cPhotoInternal === 'No' ? T('No photos at all') : T('No photos online'), 'amber']);
+    if (p.courtOrder && p.courtOrder.trim()) a.push(['🛑', T('Collection restriction — see details'), 'red']); return a; };
+  const profileView = p => !p ? `<p class="muted">${T('Not filled in by the parent yet.')}</p>` : PROFILE.map(s => { const rows = s[1].filter(f => String(p[f[0]] || '').trim());
+    return rows.length ? `<h4 style="margin:14px 0 6px">${T(s[0])}</h4><table class="data" style="table-layout:fixed;width:100%"><tbody>${rows.map(f => `<tr><th style="width:45%;font-weight:500;white-space:normal">${T(f[1])}</th><td style="white-space:pre-line;overflow-wrap:anywhere">${esc(T(p[f[0]]))}</td></tr>`).join('')}</tbody></table>` : ''; }).join('') + `<p class="small muted" style="margin-top:10px">${T('Last updated {0} by {1}', fmt(p.updatedAt), esc(p.updatedBy || ''))}</p>`;
+  views['parent:details'] = async () => { const k = await child(); if (!k) return empty(T('No student selected.'));
+    const p = (await scoped('profiles')).find(x => x.studentId === k.id), v = Object.assign({ legalName: k.name, dob: k.dob, p1Name: me.name, p1Email: me.email, signedName: '' }, p || {});
+    const ctl = f => { const [key, label, type, req] = f, val = v[key] == null ? '' : v[key], r = req ? ' required' : '';
+      const inner = Array.isArray(type) ? `<select name="${key}"${r}><option value="">${T('Choose…')}</option>${type.map(o => `<option value="${esc(o)}"${o === val ? ' selected' : ''}>${esc(T(o))}</option>`).join('')}</select>`
+        : type === 'textarea' ? `<textarea name="${key}"${r} style="min-height:70px">${esc(val)}</textarea>` : `<input name="${key}" type="${type}" value="${esc(val)}"${r}${type === 'date' ? ` max="${today()}"` : ''}>`;
+      return `<div class="field"${type === 'textarea' ? ' style="grid-column:1/-1"' : ''}><label>${T(label)}${req ? ' <span style="color:var(--red)">*</span>' : ''}${inner}</label></div>`; };
+    return page(T('Child details') + ' — ' + esc(k.name), `${profileDone(p) ? `<p class="note ok">${T('Thank you — {0}’s details are complete. Please update them whenever something changes (new phone number, allergy, address…).', esc(k.name.split(' ')[0]))}</p>` : `<p class="note info">${T('Please fill in your child’s details. The school needs these to keep your child safe — especially medical needs, allergies and emergency contacts. Fields marked * are required.')}</p>`}
+      <form data-save="profile" data-kid="${k.id}">${PROFILE.map(s => `<fieldset class="card" style="margin-bottom:16px"><legend style="font:700 1.05rem var(--serif);color:var(--purple-d);padding:0 6px">${T(s[0])}</legend><div class="row">${s[1].map(ctl).join('')}</div></fieldset>`).join('')}
+      <p class="small muted">${T('Only the school office and your child’s teachers can see this information. It is kept in line with UK GDPR and deleted when your child leaves, unless the law requires us to keep it.')}</p><button class="btn" type="submit">${T('Save details')}</button></form>`); };
+  saves.profile = async (d, f) => { const k = (await kids()).find(x => x.id === f.dataset.kid), doc = { studentId: k.id, classId: k.classId, updatedAt: new Date().toISOString(), updatedBy: me.name, byUid: me.uid };
+    PFIELDS.forEach(x => { doc[x[0]] = String(d[x[0]] == null ? '' : d[x[0]]).slice(0, 2000); });
+    await write(S.set('profiles', k.id, doc), T('Details saved — thank you!')); };
+
+  /* ---------- forms sent by the school (consent, trips, surveys) ---------- */
+  const formFor = (f, k) => f.status === 'open' && (f.audience === 'all' || f.audience === k.classId);
+  async function formsToDo(ks) { const fs = await q('forms'), rs = await scoped('formResponses'); const out = [];
+    ks.forEach(k => fs.filter(f => formFor(f, k)).forEach(f => { if (!rs.find(r => r.formId === f.id && r.studentId === k.id)) out.push([f, k]); })); return out; }
+  const answerList = (f, r) => `<ul class="small" style="margin:.4em 0">${(f.questions || []).map((x, i) => `<li>${esc(x.q)} — <b>${esc((r.answers || [])[i] || '—')}</b></li>`).join('')}</ul>${r.signedName ? `<p class="small muted">${T('Signed')}: ${esc(r.signedName)} · ${fmt(r.at)}</p>` : ''}`;
+  views['parent:forms'] = async () => { const ks = await kids(), cs = await classes(), fs = (await q('forms')).sort(by('date', true)), rs = await scoped('formResponses');
+    const blocks = []; fs.forEach(f => ks.filter(k => f.audience === 'all' || f.audience === k.classId).forEach(k => { const r = rs.find(x => x.formId === f.id && x.studentId === k.id); if (f.status !== 'open' && !r) return;
+      const qs = (f.questions || []).map((x, i) => `<div class="field"><label>${esc(x.q)}${(x.choices || []).length ? `<select name="a${i}"${x.required === false ? '' : ' required'}><option value="">${T('Choose…')}</option>${x.choices.map(c => `<option${r && r.answers[i] === c ? ' selected' : ''}>${esc(c)}</option>`).join('')}</select>` : `<input name="a${i}" value="${esc(r ? r.answers[i] || '' : '')}"${x.required === false ? '' : ' required'}>`}</label></div>`).join('');
+      blocks.push(`<div class="card" style="margin-bottom:16px"><div class="rowx"><h3 style="margin:0">${esc(f.title)}</h3>${r ? pill('Sent', 'green') : pill('To complete', 'amber')}</div><p class="small muted">${T('For')} <b>${esc(k.name)}</b> (${esc(className(cs, k.classId))})${f.due ? ' · ' + T('Please reply by {0}', fmt(f.due)) : ''}</p>
+        ${f.intro ? `<p style="white-space:pre-line">${esc(f.intro)}</p>` : ''}${r ? answerList(f, r) : ''}
+        ${f.status === 'open' ? `<details class="form"${r ? '' : ' open'}><summary>${r ? T('Change my answers') : T('Fill in the form')}</summary><form data-save="formReply" data-form="${f.id}" data-kid="${k.id}" style="margin-top:10px">${qs}
+          ${f.sign ? `<div class="field"><label>${T('Type your full name to sign (parent / guardian)')}<input name="signedName" required value="${esc(r ? r.signedName : me.name)}"></label></div>` : ''}<button class="btn sm" type="submit">${T('Send to the school')}</button></form></details>` : `<p class="small muted">${T('This form is closed.')}</p>`}</div>`); }));
+    return page(T('Forms'), blocks.join('') || empty(T('No forms right now. The school will send consent forms, trip slips and surveys here.'))); };
+  saves.formReply = async (d, el) => { const f = await S.get('forms', el.dataset.form), k = (await kids()).find(x => x.id === el.dataset.kid);
+    await write(S.set('formResponses', f.id + '_' + k.id, { formId: f.id, studentId: k.id, classId: k.classId, answers: (f.questions || []).map((x, i) => String(d['a' + i] || '').slice(0, 1000)), signedName: f.sign ? d.signedName : '', byUid: me.uid, byName: me.name, at: new Date().toISOString() }), T('Sent — thank you!')); };
+
 
   views['parent:account'] = async () => { const ks = await kids(), cs = await classes();
     return page(T('Account'), `<div class="grid g2" style="align-items:start"><div class="card"><h3>${esc(me.name)}</h3><p class="muted">${esc(me.email || '')}</p><p class="small muted">${T('To change your details or your child’s medical information, message the school office.')}</p></div>
       ${ks.map(k => `<div class="card"><div class="rowx"><h3 style="margin:0">${esc(k.name)}</h3>${pill(className(cs, k.classId), 'gold')}</div><p class="small" style="margin-top:10px"><b>${T('Date of birth')}:</b> ${fmt(k.dob)}<br><b>${T('Medical notes')}:</b> ${esc(k.medical || '—')}<br><b>${T('Emergency contact')}:</b> ${esc([k.emergencyName, k.emergencyPhone].filter(Boolean).join(' · ') || '—')}</p></div>`).join('')}</div>`); };
 
-  acts.pick = el => { childId = el.dataset.id; ls.set('alh.child', childId); location.hash = '#/' + el.dataset.go; };
+  async function kidTabs(go) {
+    const ks = await kids(); if (ks.length < 2) return ''; const k = await child(), cs = await classes();
+    return `<div class="chips no-print" role="tablist" aria-label="${T('Child')}" style="margin-bottom:14px">${ks.map(x => `<button class="btn sm ${x.id === k.id ? '' : 'ghost'}" role="tab" aria-selected="${x.id === k.id}" data-act="pick" data-id="${x.id}" data-go="${go}">${esc(x.name.split(' ')[0])} <span class="small" style="opacity:.8">· ${esc(className(cs, x.classId))}</span></button>`).join('')}</div>`;
+  }
+  acts.pick = el => { childId = el.dataset.id; ls.set('alh.child', childId); if (location.hash === '#/' + el.dataset.go) render(); else location.hash = '#/' + el.dataset.go; };
   acts.studentView = el => { childId = el.dataset.id; ls.set('alh.child', childId); setMode('student'); };
   acts.parentView = () => setMode('parent');
   acts.lang = () => { lang = lang === 'ar' ? 'en' : 'ar'; ls.set('alh.lang', lang); render(); };
@@ -296,7 +373,7 @@
     bar.hidden = S.mode !== 'demo'; bar.innerHTML = `${T('Demo mode — sample data, saved only in this browser.')} <button class="lang" data-act="resetDemo" style="padding:.1em .7em">${T('Reset demo')}</button>`;
     app.innerHTML = `<div class="p-shell"><aside class="p-side"><div class="p-in"><div class="p-top"><a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="44"><div><b>${esc(lang === 'ar' ? C.nameAr : C.name)}</b><span>${T(mode === 'student' ? 'Student view' : mode === 'parent' ? 'Parent portal' : mode === 'teacher' ? 'Teacher portal' : 'School office')}</span></div></a></div>
       <div class="p-who" id="who">${esc(me.name)}</div>
-      <nav class="p-nav" aria-label="Portal">${nav.map(n => `<a href="#/${n[0]}"${n[0] === name || (name === 'lesson' && n[0] === 'lessons') ? ' aria-current="page"' : ''}><span aria-hidden="true">${n[1]}</span> ${T(n[2])}</a>`).join('')}</nav>
+      <nav class="p-nav" aria-label="Portal">${nav.map(n => `<a href="#/${n[0]}"${n[0] === name || (name === 'lesson' && n[0] === 'lessons') || (name === 'book' && (n[0] === 'reading' || n[0] === 'clubs')) ? ' aria-current="page"' : ''}><span aria-hidden="true">${n[1]}</span> ${T(n[2])}</a>`).join('')}</nav>
       <div class="p-foot"><button data-act="lang">${lang === 'ar' ? 'English' : 'العربية'}</button><button data-act="signOut">${T('Sign out')}</button></div></div></aside>
       <main class="p-main" id="view" tabindex="-1"><p class="muted">${T('Loading…')}</p></main></div>`;
     if (isFamily()) kids().then(async ks => { const k = await child(), who = $('#who'); if (!who || !k) return;
@@ -309,11 +386,12 @@
     if (!me) return login();
     if (!NAV[me.role]) { $('#demo-bar').hidden = true; app.innerHTML = `<div class="login"><div class="card center"><img src="assets/img/logo.svg" alt="" width="80"><h1 style="font-size:1.4rem">${T('Nearly there')}</h1><p>${T('Your account has been created. The school office now needs to activate it and link your children — you will be able to sign in as soon as that is done.')}</p><button class="btn ghost sm" data-act="signOut">${T('Sign out')}</button></div></div>`; return; }
     if (!mode || !NAV[mode] || (me.role !== 'parent' ? mode !== me.role : !isFamily())) { let m = null; try { m = sessionStorage.getItem('alh.mode'); } catch (e) {} mode = me.role === 'parent' ? (m === 'student' ? 'student' : 'parent') : me.role; }
-    const [name, arg] = (location.hash.replace(/^#\/?/, '') || 'home').split('/');
+    const [name, arg, arg2] = (location.hash.replace(/^#\/?/, '') || 'home').split('/');
     shell(name);
     const fn = views[mode + ':' + name] || views[(isFamily() ? 'family' : 'staff') + ':' + name];
-    let html; try { html = fn ? await fn(arg) : empty(T('Page not found.')); } catch (e) { console.error(e); html = `<p class="note" role="alert">${T('Sorry — this page could not be loaded. Please check your connection and try again.')}</p>`; }
+    let html; try { html = fn ? await fn(arg, arg2) : empty(T('Page not found.')); } catch (e) { console.error(e); html = `<p class="note" role="alert">${T('Sorry — this page could not be loaded. Please check your connection and try again.')}</p>`; }
     if (my !== token) return;
+    if (mode === 'parent' && ['lessons', 'lesson', 'homework', 'attendance', 'progress', 'reading', 'messages', 'details'].includes(name)) html = (await kidTabs(name === 'lesson' ? 'lessons' : name)) + html;
     const v = $('#view'); if (v) { v.innerHTML = html; const th = $('#thread'); if (th) th.scrollTop = th.scrollHeight; }
   }
 
@@ -324,7 +402,73 @@
     const b = $('button[type=submit]', f); if (b) b.disabled = true; try { await saves[f.dataset.save](d, f); } catch (x) { console.error(x); toast(T('Could not save — please try again')); } if (b && b.isConnected) b.disabled = false; });
   window.addEventListener('hashchange', () => { cache = {}; render(); });   // fresh data on every page change
 
-  window.ALHPortal = { S, T, esc, $, $$, views, acts, saves, page, empty, pill, fmt, today, by, uniq, kids, scoped, classes, className, q, write, toast, stats, threadHTML, recTable, newsList, nextCard, lastSession, nextSession, safeUrl, SUBJECTS, STATUS, CAL, render,
+  /* ---------- reading clubs (family side) ---------- */
+  const cover = b => `<div aria-hidden="true" style="background:${esc(/^#[0-9a-f]{3,6}$/i.test(b.color || '') ? b.color : '#efe9f6')};border-radius:10px;aspect-ratio:3/4;display:grid;place-items:center;font-size:2.6rem;margin-bottom:10px">${esc(b.emoji || '📘')}</div>`;
+  const stars = n => '★'.repeat(n || 0) + '☆'.repeat(5 - (n || 0));
+  const readState = (r, b) => !r ? pill('Not started') : r.status === 'finished' ? pill('Finished', 'green') : pill(T('Reading') + (b && (b.pages || []).length ? ` · ${r.page}/${b.pages.length}` : ''), 'amber');
+  const bookCard = (b, r) => `<a class="card" href="#/book/${b.id}" style="text-decoration:none;color:inherit;display:block;padding:14px">${cover(b)}<b style="display:block;line-height:1.3" ${b.language === 'Arabic' ? 'lang="ar" dir="rtl"' : ''}>${esc(b.title)}</b><span class="small muted">${esc(b.author || '')}${b.level ? ' · ' + esc(b.level) : ''}</span><div style="margin-top:6px">${readState(r, b)}</div></a>`;
+  views['student:reading'] = async () => {
+    const k = await child(); if (!k) return empty(T('No student selected.'));
+    const cl = await clubsFor(k), books = await scoped('books'), s = await stats(k);
+    if (!cl.length) return page('📗 ' + T('Reading club'), empty(T('Your class has not joined a reading club yet.')));
+    return page('📗 ' + T('Reading club'), `<p class="lead">📚 ${T('{0} books finished', s.finished.length)} · ⭐ ${T('Each finished book earns 10 points')}</p>` + cl.map(c => {
+      const bs = books.filter(b => b.clubId === c.id).sort(by('addedAt', true));
+      return `<div class="card" style="margin-bottom:18px"><div class="rowx"><h2 style="font-size:1.3rem;margin:0">${esc(lang === 'ar' && c.nameAr || c.name)}</h2>${c.leader ? `<span class="small muted">${esc(c.leader)}</span>` : ''}</div><p class="muted">${esc(c.description || '')}</p>
+        <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))">${bs.map(b => bookCard(b, s.reads.find(r => r.bookId === b.id))).join('') || empty(T('No books yet.'))}</div></div>`; }).join(''));
+  };
+  views['parent:reading'] = async () => {
+    const k = await child(); if (!k) return empty(T('No student selected.'));
+    const s = await stats(k), books = await scoped('books'), cl = await clubsFor(k), bk = id => books.find(b => b.id === id) || {};
+    return page(T('Reading') + ' — ' + esc(k.name), `<p class="muted">${T('Clubs')}: ${cl.map(c => esc(lang === 'ar' && c.nameAr || c.name)).join(', ') || '—'} · ${T('{0} books finished', s.finished.length)}</p>
+      <div class="card">${recTable(s.reads.sort(by('date', true)), [['Date', r => fmt(r.date)], ['Book', r => `<a href="#/book/${r.bookId}">${esc(bk(r.bookId).title || '—')}</a>`], ['Status', r => readState(r, bk(r.bookId))], ['Rating', r => r.rating ? `<span style="color:var(--gold)">${stars(r.rating)}</span>` : ''], ['Review', r => esc(r.review || '')]])}</div>
+      <p class="note info" style="margin-top:16px">${T('Tip: read together for ten minutes, then ask your child to tell you the story in their own words.')}</p>`, `<button class="btn sm gold" data-act="studentView" data-id="${k.id}">${T('Open student view')}</button>`);
+  };
+  let bookUrlCache = {};
+  views['family:book'] = views['staff:book'] = async (id, pg) => {
+    const b = (await scoped('books')).find(x => x.id === id) || await S.get('books', id).catch(() => null); if (!b) return empty(T('Book not found.'));
+    const k = isFamily() ? await child() : null, r = k ? (await scoped('reading')).find(x => x.bookId === b.id && x.studentId === k.id) : null, pages = b.pages || [], ar = b.language === 'Arabic';
+    let link = safeUrl(b.url); if (!link && b.filePath && S.fileUrl) { try { link = bookUrlCache[b.filePath] || (bookUrlCache[b.filePath] = await S.fileUrl(b.filePath)); } catch (e) { link = ''; } }
+    const n = Math.min(Math.max(+pg || (r && r.status !== 'finished' ? +r.page || 1 : 1), 1), pages.length || 1);
+    const finish = k && (!r || r.status !== 'finished') && (!pages.length || n === pages.length) ? `<div class="card" style="margin-top:16px"><h3>${T('Finished the book?')}</h3><form data-save="finishBook" data-id="${b.id}">
+        <fieldset><legend>${T('How many stars?')}</legend><div class="chips">${[1, 2, 3, 4, 5].map(i => `<label class="check"><input type="radio" name="rating" value="${i}" required> ${'★'.repeat(i)}</label>`).join('')}</div></fieldset>
+        <div class="field"><label>${T('What did you learn or enjoy? (optional)')}<textarea name="review"></textarea></label></div><button class="btn gold" type="submit">${T('I finished it!')} 🎉</button></form></div>` : '';
+    return page(esc(b.title), `<p>${pill(b.language || 'English')} ${b.level ? pill(b.level, 'gold') : ''} <span class="small muted">${esc(b.author || '')}</span></p>
+      ${b.description ? `<p class="muted">${esc(b.description)}</p>` : ''}
+      ${pages.length ? `<div class="card" style="max-width:720px"><div class="rowx" style="margin-bottom:10px"><span class="small muted">${T('Page {0} of {1}', n, pages.length)}</span>${'speechSynthesis' in window ? `<button class="btn sm ghost" data-act="readAloud" data-lang="${ar ? 'ar-SA' : 'en-GB'}">🔊 ${T('Read aloud')}</button>` : ''}</div>
+          <div class="bar" style="margin-bottom:18px"><i style="width:${Math.round(n / pages.length * 100)}%"></i></div>
+          <p id="book-page" ${ar ? 'lang="ar" dir="rtl" style="font:600 1.7rem/2.2 var(--arabic);text-align:right"' : 'style="font:500 1.35rem/1.8 var(--serif)"'}>${esc(pages[n - 1])}</p>
+          <div class="rowx" style="margin-top:20px"><button class="btn ghost sm" data-act="turn" data-id="${b.id}" data-p="${n - 1}" ${n <= 1 ? 'disabled' : ''}>← ${T('Back')}</button><button class="btn sm" data-act="turn" data-id="${b.id}" data-p="${n + 1}" ${n >= pages.length ? 'disabled' : ''}>${T('Next page')} →</button></div></div>` : ''}
+      ${link ? `<div class="card"><p>${T('This book opens in a new tab. Come back here when you have finished reading.')}</p><a class="btn" href="${esc(link)}" target="_blank" rel="noopener" data-act-open="1">📖 ${T('Open the book')}</a></div>` : ''}
+      ${!pages.length && !link ? `<p class="note">${T('This book has no pages or file yet.')}</p>` : ''}
+      ${r && r.status === 'finished' ? `<p class="note ok" style="margin-top:16px">${T('Finished!')} <span style="color:var(--gold)">${stars(r.rating)}</span> ${esc(r.review || '')}</p>` : ''}${finish}
+      <p style="margin-top:16px"><a href="#/${isFamily() ? 'reading' : 'clubs'}">← ${T(isFamily() ? 'Reading club' : 'Reading clubs')}</a></p>`);
+  };
+  acts.readAloud = el => { const t = ($('#book-page') || {}).textContent; if (!t) return; try { const u = new SpeechSynthesisUtterance(t); u.lang = el.dataset.lang; u.rate = .85; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} };
+  acts.turn = async el => { try { speechSynthesis.cancel(); } catch (e) {} const b = (await scoped('books')).find(x => x.id === el.dataset.id), p = +el.dataset.p, k = isFamily() ? await child() : null;
+    if (k && b) { const id = b.id + '_' + k.id, old = await S.get('reading', id).catch(() => null);
+      if (!old || (old.status !== 'finished' && p > (+old.page || 0))) { try { await S.set('reading', id, { studentId: k.id, classId: k.classId, bookId: b.id, clubId: b.clubId, status: 'reading', page: p, pages: (b.pages || []).length, rating: 0, review: '', date: today(), by: 'online' }); cache = {}; } catch (e) {} } }
+    location.hash = '#/book/' + el.dataset.id + '/' + p; };
+  saves.finishBook = async (d, f) => { const k = await child(), b = (await scoped('books')).find(x => x.id === f.dataset.id);
+    await write(S.set('reading', b.id + '_' + k.id, { studentId: k.id, classId: k.classId, bookId: b.id, clubId: b.clubId, status: 'finished', page: (b.pages || []).length, pages: (b.pages || []).length, rating: +d.rating, review: d.review || '', date: today(), by: 'online' }), T('Well done — 10 points! 📚')); };
+
+  /* ---------- activities club ---------- */
+  views['family:games'] = views['staff:games'] = async id => {
+    const G = window.ALHGames; if (!G) return empty(T('Games could not be loaded.'));
+    if (id) { const g = G.list.find(x => x.id === id); if (!g) return empty(T('Not found.'));
+      setTimeout(() => { const root = $('#game-root'); if (root) G.mount(root, id, { T, lang, onWin: logWin }); });
+      return page(g.icon + ' ' + T(g.name), `<p class="muted">${T(g.blurb)}</p><div id="game-root"></div><p style="margin-top:18px"><a href="#/games">← ${T('All games')}</a></p>`); }
+    const k = isFamily() ? await child() : null, s = k ? await stats(k) : null, wins = gid => s ? s.games.filter(x => x.game === gid).reduce((n, x) => n + (+x.wins || 0), 0) : 0;
+    return page('♞ ' + T('Activities club'), `<p class="lead">${T('Brain games to play alone or together. Two players can share one device and take turns.')}</p>
+      <div class="grid g3">${G.list.map(g => `<a class="card" href="#/games/${g.id}" style="text-decoration:none;color:inherit"><div class="ico" style="font-size:1.8rem">${g.icon}</div><h3>${T(g.name)}</h3><p class="muted small">${T(g.blurb)}</p>
+        <div class="chips">${g.modes.map(m => pill(m === 'cpu' ? 'vs computer' : m === 'two' ? '2 players' : 'Solo')).join('')}${wins(g.id) ? pill(T('{0} wins', wins(g.id)), 'green') : ''}</div></a>`).join('')}</div>
+      ${s ? `<p class="muted small" style="margin-top:16px">${T('Wins against the computer and solved puzzles earn points (up to 6 a day per game).')}</p>` : ''}`);
+  };
+  async function logWin(gid, pts) { if (!isFamily()) return toast(T('Well played!')); const k = await child(), id = 'practice_game_' + gid + '_' + today() + '_' + k.id;
+    try { const old = await S.get('progress', id).catch(() => null); const score = Math.min(6, (old ? +old.score : 0) + pts);
+      await S.set('progress', id, { studentId: k.id, classId: k.classId, type: 'practice', subject: 'Activities club', title: (window.ALHGames.list.find(g => g.id === gid) || {}).name || gid, game: gid, wins: (old ? +old.wins || 0 : 0) + 1, score, outOf: null, date: today(), by: 'online' });
+      cache = {}; toast(T('+{0} points!', score - (old ? +old.score : 0)) + ' 🎉'); } catch (e) { toast(T('Well played!')); } }
+
+  window.ALHPortal = { PROFILE, PFIELDS, profileDone, profileAlerts, profileView, formsToDo, answerList, S, T, clubs, cover, bookCard, stars, readState, esc, $, $$, views, acts, saves, page, empty, pill, fmt, today, by, uniq, kids, scoped, classes, className, q, write, toast, stats, threadHTML, recTable, newsList, nextCard, lastSession, nextSession, safeUrl, SUBJECTS, STATUS, CAL, render,
     get me() { return me; }, get lang() { return lang; }, clear() { cache = {}; } };
   const start = () => S.onAuth(u => { me = u; cache = {}; if (!u) mode = null; render(); });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();

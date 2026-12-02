@@ -39,7 +39,7 @@ window.ALHStore = (function () {
 
   /* ---------------- LIVE back end (Firebase) ---------------- */
   const V = '10.12.5', SDK = ['app', 'auth', 'firestore'].map(n => `https://www.gstatic.com/firebasejs/${V}/firebase-${n}-compat.js`);
-  let fs = null, auth = null, readyP = null;
+  let fs = null, auth = null, st = null, readyP = null;
   const script = src => new Promise((ok, no) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => no(new Error('Could not load ' + src)); document.head.appendChild(s); });
   const out = d => Object.assign({ id: d.id }, d.data());
   const live = {
@@ -48,6 +48,7 @@ window.ALHStore = (function () {
         for (const s of SDK) await script(s);
         const app = firebase.initializeApp(C.firebase); auth = firebase.auth(); fs = firebase.firestore();
         if (C.firebaseEmulator) { auth.useEmulator('http://' + C.firebaseEmulator.auth, { disableWarnings: true }); fs.useEmulator(...C.firebaseEmulator.firestore); }
+        if (C.firebase.storageBucket) { await script(`https://www.gstatic.com/firebasejs/${V}/firebase-storage-compat.js`); st = firebase.storage(); if (C.firebaseEmulator && C.firebaseEmulator.storage) st.useEmulator(...C.firebaseEmulator.storage); }
         return app;
       })());
     },
@@ -79,7 +80,10 @@ window.ALHStore = (function () {
     async get(coll, id) { await this.ready(); const d = await fs.collection(coll).doc(id).get(); return d.exists ? out(d) : null; },
     async set(coll, id, data) { await this.ready(); const d = Object.assign({}, data); delete d.id; await fs.collection(coll).doc(id).set(d, { merge: true }); return id; },
     async add(coll, data) { await this.ready(); const d = Object.assign({}, data); delete d.id; return (await fs.collection(coll).add(d)).id; },
-    async remove(coll, id) { await this.ready(); await fs.collection(coll).doc(id).delete(); }
+    async remove(coll, id) { await this.ready(); await fs.collection(coll).doc(id).delete(); },
+    // book files (Reading Clubs) — needs storageBucket in the Firebase config and storage.rules deployed
+    async upload(path, file) { await this.ready(); if (!st) throw new Error('No storageBucket configured'); await st.ref(path).put(file, { contentType: file.type || (/\.epub$/i.test(file.name) ? 'application/epub+zip' : 'application/pdf') }); return path; },
+    async fileUrl(path) { await this.ready(); return st ? st.ref(path).getDownloadURL() : ''; }
   };
 
   return Object.assign(LIVE ? live : demo, { mode: LIVE ? 'live' : 'demo', newId });

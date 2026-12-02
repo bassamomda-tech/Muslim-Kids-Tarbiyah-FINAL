@@ -19,6 +19,9 @@ service cloud.firestore {
     // a record about one student: visible to that child's parents, the class teacher and the office
     function canSee(d) { return isAdmin() || myClass(d.classId) || myChild(d.studentId); }
     function staffFor(d) { return isAdmin() || myClass(d.classId); }
+    // a parent writing about their own child must use the child's real class (so the right teacher sees it)
+    function kidClass(studentId) { return get(/databases/$(database)/documents/students/$(studentId)).data.classId; }
+    function familyWrite(d) { return myChild(d.studentId) && d.classId == kidClass(d.studentId); }
 
     // Accounts. Anyone may create their OWN account document, but only as 'pending' with nothing linked.
     match /users/{uid} {
@@ -40,7 +43,40 @@ service cloud.firestore {
     }
 
     match /attendance/{id} { allow read: if canSee(resource.data); allow create, update: if staffFor(request.resource.data); allow delete: if isAdmin(); }
-    match /fees/{id}       { allow read: if isAdmin() || myChild(resource.data.studentId); allow write: if isAdmin(); }
+    // Fees: set by the office. A parent may only add "I have paid" (claimed + claimNote) to their own child's fee.
+    match /fees/{id} {
+      allow read: if isAdmin() || myChild(resource.data.studentId);
+      allow create, delete: if isAdmin();
+      allow update: if isAdmin() || (myChild(resource.data.studentId) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['claimed', 'claimNote'])
+                    && request.resource.data.claimNote is string && request.resource.data.claimNote.size() <= 300);
+    }
+
+    // Child details completed by the parent (contacts, medical, consents). Office and class teacher can read.
+    match /profiles/{studentId} {
+      allow read: if canSee(resource.data);
+      allow create, update: if isAdmin() || (familyWrite(request.resource.data) && request.resource.data.studentId == studentId
+                    && request.resource.data.byUid == request.auth.uid && request.resource.data.keys().size() < 80);
+      allow delete: if isAdmin();
+    }
+
+    // Forms the office sends to parents (consent, trips, surveys) and the replies, one per child.
+    match /forms/{id} { allow read: if isMember(); allow write: if isAdmin(); }
+    match /formResponses/{id} {
+      allow read: if canSee(resource.data);
+      allow create, update: if isAdmin() || (familyWrite(request.resource.data) && id == request.resource.data.formId + '_' + request.resource.data.studentId
+                    && request.resource.data.byUid == request.auth.uid
+                    && get(/databases/$(database)/documents/forms/$(request.resource.data.formId)).data.status == 'open');
+      allow delete: if isAdmin();
+    }
+
+    // Reading clubs: the office runs the clubs, teachers add books, students log their reading.
+    match /clubs/{id} { allow read: if isMember(); allow write: if isAdmin(); }
+    match /books/{id} { allow read: if isMember(); allow write: if isStaff(); }
+    match /reading/{id} {
+      allow read: if canSee(resource.data);
+      allow create, update: if staffFor(request.resource.data) || (familyWrite(request.resource.data) && id == request.resource.data.bookId + '_' + request.resource.data.studentId);
+      allow delete: if isAdmin();
+    }
 
     // Homework handed in by the family; only staff may set the mark and feedback.
     match /submissions/{id} {

@@ -14,7 +14,8 @@ or upload this folder to any web host (GitHub Pages, Netlify, Cloudflare Pages, 
 | `portal.html` | The portal: parent view, student view, teacher tools, school-office tools |
 | `assets/js/config.js` | **The one file to edit**: contact details, social links, form delivery, live mode |
 | `assets/js/calendar-data.js` | Study days and holidays — edit when dates change |
-| `firestore.rules` | Security rules for live mode |
+| `firestore.rules` | Security rules for live mode (database) |
+| `storage.rules` | Security rules for book uploads (Reading Clubs) |
 
 English and Arabic (right-to-left) throughout; the visitor's choice is remembered.
 
@@ -22,6 +23,11 @@ English and Arabic (right-to-left) throughout; the visitor's choice is remembere
 
 Add the email, phone, WhatsApp number, address and map link. Anything left empty is simply not shown.
 With an email set, the website forms open the visitor's email app ready to send — enough to launch the public site.
+
+Also in `config.js`:
+- `subjects` — the subjects used in lessons, homework, the gradebook and progress (Arabic, Islamic Studies, Tafakkur / منهج تفكّر, …). Add, rename or remove freely.
+- `starterClasses` — the six classes the office creates with one click (School office → Classes). More classes can be added there at any time.
+- `payment` — bank details / online payment link shown on every parent's Fees page.
 
 ## Step 2 — demo mode (how it works today)
 
@@ -35,23 +41,34 @@ Use it to show parents and teachers how the portal works. Nothing is shared betw
 3. Build → **Firestore Database** → create (production mode) → *Rules* tab → paste the contents of `firestore.rules` → Publish.
 4. Project settings → *Your apps* → add a Web app → copy the config object into `config.js`:
    ```js
-   firebase: { apiKey: '…', authDomain: '…', projectId: '…', appId: '…' },
+   firebase: { apiKey: '…', authDomain: '…', projectId: '…', storageBucket: '…', appId: '…' },
    ```
+   For **book uploads** (Reading Clubs) also: Build → **Storage** → Get started (same Europe location) → *Rules* tab → paste
+   `storage.rules` → Publish, and keep `storageBucket` in the config. Without Storage, teachers can still add books as a link or typed story.
 5. In Authentication → Settings → *Authorised domains*, add the website's domain.
 6. Open `portal.html`, choose **Create your account** for the office account. Then in the Firebase console open
    Firestore → `users` → that document → change `role` from `pending` to `admin`. (Only this first admin is set by hand.)
-7. Sign in as admin: add **Classes**, then **Students**. Teachers and parents create their own accounts on the sign-in
-   page; activate them under **Accounts** (choose the role, tick their classes or children).
+7. Sign in as admin: **Classes** → *Create 6 classes* (rename as needed), then **Students**. Teachers and parents create their own accounts on the sign-in
+   page; activate them under **Accounts** (choose the role, tick their classes or children). Children whose parent email
+  matches the account are suggested automatically. A parent can have several children in different classes; a child can have
+  two parent accounts (mother and father) — manage this from the student's page → *Parent accounts*.
+8. Ask parents to complete **Child details** (contacts, medical, allergies, consents). School office → Students shows who is missing and can send reminders.
 
 From then on the website forms are saved straight into the portal (School office → Applications).
 
 ### Who can see what (enforced by `firestore.rules`, tested with the Firebase emulator)
 
-- **Parent**: only the children linked to their account — attendance, homework, progress, messages, fees. Can hand in homework,
-  report absences, message the teacher, and save online quiz/practice scores. Cannot change marks, attendance or fees.
-- **Student view**: the same family account, child-friendly screens (lessons, quizzes, letter practice, Qur’an log, badges).
-- **Teacher**: only the classes assigned to them — register, lessons, homework & marking, progress records, messages, announcements. No fees, no accounts.
-- **School office (admin)**: everything, plus students, classes, applications, fees and accounts.
+- **Parent**: only the children linked to their account — attendance, homework, progress, reading, messages, forms, fees. Can hand in homework,
+  report absences, message the teacher, fill in **Child details** and **Forms**, tell the office “I have paid”, and save quiz, practice,
+  reading and game scores. Cannot change marks, attendance, fees or another child's anything.
+- **Student view**: the same family account, child-friendly screens (lessons, quizzes, **Reading club**, **Activities club** — chess, X/O,
+  four in a row, Arabic memory, sudoku, sliding puzzle — letter practice, Qur’an log, points and badges).
+- **Teacher**: only the classes assigned to them — register, **attendance sheet** (whole term, %, print/CSV), **gradebook** (one assessment for the
+  whole class), lessons, homework (several classes at once, with a worksheet link) & marking, progress records, reading clubs (add books),
+  messages, announcements. Sees each child's allergy / medical / photo-consent flags on the register. No fees, no accounts.
+- **School office (admin)**: everything, plus students & child details, classes, reading clubs, applications, **forms to parents**
+  (consent, trips, surveys — with templates, replies table, reminders and CSV), **fee requests** (whole school or a class, sibling rate,
+  reminders, confirm payments), announcements (pinned + “email to parents”), and accounts.
 - **Visitors**: can only send a form; they can read nothing.
 
 ## Before launch — checklist
@@ -65,5 +82,6 @@ From then on the website forms are saved straight into the portal (School office
 
 ## Not included (needs an outside service or a decision)
 
-Online card payments, automatic emails/SMS to parents, file uploads for homework (families paste a link instead),
-and separate logins for older students. Each can be added later.
+Taking card payments inside the portal (paste a Stripe / SumUp / PayPal link in `payment.payUrl` instead), automatic emails/SMS
+(the “Email to parents” button opens the office's email app with every parent in BCC), file uploads for homework (families paste
+a link), online play between students on different devices, and separate logins for older students. Each can be added later.
