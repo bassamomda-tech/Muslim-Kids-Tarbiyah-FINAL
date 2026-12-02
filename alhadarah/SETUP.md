@@ -17,7 +17,7 @@ or upload this folder to any web host (GitHub Pages, Netlify, Cloudflare Pages, 
 | `firestore.rules` | Security rules for live mode (database) |
 | `storage.rules` | Security rules for uploaded files (Reading Club books, lesson & homework resources) |
 
-English and Arabic (right-to-left) throughout; the visitor's choice is remembered.
+English and Arabic (right-to-left) throughout — the **العربية / English** button is at the top of every page. Phones set to Arabic open the site in Arabic; the visitor's choice is remembered. To share the Arabic version directly, add `?lang=ar` to any link (e.g. `index.html?lang=ar`, `portal.html?lang=ar`).
 
 ## Step 1 — fill in `assets/js/config.js`
 

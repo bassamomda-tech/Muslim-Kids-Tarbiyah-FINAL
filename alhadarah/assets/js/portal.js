@@ -5,7 +5,7 @@
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const mem = {}, ls = { get: k => { try { return localStorage.getItem(k); } catch (e) { return mem[k]; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { mem[k] = v; } } };
-  let lang = ls.get('alh.lang') || 'en', me = null, mode = null, childId = ls.get('alh.child') || null, cache = {}, token = 0;
+  let lang = (function () { try { const q = (location.search.match(/[?&]lang=(ar|en)\b/) || [])[1]; if (q) { localStorage.setItem('alh.lang', q); return q; } const s = localStorage.getItem('alh.lang'); if (s) return s; } catch (e) {} return /^ar\b/i.test(navigator.language || '') ? 'ar' : 'en'; })(), me = null, mode = null, childId = ls.get('alh.child') || null, cache = {}, token = 0;
   const T = (s, ...a) => { let t = (lang === 'ar' && window.ALH_AR && window.ALH_AR[s]) || s; if (lang === 'ar' && t === s && window.ALH_MISS) window.ALH_MISS.add(s); a.forEach((v, i) => { t = t.replace('{' + i + '}', v); }); return t; };
 
   /* ---------- small helpers ---------- */

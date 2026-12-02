@@ -3,8 +3,8 @@
   const C = window.ALH, CAL = window.ALH_CAL;
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  let lang = 'en';
-  try { lang = localStorage.getItem('alh.lang') || 'en'; } catch (e) {}
+  /* ?lang=ar in a link, then the visitor's last choice, then the device language */
+  let lang = (function () { try { const q = (location.search.match(/[?&]lang=(ar|en)\b/) || [])[1]; if (q) { localStorage.setItem('alh.lang', q); return q; } const s = localStorage.getItem('alh.lang'); if (s) return s; } catch (e) {} return /^ar\b/i.test(navigator.language || '') ? 'ar' : 'en'; })();
   const L = (en, ar) => (lang === 'ar' ? ar : en);
 
   /* ---------- dates ---------- */
