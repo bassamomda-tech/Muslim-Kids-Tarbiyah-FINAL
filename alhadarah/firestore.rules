@@ -1,0 +1,143 @@
+// Alhadarah Academy portal — Firestore security rules (LIVE mode).
+// Deploy with:  firebase deploy --only firestore:rules      (see SETUP.md)
+// Roles live in /users/{uid}.role : 'pending' | 'parent' | 'teacher' | 'admin'
+//   parent  → sees only the children listed in their childIds
+//   teacher → sees only the classes listed in their classIds
+//   admin   → school office, sees everything
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function me() { return get(/databases/$(database)/documents/users/$(request.auth.uid)).data; }
+    function role() { return signedIn() && exists(/databases/$(database)/documents/users/$(request.auth.uid)) ? me().role : 'none'; }
+    function isAdmin() { return role() == 'admin'; }
+    function isTeacher() { return role() == 'teacher'; }
+    function isStaff() { return isAdmin() || isTeacher(); }
+    function isMember() { return role() in ['parent', 'teacher', 'admin']; }
+    function myChild(studentId) { return role() == 'parent' && studentId in me().childIds; }
+    function myClass(classId) { return isTeacher() && classId in me().classIds; }
+    // a record about one student: visible to that child's parents, the class teacher and the office
+    function canSee(d) { return isAdmin() || myClass(d.classId) || myChild(d.studentId); }
+    function staffFor(d) { return isAdmin() || myClass(d.classId); }
+    // a parent writing about their own child must use the child's real class (so the right teacher sees it)
+    function kidClass(studentId) { return get(/databases/$(database)/documents/students/$(studentId)).data.classId; }
+    function familyWrite(d) { return myChild(d.studentId) && d.classId == kidClass(d.studentId); }
+
+    // Accounts. Anyone may create their OWN account document, but only as 'pending' with nothing linked.
+    match /users/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isAdmin());
+      allow create: if signedIn() && request.auth.uid == uid && request.resource.data.role == 'pending'
+                    && request.resource.data.childIds.size() == 0 && request.resource.data.classIds.size() == 0;
+      allow update, delete: if isAdmin();
+    }
+
+    match /classes/{id}       { allow read: if isMember(); allow write: if isAdmin(); }
+    match /announcements/{id} { allow read: if isMember(); allow write: if isAdmin() || (isTeacher() && request.resource.data.audience in me().classIds);
+                                allow delete: if isStaff(); }
+    match /lessons/{id}       { allow read: if isMember(); allow create, update: if staffFor(request.resource.data); allow delete: if staffFor(resource.data); }
+    match /homework/{id}      { allow read: if isMember(); allow create, update: if staffFor(request.resource.data); allow delete: if staffFor(resource.data); }
+
+    match /students/{id} {
+      allow read: if isAdmin() || myClass(resource.data.classId) || myChild(id);
+      allow write: if isAdmin();
+    }
+
+    match /attendance/{id} { allow read: if canSee(resource.data); allow create, update: if staffFor(request.resource.data); allow delete: if isAdmin(); }
+    // Fees: set by the office. A parent may only add "I have paid" (claimed + claimNote) to their own child's fee.
+    match /fees/{id} {
+      allow read: if isAdmin() || myChild(resource.data.studentId);
+      allow create, delete: if isAdmin();
+      allow update: if isAdmin() || (myChild(resource.data.studentId) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['claimed', 'claimNote'])
+                    && request.resource.data.claimNote is string && request.resource.data.claimNote.size() <= 300);
+    }
+
+    // Child details completed by the parent (contacts, medical, consents). Office and class teacher can read.
+    match /profiles/{studentId} {
+      allow read: if canSee(resource.data);
+      allow create, update: if isAdmin() || (familyWrite(request.resource.data) && request.resource.data.studentId == studentId
+                    && request.resource.data.byUid == request.auth.uid && request.resource.data.keys().size() < 80);
+      allow delete: if isAdmin();
+    }
+
+    // Forms the office sends to parents (consent, trips, surveys) and the replies, one per child.
+    match /forms/{id} { allow read: if isMember(); allow write: if isAdmin(); }
+    match /formResponses/{id} {
+      allow read: if canSee(resource.data);
+      allow create, update: if isAdmin() || (familyWrite(request.resource.data) && id == request.resource.data.formId + '_' + request.resource.data.studentId
+                    && request.resource.data.byUid == request.auth.uid
+                    && get(/databases/$(database)/documents/forms/$(request.resource.data.formId)).data.status == 'open');
+      allow delete: if isAdmin();
+    }
+
+    // School settings (payment details shown to parents).
+    match /settings/{id} { allow read: if isMember(); allow write: if isAdmin(); }
+
+    // Online games between two students. Only first names + class are stored; there is no chat.
+    //  create: a family opens a game for their own child · join: another family's child takes seat b
+    //  move:   the player whose turn it is appends exactly one move · end: a player resigns / cancels / finishes
+    match /matches/{id} {
+      function same(f) { return request.resource.data[f] == resource.data[f]; }
+      function player() { return myChild(resource.data.a) || myChild(resource.data.b); }
+      function turnOf() { return resource.data.moves.size() % 2 == 0 ? resource.data.a : resource.data.b; }
+      allow read: if isMember();
+      allow create: if myChild(request.resource.data.a) && request.resource.data.status == 'waiting' && request.resource.data.b == ''
+                    && request.resource.data.moves.size() == 0 && request.resource.data.keys().size() < 20;
+      allow update: if same('a') && same('game') && same('code') && (
+                       (resource.data.status == 'waiting' && request.resource.data.status == 'playing' && myChild(request.resource.data.b)
+                          && request.resource.data.moves.size() == 0)
+                    || (resource.data.status == 'playing' && myChild(turnOf()) && same('b') && request.resource.data.status in ['playing', 'done']
+                          && request.resource.data.moves.size() == resource.data.moves.size() + 1)
+                    || (player() && same('b') && request.resource.data.moves == resource.data.moves
+                          && ((resource.data.status == 'playing' && request.resource.data.status == 'done')
+                           || (resource.data.status == 'waiting' && request.resource.data.status == 'cancelled' && myChild(resource.data.a))))
+                    || isAdmin());
+      allow delete: if isStaff();
+    }
+
+    // Reading clubs: the office runs the clubs, teachers add books, students log their reading.
+    match /clubs/{id} { allow read: if isMember(); allow write: if isAdmin(); }
+    match /books/{id} { allow read: if isMember(); allow write: if isStaff(); }
+    match /reading/{id} {
+      allow read: if canSee(resource.data);
+      allow create, update: if staffFor(request.resource.data) || (familyWrite(request.resource.data) && id == request.resource.data.bookId + '_' + request.resource.data.studentId);
+      allow delete: if isAdmin();
+    }
+
+    // Homework handed in by the family; only staff may set the mark and feedback.
+    match /submissions/{id} {
+      allow read: if canSee(resource.data);
+      allow create: if staffFor(request.resource.data) || (myChild(request.resource.data.studentId) && request.resource.data.status == 'submitted' && !('mark' in request.resource.data));
+      allow update: if staffFor(request.resource.data) || (myChild(resource.data.studentId) && resource.data.status == 'submitted' && request.resource.data.status == 'submitted'
+                    && request.resource.data.studentId == resource.data.studentId && !('mark' in request.resource.data));
+      allow delete: if isAdmin();
+    }
+
+    // Progress: teachers record assessments, Qur'an checks, merits and reports; families may only add their own online quiz / practice scores.
+    match /progress/{id} {
+      allow read: if canSee(resource.data);
+      allow create, update: if staffFor(request.resource.data)
+                    || (myChild(request.resource.data.studentId) && request.resource.data.type in ['quiz', 'practice'] && request.resource.data.by == 'online'
+                        && request.resource.data.score is number && request.resource.data.score >= 0 && request.resource.data.score <= 20);
+      allow delete: if staffFor(resource.data);
+    }
+
+    match /absences/{id} {
+      allow read: if canSee(resource.data);
+      allow create, update: if myChild(request.resource.data.studentId) && request.resource.data.byUid == request.auth.uid;
+      allow delete: if isAdmin();
+    }
+
+    match /messages/{id} {
+      allow read: if canSee(resource.data);
+      allow create: if (staffFor(request.resource.data) || myChild(request.resource.data.studentId)) && request.resource.data.fromUid == request.auth.uid
+                    && request.resource.data.text is string && request.resource.data.text.size() < 4000;
+      allow delete: if isAdmin();
+    }
+
+    // Website forms (enrolment, enquiry, visit, volunteer): anyone may send one; only the office can read them.
+    match /applications/{id} {
+      allow create: if request.resource.data.status == 'new' && request.resource.data.keys().size() < 30;
+      allow read, update, delete: if isAdmin();
+    }
+  }
+}
