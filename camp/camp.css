@@ -270,8 +270,9 @@ th{font-weight:900;color:var(--soft);font-size:.8rem}
 .jpath div b{font-size:clamp(.8rem,1.3vw,1.1rem)}.jpath div small{opacity:.8}
 .jpath div.done{opacity:.85}.jpath div.done span{border-color:#43A574}.jpath div.on{opacity:1}.jpath div.on span{border-color:var(--gold2);transform:scale(1.35);background:var(--gold2)}
 .photo{position:fixed;inset:0;background:#000;display:grid;place-items:center;overflow:hidden}
-.photo img{max-width:100%;max-height:100%;object-fit:contain;animation:kb 12s ease-in-out forwards}
-@keyframes kb{from{transform:scale(1)}to{transform:scale(1.06)}}
+.photo img.fg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;animation:kb 12s ease-in-out forwards}
+.photo img.bg{position:absolute;inset:-5%;width:110%;height:110%;object-fit:cover;filter:blur(28px) brightness(.45);transform:scale(1.05)}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.03)}}
 .photo .cap{position:absolute;bottom:2.5rem;inset-inline:0;text-align:center;font-size:clamp(1.3rem,2.6vw,2.4rem);font-weight:900;text-shadow:0 2px 12px rgba(0,0,0,.8)}
 .celeb{position:fixed;inset:0;z-index:90;pointer-events:none;overflow:hidden;background:rgba(6,22,27,.55);display:grid;place-items:center}
 .celeb i{position:absolute;top:-5%;width:.8rem;height:1.3rem;border-radius:.2rem;animation:fall 3.2s linear infinite}
@@ -351,3 +352,6 @@ th{font-weight:900;color:var(--soft);font-size:.8rem}
 .volrow{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;justify-content:center;margin-bottom:.8rem}
 .vbtn{width:3.4rem;height:3.4rem;border-radius:50%;font-size:2rem;font-weight:900;background:var(--night);color:#fff;line-height:1}
 .vnum{min-width:2.6rem;text-align:center;font-size:1.4rem;font-weight:900}
+.tvwrap[data-v="photos"] .tvin{animation:none!important;transform:none!important;zoom:1!important}
+.photo .cap{z-index:2}
+.photo .cap{background:linear-gradient(transparent,rgba(0,0,0,.6));padding:1.2rem 0 .4rem;bottom:0!important}

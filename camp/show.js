@@ -224,6 +224,7 @@
   C.fitTV = function () {
     var w = document.querySelector('.tvwrap'), t = w && w.querySelector('.tvin');
     if (!t) return;
+    if (w.dataset.v === 'photos') { t.style.zoom = ''; w.style.paddingTop = ''; return; }   // الصور تملأ الشاشة كما هي
     t.style.zoom = ''; w.style.paddingTop = '';
     var H = window.innerHeight * 0.95, W = window.innerWidth * 0.97;
     var h = t.scrollHeight, ww = t.scrollWidth;

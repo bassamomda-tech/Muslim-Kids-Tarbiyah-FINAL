@@ -197,7 +197,7 @@
   SL.photos = function () {
     var ph = photos(); if (!ph.length) return show('<div style="font-size:6rem">📸</div><h1 class="huge">' + tx('لحظات الأسبوع', 'Moments of the week') + '</h1><p class="soft">' + tx('أضف صورًا من الهاتف: الريموت ← لحظات الأسبوع', 'Add photos from the phone: Remote → Moments') + '</p>');
     var x = ph[Math.floor(Date.now() / 12000) % ph.length];
-    return '<div class="photo"><img src="' + esc(x.u) + '" alt=""><div class="cap">📸 ' + esc(x.c || tx('لحظات الأسبوع', 'Moments of the week')) + '</div></div>';
+    return '<div class="photo"><img class="bg" src="' + esc(x.u) + '" alt=""><img class="fg" src="' + esc(x.u) + '" alt=""><div class="cap">📸 ' + esc(x.c || tx('لحظات الأسبوع', 'Moments of the week')) + '</div></div>';
   };
   setInterval(function () { if (onTV() && (rm().v === 'photos')) C.render(); }, 12000);
 
