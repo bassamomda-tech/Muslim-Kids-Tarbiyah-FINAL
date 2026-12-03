@@ -53,7 +53,7 @@
         add('17:00', '💡', 'نتعلّم شيئًا جديدًا اليوم', 'Learn something new today', 'learn', 'site');
         add('17:30', '🧹', 'أساعد في البيت', 'Help at home', 'home');
         add('18:00', '🧱', 'لعب حر', 'Free play', 'play');
-        add('19:30', '👕', 'الاستعداد لتجمّع العائلات', 'Get ready for the family gathering', 'home');
+        add('19:15', '🛁', 'الاستحمام والاستعداد لتجمّع العائلات', 'Bath and get ready for the family gathering', 'home', null, { bath: 1, alt: ['الاستعداد لتجمّع العائلات', 'Get ready for the family gathering'] });
         add('20:00', '👨‍👩‍👦‍👦', 'تجمّع العائلات', 'Families\' gathering', 'deen');
       } else {
         add('15:10', '🍎', 'الرجوع للبيت ووجبة خفيفة وراحة (بلا شاشة)', 'Home, snack and rest (no screens)', 'rest');
@@ -68,7 +68,7 @@
         add('17:45', '💡', 'نتعلّم شيئًا جديدًا اليوم', 'Learn something new today', 'learn', 'site');
         add('18:05', '🧹', big ? 'أساعد في البيت (المائدة / الغسيل / الترتيب)' : 'أساعد في البيت (ترتيب الألعاب / المائدة)', 'Help at home', 'home');
         add('18:20', '🧱', 'لعب حر', 'Free play', 'play');
-        if (lesson) { add('18:45', '🎒', 'الاستعداد لدرس القرآن', 'Get ready for the Quran lesson', 'home'); add('19:00', '📖', 'درس القرآن', 'Quran lesson', 'school'); add('20:00', '🏠', 'الرجوع وراحة', 'Back home and rest', 'rest'); }
+        if (lesson) { add('18:45', '🎒', 'الاستعداد لدرس القرآن', 'Get ready for the Quran lesson', 'home'); add('19:00', '📖', 'درس القرآن', 'Quran lesson', 'school'); }
         else add('19:00', '👨‍👩‍👦', 'وقت الأسرة: قصة صحابي / تقييم الأسرة', 'Family time: a Companion story / family scoreboard', 'deen');
       }
     } else if (sun) {
@@ -82,7 +82,7 @@
       add('17:50', '🧹', 'أساعد في البيت', 'Help at home', 'home');
       add('18:10', '💡', 'نتعلّم شيئًا جديدًا اليوم', 'Learn something new today', 'learn', 'site');
       add('18:30', '🎒', 'تجهيز حقيبة المدرسة ليوم الاثنين', 'Pack the school bag for Monday', 'home');
-      if (lesson) { add('19:00', '📖', 'درس القرآن', 'Quran lesson', 'school'); add('20:00', '🏠', 'الرجوع وراحة', 'Back home and rest', 'rest'); }
+      if (lesson) { add('19:00', '📖', 'درس القرآن', 'Quran lesson', 'school'); }
       else add('19:00', '📚', 'قصة هادئة مع الأسرة', 'A calm story with the family', 'learn');
     } else if (sat) {
       add('07:45', '🥞', 'فطور الأسرة', 'Family breakfast', 'home');
@@ -92,10 +92,12 @@
       add('16:00', '🍽️', 'الغداء', 'Lunch', 'home');
       add('17:00', '😌', 'راحة', 'Rest', 'rest');
       add('17:45', '💡', 'نتعلّم شيئًا جديدًا اليوم', 'Learn something new today', 'learn', 'site');
-      if (lesson) { add('18:45', '🎒', 'الاستعداد لدرس القرآن', 'Get ready for the Quran lesson', 'home'); add('19:00', '📖', 'درس القرآن', 'Quran lesson', 'school'); add('20:00', '🏠', 'الرجوع وراحة', 'Back home and rest', 'rest'); }
+      if (lesson) { add('18:45', '🎒', 'الاستعداد لدرس القرآن', 'Get ready for the Quran lesson', 'home'); add('19:00', '📖', 'درس القرآن', 'Quran lesson', 'school'); }
       else add('19:00', '🏆', 'مجلس الأسرة وتقييم الأسبوع', 'Family circle and the weekly scoreboard', 'deen');
     }
-    if (!fri) add('20:30', '🛁', big ? 'الاستحمام والأسنان وتجهيز الغد' : 'الاستحمام والأسنان', big ? 'Bath, teeth and get ready for tomorrow' : 'Bath and teeth', 'home');
+    if (sun) add('20:00', '🤝', 'مجلس الأسرة الأسبوعي: نتكلّم عن أي مشكلة ونحلّها معًا', 'Weekly family meeting: talk about any problem and solve it together', 'deen');
+    else if (!fri) add('20:00', '🎙️', 'المقرأة (نصف ساعة)', 'Maqra\'a — Quran circle (30 minutes)', 'deen');
+    if (!fri) add('20:30', '🛁', big ? 'الاستحمام والأسنان وتجهيز الغد' : 'الاستحمام والأسنان', big ? 'Bath, teeth and get ready for tomorrow' : 'Bath and teeth', 'home', null, { bath: 1, alt: big ? ['الأسنان والوضوء وتجهيز الغد', 'Teeth, wudu and get ready for tomorrow'] : ['الأسنان والوضوء', 'Teeth and wudu'] });
     add('21:00', '📚', 'قصة وأذكار النوم', 'Story and bedtime adhkar', 'deen');
     add('21:30', '😴', 'النوم', 'Sleep', 'rest');
     return a;
@@ -119,9 +121,9 @@
     add(['maghrib', 5], '🕌', 'يقلّد الصلاة بجانب بابا', 'Copies the prayer next to Dad', 'deen');
     add('17:00', '🧹', 'يساعد في ترتيب الألعاب', 'Helps tidy the toys', 'home');
     add('17:30', '🎶', 'أناشيد وكتاب صور', 'Nasheeds and a picture book', 'learn');
-    if (wd === 5) add('20:00', '👨‍👩‍👦‍👦', 'تجمّع العائلات', 'Families\' gathering', 'deen');
-    else add('19:45', '🛁', 'الاستحمام', 'Bath', 'home');
-    add('20:15', '📚', 'قصة و«باسمك اللهم أموت وأحيا»', 'Story and «Bismika Allahumma»', 'deen');
+    if (wd === 5) { add('19:15', '🛁', 'الاستحمام', 'Bath', 'home', null, { bath: 1, alt: ['غسل الوجه والأسنان', 'Wash face and teeth'] }); add('20:00', '👨‍👩‍👦‍👦', 'تجمّع العائلات', 'Families\' gathering', 'deen'); add('20:20', '📚', '«باسمك اللهم أموت وأحيا»', '«Bismika Allahumma»', 'deen'); }
+    else if (wd === 0) { add('19:30', '🛁', 'الاستحمام', 'Bath', 'home', null, { bath: 1, alt: ['غسل الوجه والأسنان', 'Wash face and teeth'] }); add('19:45', '📚', 'قصة و«باسمك اللهم أموت وأحيا»', 'Story and «Bismika Allahumma»', 'deen'); add('20:00', '🤝', 'مجلس الأسرة الأسبوعي (يجلس معنا قليلًا)', 'Weekly family meeting (sits with us a little)', 'deen'); }
+    else { add('19:45', '🛁', 'الاستحمام', 'Bath', 'home', null, { bath: 1, alt: ['غسل الوجه والأسنان', 'Wash face and teeth'] }); add('20:15', '📚', 'قصة و«باسمك اللهم أموت وأحيا»', 'Story and «Bismika Allahumma»', 'deen'); }
     add('20:30', '😴', 'النوم', 'Sleep', 'rest');
     return a;
   }
@@ -132,12 +134,17 @@
     if (o && Object.keys(o).length) return Object.keys(o).map(function (id) { return Object.assign({ id: id }, o[id]); }).filter(function (x) { return x && x.n; });
     return day(kid.tier || 'big', +String(dt).slice(1) || 0).map(function (x, i) { return Object.assign({ id: 'x' + i }, x); });
   }
+  function bathDay(kid, d) {   // الاستحمام يومًا بعد يوم، وبالتناوب بين الأطفال
+    var n = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5), ks = C.kids(), i = Math.max(0, ks.map(function (k) { return k.id; }).indexOf(kid.id));
+    return (n + i) % 2 === 0;
+  }
   function timed(kid, d) {
     d = d || new Date(); var t = C.times && C.times(d), list = items(kid, dtype(d));
     var out = list.map(function (x) {
       var at = null;
       if (x.p) { at = t && t[x.p] ? new Date(+t[x.p] + (+x.o || 0) * 60e3) : null; }
       else { var m = /^(\d{1,2}):(\d{2})$/.exec(x.t || ''); if (m) at = new Date(d.getFullYear(), d.getMonth(), d.getDate(), +m[1], +m[2]); }
+      if (at && x.bath && !bathDay(kid, d)) x = Object.assign({}, x, { n: x.alt || x.n, ic: '🪥' });
       return at ? Object.assign({ at: at }, x) : null;
     }).filter(Boolean).sort(function (a, b) { return a.at - b.at; });
     var blocks = [], bed = out.filter(function (x) { return x.k === 'rest' && /😴/.test(x.ic) && !x.p; }).pop();
