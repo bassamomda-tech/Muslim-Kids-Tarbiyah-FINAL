@@ -159,7 +159,7 @@
     });
   }
   function nowOf(kid) { var l = timed(kid), n = new Date(), c = -1; l.forEach(function (x, i) { if (x.at <= n) c = i; }); return { l: l, c: c }; }
-  C.routine = { timed: timed, nowOf: nowOf, PROG: PROG, TIERPROG: TIERPROG };
+  C.routine = { timed: timed, nowOf: nowOf, bathDay: bathDay, PROG: PROG, TIERPROG: TIERPROG };
 
   /* ══════════ شريحة التلفاز: ماذا يفعل كل بطل الآن؟ ══════════ */
   TV.SL.kids = function () {
