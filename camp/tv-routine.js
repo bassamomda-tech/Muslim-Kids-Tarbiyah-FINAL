@@ -25,7 +25,7 @@
   var SCREEN = { big: 60, mid: 30, small: 20 };   // دقائق شاشة تعليمية يوميًا كحد أقصى (توصية الصحة العالمية: أقل من ساعة لمن هم دون ٥ سنوات)
 
   /* ── الجدول الافتراضي: يوم مختلف لكل يوم في الأسبوع (الأحد=٠ … السبت=٦) حسب التزامات الأسرة ──
-     المدرسة الإنجليزية ٨:٤٥–٣:٠٠ (الجمعة حتى ١٢:٠٠) · مدرسة العربي الأحد ١٠–٤ مع الطريق · درس القرآن: الكبير الأحد والأربعاء، الأوسط السبت والأربعاء ٧ مساءً
+     المدرسة الإنجليزية ٨:٠٠–٣:٠٠ (الجمعة حتى ١٢:٠٠) · مدرسة العربي الأحد ١٠–٤ مع الطريق · درس القرآن: الكبير الأحد والأربعاء، الأوسط السبت والأربعاء ٧ مساءً
      الغداء ٤:٠٠ · الصحيان ٧:٠٠ · النوم ٩:٣٠ · الجمعة: الجمعة بعد المدرسة وتجمّع العائلات ٨ مساءً · السبت: فسحة الأسبوع */
   function I(t, ic, ar, en, k, pg, x) { var o = { ic: ic, n: [ar, en], k: k }; if (typeof t === 'string') o.t = t; else { o.p = t[0]; o.o = t[1] || 0; } if (pg) o.pg = pg; return x ? Object.assign(o, x) : o; }
   var PN = { dhuhr: ['الظهر', 'Dhuhr'], asr: ['العصر', 'Asr'], maghrib: ['المغرب', 'Maghrib'], isha: ['العشاء', 'Isha'] };
@@ -38,10 +38,10 @@
     add('07:05', '🕌', big ? 'صلاة الفجر قبل الشروق' : 'الفجر بجانب بابا', big ? 'Fajr before sunrise' : 'Fajr next to Dad', 'deen', null, { cond: 'fajr' });
     ['dhuhr', 'asr', 'maghrib', 'isha'].forEach(function (k) { if (fri && k === 'dhuhr') return; add([k, 5], '🕌', big ? 'صلاة ' + PN[k][0] : PN[k][0] + ' بجانب بابا', big ? PN[k][1] + ' prayer' : PN[k][1] + ' next to Dad', 'deen'); });
     if (school) {
-      add('07:15', '🛏️', big ? 'رتّب سريرك والبس وحدك' : 'البس واغسل أسنانك', big ? 'Make your bed and get dressed' : 'Get dressed and brush teeth', 'home');
-      add('07:35', '🥣', 'الفطور', 'Breakfast', 'home');
-      add('08:20', '🎒', 'الحقيبة والحذاء والذهاب للمدرسة', 'Bag, shoes and off to school', 'home');
-      add('08:45', '🏫', fri ? 'المدرسة (حتى ١٢:٠٠)' : 'المدرسة (حتى ٣:٠٠)', fri ? 'School (until 12:00)' : 'School (until 3:00)', 'school');
+      add('07:10', '🛏️', big ? 'رتّب سريرك والبس وحدك' : 'البس واغسل أسنانك', big ? 'Make your bed and get dressed' : 'Get dressed and brush teeth', 'home');
+      add('07:20', '🥣', 'الفطور', 'Breakfast', 'home');
+      add('07:40', '🎒', 'الحقيبة والحذاء والذهاب للمدرسة', 'Bag, shoes and off to school', 'home');
+      add('08:00', '🏫', fri ? 'المدرسة (حتى ١٢:٠٠)' : 'المدرسة (حتى ٣:٠٠)', fri ? 'School (until 12:00)' : 'School (until 3:00)', 'school');
       if (fri) {
         add('12:05', '🚿', 'غُسل الجمعة والطيب واللبس النظيف', 'Friday ghusl, perfume and clean clothes', 'deen');
         add('12:30', '🕌', 'صلاة الجمعة مع بابا', 'Jumu\'ah prayer with Dad', 'deen');
@@ -105,8 +105,8 @@
   function small(wd) {   // الصغير في البيت مع ماما
     var a = [], add = function () { a.push(I.apply(null, arguments)); }, school = wd >= 1 && wd <= 5;
     add('07:00', '☀️', 'الاستيقاظ وحضن الصباح', 'Wake up and a morning cuddle', 'rest');
-    add('07:35', '🥣', 'الفطور مع الإخوة', 'Breakfast with his brothers', 'home');
-    if (school) add('08:20', '🚶', 'نوصّل الإخوة للمدرسة', 'Walk his brothers to school', 'play');
+    add('07:20', '🥣', 'الفطور مع الإخوة', 'Breakfast with his brothers', 'home');
+    if (school) add('07:40', '🚶', 'نوصّل الإخوة للمدرسة', 'Walk his brothers to school', 'play');
     if (wd === 6) add('10:00', '🌳', 'فسحة الأسبوع 🎉', 'The weekly outing 🎉', 'play');
     else {
       add('09:30', '🧩', 'لعب وتعلّم مع ماما (كلمات، ألوان، أرقام)', 'Play and learn with Mum (words, colours, numbers)', 'learn', 'thp');
