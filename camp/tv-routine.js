@@ -173,6 +173,31 @@
   };
   TV.SLIDES.push(['kids', '📋', ['جدول الأبطال', 'Heroes\' schedule']]);
 
+
+  /* ══════════ موجز اليوم: الجدول والمكافآت يظهران وحدهما ٧:٤٥ صباحًا و٤:٠٠ عصرًا و٩:٠٠ مساءً لمدة ١٠ دقائق ══════════ */
+  var BRIEF = [[7, 45, ['☀️ موجز الصباح', '☀️ Morning briefing']], [16, 0, ['🌤️ موجز العصر', '🌤️ Afternoon briefing']], [21, 0, ['🌙 موجز المساء', '🌙 Evening briefing']]];
+  function briefNow(d) { d = d || new Date(); var m = d.getHours() * 60 + d.getMinutes(); for (var i = 0; i < BRIEF.length; i++) { var s0 = BRIEF[i][0] * 60 + BRIEF[i][1]; if (m >= s0 && m < s0 + 10) return BRIEF[i]; } return null; }
+  TV.SL.brief = function () {
+    var ks = C.kids(), b = briefNow() || BRIEF[0], dk = C.dkey();
+    return '<div class="show"><div class="pill big">' + esc(L(b[2])) + ' · ' + h.hm(new Date()) + '</div><div class="rtrow">' + ks.map(function (k) {
+      var s = nowOf(k), c = s.l[s.c], nx = s.l.slice(s.c + 1, s.c + 3), ms = C.missionsFor(k, new Date()), lg = ((S.state.log || {})[dk] || {})[k.id] || {};
+      var max = ms.reduce(function (a, m) { return a + m.s; }, 0), got = ms.reduce(function (a, m) { return a + ((lg[m.id] || {}).s === 'a' ? m.s : 0); }, 0);
+      var left = ms.filter(function (m) { return !lg[m.id]; }), pend = ms.filter(function (m) { return (lg[m.id] || {}).s === 'p'; }).length;
+      return '<div class="rtc"><div class="rth"><span class="av">' + esc(k.avatar) + '</span><b>' + esc(k.name) + '</b></div>' +
+        (c ? '<div class="rtnow" style="font-size:clamp(1rem,2vw,1.6rem)"><span class="ic" style="font-size:2.2rem">' + c.ic + '</span> ' + esc(L(c.n)) + '</div>' : '') +
+        nx.map(function (x) { return '<div class="rtnx"><b>' + h.hm(x.at) + '</b> ' + x.ic + ' ' + esc(L(x.n)) + '</div>'; }).join('') +
+        (ms.length ? '<div class="fbar" style="margin-top:.6rem"><i style="width:' + Math.max(4, Math.round(got / Math.max(1, max) * 100)) + '%"></i></div><b class="fpts">⭐ ' + N(got) + ' / ' + N(max) + (pend ? ' <small>(' + N(pend) + ' ' + tx('بانتظار الاعتماد', 'awaiting approval') + ')</small>' : '') + '</b>' +
+          (left.length ? '<div class="rtleft">' + left.slice(0, 6).map(function (m) { return '<span>☐ ' + esc(L(m.n)) + '</span>'; }).join('') + (left.length > 6 ? '<span>+' + N(left.length - 6) + '</span>' : '') + '</div>' : '<div class="rtnx">🎉 ' + tx('أنجز كل مهامه!', 'All tasks done!') + '</div>') : '') + '</div>';
+    }).join('') + '</div></div>';
+  };
+  TV.SLIDES.push(['brief', '📝', ['موجز اليوم', 'Daily briefing']]);
+  var basePick = TV.pick;
+  TV.pick = function (v, r) {
+    if (v === 'media' || v === 'lesson' || v === 'timer' || v === 'quran') return v;   // ما يشغّله الأب لا يُقاطَع
+    if (briefNow() && !(r && r.at && Date.now() - r.at < 5 * 60e3)) return 'brief';
+    return basePick ? basePick(v, r) : v;
+  };
+
   /* ══════════ الوضع المرشد: التلفاز هادئ، يتغيّر كل ٣ دقائق، ويعرض المهم فقط ══════════ */
   function guide() { return ((S.state.family || {}).tvMode || 'guide') === 'guide'; }
   TV.rotList = function () {
