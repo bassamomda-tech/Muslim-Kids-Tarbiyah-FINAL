@@ -8,8 +8,8 @@
   var L = h.L, N = h.N, esc = h.esc, toast = h.toast, tx = TV.tx, rm = TV.rm, setR = TV.setR;
 
   var CH = {
-    makkah: { n: ['📺 الحرم المكي — قناة القرآن الكريم', '📺 Makkah — Saudi Quran TV'], u: 'https://www.youtube.com/channel/UCos52azQNBgW63_9uDJoPDA' },
-    madinah: { n: ['📺 المسجد النبوي — قناة السنة النبوية', '📺 Madinah — Saudi Sunnah TV'], u: 'https://www.youtube.com/channel/UCROKYPep-UuODNwyipe6JMw' }
+    makkah: { n: ['📺 الحرم المكي — قناة القرآن الكريم', '📺 Makkah — Saudi Quran TV'], u: 'https://www.youtube.com/live/IsJTAdC3-Jw' },
+    madinah: { n: ['📺 المسجد النبوي — قناة السنة النبوية', '📺 Madinah — Saudi Sunnah TV'], u: 'https://www.youtube.com/live/10aUPlTW8wQ' }
   };
   var AD = {
     sabah: { n: ['📿 أذكار الصباح — مشاري العفاسي', '📿 Morning adhkar — Mishary Alafasy'], u: 'https://archive.org/download/adhkar-sabah-wa-masa-efassi/AdhkarSabah_Efassi.mp3', d: 20 },
