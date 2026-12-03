@@ -43,7 +43,7 @@
       add('07:40', '🎒', 'الحقيبة والحذاء والذهاب للمدرسة', 'Bag, shoes and off to school', 'home');
       add('08:00', '🏫', fri ? 'المدرسة (حتى ١٢:٠٠)' : 'المدرسة (حتى ٣:٠٠)', fri ? 'School (until 12:00)' : 'School (until 3:00)', 'school');
       if (fri) {
-        add('12:05', '🚿', 'غُسل الجمعة والطيب واللبس النظيف', 'Friday ghusl, perfume and clean clothes', 'deen');
+        add('12:05', '🚿', 'تغيير ملابس المدرسة: غُسل الجمعة والطيب واللبس النظيف', 'Change out of uniform: Friday ghusl, perfume and clean clothes', 'deen');
         add('12:30', '🕌', 'صلاة الجمعة مع بابا', 'Jumu\'ah prayer with Dad', 'deen');
         add('13:45', '📖', big ? 'سورة الكهف (أو جزء منها)' : 'نسمع سورة الكهف', big ? 'Surat al-Kahf (or part of it)' : 'Listen to Surat al-Kahf', 'deen');
         add('14:15', '⚽', 'راحة ولعب', 'Rest and play', 'play');
@@ -56,7 +56,8 @@
         add('19:15', '🛁', 'الاستحمام والاستعداد لتجمّع العائلات', 'Bath and get ready for the family gathering', 'home', null, { bath: 1, alt: ['الاستعداد لتجمّع العائلات', 'Get ready for the family gathering'] });
         add('20:00', '👨‍👩‍👦‍👦', 'تجمّع العائلات', 'Families\' gathering', 'deen');
       } else {
-        add('15:10', '🍎', 'الرجوع للبيت ووجبة خفيفة وراحة (بلا شاشة)', 'Home, snack and rest (no screens)', 'rest');
+        add('15:05', '👕', 'الرجوع للبيت: تغيير ملابس المدرسة والوضوء', 'Home: change out of school uniform and make wudu', 'home');
+        add('15:20', '🍎', 'وجبة خفيفة وراحة (بلا شاشة)', 'Snack and rest (no screens)', 'rest');
         if (big) add('15:30', '🌙', 'واجب القرآن (٣٠ دقيقة)', 'Quran homework (30 minutes)', 'deen', 'khatma');
         else add('15:30', '🔤', 'الحروف وكتاب مع ماما أو بابا (١٠ دقائق)', 'Phonics and a book with Mum or Dad (10 minutes)', 'learn', 'tym');
         add('16:00', '🍽️', 'الغداء مع الأسرة', 'Family lunch', 'home');
@@ -76,7 +77,8 @@
       add('08:15', '🛏️', 'ترتيب الغرفة وتجهيز حقيبة مدرسة العربي', 'Tidy the room and pack the Arabic school bag', 'home');
       add('09:30', '🚌', 'الطريق إلى مدرسة العربي', 'On the way to Arabic school', 'school');
       add('10:00', '🏫', 'مدرسة العربي (حتى ٤:٠٠ مع الطريق)', 'Arabic school (until 4:00 with travel)', 'school');
-      add('16:00', '🍽️', 'الرجوع والغداء مع الأسرة', 'Home and family lunch', 'home');
+      add('16:00', '👕', 'الرجوع: تغيير الملابس والوضوء', 'Home: change clothes and make wudu', 'home');
+      add('16:15', '🍽️', 'الغداء مع الأسرة', 'Family lunch', 'home');
       add('16:45', '😌', 'راحة', 'Rest', 'rest');
       if (big) add('17:15', '🌙', 'واجب القرآن (٣٠ دقيقة)', 'Quran homework (30 minutes)', 'deen', 'khatma');
       add('17:50', '🧹', 'أساعد في البيت', 'Help at home', 'home');
@@ -151,9 +153,22 @@
     }).filter(Boolean).sort(function (a, b) { return a.at - b.at; });
     var blocks = [], bed = out.filter(function (x) { return x.k === 'rest' && /😴/.test(x.ic) && !x.p; }).pop();
     out.forEach(function (x, i) { if (x.k === 'school') { var nx = out.slice(i + 1).filter(function (y) { return y.k !== 'school' && !y.p; })[0]; blocks.push([+x.at, nx ? +nx.at : +x.at + 60 * 60e3]); } });
+    var seenEnd = {};
+    blocks.forEach(function (b) {   // الصلوات التي دخل وقتها في المدرسة تُصلّى عند الرجوع، بالترتيب
+      if (seenEnd[b[1]]) return; seenEnd[b[1]] = 1;
+      var miss = out.filter(function (x) { return x.p && +x.at >= b[0] && +x.at < b[1] + 20 * 60e3 && (!bed || x.at < bed.at); });   // ومعها صلاة تدخل بعد الرجوع مباشرة، حتى تُصلّى بالترتيب
+      if (!miss.some(function (x) { return +x.at < b[1]; })) return;
+      if (!miss.length || b[1] - b[0] < 90 * 60e3) return;   // درس القرآن القصير: الصلاة قبله أو بعده كالمعتاد
+      miss.forEach(function (x) { x.merged = 1; });
+      var names = miss.map(function (x) { return PN[x.p] || [x.p, x.p]; }), big = kid.tier === 'big';
+      out.push({ at: new Date(b[1] + 10 * 60e3), ic: '🕌', k: 'deen', id: 'miss' + b[0],
+        n: [(big ? 'صلِّ ما دخل وقته في المدرسة: ' : 'نصلّي معًا ما دخل وقته في المدرسة: ') + names.map(function (n) { return n[0]; }).join(' ثم '), (big ? 'Pray what came in at school: ' : 'Pray together what came in at school: ') + names.map(function (n) { return n[1]; }).join(' then ')] });
+    });
+    out.sort(function (a, b) { return a.at - b.at; });
     return out.filter(function (x) {   // صلاة وقت المدرسة أو الدرس أو بعد النوم تُخفى، والفجر يظهر فقط إن كان قبل الشروق
       if (x.cond === 'fajr') return !!(t && t.sunrise && +t.sunrise > +x.at + 10 * 60e3);
       if (!x.p) return true;
+      if (x.merged) return false;
       if (blocks.some(function (b) { return +x.at >= b[0] && +x.at < b[1]; })) return false;
       if (bed && x.at > bed.at) return false; return true;
     });
