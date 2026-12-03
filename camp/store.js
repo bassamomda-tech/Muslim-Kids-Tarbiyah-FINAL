@@ -110,7 +110,7 @@
   C.kid = function (id) { var k = (S.state.kids || {})[id]; return k ? Object.assign({ id: id }, k) : null; };
   C.missionsFor = function (kid, date) {
     var wd = (date || new Date()).getDay();
-    return (C.MISSIONS[kid.tier] || []).filter(function (m) { return m.days.indexOf(wd) >= 0; });
+    return (C.MISSIONS[kid.tier] || []).filter(function (m) { return m.days.indexOf(wd) >= 0 && (m.when !== 'bath' || !C.routine || C.routine.bathDay(kid, date || new Date())); });
   };
   function mstars(tier, mid) { var l = C.MISSIONS[tier] || []; for (var i = 0; i < l.length; i++) if (l[i].id === mid) return l[i].s; return 0; }
 

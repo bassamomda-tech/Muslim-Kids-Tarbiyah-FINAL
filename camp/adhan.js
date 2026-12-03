@@ -61,7 +61,7 @@
     au.play().catch(function () { overlay(k, true); });
   }
   au.addEventListener('ended', function () { setTimeout(close, 60000); });     // تبقى دعاء ما بعد الأذان دقيقة
-  function close() { playing = null; try { au.pause(); } catch (e) { } if (box) box.style.display = 'none'; }
+  function close() { var was = playing; playing = null; try { au.pause(); } catch (e) { } if (box) box.style.display = 'none'; if (was) try { window.dispatchEvent(new CustomEvent('camp-adhan-end')); } catch (e) { } }
   A.adhanPlay = function () { au.play().then(function () { overlay(playing || 'dhuhr', false); }, function () { toast('🔇'); }); };
   A.adhanStop = close;
   A.adhanTest = function () { play('dhuhr', true); };

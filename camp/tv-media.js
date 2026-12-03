@@ -72,7 +72,8 @@
   }
   S.on(function () { syncMedia(); runCmd(); });
   window.addEventListener('hashchange', syncMedia);
-  window.addEventListener('camp-adhan', function () { ytCmd('pauseVideo'); var el = mediaEl(); if (el) el.pause(); });   // الأذان يوقف المقطع
+  window.addEventListener('camp-adhan', function () { ytCmd('pauseVideo'); var el = mediaEl(); if (el) el.pause(); });
+  window.addEventListener('camp-adhan-end', function () { ytCmd('playVideo'); var el = mediaEl(); if (el) el.play().catch(function () { }); });   // بعد الأذان يكمل   // الأذان يوقف المقطع
   /* التلفاز يخبر الهاتف هل Fully متاح */
   setTimeout(function () { if (TV.onTV() && S.user && S.sync === 'on') { var has = !!FULLY(); if ((S.state.tvcaps || {}).fully !== has) S.set(['tvcaps'], { fully: has, t: Date.now() }); } }, 15000);
 
@@ -96,17 +97,18 @@
   }
   function schedTick() {
     if (!TV.onTV() || !S.user || S.sync !== 'on') return;
+    if (C.program && C.program.busy()) return;   // الأذكار وموجز اليوم لها الأولوية
     var now = Date.now(), r = rm(), m = r.media || {}, act = null;
     scheds().forEach(function (e) { if (!act && e.on !== false && parse(e.u)) { var w = winOf(e, now); if (w) act = { e: e, w: w }; } });
     if (m.sched && (!act || act.w.key !== m.sched)) {           // انتهى وقت البثّ المجدول: نعود للشاشة
-      if (r.v === 'media') { setR('media', {}); setR('v', 'home'); }
+      if (r.v === 'media') { S.set(['remote', 'media'], {}); S.set(['remote', 'v'], 'home'); }
       return;
     }
     if (!act) return;
     var k = 'camp-sch-' + act.w.key; try { if (localStorage.getItem(k)) return; } catch (x) { }
     if (r.v === 'media' && m.t && !m.sched && now - m.t < 15 * 60e3) return;   // الأب يشغّل شيئًا الآن بنفسه: لا نقاطعه
     try { localStorage.setItem(k, '1'); } catch (x) { }
-    setR('media', { u: act.e.u, n: '⏰ ' + (act.e.n || ''), loop: false, t: now, sched: act.w.key }); setR('v', 'media');
+    S.set(['remote', 'media'], { u: act.e.u, n: '⏰ ' + (act.e.n || ''), loop: false, t: now, sched: act.w.key }); S.set(['remote', 'v'], 'media');
   }
   setInterval(schedTick, 20e3); setTimeout(schedTick, 8000);
 

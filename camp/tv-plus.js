@@ -232,7 +232,7 @@
   X.hero = function () { var x = rm().hero || {}; return '<div class="card"><div class="form"><label>' + tx('البطل', 'Hero') + '<select data-k="hr-k">' + kids().map(function (k) { return '<option value="' + k.id + '"' + (x.k === k.id ? ' selected' : '') + '>' + esc(k.avatar) + ' ' + esc(k.name) + '</option>'; }).join('') + '</select></label><label>' + tx('لماذا؟', 'Why?') + '<input type="text" data-k="hr-w" maxlength="90" value="' + esc(x.why || '') + '" placeholder="' + tx('سامح أخاه وساعد أمه دون أن يُطلب منه', 'Forgave his brother and helped Mum without being asked') + '"></label></div>' + row(btn('pHero', '🏅 ' + tx('أعلن على التلفاز', 'Announce on the TV'), 'gold')) + '</div>'; };
   X.photos = function () {
     var ph = photos();
-    return '<div class="card"><p class="muted">' + tx('الصور تُحفظ في حساب الأسرة الخاص ولا يراها غيركم.', 'Photos are saved in your private family account only.') + '</p><div class="form"><label>' + tx('الصورة', 'Photo') + '<input type="file" accept="image/*" data-k="ph-f"></label><label>' + tx('تعليق', 'Caption') + '<input type="text" data-k="ph-c" maxlength="60"></label></div>' + row(btn('pPhoto', '📤 ' + tx('ارفع واعرض', 'Upload and show'), 'gold')) + '</div>' +
+    return '<div class="card"><p class="muted">' + tx('الصور تُحفظ في حساب الأسرة الخاص ولا يراها غيركم.', 'Photos are saved in your private family account only.') + '</p><div class="form"><label>' + tx('الصورة', 'Photo') + '<input type="file" accept="image/*" multiple data-k="ph-f"></label><label>' + tx('تعليق', 'Caption') + '<input type="text" data-k="ph-c" maxlength="60"></label></div>' + row(btn('pPhoto', '📤 ' + tx('ارفع واعرض (صورة أو أكثر)', 'Upload and show (one or more)'), 'gold')) + '</div>' +
       (ph.length ? '<div class="phlist">' + ph.slice(0, 12).map(function (x) { return '<div><img src="' + esc(x.u) + '" alt=""><button class="btn sm ghost" data-act="pPhDel" data-id="' + x.id + '">🗑</button></div>'; }).join('') + '</div>' : '');
   };
   X.home = X.prayer = function () { return '<div class="card">' + row(btn('pCeleb', '🎉 ' + tx('احتفال على الشاشة الآن', 'Celebrate on the TV now'), 'gold')) + '</div>'; };
@@ -253,24 +253,29 @@
   A.pHero = function () { setR('hero', { k: h.val('hr-k'), why: h.val('hr-w'), wk: weekNo() }); setR('v', 'hero'); setR('celeb', { k: h.val('hr-k'), m: tx('بطل خُلق الأسبوع!', 'Character hero of the week!'), t: Date.now() }); };
   A.pCeleb = function () { setR('celeb', { m: tx('ما شاء الله! أحسنتم يا أبطال', 'Ma sha Allah! Well done, heroes'), t: Date.now() }); };
   A.pPhDel = function (el) { if (confirm('🗑?')) { try { firebase.storage().ref('camp/' + S.user.uid + '/photos/' + el.dataset.id).delete().catch(function () { }); } catch (e) { } S.del(['photos', el.dataset.id]); } };
-  A.pPhoto = function () {
-    var f = (document.querySelector('[data-k="ph-f"]') || {}).files; f = f && f[0]; if (!f) return toast('📸 ?');
+  A.pPhoto = function () {   // صورة أو عدة صور معًا، تُصغَّر على الهاتف ثم تُرفع إلى حساب الأسرة
+    var fs = (document.querySelector('[data-k="ph-f"]') || {}).files; fs = fs ? Array.prototype.slice.call(fs) : []; if (!fs.length) return toast('📸 ?');
     if (!S.user || !window.firebase || !firebase.storage) return toast(tx('سجّل الدخول أولًا', 'Sign in first'));
-    toast('⏫ …');
-    var img = new Image(), url = URL.createObjectURL(f);
-    img.onload = function () {
-      var max = 1600, sc = Math.min(1, max / Math.max(img.width, img.height)), cv = document.createElement('canvas');
-      cv.width = Math.round(img.width * sc); cv.height = Math.round(img.height * sc); cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
-      cv.toBlob(function (blob) {
-        var id = C.uid(), ref = firebase.storage().ref('camp/' + S.user.uid + '/photos/' + id);
-        ref.put(blob, { contentType: 'image/jpeg' }).then(function () { return ref.getDownloadURL(); }).then(function (u) {
-          S.set(['photos', id], { u: u, c: h.val('ph-c'), t: Date.now() }); setR('v', 'photos'); toast('📸 ✓');
-        }, function (e) { toast('⚠️ ' + (e && e.code || '')); });
-      }, 'image/jpeg', .85);
-      URL.revokeObjectURL(url);
-    };
-    img.src = url;
+    var cap = h.val('ph-c'), done = 0, n = fs.length;
+    (function one() {
+      var f = fs.shift(); if (!f) { setR('v', 'photos'); toast('📸 ✓ ' + N(done) + '/' + N(n)); return; }
+      toast('⏫ ' + N(done + 1) + '/' + N(n));
+      var img = new Image(), url = URL.createObjectURL(f);
+      img.onerror = function () { URL.revokeObjectURL(url); one(); };
+      img.onload = function () {
+        var max = 1600, sc = Math.min(1, max / Math.max(img.width, img.height)), cv = document.createElement('canvas');
+        cv.width = Math.round(img.width * sc); cv.height = Math.round(img.height * sc); cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height); URL.revokeObjectURL(url);
+        cv.toBlob(function (blob) {
+          var id = C.uid(), ref = firebase.storage().ref('camp/' + S.user.uid + '/photos/' + id);
+          ref.put(blob, { contentType: 'image/jpeg' }).then(function () { return ref.getDownloadURL(); }).then(function (u) {
+            S.set(['photos', id], { u: u, c: cap, t: Date.now() }); done++; one();
+          }, function (e) { toast('⚠️ ' + (e && e.code || '') + (e && /unauthorized|permission/i.test(e.code || '') ? ' — firebase deploy --only storage' : '')); });
+        }, 'image/jpeg', .85);
+      };
+      img.src = url;
+    })();
   };
+;
 
   /* ══════════ الاحتفال، التذكير قبل الصلاة، النطق ══════════ */
   var celeb = null, lastCeleb = 0, lastSay = 0, remind = null;

@@ -81,45 +81,30 @@
 
   /* ── المهام اليومية لكل مستوى. days: أيام الأسبوع (0=الأحد) ── */
   var ALL = [0, 1, 2, 3, 4, 5, 6];
-  function m(id, b, s, ar, en, o) { o = o || {}; return { id: id, b: b, s: s, n: [ar, en], days: o.days || ALL, why: o.why }; }
+  function m(id, b, s, ar, en, o) { o = o || {}; return { id: id, b: b, s: s, n: [ar, en], days: o.days || ALL, why: o.why, when: o.when }; }
   C.MISSIONS = {
-    big: [
-      m('wake', 'fajr', 2, 'استيقظت بدعاء الاستيقاظ وتوضأت', 'Woke with the waking dua and made wudu'),
-      m('fajr', 'fajr', 5, 'صلاة الفجر في وقتها', 'Fajr on time', { why: ['«من صلى البردين دخل الجنة»', '"Whoever prays the two cool prayers enters Paradise"'] }),
-      m('sabah', 'morning', 3, 'أذكار الصباح', 'Morning adhkar'),
-      m('routine', 'morning', 2, 'روتين النظافة وحدي', 'Hygiene routine on my own'),
-      m('dhuhr', 'day', 3, 'صلاة الظهر', 'Dhuhr prayer'),
-      m('study', 'day', 2, 'نويت بدراستي نفع أمتي واجتهدت', 'Studied with the intention to benefit my Ummah'),
-      m('asr', 'asr', 3, 'صلاة العصر', 'Asr prayer'),
-      m('hw', 'asr', 2, 'الواجب قبل اللعب', 'Homework before play'),
-      m('quran', 'asr', 5, 'ورد القرآن (حفظ ومراجعة)', 'Quran portion (memorise & revise)'),
-      m('talent', 'asr', 3, 'تدريب الموهبة (رياضة أو خط أو إلقاء)', 'Talent practice (sport, calligraphy or speech)'),
-      m('sheikh', 'night', 5, 'حلقة الشيخ', "The shaykh's lesson", { days: [0, 2] }),
-      m('masaa', 'asr', 3, 'أذكار المساء', 'Evening adhkar'),
-      m('maghrib', 'night', 3, 'صلاة المغرب', 'Maghrib prayer'),
-      m('isha', 'night', 3, 'صلاة العشاء والوتر', 'Isha prayer and Witr'),
-      m('after', 'night', 2, 'أذكار بعد الصلوات', 'Adhkar after the prayers'),
-      m('kahf', 'day', 4, 'سورة الكهف وسنن الجمعة', 'Surat al-Kahf and the Friday sunnahs', { days: [5] }),
-      m('speech', 'night', 4, 'كلمتي في مجلس الأسرة', 'My speech at the family council', { days: [5] }),
-      m('sleep', 'night', 2, 'أذكار النوم والنوم في موعدي', 'Bedtime adhkar and sleeping on time'),
-      m('mum', 'heart', 3, 'خدمة لأمي وكلام كريم معها', 'Served my mother and spoke to her kindly'),
-      m('ithar', 'heart', 3, 'آثرت أخي أو علّمته شيئًا', 'Put my brother first or taught him something'),
-      m('calm', 'heart', 3, 'ملكت نفسي عند الغضب', 'Controlled myself when angry')
+    big: [   // قائمة المكافآت اليومية التي حدّدها الوالدان
+      m('jamaah', 'night', 5, 'صليت في جماعة مرتين على الأقل', 'Prayed in congregation at least twice'),
+      m('wudu5', 'day', 3, 'توضأت للصلوات الخمس', 'Made wudu for all five prayers'),
+      m('quran30', 'asr', 5, 'القرآن اليومي نصف ساعة', 'Daily Quran, half an hour'),
+      m('voice', 'heart', 4, 'لم أرفع صوتي اليوم', 'Did not raise my voice today'),
+      m('khuluq', 'heart', 4, 'حسن الخلق مع الجميع', 'Good character with everyone'),
+      m('sabr', 'heart', 4, 'صبرت في النقاش ولم أقاطع', 'Was patient in discussion and did not interrupt'),
+      m('teach', 'heart', 3, 'علّمت إخوتي شيئًا جميلًا', 'Taught my brothers something nice'),
+      m('mum', 'heart', 3, 'ساعدت أمي', 'Helped my mum'),
+      m('room', 'morning', 2, 'رتّبت غرفتي', 'Tidied my room'),
+      m('teeth', 'night', 2, 'غسلت أسناني صباحًا ومساءً', 'Brushed my teeth morning and night'),
+      m('bath', 'night', 2, 'الاستحمام (يوم بعد يوم)', 'Bath (every other day)', { when: 'bath' }),
+      m('bag', 'night', 2, 'حضّرت حقيبتي للغد', 'Packed my bag for tomorrow', { days: [0, 1, 2, 3, 4, 6] })
     ],
-    mid: [
-      m('wudu', 'morning', 2, 'توضأت وحدي', 'Made wudu by myself'),
-      m('teeth', 'morning', 2, 'غسلت يدي وأسناني', 'Washed my hands and teeth'),
-      m('quran', 'day', 3, 'ردّدت سورتي (١٠ دقائق)', 'Repeated my surah (10 minutes)'),
-      m('move', 'asr', 2, 'لعبت ورياضتي اليوم', 'Played and did my sport today'),
-      m('adhan', 'night', 3, 'أذّنت للمغرب في البيت', 'Called the adhan for Maghrib at home'),
-      m('maghrib', 'night', 3, 'صليت المغرب مع أبي', 'Prayed Maghrib with Dad'),
-      m('isha', 'night', 3, 'صليت العشاء مع أبي', 'Prayed Isha with Dad'),
-      m('story', 'night', 2, 'أعدت حكاية الليلة بكلماتي', "Retold tonight's story in my words"),
-      m('sleep', 'night', 2, '«باسمك اللهم أموت وأحيا» ونمت في موعدي', 'Said the sleep dua and slept on time'),
-      m('tongue', 'heart', 4, 'لساني طيب اليوم (بلا كلمة سيئة)', 'Kind tongue today (no bad word)'),
-      m('hands', 'heart', 4, 'يدي للمساعدة (بلا دفع ولا ضرب)', 'Helping hands (no pushing or hitting)'),
-      m('sorry', 'heart', 3, 'اعتذرت عندما أخطأت', 'Said sorry when I was wrong'),
-      m('mashallah', 'heart', 2, 'قلت «ما شاء الله» لأخي', 'Said "Masha Allah" for my brother')
+    mid: [   // قائمة المكافآت اليومية التي حدّدها الوالدان
+      m('pray', 'night', 4, 'صليت في البيت', 'Prayed at home'),
+      m('nobad', 'heart', 4, 'لم أقل كلمة سيئة ولم أسبّ أحدًا', 'Said no bad words and insulted no one'),
+      m('khuluq', 'heart', 4, 'حسن الخلق مع الجميع', 'Good character with everyone'),
+      m('mum', 'heart', 3, 'ساعدت أمي', 'Helped my mum'),
+      m('room', 'morning', 2, 'رتّبت غرفتي', 'Tidied my room'),
+      m('teeth', 'night', 2, 'غسلت أسناني', 'Brushed my teeth'),
+      m('bag', 'night', 2, 'حضّرت حقيبتي للغد', 'Packed my bag for tomorrow', { days: [0, 1, 2, 3, 4, 6] })
     ],
     small: [
       m('bismillah', 'morning', 1, 'قال «بسم الله»', 'Said "Bismillah"'),
