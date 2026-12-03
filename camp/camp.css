@@ -348,3 +348,6 @@ th{font-weight:900;color:var(--soft);font-size:.8rem}
 .famo{display:grid;grid-template-columns:repeat(3,1fr);gap:.3rem}
 .famo button{border:1px solid var(--line);background:#fff;border-radius:.8rem;padding:.4rem .2rem;font-weight:800;font-size:.85rem;color:var(--ink)}
 .famo button.on.v0{background:#EEE;border-color:#BBB}.famo button.on.v1{background:#FFF1C2;border-color:#E7B95A}.famo button.on.v2{background:#D7F2E3;border-color:#3FA36B}
+.volrow{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;justify-content:center;margin-bottom:.8rem}
+.vbtn{width:3.4rem;height:3.4rem;border-radius:50%;font-size:2rem;font-weight:900;background:var(--night);color:#fff;line-height:1}
+.vnum{min-width:2.6rem;text-align:center;font-size:1.4rem;font-weight:900}

@@ -64,7 +64,8 @@
       case 'prev': ytCmd('previousVideo'); break;
       case 'seek': if (el) el.currentTime = Math.max(0, el.currentTime + (+c.a || 0)); break;   // يوتيوب: التقديم من شاشة التلفاز نفسها
       case 'app': if (f) try { f.startApplication(c.a); } catch (e) { } break;
-      case 'sysvol': if (f && f.setAudioVolume) try { f.setAudioVolume(Math.max(0, Math.min(100, +c.a)), 3); } catch (e) { } break;
+      case 'sysvol': if (f && f.setAudioVolume) try { f.setAudioVolume(Math.max(0, Math.min(100, +c.a)), 3); } catch (e) { }
+        ytCmd('unMute'); ytCmd('setVolume', [vol]); if (el) { el.muted = false; el.volume = vol / 100; } break;   // + و −: صوت التلفاز والفيديو معًا
       case 'screenOff': if (f && f.turnScreenOff) try { f.turnScreenOff(true); } catch (e) { } break;
       case 'screenOn': if (f && f.turnScreenOn) try { f.turnScreenOn(); } catch (e) { } break;
       case 'reload': location.reload(); break;
@@ -212,6 +213,18 @@
     if (c === 'seekB') return mc('seek', -10); if (c === 'seekF') return mc('seek', 10);
     mc(c);
   };
+
+  /* ── الصوت بأزرار + و − في أعلى الريموت ── */
+  TV.volRow = function () {
+    var r = rm(), sv = r.sysvol == null ? 50 : r.sysvol, caps = S.state.tvcaps || {};
+    return '<div class="card volrow"><b>🔊 ' + tx('صوت التلفاز', 'TV volume') + '</b><button class="vbtn" data-act="volStep" data-d="-10" aria-label="-">−</button><span class="vnum">' + N(sv) + '</span><button class="vbtn" data-act="volStep" data-d="10" aria-label="+">+</button><button class="btn sm ghost" data-act="volMute">🔇</button>' +
+      (caps.fully ? '' : '<small class="muted" style="flex-basis:100%">' + tx('يتحكم في صوت الفيديو والبث؛ وصوت التلفاز كله يحتاج «JavaScript Interface» في Fully.', 'Controls the video/stream volume; the whole TV volume needs «JavaScript Interface» in Fully.') + '</small>') + '</div>';
+  };
+  A.volStep = function (el) {
+    var r = rm(), d = +el.dataset.d, sv = Math.max(0, Math.min(100, (r.sysvol == null ? 50 : r.sysvol) + d)), vv = Math.max(0, Math.min(100, (r.vol == null ? 80 : r.vol) + d));
+    setR('sysvol', sv); setR('vol', vv); mc('sysvol', sv);
+  };
+  A.volMute = function () { mc('mute'); toast('🔇'); };
   A.mdApp = function (el) { mc('app', el.dataset.p); toast('📱 ✓'); };
   A.mdSys = function (el) { mc(el.dataset.c); toast('✓'); };
   document.addEventListener('change', function (e) {
