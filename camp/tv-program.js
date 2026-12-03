@@ -17,7 +17,7 @@
     nawm: { n: ['😴 أذكار النوم — مشاري العفاسي', '😴 Bedtime adhkar — Mishary Alafasy'], u: 'https://archive.org/download/Moath_a4_hotmail_20130508_1123/%25D8%25A3%25D8%25B0%25D9%2583%25D8%25A7%25D8%25B1%20%25D8%25A7%25D9%2584%25D9%2586%25D9%2588%25D9%2585%20-%20%25D9%2585%25D8%25B4%25D8%25A7%25D8%25B1%25D9%258A%20%25D8%25A7%25D9%2584%25D9%2585%25D8%25B9%25D9%2581%25D8%25A7%25D8%25B3%25D9%258A.mp3', d: 12 }
   };
   var PR = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'], ADHAN_GAP = 8;   // الأذان ودعاؤه ≈ ٨ دقائق
-  function cfg() { var f = S.state.family || {}; return { on: f.prog !== false, ch: f.chan || 'alt', adhkar: f.progAdhkar !== false }; }
+  function cfg() { var f = S.state.family || {}; return { on: f.prog !== false, ch: f.chan || 'alt', adhkar: f.progAdhkar !== false, dyk: f.progDyk !== false }; }
   function at(d, hh, mm) { return +new Date(d.getFullYear(), d.getMonth(), d.getDate(), hh, mm); }
 
   /* ── فترات اليوم بلا تداخل ── */
@@ -39,15 +39,21 @@
       put('nawm', at(d, 21, 30), AD.nawm.d, { a: AD.nawm });
     }
     [[7, 45], [16, 0], [21, 0]].forEach(function (b, i) { put('brief', at(d, b[0], b[1]), 10, { i: i }); });
+    if (cfg().dyk) [[17, 30], [19, 45]].forEach(function (b) { put('dyk', at(d, b[0], b[1]), 5, {}); });   // «هل تعلم؟» ٥ دقائق مرتين يوميًا
     return out.sort(function (a, b) { return a.start - b.start; });
   }
   function slotNow(n) { n = n || Date.now(); return slots(new Date(n)).filter(function (s) { return n >= s.start && n < s.end; })[0] || null; }
   function dayWindow(d) { var s = slots(d), sb = s.filter(function (x) { return x.k === 'sabah'; })[0], nw = s.filter(function (x) { return x.k === 'nawm'; })[0]; var t = C.times && C.times(d); return [sb ? sb.start : t ? +t.fajr : at(d, 6, 0), nw ? nw.end : at(d, 21, 45)]; }
-  function channelFor(n) {
+  function channelFor(n) {   // الحرم بعد أذكار النوم حتى الفجر ← السنة حتى العصر ← الحرم حتى العشاء ← السنة حتى أذكار النوم
     var c = cfg().ch; if (c === 'off') return null; if (c === 'makkah' || c === 'madinah') return c;
-    var t = C.times && C.times(new Date(n)); if (!t) return 'makkah';   // بالتناوب: الحرم المكي ثم النبوي مع كل صلاة
-    return n < +t.dhuhr ? 'makkah' : n < +t.asr ? 'madinah' : n < +t.maghrib ? 'makkah' : n < +t.isha ? 'madinah' : 'makkah';
+    var d = new Date(n), t = C.times && C.times(d); if (!t) return 'makkah';
+    var nw = slots(d).filter(function (x) { return x.k === 'nawm'; })[0], night = nw ? nw.end : +new Date(d.getFullYear(), d.getMonth(), d.getDate(), 21, 45);
+    if (n >= night || n < +t.fajr) return 'makkah';
+    if (n < +t.asr) return 'madinah';
+    if (n < +t.isha) return 'makkah';
+    return 'madinah';
   }
+
   C.program = { slots: slots, now: slotNow, busy: function () { var s = slotNow(); return !!(s && cfg().on); } };
 
   /* ── على التلفاز: يدير «شغّل على التلفاز» حسب البرنامج ── */
@@ -59,11 +65,12 @@
     if (!TV.onTV() || !S.user || S.sync !== 'on' || !cfg().on || adhanOn) return;
     var n = Date.now(), r = rm(), m = r.media || {}, s = slotNow(n), win = dayWindow(new Date(n));
     if (r.v === 'media' && manual(m)) return;                                    // ما شغّله الأب بنفسه يبقى
+    if (r.v && r.v !== 'media' && r.v !== 'home' && r.at && n - r.at < 30 * 60e3) return;   // شريحة اختارها الأب (صور الأسرة مثلًا) تبقى نصف ساعة
     var want = null;
-    if (s && s.k !== 'brief') want = { key: 'ad:' + s.k + '@' + C.dkey(), u: s.a.u, n: L(s.a.n) };
-    else if (s && s.k === 'brief') want = 'brief';
+    if (s && s.k !== 'brief' && s.k !== 'dyk') want = { key: 'ad:' + s.k + '@' + C.dkey(), u: s.a.u, n: L(s.a.n) };
+    else if (s) want = 'brief';   // موجز اليوم أو «هل تعلم؟»: شريحة على الشاشة
     else if (m.sched) return;                                                     // جدول القنوات الذي أضافه الأهل
-    else if (n >= win[0] && n < win[1]) { var c = channelFor(n); if (c) want = { key: 'ch:' + c, u: CH[c].u, n: L(CH[c].n) }; }
+    else { var c = channelFor(n); if (c) want = { key: 'ch:' + c, u: CH[c].u, n: L(CH[c].n) }; }   // القناة ليلًا ونهارًا بين الفقرات
     var put = function (k, v) { S.set(['remote', k], v); };   // كتابة التلفاز نفسه لا تُحسب «لمسة من الهاتف»
     if (want && want !== 'brief') { if (r.v !== 'media' || m.prog !== want.key) { put('media', { u: want.u, n: want.n, loop: false, t: n, prog: want.key }); put('v', 'media'); } }
     else if (m.prog && r.v === 'media') { put('media', {}); put('v', 'home'); }  // موجز اليوم أو الليل: نوقف البرنامج
@@ -71,7 +78,7 @@
   setInterval(tick, 20e3); setTimeout(tick, 6000);
 
   /* ── الريموت ── */
-  var DAYN = { sabah: ['📿 أذكار الصباح', '📿 Morning adhkar'], masaa: ['🌙 أذكار المساء', '🌙 Evening adhkar'], nawm: ['😴 أذكار النوم', '😴 Bedtime adhkar'], brief: ['📝 موجز اليوم', '📝 Daily briefing'] };
+  var DAYN = { sabah: ['📿 أذكار الصباح', '📿 Morning adhkar'], masaa: ['🌙 أذكار المساء', '🌙 Evening adhkar'], nawm: ['😴 أذكار النوم', '😴 Bedtime adhkar'], brief: ['📝 موجز اليوم + تنبيه صوتي لكل طفل', '📝 Daily briefing + a voice note for each child'], dyk: ['💡 هل تعلم؟', '💡 Did you know?'] };
   var baseCtx = TV.CTX.media;
   TV.CTX.media = function (r) {
     var c = cfg(), t = C.times && C.times(new Date()), sl = slots(new Date());
@@ -82,16 +89,23 @@
     var html = '<h2>🗓️ ' + tx('البرنامج اليومي للتلفاز', 'The TV daily program') + '</h2><div class="card">' +
       '<label style="display:flex;gap:.4rem;align-items:center;font-weight:800"><input type="checkbox" data-pg="on" style="width:auto"' + (c.on ? ' checked' : '') + '> ' + tx('شغّل البرنامج اليومي تلقائيًا', 'Run the daily program automatically') + '</label>' +
       '<label style="display:flex;gap:.4rem;align-items:center;font-weight:800;margin-top:.3rem"><input type="checkbox" data-pg="adhkar" style="width:auto"' + (c.adhkar ? ' checked' : '') + '> ' + tx('الأذكار: الصباح قبل الشروق بساعة، المساء قبل المغرب بنصف ساعة، النوم ٩:٣٠', 'Adhkar: morning an hour before sunrise, evening half an hour before Maghrib, bedtime at 9:30') + '</label>' +
-      '<p style="margin-top:.5rem"><b>' + tx('القناة بين الفقرات', 'Channel between segments') + '</b></p><div class="seg">' + [['alt', tx('بالتناوب مع كل صلاة', 'Alternate each prayer')], ['makkah', tx('الحرم المكي', 'Makkah')], ['madinah', tx('المسجد النبوي', 'Madinah')], ['off', tx('بلا قناة', 'No channel')]].map(function (o) { return '<button class="' + (c.ch === o[0] ? 'on' : '') + '" data-act="pgCh" data-c="' + o[0] + '">' + o[1] + '</button>'; }).join('') + '</div>' +
+      '<label style="display:flex;gap:.4rem;align-items:center;font-weight:800;margin-top:.3rem"><input type="checkbox" data-pg="dyk" style="width:auto"' + (c.dyk ? ' checked' : '') + '> ' + tx('«هل تعلم؟» ٥:٣٠ و٧:٤٥ مساءً (٥ دقائق)', '«Did you know?» at 5:30 and 7:45pm (5 minutes)') + '</label>' +
+      '<label style="display:flex;gap:.4rem;align-items:center;font-weight:800;margin-top:.3rem"><input type="checkbox" data-pg="voice" style="width:auto"' + ((S.state.family || {}).kidVoice !== false ? ' checked' : '') + '> ' + tx('تنبيه صوتي لكل طفل باسمه في كل موجز (نحبك + واجباتك)', 'A spoken note for each child by name at every briefing (we love you + your tasks)') + '</label>' +
+      '<div class="row" style="margin-top:.4rem"><button class="btn sm ghost" data-act="pgSay">🔊 ' + tx('جرّب التنبيه الصوتي الآن على التلفاز', 'Try the spoken note on the TV now') + '</button></div>' +
+      '<p style="margin-top:.5rem"><b>' + tx('القناة بين الفقرات', 'Channel between segments') + '</b></p><div class="seg">' + [['alt', tx('الحرم والسنة بالتناوب', 'Makkah and Madinah in turn')], ['makkah', tx('الحرم المكي', 'Makkah')], ['madinah', tx('المسجد النبوي', 'Madinah')], ['off', tx('بلا قناة', 'No channel')]].map(function (o) { return '<button class="' + (c.ch === o[0] ? 'on' : '') + '" data-act="pgCh" data-c="' + o[0] + '">' + o[1] + '</button>'; }).join('') + '</div>' +
       '<p style="margin-top:.6rem"><b>' + tx('برنامج اليوم (بلا تداخل)', 'Today\'s program (no overlaps)') + '</b></p>' + rows.map(function (x) { return '<div class="rtnx" style="color:var(--ink)"><b style="color:var(--night)">' + h.hm(new Date(x[0])) + '</b> · ' + esc(x[1]) + '</div>'; }).join('') +
-      '<p class="muted" style="margin-top:.4rem">' + tx('بين الفقرات: قناة القرآن الكريم أو السنة النبوية. بعد أذكار النوم تهدأ الشاشة حتى أذكار الصباح. ما تشغّله أنت من الريموت يبقى ساعتين (والأذان يوقفه ثم يكمله).', 'Between segments: Quran TV or Sunnah TV. After the bedtime adhkar the screen rests until the morning adhkar. Anything you play from the remote stays for two hours (the adhan pauses it, then it continues).') + '</p></div>';
+      '<p class="muted" style="margin-top:.4rem">' + tx('بين الفقرات: الحرم المكي بعد أذكار النوم حتى الفجر، ثم السنة النبوية حتى العصر، ثم الحرم حتى العشاء، ثم السنة حتى أذكار النوم. ما تشغّله أنت من الريموت يبقى ساعتين (والأذان يوقفه ثم يكمله).', 'Between segments: Makkah after the bedtime adhkar until Fajr, then Madinah until Asr, then Makkah until Isha, then Madinah until the bedtime adhkar. Anything you play from the remote stays for two hours (the adhan pauses it, then it continues).') + '</p></div>';
     return html + (baseCtx ? baseCtx(r) : '');
   };
+  A.pgSay = function () { S.set(['remote', 'say2'], Date.now()); toast('🔊 ✓'); };
+  var lastSay = 0; S.on(function () { var t = (rm().say2 || 0); if (TV.onTV() && t > lastSay && Date.now() - t < 60e3) { lastSay = t; if (C.sayKids) C.sayKids(); } else if (!lastSay) lastSay = t; });
   A.pgCh = function (el) { S.set(['family', 'chan'], el.dataset.c); toast('✓'); setTimeout(tick, 500); };
   document.addEventListener('change', function (e) {
     var k = e.target.dataset && e.target.dataset.pg; if (!k) return;
     if (k === 'on') S.set(['family', 'prog'], e.target.checked);
     if (k === 'adhkar') S.set(['family', 'progAdhkar'], e.target.checked);
+    if (k === 'dyk') S.set(['family', 'progDyk'], e.target.checked);
+    if (k === 'voice') S.set(['family', 'kidVoice'], e.target.checked);
     toast('✓');
   });
 })();

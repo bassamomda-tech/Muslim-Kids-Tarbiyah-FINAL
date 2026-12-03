@@ -186,18 +186,50 @@
       var s = nowOf(k), c = s.l[s.c], nx = s.l.slice(s.c + 1, s.c + 3), ms = C.missionsFor(k, new Date()), lg = ((S.state.log || {})[dk] || {})[k.id] || {};
       var max = ms.reduce(function (a, m) { return a + m.s; }, 0), got = ms.reduce(function (a, m) { return a + ((lg[m.id] || {}).s === 'a' ? m.s : 0); }, 0);
       var left = ms.filter(function (m) { return !lg[m.id]; }), pend = ms.filter(function (m) { return (lg[m.id] || {}).s === 'p'; }).length;
-      return '<div class="rtc"><div class="rth"><span class="av">' + esc(k.avatar) + '</span><b>' + esc(k.name) + '</b></div>' +
+      return '<div class="rtc' + (sayK === k.id ? ' saying' : '') + '"><div class="rth"><span class="av">' + esc(k.avatar) + '</span><b>' + esc(k.name) + '</b></div><div class="rtlove">❤️ ' + esc(loveLine(k)) + '</div>' +
         (c ? '<div class="rtnow" style="font-size:clamp(1rem,2vw,1.6rem)"><span class="ic" style="font-size:2.2rem">' + c.ic + '</span> ' + esc(L(c.n)) + '</div>' : '') +
         nx.map(function (x) { return '<div class="rtnx"><b>' + h.hm(x.at) + '</b> ' + x.ic + ' ' + esc(L(x.n)) + '</div>'; }).join('') +
         (ms.length ? '<div class="fbar" style="margin-top:.6rem"><i style="width:' + Math.max(4, Math.round(got / Math.max(1, max) * 100)) + '%"></i></div><b class="fpts">⭐ ' + N(got) + ' / ' + N(max) + (pend ? ' <small>(' + N(pend) + ' ' + tx('بانتظار الاعتماد', 'awaiting approval') + ')</small>' : '') + '</b>' +
           (left.length ? '<div class="rtleft">' + left.slice(0, 6).map(function (m) { return '<span>☐ ' + esc(L(m.n)) + '</span>'; }).join('') + (left.length > 6 ? '<span>+' + N(left.length - 6) + '</span>' : '') + '</div>' : '<div class="rtnx">🎉 ' + tx('أنجز كل مهامه!', 'All tasks done!') + '</div>') : '') + '</div>';
     }).join('') + '</div></div>';
   };
+
+  /* ── تنبيه صوتي لكل طفل باسمه: «نحبك» ثم ما بقي من مهامه — في بداية كل موجز ── */
+  var LOVE = [['بابا وماما يحبّانك كثيرًا', 'Mum and Dad love you so much'], ['نحن فخورون بك يا بطل', 'We are proud of you, champion'], ['أنت نعمة من الله لنا', 'You are a blessing from Allah to us'], ['نحبك في الله', 'We love you for the sake of Allah'], ['قلبنا معك دائمًا', 'Our hearts are always with you']];
+  function loveLine(k) { var n = Math.floor(Date.now() / 36e5) + (k.order || 0); return L(LOVE[n % LOVE.length]); }
+  var sayK = null;
+  function sayText(k) {
+    var ms = C.missionsFor(k, new Date()), lg = ((S.state.log || {})[C.dkey()] || {})[k.id] || {}, left = ms.filter(function (m) { return !lg[m.id]; }).slice(0, 3);
+    var en = h.lang(), name = k.name;
+    var a = (en ? name + ', ' : 'يا ' + name + '، ') + loveLine(k) + (en ? '. ' : '. ');
+    if (left.length) a += (en ? 'Still to do: ' : 'تذكّر واجباتك: ') + left.map(function (m) { return L(m.n); }).join(en ? ', ' : '، ') + '.';
+    else if (ms.length) a += en ? 'You finished all your tasks today. Well done!' : 'أنهيت كل مهامك اليوم، ما شاء الله!';
+    return a;
+  }
+  function speakAll() {
+    var ks = C.kids(), i = 0, sy = window.speechSynthesis; if (!sy || !ks.length) return;
+    var vs = sy.getVoices ? sy.getVoices() : [], lang = h.lang() ? 'en-GB' : 'ar-SA', v = vs.filter(function (x) { return x.lang && x.lang.toLowerCase().indexOf(h.lang() ? 'en' : 'ar') === 0; })[0];
+    (function next() {
+      if (i >= ks.length) { sayK = null; C.render(); return; }
+      var k = ks[i++], u = new SpeechSynthesisUtterance(sayText(k).replace(/[«»﴿﴾()]/g, ' ')); u.lang = lang; if (v) u.voice = v; u.rate = .9;
+      sayK = k.id; C.render(); u.onend = u.onerror = function () { setTimeout(next, 900); }; try { sy.speak(u); } catch (e) { next(); }
+    })();
+  }
+  setInterval(function () {
+    if (!TV.onTV()) return; var s = C.program && C.program.now(); if (!s || s.k !== 'brief') return;
+    var key = 'camp-say-' + C.dkey() + '-' + s.i; try { if (localStorage.getItem(key)) return; localStorage.setItem(key, '1'); } catch (e) { }
+    if (((S.state.family || {}).kidVoice) === false) return;
+    setTimeout(speakAll, 4000);
+  }, 15e3);
+  C.sayKids = speakAll;
+
   TV.SLIDES.push(['brief', '📝', ['موجز اليوم', 'Daily briefing']]);
   var basePick = TV.pick;
   TV.pick = function (v, r) {
     if (v === 'media' || v === 'lesson' || v === 'timer' || v === 'quran') return v;   // ما يشغّله الأب لا يُقاطَع
-    if (briefNow() && !(r && r.at && Date.now() - r.at < 5 * 60e3)) return 'brief';
+    var sl = C.program && C.program.now(), fresh = r && r.at && Date.now() - r.at < 5 * 60e3;
+    if (!fresh && sl && sl.k === 'dyk') return 'dyk';
+    if (briefNow() && !fresh) return 'brief';
     return basePick ? basePick(v, r) : v;
   };
 

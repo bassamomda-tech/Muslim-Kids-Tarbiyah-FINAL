@@ -140,12 +140,16 @@
   };
   /* ── هل تعلم؟ ── */
   var dykLoading = false;
-  function dykList() { return (window.DYK || []).filter(function (x) { return x.ar.indexOf('العبوس') < 0; }); }
+  function dykList() {   // معلومات الموقع (١٠٠) + عامة ودينية ومن أركان الموقع، متداخلة حتى تتنوّع
+    var a = (window.DYK || []).filter(function (x) { return x.ar.indexOf('العبوس') < 0; }), b = C.DYK_EXTRA || [], out = [];
+    for (var i = 0; i < Math.max(a.length, b.length); i++) { if (a[i]) out.push(a[i]); if (b[i]) out.push(b[i]); }
+    return out;
+  }
   SL.dyk = function () {
     var list = dykList();
     if (!list.length) { if (!dykLoading) { dykLoading = true; loadScript('../corners/competitions/didyouknow.js').then(C.render, function () { }); } return '<div class="show"><h1>💡 …</h1></div>'; }
     var i = (Math.floor(Date.now() / 36e5) + (rm().dyk || 0)) % list.length, x = list[(i + list.length) % list.length];
-    var cats = { quran: ['📖', ['آيات ومعجزات', 'Signs and miracles']], hayawan: ['🐾', ['عالم الحيوان', 'Animal world']], jism: ['🫀', ['جسمي العجيب', 'My amazing body']], kawn: ['🌍', ['الكون والطبيعة', 'Universe and nature']], amal: ['🌟', ['فضائل الأعمال', 'Good deeds']] }, ct = cats[x.cat] || ['💡', ['', '']];
+    var cats = { aam: ['🌐', ['معلومات عامة', 'General knowledge']], din: ['🕌', ['معلومة دينية', 'Islamic knowledge']], site: ['⛺', ['من موقعنا', 'From our site']], quran: ['📖', ['آيات ومعجزات', 'Signs and miracles']], hayawan: ['🐾', ['عالم الحيوان', 'Animal world']], jism: ['🫀', ['جسمي العجيب', 'My amazing body']], kawn: ['🌍', ['الكون والطبيعة', 'Universe and nature']], amal: ['🌟', ['فضائل الأعمال', 'Good deeds']] }, ct = cats[x.cat] || ['💡', ['', '']];
     return '<div class="show"><div class="pill big">💡 ' + tx('هل تعلم؟', 'Did you know?') + ' · ' + ct[0] + ' ' + L(ct[1]) + '</div><div style="font-size:clamp(5rem,12vw,10rem);line-height:1">' + x.ic + '</div>' +
       '<div class="panel wide" style="text-align:center"><div style="font-size:clamp(1.5rem,3.2vw,3rem);font-weight:900;line-height:1.6;color:var(--night)">' + esc(h.lang() ? x.en : x.ar) + '</div>' + (h.lang() ? '' : '<p class="muted" dir="ltr" style="font-size:clamp(.9rem,1.4vw,1.3rem);margin-top:.6rem">' + esc(x.en) + '</p>') + '</div><p class="soft">' + tx('سبحان الله! شارك هذه المعلومة على العشاء 🍽️', 'SubhanAllah! Share this fact at dinner 🍽️') + '</p></div>';
   };
