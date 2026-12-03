@@ -176,7 +176,10 @@
 
   /* ══════════ موجز اليوم: الجدول والمكافآت يظهران وحدهما ٧:٤٥ صباحًا و٤:٠٠ عصرًا و٩:٠٠ مساءً لمدة ١٠ دقائق ══════════ */
   var BRIEF = [[7, 45, ['☀️ موجز الصباح', '☀️ Morning briefing']], [16, 0, ['🌤️ موجز العصر', '🌤️ Afternoon briefing']], [21, 0, ['🌙 موجز المساء', '🌙 Evening briefing']]];
-  function briefNow(d) { d = d || new Date(); var m = d.getHours() * 60 + d.getMinutes(); for (var i = 0; i < BRIEF.length; i++) { var s0 = BRIEF[i][0] * 60 + BRIEF[i][1]; if (m >= s0 && m < s0 + 10) return BRIEF[i]; } return null; }
+  function briefNow(d) {
+    d = d || new Date();
+    if (C.program) { var s = C.program.now(+d); return s && s.k === 'brief' ? BRIEF[s.i] : null; }   // الموعد بعد إزاحته عن الأذان والأذكار
+    var m = d.getHours() * 60 + d.getMinutes(); for (var i = 0; i < BRIEF.length; i++) { var s0 = BRIEF[i][0] * 60 + BRIEF[i][1]; if (m >= s0 && m < s0 + 10) return BRIEF[i]; } return null; }
   TV.SL.brief = function () {
     var ks = C.kids(), b = briefNow() || BRIEF[0], dk = C.dkey();
     return '<div class="show"><div class="pill big">' + esc(L(b[2])) + ' · ' + h.hm(new Date()) + '</div><div class="rtrow">' + ks.map(function (k) {
