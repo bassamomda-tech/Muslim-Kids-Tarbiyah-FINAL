@@ -121,10 +121,12 @@
     add(['maghrib', 5], '🕌', 'يقلّد الصلاة بجانب بابا', 'Copies the prayer next to Dad', 'deen');
     add('17:00', '🧹', 'يساعد في ترتيب الألعاب', 'Helps tidy the toys', 'home');
     add('17:30', '🎶', 'أناشيد وكتاب صور', 'Nasheeds and a picture book', 'learn');
-    if (wd === 5) { add('19:15', '🛁', 'الاستحمام', 'Bath', 'home', null, { bath: 1, alt: ['غسل الوجه والأسنان', 'Wash face and teeth'] }); add('20:00', '👨‍👩‍👦‍👦', 'تجمّع العائلات', 'Families\' gathering', 'deen'); add('20:20', '📚', '«باسمك اللهم أموت وأحيا»', '«Bismika Allahumma»', 'deen'); }
-    else if (wd === 0) { add('19:30', '🛁', 'الاستحمام', 'Bath', 'home', null, { bath: 1, alt: ['غسل الوجه والأسنان', 'Wash face and teeth'] }); add('19:45', '📚', 'قصة و«باسمك اللهم أموت وأحيا»', 'Story and «Bismika Allahumma»', 'deen'); add('20:00', '🤝', 'مجلس الأسرة الأسبوعي (يجلس معنا قليلًا)', 'Weekly family meeting (sits with us a little)', 'deen'); }
-    else { add('19:45', '🛁', 'الاستحمام', 'Bath', 'home', null, { bath: 1, alt: ['غسل الوجه والأسنان', 'Wash face and teeth'] }); add('20:15', '📚', 'قصة و«باسمك اللهم أموت وأحيا»', 'Story and «Bismika Allahumma»', 'deen'); }
-    add('20:30', '😴', 'النوم', 'Sleep', 'rest');
+    var bath = function (t) { add(t, '🛁', 'الاستحمام', 'Bath', 'home', null, { bath: 1, alt: ['غسل الوجه والأسنان', 'Wash face and teeth'] }); };
+    if (wd === 5) { bath('19:15'); add('20:00', '👨‍👩‍👦‍👦', 'تجمّع العائلات', 'Families\' gathering', 'deen'); }
+    else if (wd === 0) { add('20:00', '🤝', 'مجلس الأسرة الأسبوعي (يجلس معنا)', 'Weekly family meeting (sits with us)', 'deen'); bath('20:30'); }
+    else { add('19:00', '👨‍👩‍👦', 'وقت الأسرة مع الإخوة', 'Family time with his brothers', 'play'); bath('20:30'); }
+    add('21:00', '📚', 'قصة و«باسمك اللهم أموت وأحيا»', 'Story and «Bismika Allahumma»', 'deen');
+    add('21:30', '😴', 'النوم مع الأسرة', 'Sleep with the family', 'rest');
     return a;
   }
 
