@@ -91,25 +91,20 @@
       m('khuluq', 'heart', 4, 'حسن الخلق مع الجميع', 'Good character with everyone'),
       m('sabr', 'heart', 4, 'صبرت في النقاش ولم أقاطع', 'Was patient in discussion and did not interrupt'),
       m('teach', 'heart', 3, 'علّمت إخوتي شيئًا جميلًا', 'Taught my brothers something nice'),
+      m('mum', 'heart', 3, 'ساعدت أمي', 'Helped my mum'),
       m('room', 'morning', 2, 'رتّبت غرفتي', 'Tidied my room'),
       m('teeth', 'night', 2, 'غسلت أسناني صباحًا ومساءً', 'Brushed my teeth morning and night'),
       m('bath', 'night', 2, 'الاستحمام (يوم بعد يوم)', 'Bath (every other day)', { when: 'bath' }),
       m('bag', 'night', 2, 'حضّرت حقيبتي للغد', 'Packed my bag for tomorrow', { days: [0, 1, 2, 3, 4, 6] })
     ],
-    mid: [
-      m('wudu', 'morning', 2, 'توضأت وحدي', 'Made wudu by myself'),
-      m('teeth', 'morning', 2, 'غسلت يدي وأسناني', 'Washed my hands and teeth'),
-      m('quran', 'day', 3, 'ردّدت سورتي (١٠ دقائق)', 'Repeated my surah (10 minutes)'),
-      m('move', 'asr', 2, 'لعبت ورياضتي اليوم', 'Played and did my sport today'),
-      m('adhan', 'night', 3, 'أذّنت للمغرب في البيت', 'Called the adhan for Maghrib at home'),
-      m('maghrib', 'night', 3, 'صليت المغرب مع أبي', 'Prayed Maghrib with Dad'),
-      m('isha', 'night', 3, 'صليت العشاء مع أبي', 'Prayed Isha with Dad'),
-      m('story', 'night', 2, 'أعدت حكاية الليلة بكلماتي', "Retold tonight's story in my words"),
-      m('sleep', 'night', 2, '«باسمك اللهم أموت وأحيا» ونمت في موعدي', 'Said the sleep dua and slept on time'),
-      m('tongue', 'heart', 4, 'لساني طيب اليوم (بلا كلمة سيئة)', 'Kind tongue today (no bad word)'),
-      m('hands', 'heart', 4, 'يدي للمساعدة (بلا دفع ولا ضرب)', 'Helping hands (no pushing or hitting)'),
-      m('sorry', 'heart', 3, 'اعتذرت عندما أخطأت', 'Said sorry when I was wrong'),
-      m('mashallah', 'heart', 2, 'قلت «ما شاء الله» لأخي', 'Said "Masha Allah" for my brother')
+    mid: [   // قائمة المكافآت اليومية التي حدّدها الوالدان
+      m('pray', 'night', 4, 'صليت في البيت', 'Prayed at home'),
+      m('nobad', 'heart', 4, 'لم أقل كلمة سيئة ولم أسبّ أحدًا', 'Said no bad words and insulted no one'),
+      m('khuluq', 'heart', 4, 'حسن الخلق مع الجميع', 'Good character with everyone'),
+      m('mum', 'heart', 3, 'ساعدت أمي', 'Helped my mum'),
+      m('room', 'morning', 2, 'رتّبت غرفتي', 'Tidied my room'),
+      m('teeth', 'night', 2, 'غسلت أسناني', 'Brushed my teeth'),
+      m('bag', 'night', 2, 'حضّرت حقيبتي للغد', 'Packed my bag for tomorrow', { days: [0, 1, 2, 3, 4, 6] })
     ],
     small: [
       m('bismillah', 'morning', 1, 'قال «بسم الله»', 'Said "Bismillah"'),
