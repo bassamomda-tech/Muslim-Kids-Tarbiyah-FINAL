@@ -177,15 +177,16 @@
   C.routine = { timed: timed, nowOf: nowOf, bathDay: bathDay, PROG: PROG, TIERPROG: TIERPROG };
 
   /* ══════════ شريحة التلفاز: ماذا يفعل كل بطل الآن؟ ══════════ */
-  TV.SL.kids = function () {
+  TV.SL.kids = function () {   // جدول كل طفل: ما فات (باهت) والآن (مضيء) وكل ما بقي من اليوم بالأوقات
     var ks = C.kids(); if (!ks.length) return TV.SL.home();
-    return '<div class="show"><div class="pill big">📋 ' + tx('جدول الأبطال الآن', 'What each hero does now') + ' · ' + h.hm(new Date()) + '</div><div class="rtrow">' + ks.map(function (k) {
-      var s = nowOf(k), c = s.l[s.c], nx = s.l.slice(s.c + 1, s.c + 3);
-      return '<div class="rtc"><div class="rth"><span class="av">' + esc(k.avatar) + '</span><b>' + esc(k.name) + '</b></div>' +
-        (c ? '<div class="rtnow"><div class="ic">' + c.ic + '</div><div>' + esc(L(c.n)) + '</div></div>' : '<div class="rtnow"><div class="ic">😴</div><div>' + tx('نائم', 'Asleep') + '</div></div>') +
-        nx.map(function (x) { return '<div class="rtnx"><b>' + h.hm(x.at) + '</b> ' + x.ic + ' ' + esc(L(x.n)) + '</div>'; }).join('') + '</div>';
+    return '<div class="show"><div class="pill big">📋 ' + tx('جدول الأبطال', 'Heroes\' schedule') + ' · ' + h.hm(new Date()) + '</div><div class="rtrow">' + ks.map(function (k) {
+      var s = nowOf(k), from = Math.max(0, s.c - 1), list = s.l.slice(from, from + 9);
+      return '<div class="rtc"><div class="rth"><span class="av">' + esc(k.avatar) + '</span><b>' + esc(k.name) + '</b></div><div class="rtlist">' +
+        list.map(function (x, i) { var j = from + i; return '<div class="rti' + (j === s.c ? ' on' : j < s.c ? ' done' : '') + '"><b>' + h.hm(x.at) + '</b><span>' + x.ic + '</span><em>' + esc(L(x.n)) + '</em></div>'; }).join('') +
+        (s.l.length > from + 9 ? '<div class="rti more">+ ' + N(s.l.length - from - 9) + ' ' + tx('حتى النوم', 'until bedtime') + '</div>' : '') + '</div></div>';
     }).join('') + '</div></div>';
   };
+
   TV.SLIDES.push(['kids', '📋', ['جدول الأبطال', 'Heroes\' schedule']]);
 
 
