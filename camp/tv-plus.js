@@ -232,7 +232,8 @@
   X.hero = function () { var x = rm().hero || {}; return '<div class="card"><div class="form"><label>' + tx('البطل', 'Hero') + '<select data-k="hr-k">' + kids().map(function (k) { return '<option value="' + k.id + '"' + (x.k === k.id ? ' selected' : '') + '>' + esc(k.avatar) + ' ' + esc(k.name) + '</option>'; }).join('') + '</select></label><label>' + tx('لماذا؟', 'Why?') + '<input type="text" data-k="hr-w" maxlength="90" value="' + esc(x.why || '') + '" placeholder="' + tx('سامح أخاه وساعد أمه دون أن يُطلب منه', 'Forgave his brother and helped Mum without being asked') + '"></label></div>' + row(btn('pHero', '🏅 ' + tx('أعلن على التلفاز', 'Announce on the TV'), 'gold')) + '</div>'; };
   X.photos = function () {
     var ph = photos();
-    return '<div class="card"><p class="muted">' + tx('الصور تُحفظ في حساب الأسرة الخاص ولا يراها غيركم.', 'Photos are saved in your private family account only.') + '</p><div class="form"><label>' + tx('الصورة', 'Photo') + '<input type="file" accept="image/*" multiple data-k="ph-f"></label><label>' + tx('تعليق', 'Caption') + '<input type="text" data-k="ph-c" maxlength="60"></label></div>' + row(btn('pPhoto', '📤 ' + tx('ارفع واعرض (صورة أو أكثر)', 'Upload and show (one or more)'), 'gold')) + '</div>' +
+    return '<div class="card"><p class="muted">' + tx('الصور تُحفظ في حساب الأسرة الخاص ولا يراها غيركم.', 'Photos are saved in your private family account only.') + '</p><div class="form"><label>' + tx('الصورة', 'Photo') + '<input type="file" accept="image/*,video/*" multiple data-k="ph-f"></label><label>' + tx('تعليق', 'Caption') + '<input type="text" data-k="ph-c" maxlength="60"></label></div>' + row(btn('pPhoto', '📤 ' + tx('ارفع واعرض (صور أو فيديوهات)', 'Upload and show (photos or videos)'), 'gold')) + '</div>' +
+      (vids().length ? '<h3 style="margin-top:.8rem">🎬 ' + tx('فيديوهات العيلة', 'Family videos') + '</h3>' + vids().map(function (x) { return '<div class="row" style="border-bottom:1px dashed var(--line);padding:.35rem 0"><b style="flex:1">🎬 ' + esc(x.c || tx('فيديو', 'Video')) + ' <small class="muted">' + N(Math.round((x.mb || 0))) + ' MB</small></b><button class="btn sm gold" data-act="pVidPlay" data-id="' + x.id + '">▶ ' + tx('على التلفاز', 'On the TV') + '</button><button class="btn sm ghost" data-act="pVidDel" data-id="' + x.id + '">🗑</button></div>'; }).join('') : '') +
       (ph.length ? '<div class="phlist">' + ph.slice(0, 12).map(function (x) { return '<div><img src="' + esc(x.u) + '" alt=""><button class="btn sm ghost" data-act="pPhDel" data-id="' + x.id + '">🗑</button></div>'; }).join('') + '</div>' : '');
   };
   X.home = X.prayer = function () { return '<div class="card">' + row(btn('pCeleb', '🎉 ' + tx('احتفال على الشاشة الآن', 'Celebrate on the TV now'), 'gold')) + '</div>'; };
@@ -252,13 +253,25 @@
   A.pBed = function (el) { var b = rm().bed || {}; if (b.d !== C.dkey()) b = { d: C.dkey(), k: {} }; b = JSON.parse(JSON.stringify(b)); var k = el.dataset.k, i = el.dataset.i; b.k[k] = b.k[k] || {}; b.k[k][i] = !b.k[k][i]; setR('bed', b); if (BED.every(function (s, j) { return b.k[k][j]; })) setR('celeb', { k: k, m: tx('جاهز للنوم! تصبح على خير', 'Ready for bed! Good night'), t: Date.now() }); };
   A.pHero = function () { setR('hero', { k: h.val('hr-k'), why: h.val('hr-w'), wk: weekNo() }); setR('v', 'hero'); setR('celeb', { k: h.val('hr-k'), m: tx('بطل خُلق الأسبوع!', 'Character hero of the week!'), t: Date.now() }); };
   A.pCeleb = function () { setR('celeb', { m: tx('ما شاء الله! أحسنتم يا أبطال', 'Ma sha Allah! Well done, heroes'), t: Date.now() }); };
+  function vids() { var v = S.state.videos || {}; return Object.keys(v).map(function (id) { return Object.assign({ id: id }, v[id]); }).filter(function (x) { return x && x.u; }).sort(function (a, b) { return b.t - a.t; }); }
+  A.pVidPlay = function (el) { var x = (S.state.videos || {})[el.dataset.id]; if (!x) return; setR('media', { u: x.u, n: '🎬 ' + (x.c || tx('فيديو العيلة', 'Family video')), loop: false, t: Date.now() }); setR('v', 'media'); toast('▶ 📺'); };
+  A.pVidDel = function (el) { var x = (S.state.videos || {})[el.dataset.id]; if (!x || !confirm('🗑?')) return; try { firebase.storage().ref(x.path).delete().catch(function () { }); } catch (e) { } S.del(['videos', el.dataset.id]); };
+  function upVideo(f, cap, done) {   // الفيديو يُرفع كما هو (حتى ٢٠٠ ميغابايت) مع نسبة التقدّم، ثم يُشغَّل على التلفاز
+    var mb = f.size / 1048576; if (mb > 200) { toast('⚠️ ' + tx('الفيديو أكبر من ٢٠٠ ميغابايت — قصّه أولًا', 'Video is over 200 MB — trim it first')); return done(false); }
+    var ext = (/\.(mp4|mov|m4v|webm)$/i.exec(f.name || '') || [, 'mp4'])[1].toLowerCase(), id = C.uid(), path = 'camp/' + S.user.uid + '/videos/' + id + '.' + ext, ref = firebase.storage().ref(path);
+    var task = ref.put(f, { contentType: f.type || 'video/mp4' });
+    task.on('state_changed', function (sn) { toast('⏫ 🎬 ' + N(Math.round(sn.bytesTransferred / sn.totalBytes * 100)) + '٪'); }, function (e) { toast('⚠️ ' + (e && e.code || '') + (e && /unauthorized|permission/i.test(e.code || '') ? ' — Storage Rules' : '')); done(false); }, function () {
+      ref.getDownloadURL().then(function (u) { S.set(['videos', id], { u: u, c: cap, t: Date.now(), mb: Math.round(mb), path: path }); setR('media', { u: u, n: '🎬 ' + (cap || tx('فيديو العيلة', 'Family video')), loop: false, t: Date.now() }); setR('v', 'media'); done(true, true); }, function () { done(false); });
+    });
+  }
   A.pPhDel = function (el) { if (confirm('🗑?')) { try { firebase.storage().ref('camp/' + S.user.uid + '/photos/' + el.dataset.id).delete().catch(function () { }); } catch (e) { } S.del(['photos', el.dataset.id]); } };
   A.pPhoto = function () {   // صورة أو عدة صور معًا، تُصغَّر على الهاتف ثم تُرفع إلى حساب الأسرة
     var fs = (document.querySelector('[data-k="ph-f"]') || {}).files; fs = fs ? Array.prototype.slice.call(fs) : []; if (!fs.length) return toast('📸 ?');
     if (!S.user || !window.firebase || !firebase.storage) return toast(tx('سجّل الدخول أولًا', 'Sign in first'));
-    var cap = h.val('ph-c'), done = 0, n = fs.length;
+    var cap = h.val('ph-c'), done = 0, n = fs.length, playedVid = false;
     (function one() {
-      var f = fs.shift(); if (!f) { setR('v', 'photos'); toast('📸 ✓ ' + N(done) + '/' + N(n)); return; }
+      var f = fs.shift(); if (!f) { if (!playedVid) setR('v', 'photos'); toast('✓ ' + N(done) + '/' + N(n)); return; }
+      if (/^video\//.test(f.type) || /\.(mp4|mov|m4v|webm)$/i.test(f.name || '')) return upVideo(f, cap, function (ok, pv) { if (ok) done++; if (pv) playedVid = true; one(); });
       toast('⏫ ' + N(done + 1) + '/' + N(n));
       var img = new Image(), url = URL.createObjectURL(f);
       img.onerror = function () { URL.revokeObjectURL(url); one(); };

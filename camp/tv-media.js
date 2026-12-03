@@ -19,7 +19,7 @@
     if (list && /youtube\.com/.test(u)) return { k: 'yt', id: '', list: list };
     if ((m = /youtube\.com\/channel\/(UC[\w-]{22})/.exec(u))) return { k: 'yt', id: '', list: '', ch: m[1] };   // قناة: يعرض بثّها المباشر الحالي دائمًا
     if (/\.(mp3|m4a|aac|ogg|wav)(\?|$)/i.test(u)) return { k: 'audio', src: u };
-    if (/\.(mp4|webm|m3u8|mov)(\?|$)/i.test(u)) return { k: 'video', src: u };
+    if (/\.(mp4|webm|m3u8|mov|m4v)(\?|$)/i.test(u)) return { k: 'video', src: u };
     return { k: 'page', src: u };
   }
 
