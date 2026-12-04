@@ -225,6 +225,45 @@
     setR('sysvol', sv); setR('vol', vv); mc('sysvol', sv);
   };
   A.volMute = function () { mc('mute'); toast('🔇'); };
+
+  /* ══ 📣 رسالة فورية: تكتبها في الريموت فتظهر فوق أي شيء على التلفاز (حتى القناة والفيديو) ══ */
+  var fdraft = '';
+  document.addEventListener('input', function (e) { if (e.target.dataset && e.target.dataset.k === 'fl-t') fdraft = e.target.value; });
+  TV.msgRow = function () {
+    var r = rm(), f = r.flash || {}, on = f.t && f.until > Date.now(), hist = (S.state.flashHist || []).slice(0, 4);
+    return '<div class="card flrow"><b>📣 ' + tx('رسالة على التلفاز الآن', 'Message on the TV now') + '</b>' +
+      '<textarea data-k="fl-t" rows="2" maxlength="140" placeholder="' + tx('مثلًا: يا أبطال، الغداء جاهز 🍽️', 'e.g. Heroes, lunch is ready 🍽️') + '">' + esc(fdraft) + '</textarea>' +
+      '<div class="row" style="flex-wrap:wrap;gap:.35rem"><button class="btn gold" data-act="flSend" data-m="2">📣 ' + tx('اعرض الآن', 'Show now') + '</button>' +
+      [[5, tx('٥ د', '5 min')], [15, tx('١٥ د', '15 min')], [60, tx('ساعة', '1 hour')]].map(function (o) { return '<button class="btn sm ghost" data-act="flSend" data-m="' + o[0] + '">⏱ ' + o[1] + '</button>'; }).join('') +
+      '<label style="display:flex;gap:.3rem;align-items:center;font-weight:800"><input type="checkbox" data-k="fl-say" style="width:auto"' + (localStorage.getItem('camp-fl-say') === '0' ? '' : ' checked') + '> 🔊 ' + tx('بصوت', 'Read aloud') + '</label>' +
+      (on ? '<button class="btn sm ghost" data-act="flOff">✕ ' + tx('إخفاء', 'Hide') + '</button>' : '') + '</div>' +
+      (hist.length ? '<div class="row" style="flex-wrap:wrap;gap:.3rem;margin-top:.3rem">' + hist.map(function (x, i) { return '<button class="chip" data-act="flAgain" data-i="' + i + '">↺ ' + esc(x.length > 28 ? x.slice(0, 28) + '…' : x) + '</button>'; }).join('') + '</div>' : '') + '</div>';
+  };
+  function flSend(text, mins) {
+    text = String(text || '').trim(); if (!text) return toast(tx('اكتب الرسالة أولًا', 'Type the message first'));
+    var say = !!(document.querySelector('[data-k="fl-say"]') || {}).checked; try { localStorage.setItem('camp-fl-say', say ? '1' : '0'); } catch (e) { }
+    setR('flash', { text: text, t: Date.now(), until: Date.now() + mins * 60e3, say: say });
+    var hst = [text].concat((S.state.flashHist || []).filter(function (x) { return x !== text; })).slice(0, 8); S.set(['flashHist'], hst);
+    fdraft = ''; var ta = document.querySelector('[data-k="fl-t"]'); if (ta) ta.value = ''; toast('📣 ✓');
+  }
+  A.flSend = function (el) { flSend(h.val('fl-t') || fdraft, +el.dataset.m || 2); };
+  A.flAgain = function (el) { var x = (S.state.flashHist || [])[+el.dataset.i]; if (x) flSend(x, 2); };
+  A.flOff = function () { setR('flash', { t: Date.now(), until: 0 }); };
+  /* على التلفاز */
+  var flBox = null, flShown = 0, flTimer = null;
+  function flashSync() {
+    if (!TV.onTV()) return; var f = rm().flash || {}, on = f.t && f.until > Date.now();
+    if (!flBox) { flBox = document.createElement('div'); flBox.id = 'tvflash'; document.body.appendChild(flBox); }
+    if (!on) { flBox.style.display = 'none'; return; }
+    if (f.t !== flShown) {
+      flShown = f.t; flBox.innerHTML = '<div class="flc"><div class="fli">📣</div><div class="flt">' + esc(f.text) + '</div><div class="fls">' + tx('رسالة من بابا وماما', 'A message from Mum and Dad') + ' ❤️</div></div>';
+      try { var a = new Audio('data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA='); a.play().catch(function () { }); } catch (e) { }
+      if (f.say && window.speechSynthesis) try { speechSynthesis.cancel(); var u = new SpeechSynthesisUtterance(f.text.replace(/[^\p{L}\p{N}\s،,.!?؟]/gu, ' ')); u.lang = /[\u0600-\u06FF]/.test(f.text) ? 'ar-SA' : 'en-GB'; u.rate = .9; speechSynthesis.speak(u); } catch (e) { }
+    }
+    flBox.style.display = 'flex';
+    clearTimeout(flTimer); flTimer = setTimeout(flashSync, Math.min(60e3, f.until - Date.now() + 500));
+  }
+  S.on(flashSync); setTimeout(flashSync, 3000);
   A.mdApp = function (el) { mc('app', el.dataset.p); toast('📱 ✓'); };
   A.mdSys = function (el) { mc(el.dataset.c); toast('✓'); };
   document.addEventListener('change', function (e) {
