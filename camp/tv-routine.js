@@ -18,10 +18,11 @@
     nb: { ic: '🔢', n: ['Numberblocks (BBC)', 'Numberblocks (BBC)'], u: 'https://www.bbc.co.uk/iplayer/episodes/b08bzfnh/numberblocks', m: 5, scr: 1, d: ['حلقة واحدة (٥ دقائق) ثم نعدّ بأشياء حقيقية.', 'One 5-minute episode, then count with real objects.'] },
     ab: { ic: '🔤', n: ['Alphablocks (BBC)', 'Alphablocks (BBC)'], u: 'https://www.bbc.co.uk/iplayer/search?q=alphablocks', m: 5, scr: 1, d: ['حلقة واحدة ثم نكتب الحرف بالإصبع.', 'One episode, then trace the letter with a finger.'] },
     thp: { ic: '👶', n: ['BBC Tiny Happy People', 'BBC Tiny Happy People'], u: 'https://www.bbc.co.uk/tiny-happy-people', m: 10, scr: 0, d: ['للأهل: أنشطة كلام ولعب يومية للصغار (بلا شاشة للطفل).', 'For parents: daily talk and play ideas for little ones (no screen for the child).'] },
+    study: { ic: '📒', n: ['مذاكرتي اليومية (في المعسكر)', 'My daily study (in the camp)'], u: '#/study', m: 15, scr: 1, d: ['حفظ القرآن بالاستماع ثم القراءة، وأكمل الآية، والمتشابهات، ومراجعة منهج المدرسة — كل يوم.', 'Quran by listening then reciting, complete the ayah, similar verses, and a school review — every day.'] },
     khatma: { ic: '📗', n: ['تطبيق «ختمة تفسيرية»', '«Khatma Tafseeriya» app'], u: 'https://apps.apple.com/gb/app/id6584512482', m: 15, scr: 1, d: ['مجاني للآيفون والآيباد: مصحف المدينة، ٩ تفاسير، خطة حفظ بالتكرار المتباعد يسمّع لها الطفل والتطبيق يصحّح، وأذكار ومواقيت. لـ Year 4 والوالدين.', 'Free for iPhone/iPad: Madinah Mushaf, 9 tafsirs, a spaced-repetition hifz plan where the child recites and the app corrects, plus adhkar and prayer times. For Year 4 and parents.'] },
     site: { ic: '⛺', n: ['مدرستي — في المعسكر', 'My School — in the camp'], u: '#/school', m: 15, scr: 1, d: ['دروس المعسكر حسب مرحلته: إنجليزي، حساب، علوم، قرآن، عربي.', 'Camp lessons for his level: English, maths, science, Quran, Arabic.'] }
   };
-  var TIERPROG = { big: ['ttrs', 'wr1', 'owl', 'khatma', 'oak', 'bks2', 'site'], mid: ['tym', 'nb', 'ab', 'owl', 'wr1', 'site'], small: ['thp', 'nb', 'site'] };
+  var TIERPROG = { big: ['study', 'ttrs', 'wr1', 'owl', 'khatma', 'oak', 'bks2', 'site'], mid: ['study', 'tym', 'nb', 'ab', 'owl', 'wr1', 'site'], small: ['study', 'thp', 'nb', 'site'] };
   var SCREEN = { big: 60, mid: 30, small: 20 };   // دقائق شاشة تعليمية يوميًا كحد أقصى (توصية الصحة العالمية: أقل من ساعة لمن هم دون ٥ سنوات)
 
   /* ── الجدول الافتراضي: يوم مختلف لكل يوم في الأسبوع (الأحد=٠ … السبت=٦) حسب التزامات الأسرة ──
@@ -47,7 +48,7 @@
         add('12:30', '🕌', 'صلاة الجمعة مع بابا', 'Jumu\'ah prayer with Dad', 'deen');
         add('13:45', '📖', big ? 'سورة الكهف (أو جزء منها)' : 'نسمع سورة الكهف', big ? 'Surat al-Kahf (or part of it)' : 'Listen to Surat al-Kahf', 'deen');
         add('14:15', '⚽', 'راحة ولعب', 'Rest and play', 'play');
-        if (big) add('15:00', '🌙', 'واجب القرآن (٣٠ دقيقة)', 'Quran homework (30 minutes)', 'deen', 'khatma');
+        if (big) add('15:00', '🌙', 'واجب القرآن (٣٠ دقيقة)', 'Quran homework (30 minutes)', 'deen', 'study');
         else add('15:00', '🔤', 'الحروف وكتاب مع ماما أو بابا (١٠ دقائق)', 'Phonics and a book with Mum or Dad (10 minutes)', 'learn', 'tym');
         add('16:00', '🍽️', 'الغداء مع الأسرة', 'Family lunch', 'home');
         add('17:00', '💡', 'نتعلّم شيئًا جديدًا اليوم', 'Learn something new today', 'learn', 'site');
@@ -58,7 +59,7 @@
       } else {
         add('15:05', '👕', 'الرجوع للبيت: تغيير ملابس المدرسة والوضوء', 'Home: change out of school uniform and make wudu', 'home');
         add('15:20', '🍎', 'وجبة خفيفة وراحة (بلا شاشة)', 'Snack and rest (no screens)', 'rest');
-        if (big) add('15:30', '🌙', 'واجب القرآن (٣٠ دقيقة)', 'Quran homework (30 minutes)', 'deen', 'khatma');
+        if (big) add('15:30', '🌙', 'واجب القرآن (٣٠ دقيقة)', 'Quran homework (30 minutes)', 'deen', 'study');
         else add('15:30', '🔤', 'الحروف وكتاب مع ماما أو بابا (١٠ دقائق)', 'Phonics and a book with Mum or Dad (10 minutes)', 'learn', 'tym');
         add('16:00', '🍽️', 'الغداء مع الأسرة', 'Family lunch', 'home');
         add('16:40', '⚽', 'راحة ولعب', 'Rest and play', 'play');
@@ -80,7 +81,7 @@
       add('16:00', '👕', 'الرجوع: تغيير الملابس والوضوء', 'Home: change clothes and make wudu', 'home');
       add('16:15', '🍽️', 'الغداء مع الأسرة', 'Family lunch', 'home');
       add('16:45', '😌', 'راحة', 'Rest', 'rest');
-      if (big) add('17:15', '🌙', 'واجب القرآن (٣٠ دقيقة)', 'Quran homework (30 minutes)', 'deen', 'khatma');
+      if (big) add('17:15', '🌙', 'واجب القرآن (٣٠ دقيقة)', 'Quran homework (30 minutes)', 'deen', 'study');
       add('17:50', '🧹', 'أساعد في البيت', 'Help at home', 'home');
       add('18:10', '💡', 'نتعلّم شيئًا جديدًا اليوم', 'Learn something new today', 'learn', 'site');
       add('18:30', '🎒', 'تجهيز حقيبة المدرسة ليوم الاثنين', 'Pack the school bag for Monday', 'home');
@@ -88,7 +89,7 @@
       else add('19:00', '📚', 'قصة هادئة مع الأسرة', 'A calm story with the family', 'learn');
     } else if (sat) {
       add('07:45', '🥞', 'فطور الأسرة', 'Family breakfast', 'home');
-      if (big) add('08:30', '🌙', 'واجب القرآن (٣٠ دقيقة)', 'Quran homework (30 minutes)', 'deen', 'khatma');
+      if (big) add('08:30', '🌙', 'واجب القرآن (٣٠ دقيقة)', 'Quran homework (30 minutes)', 'deen', 'study');
       add('09:00', '🧹', 'مهمة البيت الأسبوعية (الغرفة / المساعدة في التنظيف)', 'Weekly house job (room / help with cleaning)', 'home');
       add('10:00', '🌳', 'فسحة الأسبوع 🎉', 'The weekly outing 🎉', 'play');
       add('16:00', '🍽️', 'الغداء', 'Lunch', 'home');
