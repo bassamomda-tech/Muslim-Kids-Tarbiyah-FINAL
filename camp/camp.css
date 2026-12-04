@@ -375,3 +375,6 @@ th{font-weight:900;color:var(--soft);font-size:.8rem}
 .qp.qhide .sttext{filter:blur(9px);user-select:none}
 .qp .pill.gold{background:var(--gold2);color:#3B2B00}
 .stmem{display:grid;grid-template-columns:repeat(auto-fill,minmax(7.5rem,1fr));gap:.3rem}.stmem label{font-weight:700;display:flex;gap:.3rem;align-items:center}
+.stpage .sttext{font-size:clamp(1.3rem,4.4vw,2rem);line-height:2.3;text-align:justify;text-align-last:center}
+.stpage .pv{cursor:pointer;border-radius:.4rem;transition:filter .3s}
+.stpage .pv.hid{filter:blur(7px);background:rgba(200,160,74,.12)}
