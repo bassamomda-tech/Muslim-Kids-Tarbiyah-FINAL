@@ -55,7 +55,7 @@
     return shuffle(s).map(function (v) { return { h: N(v), v: v }; });
   }
 
-  var G = {};
+  var G = SC.G = {};   // محرّكات التمارين — study.js يضيف إليها (حفظ القرآن والمراجعة اليومية)
   G.tt = function (kid) {
     var m = rec(kid).tt || {}, pool = [];
     for (var a = 2; a <= 12; a++) for (var b = a; b <= 12; b++) {
@@ -222,6 +222,7 @@
 
   /* ── الجلسة ── */
   function lesson(id) { return SC.LESSONS[id]; }
+  SC.doneOn = function (kid, d) { return doneOn(kid, d); };
   /* روابط الدرس: من منهج نصف الفصل الحالي إن وُجد، وإلا من القائمة الدورية */
   function curRow(lv, s) { var CU = C.CURR; if (!CU || !CU.LEVELS[lv]) return null; return CU.LEVELS[lv].terms[CU.termNow()].filter(function (r) { return r.s === s; })[0] || null; }
   function rot(L0) {
@@ -247,6 +248,7 @@
   function showItem() {
     var s = view.les, it = cur(); s.fb = null; s.typed = ''; s.shown = Date.now();
     C.render();
+    if (it.onShow) try { it.onShow(it); } catch (e) { }
     if (it.say) say(it.say);
     if (it.timer) { clearTimeout(view.scTimer); view.scTimer = setTimeout(function () { if (view.les === s && cur() === it && !s.fb) answer(null, true); }, it.timer * 1000); }
     setTimeout(function () { var i = document.getElementById('sc-text'); if (i) i.focus(); }, 60);
@@ -257,6 +259,7 @@
     clearTimeout(view.scTimer);
     var ok = !timeout && (it.type === 'self' ? v === 'yes' : same(v, it.ans));
     if (ok) s.ok++;
+    if (it.onAnswer) try { it.onAnswer(ok, v); } catch (e) { }
     s.res.push({ key: it.key, ok: ok, given: timeout ? '⏱' : v, ans: it.ans, p: it.p, x: it.x, en: it.en });
     s.fb = { ok: ok, given: v, timeout: timeout };
     var fast = it.timer || (ok && it.type !== 'text');
@@ -266,7 +269,7 @@
     C.render();
     if (fast) view.scTimer = setTimeout(next, ok ? (it.timer ? 450 : 900) : 1600);
   }
-  function next() { var s = view.les; if (!s) return; clearTimeout(view.scTimer); if (s.i + 1 >= s.items.length) return finish(); s.i++; showItem(); }
+  function next() { var s = view.les; if (!s) return; clearTimeout(view.scTimer); try { window.dispatchEvent(new CustomEvent('camp-study-stop')); } catch (e) { } if (s.i + 1 >= s.items.length) return finish(); s.i++; showItem(); }
   A.scNext = next;
   A.scOpt = function (el) { var it = cur(); if (!it) return; var o = it.opts[+el.dataset.i]; answer(o ? o.v : null); };
   A.scSelf = function (el) { answer(el.dataset.v); };
@@ -290,7 +293,7 @@
     } else if (view.les.fb && e.key === 'Enter') next();
     if (it.type === 'mc' && !view.les.fb && /^[1-4]$/.test(e.key)) { var o = it.opts[+e.key - 1]; if (o) answer(o.v); }
   });
-  A.scQuit = function () { clearTimeout(view.scTimer); try { speechSynthesis.cancel(); } catch (e) { } view.les = null; C.render(); };
+  A.scQuit = function () { try { window.dispatchEvent(new CustomEvent('camp-study-stop')); } catch (e) { } clearTimeout(view.scTimer); try { speechSynthesis.cancel(); } catch (e) { } view.les = null; C.render(); };
   A.scVoice = function () { localStorage.setItem('camp-voice', voiceOn() ? 'off' : 'on'); if (!voiceOn()) try { speechSynthesis.cancel(); } catch (e) { } C.render(); };
   A.scOpen = function (el) { window.open(el.dataset.href, '_blank', 'noopener'); if (view.les) { view.les.opened = true; C.render(); } };
 
@@ -394,8 +397,8 @@
     var head = '<div class="row"><button class="btn sm ghost" data-act="scQuit">✕</button><div class="dots">' + s.items.map(function (x, i) { var r = s.res[i]; return '<i class="' + (r ? (r.ok ? 'g' : 'r') : i === s.i ? 'on' : '') + '"></i>'; }).join('') + '</div><button class="btn sm ghost" data-act="scVoice">' + (voiceOn() ? '🔊' : '🔇') + '</button></div>';
     var timer = it.timer && !s.fb ? '<div class="tbar"><i style="animation-duration:' + it.timer + 's;animation-delay:-' + ((Date.now() - s.shown) / 1000).toFixed(2) + 's"></i></div>' : '';
     var en = it.en ? ' dir="ltr" lang="en"' : '';
-    var prompt = '<div class="qp' + (it.big ? ' big' : '') + (it.emoji ? ' emo-q' : '') + '"' + en + '>' + it.p + (it.q2 ? '<div class="muted">' + it.q2 + '</div>' : '') + '</div>';
-    var hear = it.say || it.help ? '<button class="btn sm ghost" data-act="scHear">🔊 ' + (it.help && !it.say ? tx('ساعدني', 'Help me') : tx('اسمع', 'Listen')) + '</button>' : '';
+    var prompt = '<div class="qp' + (it.big ? ' big' : '') + (it.emoji ? ' emo-q' : '') + (it.hide && !it.open ? ' qhide' : '') + '"' + en + '>' + it.p + (it.q2 ? '<div class="muted">' + it.q2 + '</div>' : '') + '</div>' + (it.tools ? it.tools(it) : '');
+    var hear = !it.quran && (it.say || it.help) ? '<button class="btn sm ghost" data-act="scHear">🔊 ' + (it.help && !it.say ? tx('ساعدني', 'Help me') : tx('اسمع', 'Listen')) + '</button>' : '';
     var body = '';
     if (it.type === 'mc') body = '<div class="opts' + (it.opts.length === 2 ? ' two' : '') + '">' + it.opts.map(function (o, i) {
       var cls = s.fb ? (same(o.v, it.ans) ? ' right' : same(o.v, s.fb.given) ? ' wrong' : ' dim') : '';
@@ -406,7 +409,7 @@
       body = '<div class="ans" dir="ltr" id="sc-typed">' + (s.fb ? esc(s.fb.timeout ? '⏱' : s.fb.given) : (s.typed || ' ')) + '</div>' + (s.fb ? '' : '<div class="pad" dir="ltr">' + keys.map(function (k) { return k ? '<button data-act="scKey" data-k="' + k + '">' + (k === 'del' ? '⌫' : k) + '</button>' : '<span></span>'; }).join('') + '<button class="ok" data-act="scKey" data-k="ok">✓</button></div>');
     }
     else if (it.type === 'text') body = s.fb ? '<div class="ans" dir="ltr">' + esc(s.fb.given) + '</div>' : '<input id="sc-text" class="spell" dir="ltr" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="' + tx('اكتب الكلمة هنا', 'Type the word') + '"><div class="row" style="justify-content:center;margin-top:.7rem"><button class="btn gold" data-act="scText">✓ ' + tx('تحقّق', 'Check') + '</button></div>';
-    else if (it.type === 'self') body = s.fb ? '' : '<p class="muted" style="text-align:center">' + tx('اقرأ الكلمة بصوت عالٍ، ثم اضغط «ساعدني» لتتأكد.', 'Read the word out loud, then tap «Help me» to check.') + '</p><div class="row" style="justify-content:center"><button class="btn" data-act="scSelf" data-v="yes">✓ ' + tx('قرأتها', 'I read it') + '</button><button class="btn ghost" data-act="scSelf" data-v="no">↻ ' + tx('ليس بعد', 'Not yet') + '</button></div>';
+    else if (it.type === 'self') body = s.fb ? '' : (it.hide && !it.open ? '' : '<p class="muted" style="text-align:center">' + (it.hint || tx('اقرأ الكلمة بصوت عالٍ، ثم اضغط «ساعدني» لتتأكد.', 'Read the word out loud, then tap «Help me» to check.')) + '</p><div class="row" style="justify-content:center"><button class="btn" data-act="scSelf" data-v="yes">✓ ' + (it.yesL || tx('قرأتها', 'I read it')) + '</button><button class="btn ghost" data-act="scSelf" data-v="no">↻ ' + (it.noL || tx('ليس بعد', 'Not yet')) + '</button></div>');
     var fb = '';
     if (s.fb) {
       var good = s.fb.ok;

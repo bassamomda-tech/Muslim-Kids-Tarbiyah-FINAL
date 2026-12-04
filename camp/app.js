@@ -75,7 +75,7 @@
   function greg() { return new Intl.DateTimeFormat(lang ? 'en-GB' : 'ar-EG', { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date()).replace(/\d+/g, N); }
 
   /* ── الهيكل ── */
-  var NAV = [['home', '⛺'], ['school', '🍎'], ['missions', '🎯'], ['plan', '🗓️'], ['goals', '🏅'], ['rewards', '💰'], ['radio', '📻'], ['library', '📚'], ['shura', '🏛️'], ['banner', '🚩']];
+  var NAV = [['home', '⛺'], ['school', '🍎'], ['study', '📒'], ['missions', '🎯'], ['plan', '🗓️'], ['goals', '🏅'], ['rewards', '💰'], ['radio', '📻'], ['library', '📚'], ['shura', '🏛️'], ['banner', '🚩']];
   function shell(route, kid, body) {
     var links = NAV.map(function (n) { return '<a href="#/' + n[0] + '" class="' + (route === n[0] ? 'on' : '') + '"><b>' + n[1] + '</b><span>' + T(n[0]) + '</span></a>'; }).join('');
     var st = C.stats(kid.id), syncIc = S.sync === 'on' ? '☁️' : S.sync === 'error' ? '⚠️' : '📱';

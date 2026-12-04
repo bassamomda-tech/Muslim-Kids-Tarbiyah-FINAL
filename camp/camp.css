@@ -360,3 +360,18 @@ th{font-weight:900;color:var(--soft);font-size:.8rem}
 .rti b{color:#F3C969;font-weight:900}.rti em{font-style:normal}
 .rti.on{background:rgba(243,201,105,.22);outline:2px solid #F3C969;font-weight:900;font-size:clamp(1rem,1.8vw,1.4rem)}
 .rti.done{opacity:.45}.rti.more{display:block;text-align:center;color:#9FBDB4}
+/* ── مذاكرتي اليومية ── */
+.stgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.7rem;margin:.6rem 0}
+.stcard{display:flex;flex-direction:column;gap:.35rem;align-items:flex-start}.stcard .btn{margin-top:auto}
+.stcard.done{background:#E9F6EF;border-color:#9AD3B4}.stcard.locked{opacity:.6}
+.stic{font-size:2.2rem;line-height:1}
+.fbar.light{background:#EDE6D6}
+.stmus{background:#FBF4E2;border:2px solid #C8A04A;border-radius:.9rem;padding:.7rem 1rem;margin:.5rem auto;max-width:44rem;direction:rtl;text-align:center}
+.stmus .stsura{font-family:'Amiri Quran','Noto Naskh Arabic',serif;color:#8A6A1F;font-size:1rem}
+.stmus.nosura .stsura{display:none}
+.stmus .sttext{font-family:'Amiri Quran','Noto Naskh Arabic',serif;font-size:clamp(1.6rem,5.5vw,2.4rem);line-height:2.2;color:#1C1A16}
+.stgap{color:#C8A04A;font-weight:900}
+.stopt{font-family:'Amiri Quran','Noto Naskh Arabic',serif;font-size:1.35rem;line-height:1.9;direction:rtl}
+.qp.qhide .sttext{filter:blur(9px);user-select:none}
+.qp .pill.gold{background:var(--gold2);color:#3B2B00}
+.stmem{display:grid;grid-template-columns:repeat(auto-fill,minmax(7.5rem,1fr));gap:.3rem}.stmem label{font-weight:700;display:flex;gap:.3rem;align-items:center}
