@@ -71,9 +71,10 @@
     var m = rm().media || {}; if (!m.prog || m.prog.indexOf('ch:') !== 0 || !m.u) return;
     bad[m.u] = Date.now(); setTimeout(tick, 1500);
   });
-  function manual(m) { return m && m.t && !m.prog && !m.sched && Date.now() - m.t < 2 * 3600e3; }
+  function manual(m) { return m && m.t && !m.prog && !m.sched && Date.now() - m.t < 3 * 3600e3; }
   function tick() {
     if (!TV.onTV() || !S.user || S.sync !== 'on' || !cfg().on || adhanOn) return;
+    var F = window.fully; try { if (F && typeof F.isInForeground === 'function' && !F.isInForeground()) return; } catch (x) { }   // تطبيق آخر مفتوح (يوتيوب…): لا نغيّر شيئًا
     var n = Date.now(), r = rm(), m = r.media || {}, s = slotNow(n), win = dayWindow(new Date(n));
     if (r.v === 'media' && manual(m)) return;                                    // ما شغّله الأب بنفسه يبقى
     if (r.v && r.v !== 'media' && r.v !== 'home' && r.at && n - r.at < 30 * 60e3) return;   // شريحة اختارها الأب (صور الأسرة مثلًا) تبقى نصف ساعة

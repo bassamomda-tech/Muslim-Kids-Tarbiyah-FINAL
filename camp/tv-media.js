@@ -116,7 +116,8 @@
     }
     if (!act) return;
     var k = 'camp-sch-' + act.w.key; try { if (localStorage.getItem(k)) return; } catch (x) { }
-    if (r.v === 'media' && m.t && !m.sched && now - m.t < 15 * 60e3) return;   // الأب يشغّل شيئًا الآن بنفسه: لا نقاطعه
+    if (r.v === 'media' && m.t && !m.sched && !m.prog && now - m.t < 3 * 3600e3) return;   // ما يشغّله الأب بنفسه لا يقاطعه الجدول (حتى ٣ ساعات أو حتى يضغط «إنهاء»)
+    var F = window.fully; try { if (F && typeof F.isInForeground === 'function' && !F.isInForeground()) return; } catch (x) { }
     try { localStorage.setItem(k, '1'); } catch (x) { }
     S.set(['remote', 'media'], { u: act.e.u, n: '⏰ ' + (act.e.n || ''), loop: false, t: now, sched: act.w.key }); S.set(['remote', 'v'], 'media');
   }
