@@ -50,6 +50,7 @@
       showIx(); au.addEventListener('ended', function () { ix++; if (ix >= p.list.length) { if (!m.loop) return; ix = 0; } au.src = p.list[ix]; au.play().catch(function () { }); showIx(); });
     }
     setTimeout(function () { ytCmd('setVolume', [r.vol == null ? 80 : r.vol]); }, 2500);
+    setTimeout(function () { var f = b.querySelector('iframe.yt'); if (f && f.contentWindow) try { f.contentWindow.postMessage(JSON.stringify({ event: 'listening', id: 1 }), '*'); } catch (x) { } }, 1500);
   }
   function runCmd() {
     if (!TV.onTV()) return; var c = rm().mc; if (!c || !c.t || c.t <= lastMc) return;
@@ -71,6 +72,14 @@
       case 'reload': location.reload(); break;
     }
   }
+
+  /* تعطّل مشغّل يوتيوب (البث انتهى أو ممنوع داخل الصفحات) أو ملف الفيديو: نخبر البرنامج ليجرّب مصدرًا آخر */
+  window.addEventListener('message', function (e) {
+    if (!/youtube(-nocookie)?\.com$/.test((e.origin || '').replace(/^https?:\/\/(www\.)?/, ''))) return;
+    var d; try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (x) { return; }
+    if (d && d.event === 'onError') try { window.dispatchEvent(new CustomEvent('camp-media-error', { detail: d.info })); } catch (x) { }
+  });
+  document.addEventListener('error', function (e) { if (e.target && /^(VIDEO|AUDIO)$/.test(e.target.tagName) && e.target.closest && e.target.closest('#tvmedia')) try { window.dispatchEvent(new CustomEvent('camp-media-error')); } catch (x) { } }, true);
   S.on(function () { syncMedia(); runCmd(); });
   window.addEventListener('hashchange', syncMedia);
   window.addEventListener('camp-adhan', function () { ytCmd('pauseVideo'); var el = mediaEl(); if (el) el.pause(); });
