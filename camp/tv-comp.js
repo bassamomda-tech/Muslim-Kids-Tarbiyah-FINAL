@@ -1,0 +1,181 @@
+/* معسكر القادة — «🏆 مسابقات الأطفال»: مسابقة الأسرة على التلفاز، يديرها الوالدان من الريموت.
+   🕌 دينية: بنك الموقع «ما لا يسع أطفال المسلمين جهله» (٤٦٢ سؤالًا بثلاثة مستويات: عقيدة، فقه، سيرة، تفسير، حديث، آداب، أخلاق، أذكار، منوعات، من أنا؟، فوازير).
+   🏫 مدرسية: من منهج كل طفل (Year 4 / Reception / Nursery) بمواده: جدول الضرب، الحساب، الإملاء، العلوم، القواعد، التاريخ والجغرافيا، العربي، الحروف…
+   🌍 عامة: أسئلة إنجليزية من Open Trivia DB (علوم، جغرافيا، حيوانات، رياضيات) — اختيارية وتحتاج إنترنت.
+   المستويات: سهل / متوسط / صعب / تلقائي (يرتفع بعد ٣ إجابات صحيحة وينخفض بعد خطأين). لا يتكرر السؤال حتى ينتهي البنك.
+   الحالة على التلفاز: state.remote.comp · ما سُئل: state.compSeen · مستوى كل طفل: state.compLv */
+(function () {
+  'use strict';
+  var C = window.CAMP, S = C.S, A = C.actions, h = C.h, TV = C.TV, SC = C.SCHOOL;
+  var L = h.L, N = h.N, esc = h.esc, toast = h.toast, tx = TV.tx, rm = TV.rm, setR = TV.setR;
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
+
+  /* ── بنك الموقع (يُحمَّل عند أول استعمال) ── */
+  var BASE = '../corners/competitions/', FILES = ['bank.js', 'bank-en-1.js', 'bank-en-2.js', 'bank-en-3.js', 'bank-puzzles.js', 'bank-en-puzzles.js', 'bank-whoami.js', 'bank-en-whoami.js'], bankState = 0;
+  function loadBank() {
+    if (bankState) return; bankState = 1;
+    FILES.reduce(function (p, f) { return p.then(function () { return TV.loadScript(BASE + f); }); }, Promise.resolve()).then(function () { bankState = 2; C.render(); }, function () { bankState = 0; });
+  }
+  function bank() { return bankState === 2 && window.COMP_BANK ? window.COMP_BANK : null; }
+  function topics() { var b = bank(); return b ? b.topics.filter(function (t) { return b.questions.some(function (q) { return q.topic === t.id; }); }) : []; }
+
+  /* ── مواد المدرسة لكل مرحلة: [المعرّف، الرمز، الاسم، المحرّك/الدرس] ── */
+  var SUBJ = {
+    y4: [['tt', '✖️', ['جدول الضرب', 'Times tables']], ['ma', '🔢', ['حساب وأعداد', 'Number & calculation']], ['mb', '📐', ['كسور وقياس ووقت', 'Fractions, measures & time']], ['sp', '✍️', ['إملاء', 'Spelling']],
+      ['y4-science', '🔬', ['علوم', 'Science']], ['y4-grammar', '📝', ['قواعد إنجليزي', 'Grammar']], ['y4-hum', '🌍', ['تاريخ وجغرافيا', 'History & Geography']], ['y4-islamic', '🕌', ['دين (المدرسة)', 'Islamic studies']], ['y4-arabic', '🌙', ['عربي', 'Arabic']]],
+    rec: [['ph', '🔤', ['أصوات الحروف', 'Phonics']], ['tr', '👀', ['كلمات صعبة', 'Tricky words']], ['bd', '🔟', ['أزواج العدد ١٠', 'Number bonds']], ['ct', '🧮', ['العدّ', 'Counting']], ['rec-world', '🌱', ['فهم العالم', 'The world']], ['rec-islamic', '🕌', ['دين', 'Islamic']]],
+    nur: [['nur-colours', '🎨', ['ألوان', 'Colours']], ['nur-shapes', '🔷', ['أشكال', 'Shapes']], ['nur-animals', '🐾', ['حيوانات', 'Animals']], ['nc', '🧮', ['العدّ', 'Counting']]]
+  };
+  var TTSET = { 1: [2, 5, 10, 3], 2: [4, 6, 8, 11], 3: [7, 9, 12] };
+  function strip(html) { var d = document.createElement('div'); d.innerHTML = html; return (d.textContent || '').trim(); }
+  function fromItem(it) {   // تحويل تمرين «مدرستي» إلى سؤال مسابقة
+    var q = { q: it.p + (it.q2 ? '<div class="cq2">' + it.q2 + '</div>' : ''), en: !!it.en };
+    if (it.type === 'mc' && it.opts) { q.opts = it.opts.map(function (o) { return o.h; }); q.ai = it.opts.map(function (o) { return String(o.v); }).indexOf(String(it.ans)); q.ans = q.opts[q.ai] || esc(String(it.ans)); }
+    else q.ans = '<span dir="ltr">' + esc(typeof it.ans === 'number' ? String(it.ans) : String(it.ans || '')) + '</span>';
+    if (it.x) q.x = esc(it.x);
+    return q;
+  }
+  function schoolQ(kid, id, lvl) {
+    var G = SC.G, Ls = SC.LESSONS, it;
+    if (id === 'tt') { var a = pick(TTSET[lvl]), b = 2 + Math.floor(Math.random() * 11); if (Math.random() < .5) { var t = a; a = b; b = t; } return { q: '<span dir="ltr" class="cbig">' + a + ' × ' + b + ' = ?</span>', ans: '<span dir="ltr">' + (a * b) + '</span>', en: true }; }
+    if (id === 'ma' || id === 'mb') it = G.arith(kid, { set: id === 'ma' ? 'a' : 'b' })[0];
+    else if (id === 'sp') { var w = pick(SC.SPELL.slice(lvl === 1 ? 0 : lvl === 2 ? 35 : 70, lvl === 1 ? 35 : lvl === 2 ? 70 : 105)); return { q: '🎧 <b>Spell the word</b><div class="cq2" dir="ltr">' + esc(w[1].replace(new RegExp(w[0], 'i'), '_____')) + '</div>', ans: '<span dir="ltr" class="cbig">' + esc(w[0]) + '</span>', en: true, say: w[0] }; }
+    else if (id === 'ph') it = G.phon(kid)[0];
+    else if (id === 'tr') { var tw = pick(SC.TRICKY); return { q: '👀 <b>Read this word</b><div class="cbig" dir="ltr">' + esc(tw) + '</div>', ans: '<span dir="ltr" class="cbig">' + esc(tw) + '</span>', en: true, sayAfter: tw }; }
+    else if (id === 'bd') it = G.bonds()[0];
+    else if (id === 'ct' || id === 'nc') it = G.count(kid, Ls[id === 'ct' ? 'rec-count' : 'nur-count'])[0];
+    else if (Ls[id] && Ls[id].e === 'quiz') it = G.quiz(kid, Ls[id])[0];
+    else if (Ls[id] && Ls[id].e === 'pick') it = G.pick(kid, Ls[id])[0];
+    return it ? fromItem(it) : null;
+  }
+
+  /* ── اختيار سؤال ديني لم يُسأل بعد ── */
+  function relQ(topic, lvl) {
+    var b = bank(); if (!b) return null;
+    var seen = S.state.compSeen || {}, all = b.questions.filter(function (q) { return topic === 'mix' ? q.topic !== 'puzzles' : q.topic === topic; });
+    var fresh = all.filter(function (q) { return !seen[q.id]; });
+    if (!fresh.length) { all.forEach(function (q) { if (seen[q.id]) S.del(['compSeen', String(q.id)]); }); fresh = all; }   // انتهى البنك: نبدأ من جديد
+    var at = fresh.filter(function (q) { return q.level === lvl; });
+    if (!at.length) at = fresh.filter(function (q) { return Math.abs(q.level - lvl) === 1; });
+    if (!at.length) at = fresh;
+    var q = pick(at), en = window.BANK_EN && window.BANK_EN[q.id], T = b.topics.filter(function (t) { return t.id === q.topic; })[0] || {};
+    var use = h.lang() && en ? { q: en.q, a: en.a } : { q: q.q, a: q.answer };
+    S.set(['compSeen', String(q.id)], 1);
+    return { q: esc(use.q.replace(/^\((س|Q)\s*[\d٠-٩]+\)\s*/, '')), ans: esc(use.a).replace(/\n/g, '<br>'), tn: (T.icon || '') + ' ' + L([T.name ? T.name.ar : '', T.name ? T.name.en : '']), lvl: q.level, left: fresh.length - 1, src: q.src };
+  }
+
+  /* ── أسئلة عامة من الإنترنت (Open Trivia DB) ── */
+  var GK = [[17, '🔬', ['علوم وطبيعة', 'Science & Nature']], [22, '🌍', ['جغرافيا', 'Geography']], [27, '🐾', ['حيوانات', 'Animals']], [19, '➗', ['رياضيات', 'Mathematics']], [9, '💡', ['معلومات عامة', 'General knowledge']]];
+  function dec(s) { var d = document.createElement('textarea'); d.innerHTML = s; return d.value; }
+  function gkQ(cat, lvl) {
+    return fetch('https://opentdb.com/api.php?amount=1&type=multiple&category=' + cat + '&difficulty=' + ['easy', 'easy', 'medium', 'hard'][lvl]).then(function (r) { return r.json(); }).then(function (j) {
+      var x = j && j.results && j.results[0]; if (!x) throw 0;
+      var right = dec(x.correct_answer), opts = shuffle([right].concat(x.incorrect_answers.map(dec)));
+      return { q: esc(dec(x.question)), opts: opts.map(function (o) { return esc(o); }), ai: opts.indexOf(right), ans: esc(right), en: true };
+    });
+  }
+
+  /* ── المستوى التلقائي لكل طفل ── */
+  function autoLv(kid, sec) { var v = ((S.state.compLv || {})[kid.id] || {})[sec]; return v ? v.l : (kid.tier === 'big' ? 2 : 1); }
+  function adapt(kid, sec, ok) {
+    var v = Object.assign({ l: autoLv(kid, sec), s: 0 }, ((S.state.compLv || {})[kid.id] || {})[sec] || {});
+    v.s = ok ? Math.max(1, v.s + 1) : Math.min(-1, v.s - 1);
+    if (v.s >= 3) { v.l = Math.min(3, v.l + 1); v.s = 0; } else if (v.s <= -2) { v.l = Math.max(1, v.l - 1); v.s = 0; }
+    S.set(['compLv', kid.id, sec], v);
+  }
+
+  /* ══════════ الريموت ══════════ */
+  var ui = { sec: 'rel', topic: 'mix', subj: null, gk: 17, lvl: 0, kid: null, turn: true, busy: false };
+  function cp() { return rm().comp || {}; }
+  function kidsList() { return C.kids(); }
+  function curKid() { var ks = kidsList(); return C.kid(ui.kid) || ks[0]; }
+  TV.compRow = function () {
+    return '<div class="card cprow"><b>🏆 ' + tx('مسابقات الأطفال', 'Kids\' competitions') + '</b><div class="row" style="gap:.4rem;flex-wrap:wrap"><button class="btn gold" data-act="cpOpen" data-s="rel">🕌 ' + tx('دينية', 'Islamic') + '</button><button class="btn gold" data-act="cpOpen" data-s="sch">🏫 ' + tx('مدرسية', 'School') + '</button><button class="btn ghost" data-act="cpOpen" data-s="day">🎲 ' + tx('مسابقة اليوم', 'Today\'s mix') + '</button></div></div>';
+  };
+  A.cpOpen = function (el) { ui.sec = el.dataset.s; loadBank(); setR('v', 'comp'); setTimeout(function () { var f = document.querySelector('.cpctl'); if (f) f.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 120); };
+  TV.CTX.comp = function () {
+    loadBank();
+    var c = cp(), ks = kidsList(), kid = curKid(), lv = kid ? SC.levelOf(kid) : 'y4', LV = [[0, tx('تلقائي', 'Auto')], [1, tx('سهل', 'Easy')], [2, tx('متوسط', 'Medium')], [3, tx('صعب', 'Hard')]];
+    var seg = function (act, list, cur, attr) { return '<div class="row" style="flex-wrap:wrap;gap:.3rem">' + list.map(function (o) { return '<button class="btn sm ' + (String(o[0]) === String(cur) ? 'gold' : 'ghost') + '" data-act="' + act + '" data-' + attr + '="' + o[0] + '">' + o[1] + '</button>'; }).join('') + '</div>'; };
+    var html = '<h2>🏆 ' + tx('مسابقات الأطفال', 'Kids\' competitions') + '</h2><div class="card cpctl">' +
+      seg('cpSec', [['rel', '🕌 ' + tx('دينية', 'Islamic')], ['sch', '🏫 ' + tx('مدرسية', 'School')], ['gk', '🌍 ' + tx('عامة', 'General')], ['day', '🎲 ' + tx('مسابقة اليوم', 'Today\'s mix')]], ui.sec, 's') +
+      '<p class="cplab">' + tx('من يجيب؟', 'Who answers?') + '</p>' + seg('cpKid', ks.map(function (k) { return [k.id, esc(k.avatar) + ' ' + esc(k.name)]; }), kid ? kid.id : '', 'k') +
+      '<label style="display:flex;gap:.3rem;align-items:center;font-weight:800;margin-top:.3rem"><input type="checkbox" data-cp="turn" style="width:auto"' + (ui.turn ? ' checked' : '') + '> ' + tx('بالدور: ينتقل للطفل التالي بعد كل سؤال', 'Take turns: move to the next child after each question') + '</label>';
+    if (ui.sec === 'rel') html += '<p class="cplab">' + tx('الباب', 'Topic') + '</p>' + (bank() ? seg('cpTopic', [['mix', '🎲 ' + tx('منوّع', 'Mixed')]].concat(topics().map(function (t) { return [t.id, t.icon + ' ' + esc(L([t.name.ar, t.name.en]))]; })), ui.topic, 't') : '<p class="muted">… ' + tx('جارٍ تحميل بنك الأسئلة', 'Loading the question bank') + '</p>');
+    if (ui.sec === 'sch') { var sj = SUBJ[lv] || []; if (!sj.some(function (x) { return x[0] === ui.subj; })) ui.subj = sj[0] && sj[0][0]; html += '<p class="cplab">' + tx('المادة — ', 'Subject — ') + (lv === 'y4' ? 'Year 4' : lv === 'rec' ? 'Reception' : 'Nursery') + '</p>' + seg('cpSubj', sj.map(function (x) { return [x[0], x[1] + ' ' + esc(L(x[2]))]; }), ui.subj, 'j'); }
+    if (ui.sec === 'gk') html += '<p class="cplab">' + tx('الفئة (بالإنجليزية، من الإنترنت)', 'Category (English, online)') + '</p>' + seg('cpGk', GK.map(function (g) { return [g[0], g[1] + ' ' + esc(L(g[2]))]; }), ui.gk, 'g');
+    if (ui.sec === 'day') html += '<p class="muted" style="margin-top:.4rem">' + tx('كل سؤال لطفل بالدور: مرة سؤال ديني من الموقع ومرة من منهج مدرسته، بمستواه التلقائي.', 'Each question goes to the next child: one Islamic question from the site, then one from his school level, at his auto level.') + '</p>';
+    html += '<p class="cplab">' + tx('المستوى', 'Level') + '</p>' + seg('cpLvl', LV, ui.lvl, 'l') +
+      '<div class="row" style="justify-content:center;margin-top:.7rem"><button class="btn gold" data-act="cpNew"' + (ui.busy ? ' disabled' : '') + '>▶ ' + (c.q ? tx('السؤال التالي', 'Next question') : tx('ابدأ: أول سؤال', 'Start: first question')) + '</button></div></div>';
+    if (c.q) {
+      var who = C.kid(c.k);
+      html += '<div class="card cpnow"><div class="muted">' + (c.tn || '') + ' · ' + '⭐'.repeat(c.lvl || 1) + (who ? ' · ' + esc(who.avatar) + ' ' + esc(who.name) : '') + '</div><div class="cpq"' + (c.en ? ' dir="ltr"' : '') + '>' + c.q + '</div>' +
+        (c.opts ? '<div class="cpopts"' + (c.en ? ' dir="ltr"' : '') + '>' + c.opts.map(function (o, i) { return '<div class="' + (i === c.ai ? 'ok' : '') + '">' + 'ABCD'[i] + ') ' + o + '</div>'; }).join('') + '</div>' : '') +
+        '<div class="cpans"><b>✅ ' + tx('الإجابة (تراها أنت فقط حتى تكشفها)', 'Answer (only you see it until you reveal)') + ':</b><div' + (c.en ? ' dir="ltr"' : '') + '>' + c.ans + '</div>' + (c.x ? '<small class="muted" dir="ltr">' + c.x + '</small>' : '') + '</div>' +
+        '<div class="row" style="flex-wrap:wrap;gap:.35rem;justify-content:center;margin-top:.5rem">' + (c.rev ? '' : '<button class="btn ghost" data-act="cpRev">👁 ' + tx('اكشف على التلفاز', 'Reveal on TV') + '</button>') +
+        (c.done ? '' : '<button class="btn" data-act="cpMark" data-ok="1">✅ ' + tx('صحيح +⭐', 'Correct +⭐') + '</button><button class="btn ghost" data-act="cpMark" data-ok="0">❌ ' + tx('خطأ', 'Wrong') + '</button>') +
+        (c.hideOpts && !c.showOpts && c.opts ? '<button class="btn ghost" data-act="cpHelp">🆘 ' + tx('أظهر الاختيارات', 'Show the options') + '</button>' : '') + '</div></div>';
+    }
+    var sc = c.score || {};
+    html += '<div class="card"><b>📊 ' + tx('نتيجة المسابقة', 'Scoreboard') + '</b><div class="row" style="flex-wrap:wrap;gap:.4rem;margin:.4rem 0">' + ks.map(function (k) { return '<span class="pill">' + esc(k.avatar) + ' ' + esc(k.name) + ': <b>' + N(sc[k.id] || 0) + '</b></span>'; }).join('') + '</div>' +
+      '<div class="row" style="gap:.4rem;flex-wrap:wrap"><button class="btn sm gold" data-act="cpEnd">🏁 ' + tx('أعلن الفائز', 'Announce the winner') + '</button><button class="btn sm ghost" data-act="cpReset">↺ ' + tx('مسابقة جديدة', 'New competition') + '</button></div></div>';
+    return html;
+  };
+  A.cpSec = function (el) { ui.sec = el.dataset.s; C.render(); };
+  A.cpKid = function (el) { ui.kid = el.dataset.k; C.render(); };
+  A.cpTopic = function (el) { ui.topic = el.dataset.t; C.render(); };
+  A.cpSubj = function (el) { ui.subj = el.dataset.j; C.render(); };
+  A.cpGk = function (el) { ui.gk = +el.dataset.g; C.render(); };
+  A.cpLvl = function (el) { ui.lvl = +el.dataset.l; C.render(); };
+  document.addEventListener('change', function (e) { if (e.target.dataset && e.target.dataset.cp === 'turn') ui.turn = e.target.checked; });
+  function push(q, kid, sec, lvl, tn) {
+    var c = cp(), tm = sec === 'gk' || !q.opts && sec !== 'sch' ? 0 : lvl === 3 ? 20 : lvl === 2 ? 40 : 0;
+    setR('comp', Object.assign({ on: 1, sec: sec, k: kid ? kid.id : '', lvl: lvl, tn: tn, tm: tm, hideOpts: !!(q.opts && lvl === 3 && sec === 'sch'), rev: false, done: false, showOpts: false, score: c.score || {}, n: (c.n || 0) + 1, t: Date.now() }, q));
+    if (rm().v !== 'comp') setR('v', 'comp');
+  }
+  A.cpNew = function () {
+    var ks = kidsList(), c = cp(); if (!ks.length) return;
+    if (ui.turn && c.q && c.done) { var i = ks.map(function (k) { return k.id; }).indexOf(ui.kid || ks[0].id); ui.kid = ks[(i + 1) % ks.length].id; }
+    var kid = curKid(), sec = ui.sec; if (sec === 'day') sec = ((c.n || 0) % 2 === 0) ? 'rel' : 'sch';
+    var lvl = ui.lvl || autoLv(kid, sec === 'gk' ? 'sch' : sec);
+    if (sec === 'rel') { if (!bank()) { loadBank(); return toast('… ' + tx('لحظة، البنك يُحمَّل', 'One moment, loading')); } var topic = ui.sec === 'day' ? 'mix' : ui.topic, q = relQ(topic, kid.tier === 'small' ? 1 : lvl); if (!q) return; push(q, kid, 'rel', q.lvl, q.tn); }
+    else if (sec === 'sch') { var lv = SC.levelOf(kid), sj = SUBJ[lv] || [], sid = ui.sec === 'day' ? pick(sj)[0] : (sj.some(function (x) { return x[0] === ui.subj; }) ? ui.subj : sj[0][0]), s0 = sj.filter(function (x) { return x[0] === sid; })[0], q2 = null;
+      try { q2 = schoolQ(kid, sid, lvl); } catch (e) { } if (!q2) return toast('⚠️'); push(q2, kid, 'sch', lvl, s0[1] + ' ' + L(s0[2])); }
+    else { ui.busy = true; C.render(); var g = GK.filter(function (x) { return x[0] === ui.gk; })[0] || GK[0]; gkQ(g[0], lvl).then(function (q3) { ui.busy = false; push(q3, kid, 'gk', lvl, g[1] + ' ' + L(g[2])); }, function () { ui.busy = false; C.render(); toast('⚠️ ' + tx('تعذّر جلب السؤال — جرّب بعد قليل', 'Could not fetch a question — try again shortly')); }); }
+  };
+  A.cpRev = function () { S.set(['remote', 'comp', 'rev'], true); S.set(['remote', 'at'], Date.now()); };
+  A.cpHelp = function () { S.set(['remote', 'comp', 'showOpts'], true); };
+  function compStarsToday(kid) { var d = C.dkey(), n = 0; Object.keys(S.state.adj || {}).forEach(function (id) { var a = S.state.adj[id]; if (a && a.k === kid && a.src === 'comp' && a.d === d) n += a.amt; }); return n; }
+  A.cpMark = function (el) {
+    var c = cp(), ok = el.dataset.ok === '1', kid = C.kid(c.k); if (!c.q || c.done) return;
+    S.set(['remote', 'comp', 'rev'], true); S.set(['remote', 'comp', 'done'], true); S.set(['remote', 'comp', 'res'], ok ? 1 : 0); S.set(['remote', 'at'], Date.now());
+    if (kid) {
+      if (ok) { S.set(['remote', 'comp', 'score', kid.id], ((c.score || {})[kid.id] || 0) + 1); if (compStarsToday(kid.id) < 10) S.set(['adj', C.uid()], { k: kid.id, amt: 1, note: '🏆 ' + tx('مسابقة الأسرة', 'Family competition'), t: Date.now(), src: 'comp', d: C.dkey() }); }
+      if (!ui.lvl) adapt(kid, c.sec === 'gk' ? 'sch' : c.sec, ok);
+    }
+    toast(ok ? '⭐ ✓' : '💪');
+  };
+  A.cpEnd = function () {
+    var sc = cp().score || {}, ks = kidsList().slice().sort(function (a, b) { return (sc[b.id] || 0) - (sc[a.id] || 0); }), w = ks[0]; if (!w || !(sc[w.id] > 0)) return toast(tx('لا نتيجة بعد', 'No score yet'));
+    S.set(['remote', 'comp', 'fin'], Date.now()); setR('celeb', { k: w.id, m: tx('فائز مسابقة اليوم!', 'Winner of today\'s competition!'), t: Date.now() });
+  };
+  A.cpReset = function () { if (!confirm(tx('نبدأ مسابقة جديدة ونصفّر النتيجة؟', 'Start a new competition and reset the score?'))) return; setR('comp', { on: 1, score: {}, n: 0, t: Date.now() }); };
+
+  /* ══════════ شريحة التلفاز ══════════ */
+  var lastSay = 0;
+  TV.SL.comp = function () {
+    var c = cp(), ks = kidsList(), sc = c.score || {};
+    var board = '<div class="cboard">' + ks.map(function (k) { return '<div class="' + (k.id === c.k && c.q ? 'on' : '') + '"><span>' + esc(k.avatar) + '</span><b>' + esc(k.name) + '</b><i>' + N(sc[k.id] || 0) + '</i></div>'; }).join('') + '</div>';
+    if (!c.q) return '<div class="show"><div style="font-size:6rem">🏆</div><h1 class="huge">' + tx('مسابقات الأطفال', 'Kids\' competitions') + '</h1><p class="soft">' + tx('استعدوا يا أبطال… السؤال الأول قادم!', 'Get ready, heroes… the first question is coming!') + '</p>' + board + '</div>';
+    var who = C.kid(c.k), showOpts = c.opts && (!c.hideOpts || c.showOpts || c.rev);
+    if (c.say && c.t > lastSay && window.speechSynthesis) { lastSay = c.t; try { var u = new SpeechSynthesisUtterance(c.say); u.lang = 'en-GB'; u.rate = .8; speechSynthesis.cancel(); speechSynthesis.speak(u); setTimeout(function () { try { speechSynthesis.speak(u); } catch (e) { } }, 2500); } catch (e) { } }
+    return '<div class="show comp"><div class="pill big">' + (c.tn || '🏆') + ' · ' + '⭐'.repeat(c.lvl || 1) + ' · ' + tx('سؤال', 'Q') + ' ' + N(c.n || 1) + (who ? ' · ' + tx('دور', 'Turn') + ': ' + esc(who.avatar) + ' ' + esc(who.name) : '') + '</div>' +
+      (c.tm && !c.rev ? '<div class="ctime"><i style="animation-duration:' + c.tm + 's;animation-delay:-' + Math.min(c.tm, (Date.now() - c.t) / 1000).toFixed(1) + 's"></i></div>' : '') +
+      '<div class="panel wide cq"' + (c.en ? ' dir="ltr"' : '') + '>' + c.q + '</div>' +
+      (showOpts ? '<div class="copts"' + (c.en ? ' dir="ltr"' : '') + '>' + c.opts.map(function (o, i) { return '<div class="' + (c.rev ? (i === c.ai ? 'ok' : 'dim') : '') + '"><b>' + 'ABCD'[i] + '</b>' + o + '</div>'; }).join('') + '</div>' : c.opts && !c.rev ? '<p class="soft">🧠 ' + tx('أجب من حفظك — بلا اختيارات!', 'Answer from memory — no options!') + '</p>' : '') +
+      (c.rev && (!c.opts || c.x || c.done) ? '<div class="cans ' + (c.done ? (c.res ? 'g' : 'r') : '') + '"' + (c.en ? ' dir="ltr"' : '') + '>' + (c.done ? (c.res ? '🌟 ' : '💡 ') : '✅ ') + (c.opts ? (c.opts[c.ai] || c.ans) : c.ans) + (c.x ? '<small>' + c.x + '</small>' : '') + '</div>' : '') +
+      board + '</div>';
+  };
+  TV.SLIDES.push(['comp', '🏆', ['مسابقات الأطفال', 'Kids\' competitions']]);
+})();
