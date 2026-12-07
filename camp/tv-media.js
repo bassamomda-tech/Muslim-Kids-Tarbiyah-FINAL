@@ -41,6 +41,7 @@
       html = '<iframe class="yt" src="' + src + '" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>';
     } else if (p.k === 'video') html = '<video src="' + esc(p.src) + '" autoplay controls playsinline' + (m.loop ? ' loop' : '') + '></video>';
     else if (p.k === 'audio') html = '<div class="aud"><div style="font-size:6rem">🎧</div><h1>' + esc(m.n || tx('يُشغَّل الآن', 'Now playing')) + '</h1>' + (p.list ? '<p class="soft" id="aud-i"></p>' : '') + '<audio src="' + esc(p.src) + '" autoplay controls' + (m.loop && !p.list ? ' loop' : '') + '></audio></div>';
+    else if (/aloula\.sba\.sa\/live/.test(p.src)) html = '<iframe class="pg alo" src="' + esc(p.src) + '" allow="autoplay; fullscreen"></iframe>';   // صفحة الأولى: نخفي شريطها العلوي ليظهر البث وحده
     else html = '<iframe class="pg" src="' + esc(p.src) + '" allow="autoplay; fullscreen"></iframe><div class="pgnote">' + tx('إن ظهرت الصفحة فارغة فالموقع يمنع العرض داخل صفحة أخرى — استعمل رابط يوتيوب أو رابط ملف فيديو', 'If this page is blank, the site blocks embedding — use a YouTube link or a direct video link') + '</div>';
     b.innerHTML = html + (m.n ? '<div class="mcap">▶ ' + esc(m.n) + '</div>' : '');
     b.style.display = 'block';
