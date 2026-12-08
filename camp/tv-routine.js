@@ -224,7 +224,8 @@
     return a;
   }
   function speakAll() {
-    var ks = C.kids(), i = 0, sy = window.speechSynthesis; if (!sy || !ks.length) return;
+    var ks = C.kids(), i = 0, sy = window.speechSynthesis; if (!ks.length) return;
+    if ((window.fully && window.fully.textToSpeech) || !sy) { if (C.tts) C.tts(ks.map(function (k) { return [sayText(k).replace(/[«»﴿﴾()]/g, ' '), h.lang() ? 'en-GB' : 'ar-SA']; })); return; }   // على تلفاز Fully: محرّك النطق الخاص به
     var vs = sy.getVoices ? sy.getVoices() : [], lang = h.lang() ? 'en-GB' : 'ar-SA', v = vs.filter(function (x) { return x.lang && x.lang.toLowerCase().indexOf(h.lang() ? 'en' : 'ar') === 0; })[0];
     (function next() {
       if (i >= ks.length) { sayK = null; C.render(); return; }
