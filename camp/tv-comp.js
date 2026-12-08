@@ -23,8 +23,8 @@
   /* ── مواد المدرسة لكل مرحلة: [المعرّف، الرمز، الاسم، المحرّك/الدرس] ── */
   var SUBJ = {
     y4: [['tt', '✖️', ['جدول الضرب', 'Times tables']], ['ma', '🔢', ['حساب وأعداد', 'Number & calculation']], ['mb', '📐', ['كسور وقياس ووقت', 'Fractions, measures & time']], ['sp', '✍️', ['إملاء', 'Spelling']],
-      ['y4-science', '🔬', ['علوم', 'Science']], ['y4-grammar', '📝', ['قواعد إنجليزي', 'Grammar']], ['y4-hum', '🌍', ['تاريخ وجغرافيا', 'History & Geography']], ['y4-islamic', '🕌', ['دين (المدرسة)', 'Islamic studies']], ['y4-arabic', '🌙', ['عربي', 'Arabic']]],
-    rec: [['ph', '🔤', ['أصوات الحروف', 'Phonics']], ['tr', '👀', ['كلمات صعبة', 'Tricky words']], ['bd', '🔟', ['أزواج العدد ١٠', 'Number bonds']], ['ct', '🧮', ['العدّ', 'Counting']], ['rec-world', '🌱', ['فهم العالم', 'The world']], ['rec-islamic', '🕌', ['دين', 'Islamic']]],
+      ['y4-grammar', '📝', ['قواعد إنجليزي', 'Grammar']], ['oak:maths', '🌳', ['رياضيات Oak', 'Oak Maths']], ['oak:english', '🌳', ['إنجليزي Oak', 'Oak English']], ['oak:science', '🔬', ['علوم Oak', 'Oak Science']], ['oak:history', '🏰', ['تاريخ Oak', 'Oak History']], ['y4-hum', '🌍', ['جغرافيا وتاريخ', 'Geography & history']], ['y4-islamic', '🕌', ['دين (المدرسة)', 'Islamic studies']], ['y4-arabic', '🌙', ['عربي', 'Arabic']]],
+    rec: [['ph', '🔤', ['أصوات الحروف', 'Phonics']], ['tr', '👀', ['كلمات صعبة', 'Tricky words']], ['bd', '🔟', ['أزواج العدد ١٠', 'Number bonds']], ['ct', '🧮', ['العدّ', 'Counting']], ['rec-world', '🌱', ['فهم العالم', 'The world']], ['rec-islamic', '🕌', ['دين', 'Islamic']], ['oak1:maths', '🌳', ['تحدّي رياضيات (Year 1)', 'Challenge maths (Year 1)']], ['oak1:science', '🌳', ['تحدّي علوم (Year 1)', 'Challenge science (Year 1)']], ['oak1:history', '🌳', ['تحدّي تاريخ (Year 1)', 'Challenge history (Year 1)']]],
     nur: [['nur-colours', '🎨', ['ألوان', 'Colours']], ['nur-shapes', '🔷', ['أشكال', 'Shapes']], ['nur-animals', '🐾', ['حيوانات', 'Animals']], ['nc', '🧮', ['العدّ', 'Counting']]]
   };
   var TTSET = { 1: [2, 5, 10, 3], 2: [4, 6, 8, 11], 3: [7, 9, 12] };
@@ -36,8 +36,25 @@
     if (it.x) q.x = esc(it.x);
     return q;
   }
+  /* ── بنك Oak National Academy (اختبارات بداية ونهاية الدروس، ترخيص OGL): المستوى ١ = Year 3، ٢ = Year 4، ٣ = Year 5؛ وللأوسط تحدّي Year 1 ── */
+  var oakState = 0;
+  function loadOak() { if (oakState) return; oakState = 1; TV.loadScript('oak-bank.js?v=20261208a').then(function () { oakState = 2; C.render(); }, function () { oakState = 0; }); }
+  function oakQ(id, lvl) {
+    var O = window.OAK; if (!O) { loadOak(); return 'wait'; }
+    var m = id.split(':'), subj = m[1], yr = m[0] === 'oak1' ? 'year-1' : ['year-3', 'year-4', 'year-5'][lvl - 1] || 'year-4';
+    var pool = (O.s[subj] || {})[yr] || []; if (!pool.length) return null;
+    var seen = S.state.compSeen || {}, key = function (i) { return 'o' + subj.slice(0, 3) + yr.slice(5) + '_' + i; };
+    var fresh = []; pool.forEach(function (x, i) { if (!seen[key(i)]) fresh.push(i); });
+    if (!fresh.length) { pool.forEach(function (x, i) { if (seen[key(i)]) S.del(['compSeen', key(i)]); }); fresh = pool.map(function (x, i) { return i; }); }   // انتهى البنك: نبدأ من جديد
+    var i = pick(fresh), x = pool[i]; S.set(['compSeen', key(i)], 1);
+    var q = { q: esc(x[1]) + (x[4] ? '<div><img class="cimg" src="' + esc(x[4]) + '" alt=""></div>' : ''), en: true, x: '🌳 Oak · ' + esc(yr.replace('year-', 'Year ')) + ' · ' + esc(O.u[x[0]] || ''), lvlOverride: m[0] === 'oak1' ? 3 : lvl, oak: 1 };
+    if (x[2]) { var o = x[2].map(function (t, j) { return [t, j]; }), sh = shuffle(o); q.opts = sh.map(function (t) { return esc(t[0]); }); q.ai = sh.map(function (t) { return t[1]; }).indexOf(x[3]); q.ans = esc(x[2][x[3]]); }
+    else q.ans = esc(String(x[3]).split('|').join(' / '));
+    return q;
+  }
   function schoolQ(kid, id, lvl) {
     var G = SC.G, Ls = SC.LESSONS, it;
+    if (/^oak1?:/.test(id)) return oakQ(id, lvl);
     if (id === 'tt') { var a = pick(TTSET[lvl]), b = 2 + Math.floor(Math.random() * 11); if (Math.random() < .5) { var t = a; a = b; b = t; } return { q: '<span dir="ltr" class="cbig">' + a + ' × ' + b + ' = ?</span>', ans: '<span dir="ltr">' + (a * b) + '</span>', en: true }; }
     if (id === 'ma' || id === 'mb') it = G.arith(kid, { set: id === 'ma' ? 'a' : 'b' })[0];
     else if (id === 'sp') { var w = pick(SC.SPELL.slice(lvl === 1 ? 0 : lvl === 2 ? 35 : 70, lvl === 1 ? 35 : lvl === 2 ? 70 : 105)); return { q: '🎧 <b>Spell the word</b><div class="cq2" dir="ltr">' + esc(w[1].replace(new RegExp(w[0], 'i'), '_____')) + '</div>', ans: '<span dir="ltr" class="cbig">' + esc(w[0]) + '</span>', en: true, say: w[0] }; }
@@ -93,7 +110,7 @@
   TV.compRow = function () {
     return '<div class="card cprow"><b>🏆 ' + tx('مسابقات الأطفال', 'Kids\' competitions') + '</b><div class="row" style="gap:.4rem;flex-wrap:wrap"><button class="btn gold" data-act="cpOpen" data-s="rel">🕌 ' + tx('دينية', 'Islamic') + '</button><button class="btn gold" data-act="cpOpen" data-s="sch">🏫 ' + tx('مدرسية', 'School') + '</button><button class="btn ghost" data-act="cpOpen" data-s="day">🎲 ' + tx('مسابقة اليوم', 'Today\'s mix') + '</button></div></div>';
   };
-  A.cpOpen = function (el) { ui.sec = el.dataset.s; loadBank(); setR('v', 'comp'); setTimeout(function () { var f = document.querySelector('.cpctl'); if (f) f.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 120); };
+  A.cpOpen = function (el) { ui.sec = el.dataset.s; loadBank(); if (ui.sec !== 'rel') loadOak(); setR('v', 'comp'); setTimeout(function () { var f = document.querySelector('.cpctl'); if (f) f.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 120); };
   TV.CTX.comp = function () {
     loadBank();
     var c = cp(), ks = kidsList(), kid = curKid(), lv = kid ? SC.levelOf(kid) : 'y4', LV = [[0, tx('تلقائي', 'Auto')], [1, tx('سهل', 'Easy')], [2, tx('متوسط', 'Medium')], [3, tx('صعب', 'Hard')]];
@@ -122,7 +139,7 @@
       '<div class="row" style="gap:.4rem;flex-wrap:wrap"><button class="btn sm gold" data-act="cpEnd">🏁 ' + tx('أعلن الفائز', 'Announce the winner') + '</button><button class="btn sm ghost" data-act="cpReset">↺ ' + tx('مسابقة جديدة', 'New competition') + '</button></div></div>';
     return html;
   };
-  A.cpSec = function (el) { ui.sec = el.dataset.s; C.render(); };
+  A.cpSec = function (el) { ui.sec = el.dataset.s; if (ui.sec !== 'rel') loadOak(); C.render(); };
   A.cpKid = function (el) { ui.kid = el.dataset.k; C.render(); };
   A.cpTopic = function (el) { ui.topic = el.dataset.t; C.render(); };
   A.cpSubj = function (el) { ui.subj = el.dataset.j; C.render(); };
@@ -130,8 +147,8 @@
   A.cpLvl = function (el) { ui.lvl = +el.dataset.l; C.render(); };
   document.addEventListener('change', function (e) { if (e.target.dataset && e.target.dataset.cp === 'turn') ui.turn = e.target.checked; });
   function push(q, kid, sec, lvl, tn) {
-    var c = cp(), tm = sec === 'gk' || !q.opts && sec !== 'sch' ? 0 : lvl === 3 ? 20 : lvl === 2 ? 40 : 0;
-    setR('comp', Object.assign({ on: 1, sec: sec, k: kid ? kid.id : '', lvl: lvl, tn: tn, tm: tm, hideOpts: !!(q.opts && lvl === 3 && sec === 'sch'), rev: false, done: false, showOpts: false, score: c.score || {}, n: (c.n || 0) + 1, t: Date.now() }, q));
+    var c = cp(), tm = q.oak ? 0 : sec === 'gk' || !q.opts && sec !== 'sch' ? 0 : lvl === 3 ? 20 : lvl === 2 ? 40 : 0;   // Oak: الصعوبة من السنة الدراسية نفسها، بلا مؤقّت
+    setR('comp', Object.assign({ on: 1, sec: sec, k: kid ? kid.id : '', lvl: lvl, tn: tn, tm: tm, hideOpts: !!(q.opts && lvl === 3 && sec === 'sch' && !q.oak), rev: false, done: false, showOpts: false, score: c.score || {}, n: (c.n || 0) + 1, t: Date.now() }, q));
     if (rm().v !== 'comp') setR('v', 'comp');
   }
   A.cpNew = function () {
@@ -141,7 +158,7 @@
     var lvl = ui.lvl || autoLv(kid, sec === 'gk' ? 'sch' : sec);
     if (sec === 'rel') { if (!bank()) { loadBank(); return toast('… ' + tx('لحظة، البنك يُحمَّل', 'One moment, loading')); } var topic = ui.sec === 'day' ? 'mix' : ui.topic, q = relQ(topic, kid.tier === 'small' ? 1 : lvl); if (!q) return; push(q, kid, 'rel', q.lvl, q.tn); }
     else if (sec === 'sch') { var lv = SC.levelOf(kid), sj = SUBJ[lv] || [], sid = ui.sec === 'day' ? pick(sj)[0] : (sj.some(function (x) { return x[0] === ui.subj; }) ? ui.subj : sj[0][0]), s0 = sj.filter(function (x) { return x[0] === sid; })[0], q2 = null;
-      try { q2 = schoolQ(kid, sid, lvl); } catch (e) { } if (!q2) return toast('⚠️'); push(q2, kid, 'sch', lvl, s0[1] + ' ' + L(s0[2])); }
+      try { q2 = schoolQ(kid, sid, lvl); } catch (e) { } if (q2 === 'wait') return toast('… ' + tx('لحظة، بنك Oak يُحمَّل — اضغط مرة أخرى', 'One moment, loading the Oak bank — press again')); if (!q2) return toast('⚠️'); push(q2, kid, 'sch', q2.lvlOverride || lvl, s0[1] + ' ' + L(s0[2])); }
     else { ui.busy = true; C.render(); var g = GK.filter(function (x) { return x[0] === ui.gk; })[0] || GK[0]; gkQ(g[0], lvl).then(function (q3) { ui.busy = false; push(q3, kid, 'gk', lvl, g[1] + ' ' + L(g[2])); }, function () { ui.busy = false; C.render(); toast('⚠️ ' + tx('تعذّر جلب السؤال — جرّب بعد قليل', 'Could not fetch a question — try again shortly')); }); }
   };
   A.cpRev = function () { S.set(['remote', 'comp', 'rev'], true); S.set(['remote', 'at'], Date.now()); };

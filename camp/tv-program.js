@@ -9,9 +9,9 @@
 
   var CH = {   // لكل قناة أكثر من مصدر: يختار الأهل المصدر، وإن تعطّل يوتيوب ينتقل التلفاز وحده للمصدر التالي
     makkah: { n: ['📺 الحرم المكي — قناة القرآن الكريم', '📺 Makkah — Saudi Quran TV'], src: [['YouTube', 'https://www.youtube.com/live/IsJTAdC3-Jw'], ['YouTube (القناة)', 'https://www.youtube.com/channel/UCos52azQNBgW63_9uDJoPDA']] },
-    madinah: { n: ['📺 المسجد النبوي — قناة السنة النبوية', '📺 Madinah — Saudi Sunnah TV'], src: [['YouTube', 'https://www.youtube.com/live/10aUPlTW8wQ'], ['الأولى — السنة', 'https://aloula.sba.sa/live/sunna'], ['YouTube (القناة)', 'https://www.youtube.com/channel/UCROKYPep-UuODNwyipe6JMw']] }
+    madinah: { n: ['📺 المسجد النبوي — قناة السنة النبوية', '📺 Madinah — Saudi Sunnah TV'], src: [['الأولى — السنة', 'https://aloula.sba.sa/live/sunna'], ['YouTube (القناة)', 'https://www.youtube.com/channel/UCROKYPep-UuODNwyipe6JMw']] }
   };
-  function srcs(c) { var x = ((S.state.family || {}).chSrc || {})[c] || {}, list = CH[c].src.slice(); if (x.custom) list.unshift([tx('رابطي', 'My link'), x.custom]); return list; }
+  function srcs(c) { var x = ((S.state.family || {}).chSrc || {})[c] || {}, list = CH[c].src.slice(); if (x.custom && !/10aUPlTW8wQ/.test(x.custom)) list.unshift([tx('رابطي', 'My link'), x.custom]); return list; }
   var bad = {};   // مصادر تعطّلت مؤخرًا (نصف ساعة)
   function urlFor(c) {
     var x = ((S.state.family || {}).chSrc || {})[c] || {}, list = srcs(c), pick = x.pick != null ? x.pick : 0, now = Date.now();
