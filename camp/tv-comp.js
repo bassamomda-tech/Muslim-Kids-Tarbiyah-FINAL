@@ -93,6 +93,8 @@
   }
 
   /* ── اختيار سؤال ديني لم يُسأل بعد ── */
+  /* الاختيارات صالحة فقط إن كانت مختومة برقم هذا السؤال نفسه — أي بقايا من سؤال قديم تُتجاهل */
+  function opts(c) { return c && c.sec !== 'rel' && Array.isArray(c.opts) && c.opts.length > 1 && c.ok === c.n ? c.opts : null; }
   function relQ(topic, lvl) {
     var b = bank(); if (!b) return null;
     var seen = S.state.compSeen || {}, all = b.questions.filter(function (q) { return topic === 'mix' ? q.topic !== 'puzzles' : q.topic === topic; });
@@ -151,14 +153,14 @@
     html += '<p class="cplab">' + tx('المستوى', 'Level') + '</p>' + seg('cpLvl', LV, ui.lvl, 'l') +
       '<div class="row" style="justify-content:center;margin-top:.7rem"><button class="btn gold" data-act="cpNew"' + (ui.busy ? ' disabled' : '') + '>▶ ' + (c.q ? tx('السؤال التالي', 'Next question') : tx('ابدأ: أول سؤال', 'Start: first question')) + '</button></div></div>';
     if (c.q) {
-      var who = C.kid(c.k);
+      var who = C.kid(c.k), O = opts(c);
       html += '<div class="card cpnow"><div class="muted">' + (c.tn || '') + ' · ' + '⭐'.repeat(c.lvl || 1) + (who ? ' · ' + esc(who.avatar) + ' ' + esc(who.name) : '') + '</div><div class="cpq"' + (c.en ? ' dir="ltr"' : '') + '>' + c.q + '</div>' +
-        (c.opts ? '<div class="cpopts"' + (c.en ? ' dir="ltr"' : '') + '>' + c.opts.map(function (o, i) { return '<div class="' + (i === c.ai ? 'ok' : '') + '">' + 'ABCD'[i] + ') ' + o + '</div>'; }).join('') + '</div>' : '') +
+        (O ? '<div class="cpopts"' + (c.en ? ' dir="ltr"' : '') + '>' + O.map(function (o, i) { return '<div class="' + (i === c.ai ? 'ok' : '') + '">' + 'ABCD'[i] + ') ' + o + '</div>'; }).join('') + '</div>' : '') +
         '<div class="cpans"><b>✅ ' + tx('الإجابة (تراها أنت فقط حتى تكشفها)', 'Answer (only you see it until you reveal)') + ':</b><div' + (c.en ? ' dir="ltr"' : '') + '>' + c.ans + '</div>' + (c.x ? '<small class="muted" dir="ltr">' + c.x + '</small>' : '') + '</div>' +
         '<div class="row" style="flex-wrap:wrap;gap:.35rem;justify-content:center;margin-top:.5rem">' + (c.rev ? '' : '<button class="btn ghost" data-act="cpRev">👁 ' + tx('اكشف على التلفاز', 'Reveal on TV') + '</button>') +
         (c.done ? '' : '<button class="btn" data-act="cpMark" data-ok="1">✅ ' + tx('صحيح +⭐', 'Correct +⭐') + '</button><button class="btn ghost" data-act="cpMark" data-ok="0">❌ ' + tx('خطأ', 'Wrong') + '</button>') +
         (c.say || c.sayAfter ? '<button class="btn ghost" data-act="cpSay">🔊 ' + tx('شغّل الصوت', 'Play the sound') + '</button>' : '') +
-        (c.hideOpts && !c.showOpts && c.opts ? '<button class="btn ghost" data-act="cpHelp">🆘 ' + tx('أظهر الاختيارات', 'Show the options') + '</button>' : '') + '</div></div>';
+        (c.hideOpts && !c.showOpts && O ? '<button class="btn ghost" data-act="cpHelp">🆘 ' + tx('أظهر الاختيارات', 'Show the options') + '</button>' : '') + '</div></div>';
     }
     var sc = c.score || {};
     html += '<div class="card"><b>📊 ' + tx('نتيجة كل بطل (تظهر لك فقط — على التلفاز يظهر نجوم صاحب الدور وحده)', 'Each hero\'s score (only you see this — the TV shows only the current child\'s stars)') + '</b><div class="row" style="flex-wrap:wrap;gap:.4rem;margin:.4rem 0">' + ks.map(function (k) { return '<span class="pill">' + esc(k.avatar) + ' ' + esc(k.name) + ': <b>' + N(sc[k.id] || 0) + '</b></span>'; }).join('') + '</div>' +
@@ -176,7 +178,9 @@
     var c = cp(), tm = q.oak ? 0 : sec === 'gk' || !q.opts && sec !== 'sch' ? 0 : lvl === 3 ? 20 : lvl === 2 ? 40 : 0;   // Oak: الصعوبة من السنة الدراسية نفسها، بلا مؤقّت
     // مهم: Firebase يدمج الحقول مع القديمة (merge)، فنصفّر صراحةً كل حقول السؤال السابق حتى لا تبقى اختياراته أو صوته على التلفاز
     var blank = { q: '', opts: null, ai: null, ans: '', x: null, en: false, say: null, sayAfter: null, after: null, oak: null, lvlOverride: null, sayT: null, fin: null, res: null, left: null, src: null };
-    setR('comp', Object.assign(blank, { on: 1, sec: sec, k: kid ? kid.id : '', lvl: lvl, tn: tn, tm: tm, hideOpts: !!(q.opts && lvl === 3 && sec === 'sch' && !q.oak && kid && kid.tier === 'big' && !/<(svg|span)/.test(q.opts.join(''))), rev: false, done: false, showOpts: false, score: c.score || {}, n: (c.n || 0) + 1, t: Date.now() }, q));
+    var n = (c.n || 0) + 1; if (sec === 'rel') q.opts = null;
+    S.del(['remote', 'comp']);   // نمسح السؤال القديم كله من السحابة قبل كتابة الجديد
+    setR('comp', Object.assign(blank, { ok: q.opts ? n : null, on: 1, sec: sec, k: kid ? kid.id : '', lvl: lvl, tn: tn, tm: tm, hideOpts: !!(q.opts && lvl === 3 && sec === 'sch' && !q.oak && kid && kid.tier === 'big' && !/<(svg|span)/.test(q.opts.join(''))), rev: false, done: false, showOpts: false, score: c.score || {}, n: n, t: Date.now() }, q));
     if (rm().v !== 'comp') setR('v', 'comp');
   }
   A.cpNew = function () {
@@ -208,7 +212,7 @@
     setR('celeb', { k: w.id, m: n ? tx('أحسنت! جمعت ' + N(n) + ' ⭐ في المسابقة', 'Well done! You earned ' + n + ' ⭐ in the competition') : tx('بطل! شكرًا على المحاولة 💪', 'Hero! Thanks for trying 💪'), t: Date.now() });
   };
   A.cpSay = function () { S.set(['remote', 'comp', 'sayT'], Date.now()); S.set(['remote', 'at'], Date.now()); };
-  A.cpReset = function () { if (!confirm(tx('نبدأ مسابقة جديدة ونصفّر النتيجة؟', 'Start a new competition and reset the score?'))) return; var z = {}; kidsList().forEach(function (k) { z[k.id] = 0; }); setR('comp', { on: 1, score: z, n: 0, t: Date.now(), q: '', opts: null, ai: null, ans: '', x: null, say: null, sayAfter: null, after: null, done: false, rev: false }); };   // أصفار صريحة: Firebase يدمج ولا يحذف
+  A.cpReset = function () { if (!confirm(tx('نبدأ مسابقة جديدة ونصفّر النتيجة؟', 'Start a new competition and reset the score?'))) return; var z = {}; kidsList().forEach(function (k) { z[k.id] = 0; }); S.del(['remote', 'comp']); setR('comp', { on: 1, ok: null, score: z, n: 0, t: Date.now(), q: '', opts: null, ai: null, ans: '', x: null, say: null, sayAfter: null, after: null, done: false, rev: false }); };   // أصفار صريحة: Firebase يدمج ولا يحذف
 
   /* ══════════ شريحة التلفاز ══════════ */
   var lastSay = 0, lastAfter = 0;
@@ -231,15 +235,15 @@
     var c = cp(), ks = kidsList(), sc = c.score || {};
     var me = C.kid(c.k), board = me && c.q ? '<div class="cboard"><div class="on"><span>' + esc(me.avatar) + '</span><b>' + esc(me.name) + '</b><i>' + N(sc[me.id] || 0) + ' ⭐</i></div></div>' : '';   // نجوم صاحب الدور فقط — بلا مقارنة
     if (!c.q) return '<div class="show"><div style="font-size:6rem">🏆</div><h1 class="huge">' + tx('مسابقات الأطفال', 'Kids\' competitions') + '</h1><p class="soft">' + tx('استعدوا يا أبطال… السؤال الأول قادم!', 'Get ready, heroes… the first question is coming!') + '</p>' + board + '</div>';
-    var who = C.kid(c.k), showOpts = c.opts && (!c.hideOpts || c.showOpts || c.rev);
+    var who = C.kid(c.k), O = opts(c), showOpts = O && (!c.hideOpts || c.showOpts || c.rev);
     var sk = Math.max(c.t || 0, c.sayT || 0);
     if ((c.say || c.sayAfter) && sk > lastSay) { lastSay = sk; var sp = c.say ? (typeof c.say === 'string' ? [[c.say, 'en-GB', .8], [c.say, 'en-GB', .8]] : c.say) : [[c.sayAfter, 'en-GB', .8]]; setTimeout(function () { C.tts(sp); }, 600); }
     if (c.rev && c.done && c.res && c.after && c.t > lastAfter) { lastAfter = c.t; setTimeout(function () { C.tts(c.after); }, 300); }
     return '<div class="show comp"><div class="pill big">' + (c.tn || '🏆') + ' · ' + '⭐'.repeat(c.lvl || 1) + ' · ' + tx('سؤال', 'Q') + ' ' + N(c.n || 1) + (who ? ' · ' + tx('دور', 'Turn') + ': ' + esc(who.avatar) + ' ' + esc(who.name) : '') + '</div>' +
       (c.tm && !c.rev ? '<div class="ctime"><i style="animation-duration:' + c.tm + 's;animation-delay:-' + Math.min(c.tm, (Date.now() - c.t) / 1000).toFixed(1) + 's"></i></div>' : '') +
       '<div class="panel wide cq"' + (c.en ? ' dir="ltr"' : '') + '>' + c.q + '</div>' +
-      (showOpts ? '<div class="copts"' + (c.en ? ' dir="ltr"' : '') + '>' + c.opts.map(function (o, i) { return '<div class="' + (c.rev ? (i === c.ai ? 'ok' : 'dim') : '') + '"><b>' + 'ABCD'[i] + '</b>' + o + '</div>'; }).join('') + '</div>' : c.opts && !c.rev ? '<p class="soft">🧠 ' + tx('أجب من حفظك — بلا اختيارات!', 'Answer from memory — no options!') + '</p>' : '') +
-      (c.rev && (!c.opts || c.x || c.done) ? '<div class="cans ' + (c.done ? (c.res ? 'g' : 'r') : '') + '"' + (c.en ? ' dir="ltr"' : '') + '>' + (c.done ? (c.res ? '🌟 ' : '💡 ') : '✅ ') + (c.opts ? (c.opts[c.ai] || c.ans) : c.ans) + (c.x ? '<small>' + c.x + '</small>' : '') + '</div>' : '') +
+      (showOpts ? '<div class="copts"' + (c.en ? ' dir="ltr"' : '') + '>' + O.map(function (o, i) { return '<div class="' + (c.rev ? (i === c.ai ? 'ok' : 'dim') : '') + '"><b>' + 'ABCD'[i] + '</b>' + o + '</div>'; }).join('') + '</div>' : O && !c.rev ? '<p class="soft">🧠 ' + tx('أجب من حفظك — بلا اختيارات!', 'Answer from memory — no options!') + '</p>' : '') +
+      (c.rev && (!O || c.x || c.done) ? '<div class="cans ' + (c.done ? (c.res ? 'g' : 'r') : '') + '"' + (c.en ? ' dir="ltr"' : '') + '>' + (c.done ? (c.res ? '🌟 ' : '💡 ') : '✅ ') + (O ? (O[c.ai] || c.ans) : c.ans) + (c.x ? '<small>' + c.x + '</small>' : '') + '</div>' : '') +
       board + '</div>';
   };
   TV.SLIDES.push(['comp', '🏆', ['مسابقات الأطفال', 'Kids\' competitions']]);
