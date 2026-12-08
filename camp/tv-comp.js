@@ -47,7 +47,7 @@
     var pool = FR.filter(function (w) { return w[3] <= lvl; }), w = pick(pool), mean = function (x) { return h.lang() ? x[1] : x[2] + ' · ' + x[1]; };
     var wrong = shuffle(FR.filter(function (x) { return x !== w && x[1] !== w[1]; })).slice(0, 2), all = shuffle([w].concat(wrong));
     if (lvl === 2) return { q: '🇫🇷 ' + tx('كيف نقولها بالفرنسي؟', 'How do we say it in French?') + '<div class="cbig">' + esc(mean(w)) + '</div>', opts: all.map(function (x) { return '<span dir="ltr">' + esc(x[0]) + '</span>'; }), ai: all.indexOf(w), ans: esc(w[0]), en: false, after: [[w[0], 'fr-FR', .8]] };
-    return { q: (lvl === 3 ? '🎧 ' + tx('اسمع: ما معنى الكلمة؟', 'Listen: what does it mean?') : '🇫🇷 ' + tx('ما معناها؟', 'What does it mean?') + '<div class="cbig" dir="ltr">' + esc(w[0]) + '</div>'), opts: all.map(function (x) { return esc(mean(x)); }), ai: all.indexOf(w), ans: esc(w[0]) + ' = ' + esc(mean(w)), say: [[w[0], 'fr-FR', .75], [w[0], 'fr-FR', .75]] };
+    return { q: '🇫🇷 ' + tx('ما معناها؟', 'What does it mean?') + '<div class="cbig" dir="ltr">' + esc(w[0]) + '</div>' + (lvl === 3 ? '<small class="soft">🔊 ' + tx('واسمع نطقها', 'and hear it said') + '</small>' : ''), opts: all.map(function (x) { return esc(mean(x)); }), ai: all.indexOf(w), ans: esc(w[0]) + ' = ' + esc(mean(w)), say: [[w[0], 'fr-FR', .75], [w[0], 'fr-FR', .75]] };
   }
   var TTSET = { 1: [2, 5, 10, 3], 2: [4, 6, 8, 11], 3: [7, 9, 12] };
   function strip(html) { var d = document.createElement('div'); d.innerHTML = html; return (d.textContent || '').trim(); }
