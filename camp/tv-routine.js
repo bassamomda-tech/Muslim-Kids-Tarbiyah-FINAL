@@ -236,7 +236,7 @@
   setInterval(function () {
     if (!TV.onTV()) return; var s = C.program && C.program.now(); if (!s || s.k !== 'brief') return;
     var key = 'camp-say-' + C.dkey() + '-' + s.i; try { if (localStorage.getItem(key)) return; localStorage.setItem(key, '1'); } catch (e) { }
-    if (((S.state.family || {}).kidVoice) === false) return;
+    if (((S.state.family || {}).kidVoice) === false || (TV.watching && TV.watching())) return;
     setTimeout(speakAll, 4000);
   }, 15e3);
   C.sayKids = speakAll;

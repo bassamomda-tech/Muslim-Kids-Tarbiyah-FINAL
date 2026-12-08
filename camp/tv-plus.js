@@ -292,7 +292,7 @@
 
   /* ══════════ الاحتفال، التذكير قبل الصلاة، النطق ══════════ */
   var celeb = null, lastCeleb = 0, lastSay = 0, remind = null;
-  function fire(name, msg) { celeb = { n: name, m: msg, until: Date.now() + 9000 }; chime('win'); C.render(); setTimeout(function () { celeb = null; C.render(); }, 9200); }
+  function fire(name, msg) { if ((TV.watching && TV.watching())) return; celeb = { n: name, m: msg, until: Date.now() + 9000 }; chime('win'); C.render(); setTimeout(function () { celeb = null; C.render(); }, 9200); }
   TV.overlay = function () {
     var out = '';
     if (celeb && Date.now() < celeb.until) {
@@ -325,7 +325,7 @@
     var t = C.times(new Date()); if (!t) return; var now = Date.now();
     ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'].forEach(function (k) {
       var at = t[k] && t[k].getTime(), key = 'camp-remind-' + C.dkey() + '-' + k;
-      if (at && now >= at - 10 * 60e3 && now < at - 9 * 60e3 && !localStorage.getItem(key)) { localStorage.setItem(key, '1'); remind = { n: L(C.I18N.prayers[k]), until: now + 90000 }; chime('remind'); C.render(); setTimeout(function () { C.render(); }, 91000); }
+      if (at && now >= at - 10 * 60e3 && now < at - 9 * 60e3 && !localStorage.getItem(key)) { localStorage.setItem(key, '1'); if ((TV.watching && TV.watching())) return; remind = { n: L(C.I18N.prayers[k]), until: now + 90000 }; chime('remind'); C.render(); setTimeout(function () { C.render(); }, 91000); }
     });
   }, 15000);
 
@@ -357,8 +357,8 @@
   function beat() { if (onTV() && S.user && S.sync === 'on') S.set(['tvbeat'], { t: Date.now(), v: (rm().v || 'home') }); }   // نبض كل ٥ دقائق ليعرف الهاتف أن الشاشة تعمل
   setInterval(beat, 5 * 60e3); setTimeout(beat, 20e3);
   var wasOff = false; window.addEventListener('offline', function () { wasOff = true; });
-  window.addEventListener('online', function () { if (onTV() && wasOff && C.kids().length && !document.querySelector('#app input:focus')) setTimeout(function () { location.reload(); }, 5000); wasOff = false; });   // عاد الإنترنت: نعيد التحميل لنضمن الاتصال
-  setInterval(function () { var n = new Date(); if (onTV() && n.getHours() === 3 && n.getMinutes() < 6 && !celeb) location.reload(); }, 5 * 60e3);   // تحديث يومي هادئ الساعة ٣ فجرًا لالتقاط أي تحديث للموقع
+  window.addEventListener('online', function () { if ((TV.watching && TV.watching())) { wasOff = false; return; } if (onTV() && wasOff && C.kids().length && !document.querySelector('#app input:focus')) setTimeout(function () { location.reload(); }, 5000); wasOff = false; });   // عاد الإنترنت: نعيد التحميل لنضمن الاتصال
+  setInterval(function () { var n = new Date(); if (onTV() && n.getHours() === 3 && n.getMinutes() < 6 && !celeb && !(TV.watching && TV.watching())) location.reload(); }, 5 * 60e3);   // تحديث يومي هادئ الساعة ٣ فجرًا لالتقاط أي تحديث للموقع
   TV.status = function () {
     var b = S.state.tvbeat; if (!b || !b.t) return '<span class="pill">📺 ' + tx('لم تتصل الشاشة بعد', 'The TV has not connected yet') + '</span>';
     var m = Math.round((Date.now() - b.t) / 60e3);
