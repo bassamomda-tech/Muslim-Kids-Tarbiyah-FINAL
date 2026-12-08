@@ -9,6 +9,14 @@
   var L = h.L, N = h.N, esc = h.esc, toast = h.toast, tx = TV.tx, rm = TV.rm, setR = TV.setR;
   var FULLY = function () { return window.fully && typeof window.fully.startApplication === 'function' ? window.fully : null; };
 
+  /* ما شغّله الأب من الهاتف يبقى بلا حدّ زمني حتى ينتهي أو يضغط «إنهاء» — الأذان وحده يوقفه مؤقتًا */
+  TV.watching = function () { var r = rm(), m = r.media; return !!(TV.onTV() && r.v === 'media' && m && m.t && !m.prog && !m.sched); };
+  var endT = null;
+  function ended() {   // انتهى المقطع (وليس تكرارًا): نعود للشاشة فيكمل البرنامج
+    var m = rm().media || {}; if (!TV.watching() || m.loop) return;
+    clearTimeout(endT); endT = setTimeout(function () { if (TV.watching() && (rm().media || {}).t === m.t) { S.set(['remote', 'media'], {}); S.set(['remote', 'v'], 'home'); } }, 6000);
+  }
+
   /* ── تحليل الروابط ── */
   function parse(u) {
     u = String(u || '').trim(); if (!u) return null;
@@ -78,9 +86,11 @@
   window.addEventListener('message', function (e) {
     if (!/youtube(-nocookie)?\.com$/.test((e.origin || '').replace(/^https?:\/\/(www\.)?/, ''))) return;
     var d; try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (x) { return; }
+    if (d && d.event === 'onStateChange') { if (d.info === 0) ended(); else clearTimeout(endT); }   // قائمة: ينتقل للتالي فيُلغى الإنهاء
     if (d && d.event === 'onError') try { window.dispatchEvent(new CustomEvent('camp-media-error', { detail: d.info })); } catch (x) { }
   });
   document.addEventListener('error', function (e) { if (e.target && /^(VIDEO|AUDIO)$/.test(e.target.tagName) && e.target.closest && e.target.closest('#tvmedia')) try { window.dispatchEvent(new CustomEvent('camp-media-error')); } catch (x) { } }, true);
+  document.addEventListener('ended', function (e) { if (e.target && e.target.closest && e.target.closest('#tvmedia') && !e.target.loop && !(parse((rm().media || {}).u) || {}).list) ended(); }, true);
   S.on(function () { syncMedia(); runCmd(); });
   window.addEventListener('hashchange', syncMedia);
   window.addEventListener('camp-adhan', function () { ytCmd('pauseVideo'); var el = mediaEl(); if (el) el.pause(); });
@@ -117,7 +127,7 @@
     }
     if (!act) return;
     var k = 'camp-sch-' + act.w.key; try { if (localStorage.getItem(k)) return; } catch (x) { }
-    if (r.v === 'media' && m.t && !m.sched && !m.prog && now - m.t < 3 * 3600e3) return;   // ما يشغّله الأب بنفسه لا يقاطعه الجدول (حتى ٣ ساعات أو حتى يضغط «إنهاء»)
+    if (r.v === 'media' && m.t && !m.sched && !m.prog) return;   // ما يشغّله الأب بنفسه لا يقاطعه الجدول (حتى ٣ ساعات أو حتى يضغط «إنهاء»)
     var F = window.fully; try { if (F && typeof F.isInForeground === 'function' && !F.isInForeground()) return; } catch (x) { }
     try { localStorage.setItem(k, '1'); } catch (x) { }
     S.set(['remote', 'media'], { u: act.e.u, n: '⏰ ' + (act.e.n || ''), loop: false, t: now, sched: act.w.key }); S.set(['remote', 'v'], 'media');

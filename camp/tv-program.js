@@ -71,7 +71,7 @@
     var m = rm().media || {}; if (!m.prog || m.prog.indexOf('ch:') !== 0 || !m.u) return;
     bad[m.u] = Date.now(); setTimeout(tick, 1500);
   });
-  function manual(m) { return m && m.t && !m.prog && !m.sched && Date.now() - m.t < 3 * 3600e3; }
+  function manual(m) { return !!(m && m.t && !m.prog && !m.sched); }
   function tick() {
     if (!TV.onTV() || !S.user || S.sync !== 'on' || !cfg().on || adhanOn) return;
     var F = window.fully; try { if (F && typeof F.isInForeground === 'function' && !F.isInForeground()) return; } catch (x) { }   // تطبيق آخر مفتوح (يوتيوب…): لا نغيّر شيئًا
