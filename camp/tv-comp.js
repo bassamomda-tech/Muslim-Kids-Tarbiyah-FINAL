@@ -148,7 +148,7 @@
   document.addEventListener('change', function (e) { if (e.target.dataset && e.target.dataset.cp === 'turn') ui.turn = e.target.checked; });
   function push(q, kid, sec, lvl, tn) {
     var c = cp(), tm = q.oak ? 0 : sec === 'gk' || !q.opts && sec !== 'sch' ? 0 : lvl === 3 ? 20 : lvl === 2 ? 40 : 0;   // Oak: الصعوبة من السنة الدراسية نفسها، بلا مؤقّت
-    setR('comp', Object.assign({ on: 1, sec: sec, k: kid ? kid.id : '', lvl: lvl, tn: tn, tm: tm, hideOpts: !!(q.opts && lvl === 3 && sec === 'sch' && !q.oak), rev: false, done: false, showOpts: false, score: c.score || {}, n: (c.n || 0) + 1, t: Date.now() }, q));
+    setR('comp', Object.assign({ on: 1, sec: sec, k: kid ? kid.id : '', lvl: lvl, tn: tn, tm: tm, hideOpts: !!(q.opts && lvl === 3 && sec === 'sch' && !q.oak && kid && kid.tier === 'big' && !/<(svg|span)/.test(q.opts.join(''))), rev: false, done: false, showOpts: false, score: c.score || {}, n: (c.n || 0) + 1, t: Date.now() }, q));
     if (rm().v !== 'comp') setR('v', 'comp');
   }
   A.cpNew = function () {
