@@ -23,10 +23,32 @@
   /* ── مواد المدرسة لكل مرحلة: [المعرّف، الرمز، الاسم، المحرّك/الدرس] ── */
   var SUBJ = {
     y4: [['tt', '✖️', ['جدول الضرب', 'Times tables']], ['ma', '🔢', ['حساب وأعداد', 'Number & calculation']], ['mb', '📐', ['كسور وقياس ووقت', 'Fractions, measures & time']], ['sp', '✍️', ['إملاء', 'Spelling']],
-      ['y4-grammar', '📝', ['قواعد إنجليزي', 'Grammar']], ['oak:maths', '🌳', ['رياضيات Oak', 'Oak Maths']], ['oak:english', '🌳', ['إنجليزي Oak', 'Oak English']], ['oak:science', '🔬', ['علوم Oak', 'Oak Science']], ['oak:history', '🏰', ['تاريخ Oak', 'Oak History']], ['y4-hum', '🌍', ['جغرافيا وتاريخ', 'Geography & history']], ['y4-islamic', '🕌', ['دين (المدرسة)', 'Islamic studies']], ['y4-arabic', '🌙', ['عربي', 'Arabic']]],
+      ['y4-grammar', '📝', ['قواعد إنجليزي', 'Grammar']], ['oak:maths', '🌳', ['رياضيات Oak', 'Oak Maths']], ['oak:english', '🌳', ['إنجليزي Oak', 'Oak English']], ['oak:science', '🔬', ['علوم Oak', 'Oak Science']], ['oak:history', '🏰', ['تاريخ Oak', 'Oak History']], ['y4-hum', '🌍', ['جغرافيا وتاريخ', 'Geography & history']], ['fr', '🇫🇷', ['فرنساوي', 'French']], ['y4-islamic', '🕌', ['دين (المدرسة)', 'Islamic studies']], ['y4-arabic', '🌙', ['عربي', 'Arabic']]],
     rec: [['ph', '🔤', ['أصوات الحروف', 'Phonics']], ['tr', '👀', ['كلمات صعبة', 'Tricky words']], ['bd', '🔟', ['أزواج العدد ١٠', 'Number bonds']], ['ct', '🧮', ['العدّ', 'Counting']], ['rec-world', '🌱', ['فهم العالم', 'The world']], ['rec-islamic', '🕌', ['دين', 'Islamic']], ['oak1:maths', '🌳', ['تحدّي رياضيات (Year 1)', 'Challenge maths (Year 1)']], ['oak1:science', '🌳', ['تحدّي علوم (Year 1)', 'Challenge science (Year 1)']], ['oak1:history', '🌳', ['تحدّي تاريخ (Year 1)', 'Challenge history (Year 1)']]],
     nur: [['nur-colours', '🎨', ['ألوان', 'Colours']], ['nur-shapes', '🔷', ['أشكال', 'Shapes']], ['nur-animals', '🐾', ['حيوانات', 'Animals']], ['nc', '🧮', ['العدّ', 'Counting']]]
   };
+  /* ── فرنساوي KS2 (موضوعات Year 3–5 المعتادة): [فرنسي، إنجليزي، عربي، المستوى] ── */
+  var FR = [
+    ['bonjour', 'hello', 'مرحبًا', 1], ['au revoir', 'goodbye', 'مع السلامة', 1], ['merci', 'thank you', 'شكرًا', 1], ['s\'il vous plaît', 'please', 'من فضلك', 1], ['oui', 'yes', 'نعم', 1], ['non', 'no', 'لا', 1],
+    ['je m\'appelle…', 'my name is…', 'اسمي…', 1], ['ça va ?', 'how are you?', 'كيف حالك؟', 1], ['ça va bien', 'I\'m fine', 'أنا بخير', 1], ['bonne nuit', 'good night', 'تصبح على خير', 1],
+    ['un', 'one', 'واحد', 1], ['deux', 'two', 'اثنان', 1], ['trois', 'three', 'ثلاثة', 1], ['quatre', 'four', 'أربعة', 1], ['cinq', 'five', 'خمسة', 1], ['six', 'six', 'ستة', 1], ['sept', 'seven', 'سبعة', 1], ['huit', 'eight', 'ثمانية', 1], ['neuf', 'nine', 'تسعة', 1], ['dix', 'ten', 'عشرة', 1],
+    ['rouge', 'red', 'أحمر', 1], ['bleu', 'blue', 'أزرق', 1], ['vert', 'green', 'أخضر', 1], ['jaune', 'yellow', 'أصفر', 1], ['noir', 'black', 'أسود', 1], ['blanc', 'white', 'أبيض', 1], ['orange', 'orange', 'برتقالي', 1], ['rose', 'pink', 'وردي', 1],
+    ['un chat', 'a cat', 'قطة', 1], ['un chien', 'a dog', 'كلب', 1], ['un oiseau', 'a bird', 'عصفور', 2], ['un poisson', 'a fish', 'سمكة', 2], ['un lapin', 'a rabbit', 'أرنب', 2], ['un cheval', 'a horse', 'حصان', 2], ['une souris', 'a mouse', 'فأر', 2],
+    ['onze', 'eleven', 'أحد عشر', 2], ['douze', 'twelve', 'اثنا عشر', 2], ['quinze', 'fifteen', 'خمسة عشر', 2], ['vingt', 'twenty', 'عشرون', 2], ['trente', 'thirty', 'ثلاثون', 3], ['cinquante', 'fifty', 'خمسون', 3], ['cent', 'one hundred', 'مئة', 3],
+    ['lundi', 'Monday', 'الاثنين', 2], ['mardi', 'Tuesday', 'الثلاثاء', 2], ['mercredi', 'Wednesday', 'الأربعاء', 2], ['jeudi', 'Thursday', 'الخميس', 2], ['vendredi', 'Friday', 'الجمعة', 2], ['samedi', 'Saturday', 'السبت', 2], ['dimanche', 'Sunday', 'الأحد', 2],
+    ['la mère', 'mother', 'الأم', 2], ['le père', 'father', 'الأب', 2], ['le frère', 'brother', 'الأخ', 2], ['la sœur', 'sister', 'الأخت', 2], ['le grand-père', 'grandfather', 'الجد', 3], ['la grand-mère', 'grandmother', 'الجدة', 3],
+    ['la tête', 'head', 'الرأس', 2], ['les yeux', 'eyes', 'العينان', 2], ['le nez', 'nose', 'الأنف', 2], ['la bouche', 'mouth', 'الفم', 2], ['la main', 'hand', 'اليد', 2], ['le pied', 'foot', 'القدم', 2],
+    ['un stylo', 'a pen', 'قلم', 2], ['un crayon', 'a pencil', 'قلم رصاص', 2], ['un livre', 'a book', 'كتاب', 2], ['une règle', 'a ruler', 'مسطرة', 3], ['une gomme', 'a rubber', 'ممحاة', 3], ['un cahier', 'an exercise book', 'كرّاسة', 3], ['une trousse', 'a pencil case', 'مقلمة', 3],
+    ['une pomme', 'an apple', 'تفاحة', 2], ['une banane', 'a banana', 'موزة', 2], ['le pain', 'bread', 'الخبز', 2], ['l\'eau', 'water', 'الماء', 2], ['le lait', 'milk', 'الحليب', 2], ['le fromage', 'cheese', 'الجبن', 3], ['une fraise', 'a strawberry', 'فراولة', 3],
+    ['il fait chaud', 'it\'s hot', 'الجو حار', 3], ['il fait froid', 'it\'s cold', 'الجو بارد', 3], ['il pleut', 'it\'s raining', 'إنها تمطر', 3], ['il fait beau', 'the weather is nice', 'الجو جميل', 3], ['il neige', 'it\'s snowing', 'إنها تثلج', 3],
+    ['j\'ai huit ans', 'I am eight', 'عمري ثماني سنوات', 3], ['j\'aime', 'I like', 'أحب', 3], ['je n\'aime pas', 'I don\'t like', 'لا أحب', 3], ['j\'habite à…', 'I live in…', 'أسكن في…', 3], ['grand', 'big / tall', 'كبير / طويل', 3], ['petit', 'small', 'صغير', 3]
+  ];
+  function frQ(lvl) {
+    var pool = FR.filter(function (w) { return w[3] <= lvl; }), w = pick(pool), mean = function (x) { return h.lang() ? x[1] : x[2] + ' · ' + x[1]; };
+    var wrong = shuffle(FR.filter(function (x) { return x !== w && x[1] !== w[1]; })).slice(0, 2), all = shuffle([w].concat(wrong));
+    if (lvl === 2) return { q: '🇫🇷 ' + tx('كيف نقولها بالفرنسي؟', 'How do we say it in French?') + '<div class="cbig">' + esc(mean(w)) + '</div>', opts: all.map(function (x) { return '<span dir="ltr">' + esc(x[0]) + '</span>'; }), ai: all.indexOf(w), ans: esc(w[0]), en: false, after: [[w[0], 'fr-FR', .8]] };
+    return { q: (lvl === 3 ? '🎧 ' + tx('اسمع: ما معنى الكلمة؟', 'Listen: what does it mean?') : '🇫🇷 ' + tx('ما معناها؟', 'What does it mean?') + '<div class="cbig" dir="ltr">' + esc(w[0]) + '</div>'), opts: all.map(function (x) { return esc(mean(x)); }), ai: all.indexOf(w), ans: esc(w[0]) + ' = ' + esc(mean(w)), say: [[w[0], 'fr-FR', .75], [w[0], 'fr-FR', .75]] };
+  }
   var TTSET = { 1: [2, 5, 10, 3], 2: [4, 6, 8, 11], 3: [7, 9, 12] };
   function strip(html) { var d = document.createElement('div'); d.innerHTML = html; return (d.textContent || '').trim(); }
   function fromItem(it) {   // تحويل تمرين «مدرستي» إلى سؤال مسابقة
@@ -57,6 +79,7 @@
   function schoolQ(kid, id, lvl) {
     var G = SC.G, Ls = SC.LESSONS, it;
     if (/^oak1?:/.test(id)) return oakQ(id, lvl);
+    if (id === 'fr') return frQ(lvl);
     if (id === 'tt') { var a = pick(TTSET[lvl]), b = 2 + Math.floor(Math.random() * 11); if (Math.random() < .5) { var t = a; a = b; b = t; } return { q: '<span dir="ltr" class="cbig">' + a + ' × ' + b + ' = ?</span>', ans: '<span dir="ltr">' + (a * b) + '</span>', en: true }; }
     if (id === 'ma' || id === 'mb') it = G.arith(kid, { set: id === 'ma' ? 'a' : 'b' })[0];
     else if (id === 'sp') { var w = pick(SC.SPELL.slice(lvl === 1 ? 0 : lvl === 2 ? 35 : 70, lvl === 1 ? 35 : lvl === 2 ? 70 : 105)); return { q: '🎧 <b>Spell the word</b><div class="cq2" dir="ltr">' + esc(w[1].replace(new RegExp(w[0], 'i'), '_____')) + '</div>', ans: '<span dir="ltr" class="cbig">' + esc(w[0]) + '</span>', en: true, say: w[0] }; }
