@@ -244,7 +244,7 @@
   TV.SLIDES.push(['brief', '📝', ['موجز اليوم', 'Daily briefing']]);
   var basePick = TV.pick;
   TV.pick = function (v, r) {
-    if (v === 'media' || v === 'lesson' || v === 'timer' || v === 'quran') return v;   // ما يشغّله الأب لا يُقاطَع
+    if (v === 'media' || v === 'lesson' || v === 'timer' || v === 'quran' || v === 'comp' || v === 'quiz') return v;   // ما يشغّله الأب لا يُقاطَع
     var sl = C.program && C.program.now(), fresh = r && r.at && Date.now() - r.at < 5 * 60e3;
     if (!fresh && sl && sl.k === 'dyk') return 'dyk';
     if (briefNow() && !fresh) return 'brief';

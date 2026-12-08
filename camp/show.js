@@ -56,7 +56,7 @@
     var z = r.z, zk = z ? z.g + ':' + z.i : '';
     if (z && z.say && zk !== lastZ && r.v === 'adhkar') { lastZ = zk; var it = adhkarItem(z); if (it) speakAr(it.ar); } else lastZ = zk;
     clearInterval(rotT);
-    if (r.auto && r.v !== 'quran' && r.v !== 'lesson' && r.v !== 'adhkar') rotT = setInterval(function () { if (!onTV()) return; var R = C.TV.rotList ? C.TV.rotList() : ROTATE, i = R.indexOf(tvSlide), nx = R[(i + 1) % R.length]; tvSlide = nx; C.render(); }, C.TV.rotMs ? C.TV.rotMs() : 25000);
+    if (r.auto && ['quran', 'lesson', 'adhkar', 'comp', 'quiz', 'media', 'timer'].indexOf(r.v) < 0) rotT = setInterval(function () { if (!onTV()) return; var R = C.TV.rotList ? C.TV.rotList() : ROTATE, i = R.indexOf(tvSlide), nx = R[(i + 1) % R.length]; tvSlide = nx; C.render(); }, C.TV.rotMs ? C.TV.rotMs() : 25000);
   }
   var tvSlide = null;                      // للتدوير التلقائي محليًا دون كتابة
   S.on(function () { tvSlide = null; applyRemote(); });

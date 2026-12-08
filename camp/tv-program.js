@@ -77,6 +77,7 @@
     var F = window.fully; try { if (F && typeof F.isInForeground === 'function' && !F.isInForeground()) return; } catch (x) { }   // تطبيق آخر مفتوح (يوتيوب…): لا نغيّر شيئًا
     var n = Date.now(), r = rm(), m = r.media || {}, s = slotNow(n), win = dayWindow(new Date(n));
     if (r.v === 'media' && manual(m)) return;                                    // ما شغّله الأب بنفسه يبقى
+    if (r.v === 'comp' && r.comp && r.comp.t && n - r.comp.t < 60 * 60e3) return;   // المسابقة شغّالة: تبقى ساعة بعد آخر سؤال
     if (r.v && r.v !== 'media' && r.v !== 'home' && r.at && n - r.at < 30 * 60e3) return;   // شريحة اختارها الأب (صور الأسرة مثلًا) تبقى نصف ساعة
     var want = null;
     if (s && s.k !== 'brief' && s.k !== 'dyk') want = { key: 'ad:' + s.k + '@' + C.dkey(), u: s.a.u, n: L(s.a.n) };
