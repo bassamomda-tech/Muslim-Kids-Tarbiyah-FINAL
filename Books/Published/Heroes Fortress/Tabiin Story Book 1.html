@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سلسلة النور: التابعون والأئمّة (١): تلاميذُ الصحابة — قصص للأطفال</title>
+<meta name="description" content="كتابٌ مصوّر جاهز للطباعة: ٢٦ قصّةً (القصص ١–٢٦) عن التابعين مع يوسف ومريم وأنس ومحمد — حكايةُ العالِم من كتب التراجم، والآية أو الحديث بمصدره، ومهمّةُ اليوم من «عهد البطل».">
+<link rel="icon" href="../../../favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Baloo+Bhaijaan+2:wght@700;800&family=Fredoka:wght@600;700&family=Tajawal:wght@500;600;700;800;900&family=Amiri:wght@400;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../corners/shared/book2/book2.css?v=20261119">
+</head>
+<body>
+<div id="loading">⏳ يُجهَّز الكتاب…</div>
+<main id="book"></main>
+<script>window.TABIIN_VOLUME = 1;</script>
+<script src="../../../corners/shared/book2/art-core.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/uways.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ibnmusayyab.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ibnsirin.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/hasanbasri.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/saidjubayr.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/khawlani.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/urwa.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/tawus.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ata.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/umar2.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/zaynabidin.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ahnaf.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/shurayh.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/tabiin-ayat.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-tabiin-1.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-tabiin-2.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/tabiin-book-data.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/fm-tabiin.js?v=20261119"></script>
+<script>
+(function () {
+  window.STORIES = window.TABIIN_STORIES || {};
+  var ART_DIR = 'art/tabiin/';
+  var AY = ((window.TABIIN_AYAT || {}).fmHashr || [])[0] || {};
+  var VOLW = 'الجزء الأوّل';
+  window.BOOK2 = {
+    kicker: { ar: 'قصصٌ مصوَّرة للأطفال · ٣–١٠ سنوات · ' + VOLW },
+    title: { ar: 'التابعون والأئمّة' },
+    sub: { ar: '«تلاميذُ الصحابة» — ٢٦ قصّةً مع يوسفَ ومريمَ وأنسٍ ومحمد في «مكتبة جدّي»: نتعلّمُ من التابعين البرَّ والإخلاصَ والأمانةَ والحِلمَ والعدل' },
+    brand: { ar: 'تربية أطفال المسلمين' },
+    storyWord: { ar: 'القصّة ' },
+    girls: ['مريم'],
+    heroes: { ar: { 'يوسف': 'يوسف · ٩ سنوات', 'مريم': 'مريم · ٧ سنوات', 'أنس': 'أنس · ٥ سنوات', 'محمد': 'محمد · ٣ سنوات', 'الجميع': 'يوسف ومريم وأنس ومحمد' } },
+    ui: { task: { ar: '🎯 مهمّةُ اليوم من «عهد البطل» — ضع ✓ لكلِّ عملٍ تُنجزه', en: '🎯 Today’s mission' }, learn: { ar: '📘 تعرّفْ أكثر', en: '📘 Learn more' }, proof: { ar: '📜 الدليل', en: '📜 The evidence' }, key: { ar: '🔑 خلاصة القصّة', en: '🔑 The key idea' } },
+    coverImg: ART_DIR + 'cover1.jpg',
+    fm: window.BOOK_FM_TABIIN,
+    parchment: true,
+    twoPage: true,
+    logo: '../../../assets/icon-192.png',
+    partImg: { tab1: ART_DIR + 'c01.jpg', tab2: ART_DIR + 'c09.jpg', tab3: ART_DIR + 'c18.jpg' },
+    titleImg: ART_DIR + 'heroes.jpg',
+    certPlain: true,
+    certs: [
+      { cls: 'boy', seal: 'صديقُ<br>التابعين', img: ART_DIR + 'c26.jpg', title: 'شهادةُ «صديقِ التابعين»', sub: 'تقديرًا لإتمامِ «سلسلة النور: التابعون والأئمّة» — ' + VOLW + ' (القصص ١–٢٦)', to: 'تُمنَحُ هذه الشهادةُ للبطل:',
+        ayah: AY.text, ayahRef: AY.ref,
+        text: 'الذي أتمَّ قصصَ هذا الجزء، وعرفَ تلاميذَ الصحابةِ وأحبَّهم، وتعلّمَ منهم البرَّ والإخلاصَ والأمانةَ والحِلم. نسألُ اللهَ أن يجعلَه من الذين اتّبعوهم بإحسان، وأن يرزقَه علمًا نافعًا وعملًا صالحًا.' },
+      { cls: 'girl', seal: 'صديقةُ<br>التابعين', img: ART_DIR + 'c26.jpg', title: 'شهادةُ «صديقةِ التابعين»', sub: 'تقديرًا لإتمامِ «سلسلة النور: التابعون والأئمّة» — ' + VOLW + ' (القصص ١–٢٦)', to: 'تُمنَحُ هذه الشهادةُ للبطلة:',
+        ayah: AY.text, ayahRef: AY.ref,
+        text: 'التي أتمّت قصصَ هذا الجزء، وعرفت تلاميذَ الصحابةِ وأحبّتهم، وتعلّمت منهم البرَّ والإخلاصَ والأمانةَ والحِلم. نسألُ اللهَ أن يجعلَها من الذين اتّبعوهم بإحسان، وأن يرزقَها علمًا نافعًا وعملًا صالحًا.' }
+    ],
+    backImgs: [ART_DIR + 'c03.jpg', ART_DIR + 'c12.jpg', ART_DIR + 'c16.jpg', ART_DIR + 'c21.jpg'],
+    storyArt: ART_DIR,
+    openers: {}, scenes: {}, coloring: {}, words: {},
+    parts: window.TABIIN_BOOK,
+    activities: {
+      tab3: [{ t: 'spot', n: 4, a: ART_DIR + 'spotA1.jpg', b: ART_DIR + 'spotB1.jpg', key: ART_DIR + 'spotKey1.jpg' }, 'tf']
+    },
+    blurb: { ar: 'مع يوسفَ ومريمَ وأنسٍ ومحمدٍ يجلسُ طفلُك في «مكتبة جدّي»، ويسمعُ ٢٦ حكايةً صادقةً عن تلاميذِ الصحابة: أويسٍ الذي برَّ أمَّه، وابنِ المسيّبِ الذي لم تفُتْه التكبيرةُ الأولى، وعطاءٍ الذي قال «لا أدري»، والأحنفِ الحليم، وشُريحٍ القاضي العادل. وبعد كلِّ قصّةٍ صفحةُ «ماذا تعلّم البطل؟» وصفحةُ تلوينٍ أو نشاط.' },
+    bullets: { ar: ['٢٦ قصّةً بصورٍ ملوّنة', 'حكاياتٌ من كتب التراجم المعتمدة', 'الآيةُ من النصِّ الموثّق، والحديثُ بمصدره', '«مهمّةُ اليوم» من عهد البطل', 'شهادتا «صديق» و«صديقة» التابعين'] }
+  };
+})();
+</script>
+<script src="../../../corners/shared/book2/book2.js?v=20261119"></script>
+</body>
+</html>

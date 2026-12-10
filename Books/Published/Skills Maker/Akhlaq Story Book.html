@@ -22,21 +22,25 @@
 <script src="../../../corners/shared/book2/stories-akhlaq-6.js?v=20261117"></script>
 <script src="../../../corners/shared/book2/akhlaq-book-data.js?v=20261117"></script>
 <script src="../../../corners/shared/book2/fm-akhlaq.js?v=20261117"></script>
+<script src="../../../corners/shared/book2/akhlaq-en-text.js?v=20261125"></script>
+<script src="../../../corners/shared/book2/akhlaq-en-data.js?v=20261125"></script>
+<script src="../../../corners/shared/book2/fm-akhlaq-en.js?v=20261125"></script>
 <script>
 (function () {
   window.STORIES = window.AKHLAQ_STORIES;
   var ART_DIR = 'art/akhlaq/';
   var AYAH = '﴿وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ﴾';
   window.BOOK2 = {
-    kicker: { ar: 'قصصٌ مصوَّرة للأطفال · ٣–١٠ سنوات' },
-    title: { ar: 'أخلاقُ الطفلِ المسلم' },
-    sub: { ar: '٣٠ قصّةً مصوَّرةً مع يوسفَ ومريمَ وأنسٍ ومحمد — في البيتِ والمدرسةِ والطريقِ والمسجد' },
-    brand: { ar: 'تربية أطفال المسلمين' },
-    storyWord: { ar: 'القصّة ' },
-    girls: ['مريم'],
-    heroes: { ar: { 'يوسف': 'يوسف · ٩ سنوات', 'مريم': 'مريم · ٧ سنوات', 'أنس': 'أنس · ٥ سنوات', 'محمد': 'محمد · ٣ سنوات', 'الجميع': 'يوسف ومريم وأنس ومحمد' } },
+    kicker: { ar: 'قصصٌ مصوَّرة للأطفال · ٣–١٠ سنوات', en: 'Illustrated stories for children · ages 3–10' },
+    title: { ar: 'أخلاقُ الطفلِ المسلم', en: 'Good Manners of the Muslim Child' },
+    sub: { ar: '٣٠ قصّةً مصوَّرةً مع يوسفَ ومريمَ وأنسٍ ومحمد — في البيتِ والمدرسةِ والطريقِ والمسجد', en: '30 illustrated stories with Yusuf, Maryam, Anas and Muhammad — at home, at school, on the road and in the mosque' },
+    brand: { ar: 'تربية أطفال المسلمين', en: 'Muslim Kids’ Tarbiyah' },
+    storyWord: { ar: 'القصّة ', en: 'Story ' },
+    girls: ['مريم', 'Maryam'],
+    heroes: { ar: { 'يوسف': 'يوسف · ٩ سنوات', 'مريم': 'مريم · ٧ سنوات', 'أنس': 'أنس · ٥ سنوات', 'محمد': 'محمد · ٣ سنوات', 'الجميع': 'يوسف ومريم وأنس ومحمد' }, en: { 'Yusuf': 'Yusuf, age 9', 'Maryam': 'Maryam, age 7', 'Anas': 'Anas, age 5', 'Muhammad': 'Muhammad, age 3', 'All': 'Yusuf, Maryam, Anas and Muhammad' } },
     coverImg: ART_DIR + 'cover.jpg',
     fm: window.BOOK_FM_AKHLAQ,
+    fmEn: window.BOOK_FM_AKHLAQ_EN,
     parchment: true,
     twoPage: true,
     logo: '../../../assets/icon-192.png',
@@ -51,6 +55,14 @@
         ayah: AYAH, ayahRef: 'سورة القلم · ٤',
         text: 'التي أتمّت قصصَ الأخلاقِ الثلاثين، وتعلّمت أنّ اللهَ يراها، وأنّ الصدقَ والأمانةَ والحياءَ والرحمةَ من أحبِّ الأعمالِ إلى الله. نسألُ اللهَ أن يهديَها لأحسنِ الأخلاق، وأن يجعلَها قرّةَ عينٍ لوالديها.' }
     ],
+    certsEn: [
+      { cls: 'boy', seal: 'Manners<br>Champion', img: ART_DIR + 'c30.jpg', title: 'Good Manners Champion Certificate', sub: 'For completing «Good Manners of the Muslim Child» — 30 stories', to: 'This certificate is proudly awarded to the champion:',
+        ayah: AYAH, ayahRef: 'Surah Al-Qalam 68:4 — “And indeed, you are of a great moral character.”',
+        text: 'who completed all thirty stories of good manners, and learned that Allah sees him, and that truthfulness, trustworthiness, kindness to parents and mercy are among the deeds Allah loves most. We ask Allah to guide him to the best of manners and to make him the coolness of his parents’ eyes.' },
+      { cls: 'girl', seal: 'Manners<br>Champion', img: ART_DIR + 'c30.jpg', title: 'Good Manners Champion Certificate', sub: 'For completing «Good Manners of the Muslim Child» — 30 stories', to: 'This certificate is proudly awarded to the champion:',
+        ayah: AYAH, ayahRef: 'Surah Al-Qalam 68:4 — “And indeed, you are of a great moral character.”',
+        text: 'who completed all thirty stories of good manners, and learned that Allah sees her, and that truthfulness, trustworthiness, modesty and mercy are among the deeds Allah loves most. We ask Allah to guide her to the best of manners and to make her the coolness of her parents’ eyes.' }
+    ],
     backImgs: [ART_DIR + 'c06.jpg', ART_DIR + 'c14.jpg', ART_DIR + 'c22.jpg', ART_DIR + 'c26.jpg'],
     storyArt: ART_DIR,
     openers: {}, scenes: {}, coloring: {}, words: {},
@@ -58,8 +70,8 @@
     activities: {
       akh3: [{ t: 'spot', n: 4, a: ART_DIR + 'spotA.jpg', b: ART_DIR + 'spotB.jpg', key: ART_DIR + 'spotKey.jpg' }, 'tf']
     },
-    blurb: { ar: 'مع يوسفَ ومريمَ وأنسٍ ومحمدٍ يعيشُ طفلُك ٣٠ قصّةً مصوَّرة في أخلاقِ المسلم: مراقبةُ الله، والصدقُ والأمانة، وبرُّ الوالدين وصلةُ الرحم، وحقُّ الجارِ والضيف، وآدابُ الطعامِ والسلامِ والطريقِ والمسجد، والحذرُ من الغضبِ والغيبةِ والغشّ. بعد كلِّ قصّةٍ: ما تعلّمه البطلُ بدليله من القرآن والسنّة الصحيحة، وصفحةُ تلوينٍ أو نشاط.' },
-    bullets: { ar: ['٣٠ قصّةً بصورٍ ملوّنة', 'أدلّةٌ من القرآنِ والسنّةِ الصحيحةِ بمصادرها', 'صفحاتُ تلوينٍ ونشاطاتٌ وأوجِد الفروق', 'شهادتا «بطل الأخلاق» و«بطلة الأخلاق»'] }
+    blurb: { ar: 'مع يوسفَ ومريمَ وأنسٍ ومحمدٍ يعيشُ طفلُك ٣٠ قصّةً مصوَّرة في أخلاقِ المسلم: مراقبةُ الله، والصدقُ والأمانة، وبرُّ الوالدين وصلةُ الرحم، وحقُّ الجارِ والضيف، وآدابُ الطعامِ والسلامِ والطريقِ والمسجد، والحذرُ من الغضبِ والغيبةِ والغشّ. بعد كلِّ قصّةٍ: ما تعلّمه البطلُ بدليله من القرآن والسنّة الصحيحة، وصفحةُ تلوينٍ أو نشاط.', en: 'With Yusuf, Maryam, Anas and Muhammad your child lives 30 illustrated stories of Muslim manners: being mindful of Allah, truthfulness and trustworthiness, kindness to parents and relatives, the rights of neighbours and guests, the manners of eating, greeting, the road and the mosque, and keeping away from anger, backbiting and cheating. After every story: what the hero learned, with evidence from the Qur’an and authentic Sunnah, and a colouring page or activity.' },
+    bullets: { ar: ['٣٠ قصّةً بصورٍ ملوّنة', 'أدلّةٌ من القرآنِ والسنّةِ الصحيحةِ بمصادرها', 'صفحاتُ تلوينٍ ونشاطاتٌ وأوجِد الفروق', 'شهادتا «بطل الأخلاق» و«بطلة الأخلاق»'], en: ['30 stories with colour pictures', 'Evidence from the Qur’an and authentic Sunnah, with sources', 'Colouring pages, activities and spot the difference', 'Two «Good Manners Champion» certificates'] }
   };
 })();
 </script>

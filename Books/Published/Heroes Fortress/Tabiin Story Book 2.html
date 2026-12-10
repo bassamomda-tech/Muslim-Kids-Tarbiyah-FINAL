@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سلسلة النور: التابعون والأئمّة (٢): أئمّةُ الهدى — قصص للأطفال</title>
+<meta name="description" content="كتابٌ مصوّر جاهز للطباعة: ٢٦ قصّةً (القصص ٢٧–٥٢) عن الأئمّة الأربعة وأصحاب الكتب الستّة والمفسّرين مع يوسف ومريم وأنس ومحمد — حكايةُ العالِم، والآية أو الحديث بمصدره، ومهمّةُ اليوم.">
+<link rel="icon" href="../../../favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Baloo+Bhaijaan+2:wght@700;800&family=Fredoka:wght@600;700&family=Tajawal:wght@500;600;700;800;900&family=Amiri:wght@400;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../corners/shared/book2/book2.css?v=20261119">
+</head>
+<body>
+<div id="loading">⏳ يُجهَّز الكتاب…</div>
+<main id="book"></main>
+<script>window.TABIIN_VOLUME = 2;</script>
+<script src="../../../corners/shared/book2/art-core.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/abuhanifa.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/malik.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/shafii.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ahmad.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ibnsirin.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/umar2.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/bukhari.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/muslim.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/abudawud.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/tirmidhi.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/nasai.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ibnmajah.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/nawawi.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/tabari.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ibnkathir.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/saadi.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/dhahabi.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ibntaymiyya.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ibnqayyim.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/albani.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/tabiin-ayat.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-tabiin-v2-1.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-tabiin-v2-2.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/tabiin-book-data.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/fm-tabiin.js?v=20261119"></script>
+<script>
+(function () {
+  window.STORIES = window.TABIIN_STORIES || {};
+  var ART_DIR = 'art/tabiin/';
+  var AY = ((window.TABIIN_AYAT || {}).fmMujadala || [])[0] || {};
+  var VOLW = 'الجزء الثاني';
+  window.BOOK2 = {
+    kicker: { ar: 'قصصٌ مصوَّرة للأطفال · ٣–١٠ سنوات · ' + VOLW },
+    title: { ar: 'التابعون والأئمّة' },
+    sub: { ar: '«أئمّةُ الهدى» — ٢٦ قصّةً مع يوسفَ ومريمَ وأنسٍ ومحمد في «مكتبة جدّي»: الأئمّةُ الأربعة، وحُرّاسُ السنّة، ومفسّرو القرآن… ثمّ نحن في «سلسلة النور»' },
+    brand: { ar: 'تربية أطفال المسلمين' },
+    storyWord: { ar: 'القصّة ' },
+    girls: ['مريم'],
+    heroes: { ar: { 'يوسف': 'يوسف · ٩ سنوات', 'مريم': 'مريم · ٧ سنوات', 'أنس': 'أنس · ٥ سنوات', 'محمد': 'محمد · ٣ سنوات', 'الجميع': 'يوسف ومريم وأنس ومحمد' } },
+    ui: { task: { ar: '🎯 مهمّةُ اليوم من «عهد البطل» — ضع ✓ لكلِّ عملٍ تُنجزه', en: '🎯 Today’s mission' }, learn: { ar: '📘 تعرّفْ أكثر', en: '📘 Learn more' }, proof: { ar: '📜 الدليل', en: '📜 The evidence' }, key: { ar: '🔑 خلاصة القصّة', en: '🔑 The key idea' } },
+    coverImg: ART_DIR + 'cover2.jpg',
+    fm: window.BOOK_FM_TABIIN,
+    parchment: true,
+    twoPage: true,
+    logo: '../../../assets/icon-192.png',
+    partImg: { tab4: ART_DIR + 'c27.jpg', tab5: ART_DIR + 'c35.jpg', tab6: ART_DIR + 'c45.jpg' },
+    titleImg: ART_DIR + 'heroes.jpg',
+    certPlain: true,
+    certs: [
+      { cls: 'boy', seal: 'طالبُ<br>العلم', img: ART_DIR + 'c52.jpg', title: 'شهادةُ «طالبِ العلمِ الصغير»', sub: 'تقديرًا لإتمامِ «سلسلة النور: التابعون والأئمّة» — ' + VOLW + ' (القصص ٢٧–٥٢)', to: 'تُمنَحُ هذه الشهادةُ للبطل:',
+        ayah: AY.text, ayahRef: AY.ref,
+        text: 'الذي أتمَّ قصصَ هذا الجزء، وعرفَ الأئمّةَ الذين حفظوا لنا القرآنَ والسنّة، وأحبَّهم ودعا لهم. نسألُ اللهَ أن يفقّهَه في الدين، وأن يجعلَه حلقةً مباركةً في «سلسلة النور».' },
+      { cls: 'girl', seal: 'طالبةُ<br>العلم', img: ART_DIR + 'c52.jpg', title: 'شهادةُ «طالبةِ العلمِ الصغيرة»', sub: 'تقديرًا لإتمامِ «سلسلة النور: التابعون والأئمّة» — ' + VOLW + ' (القصص ٢٧–٥٢)', to: 'تُمنَحُ هذه الشهادةُ للبطلة:',
+        ayah: AY.text, ayahRef: AY.ref,
+        text: 'التي أتمّت قصصَ هذا الجزء، وعرفت الأئمّةَ الذين حفظوا لنا القرآنَ والسنّة، وأحبّتهم ودعت لهم. نسألُ اللهَ أن يفقّهَها في الدين، وأن يجعلَها حلقةً مباركةً في «سلسلة النور».' }
+    ],
+    backImgs: [ART_DIR + 'c30.jpg', ART_DIR + 'c37.jpg', ART_DIR + 'c44.jpg', ART_DIR + 'c51.jpg'],
+    storyArt: ART_DIR,
+    openers: {}, scenes: {}, coloring: {}, words: {},
+    parts: window.TABIIN_BOOK,
+    activities: {
+      tab6: [{ t: 'spot', n: 4, a: ART_DIR + 'spotA2.jpg', b: ART_DIR + 'spotB2.jpg', key: ART_DIR + 'spotKey2.jpg' }, 'tf']
+    },
+    blurb: { ar: 'مع يوسفَ ومريمَ وأنسٍ ومحمدٍ يجلسُ طفلُك في «مكتبة جدّي»، ويسمعُ ٢٦ حكايةً صادقةً عن أئمّة الهدى: الأئمّةِ الأربعة، والبخاريِّ ومسلمٍ وأصحابِ السنن، ومفسّري القرآن وورثةِ العلم — ثمّ يكتبُ اسمَه في آخر «سلسلة النور». وبعد كلِّ قصّةٍ صفحةُ «ماذا تعلّم البطل؟» وصفحةُ تلوينٍ أو نشاط.' },
+    bullets: { ar: ['٢٦ قصّةً بصورٍ ملوّنة', 'كيف وصلنا القرآنُ والحديث؟', 'الآيةُ من النصِّ الموثّق، والحديثُ بمصدره', '«مهمّةُ اليوم» من عهد البطل', 'شهادتا «طالب» و«طالبة» العلم الصغير'] }
+  };
+})();
+</script>
+<script src="../../../corners/shared/book2/book2.js?v=20261119"></script>
+</body>
+</html>

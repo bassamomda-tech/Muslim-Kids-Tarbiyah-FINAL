@@ -439,3 +439,27 @@ Girls' and women's hijabs fully cover hair and neck. No musical instruments anyw
 ```
 Now make an exact copy of the picture you just made, with only FOUR small clear differences: change the lantern's colour, remove one bird from the branch, add a third cup on the mat, and remove the butterfly. Everything else exactly the same. No text, letters or numbers anywhere.
 ```
+
+
+---
+
+## إعادة) `1-c20.jpg` — ٢٠ الجدّة (بدلًا من «محبّة الوالد»)
+
+```
+STYLE: a hand-painted 2D children's storybook illustration — NOT a photograph, NOT photorealistic, NOT 3D, NOT CGI. Soft painterly brushwork with clean thin outlines, warm golden-hour light, soft pastel sky tones, gentle cartoon faces with big round friendly eyes and rosy cheeks, like a modern Arabic children's picture book. Landscape 4:3.
+SCENE: In a cosy living room, a kind smiling grandmother in a full dark hijab and long loose dress sits on a sofa and gently hides little ANAS behind her shoulder, raising one hand toward the father with a playful, protective smile. The father, a bearded man in a long thobe, stands in front of them, pretending to frown but already smiling. YUSUF, MARYAM and little MUHAMMAD watch from the side, laughing. A warm, funny, loving family moment; nobody is angry or scared.
+THE FOUR SIBLINGS (always draw them exactly like this, with these heights): YUSUF — boy aged 9, the TALLEST child, slim, short brown hair, white ankle-length thobe, white kufi with a light embroidered pattern, dark sandals. MARYAM — girl aged 7, clearly shorter than Yusuf (her head reaches his chin), full light-blue hijab with small pink flowers that covers ALL her hair and neck, long loose light-blue dress with small pink flowers, small brown shoulder bag, light-blue shoes. ANAS — boy aged 5, clearly shorter than Maryam (his head reaches her shoulder), round face, short dark hair, short white thobe, small white kufi. MUHAMMAD — a three-year-old toddler (NOT a baby) who walks on his own, the SMALLEST (his head reaches Anas's chest), chubby rosy cheeks, tiny white thobe, tiny white kufi.
+Girls' and women's hijabs fully cover hair and neck. No musical instruments anywhere. Absolutely no text, letters, words or numbers anywhere, including on books, boards, screens, bags, signs and papers.
+```
+
+
+---
+
+## جديد) `1-c07b.jpg` — ٧(٢) انظر لتلك الشجرة: الليلُ والإنسان
+
+```
+STYLE: a hand-painted 2D children's storybook illustration — NOT a photograph, NOT photorealistic, NOT 3D, NOT CGI. Soft painterly brushwork with clean thin outlines, warm golden-hour light, soft pastel sky tones, gentle cartoon faces with big round friendly eyes and rosy cheeks, like a modern Arabic children's picture book. Landscape 4:3.
+SCENE: At night in the garden of the house, the four siblings lie on a big carpet looking up at a sky full of shining stars and a bright crescent moon; ANAS points at the moon, and little MUHAMMAD covers one eye with his hand and looks with the other, smiling. A small lantern glows beside them. Deep blue sky, warm soft light on the faces.
+THE FOUR SIBLINGS (always draw them exactly like this, with these heights): YUSUF — boy aged 9, the TALLEST child, slim, short brown hair, white ankle-length thobe, white kufi with a light embroidered pattern, dark sandals. MARYAM — girl aged 7, clearly shorter than Yusuf (her head reaches his chin), full light-blue hijab with small pink flowers that covers ALL her hair and neck, long loose light-blue dress with small pink flowers, small brown shoulder bag, light-blue shoes. ANAS — boy aged 5, clearly shorter than Maryam (his head reaches her shoulder), round face, short dark hair, short white thobe, small white kufi. MUHAMMAD — a three-year-old toddler (NOT a baby) who walks on his own, the SMALLEST (his head reaches Anas's chest), chubby rosy cheeks, tiny white thobe, tiny white kufi.
+Girls' and women's hijabs fully cover hair and neck. No musical instruments anywhere. Absolutely no text, letters, words or numbers anywhere, including on books, boards, screens, bags, signs and papers.
+```

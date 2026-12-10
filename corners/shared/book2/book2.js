@@ -40,6 +40,7 @@
     mine: { ar: '✍️ أكتب بكلماتي: ماذا تعلّمتُ من هذه المحطّة؟', en: '✍️ In my own words: what did I learn here?' }
   };
 
+  if (CFG.ui) Object.keys(CFG.ui).forEach(function (k) { UI[k] = CFG.ui[k]; });   /* a book may rename a label (e.g. the task line) */
   var pages = [], parts = [];
   function pg(cls, html, o) { pages.push({ cls: cls, html: html, o: o || {} }); }
   function sceneHTML(rc, line) { return '<div class="scene">' + ART.paint(rc, line) + '</div>'; }
@@ -208,6 +209,9 @@
       }).join('') + '</div>', { nonum: true });
   }
 
+  /* optional pages at the start of the book, after the front matter (e.g. the big map of «أبطال الفتوح», explained edition) */
+  function intro() { if (!ONLY) (CFG.introPages || []).forEach(function (h) { pg('act white intropg', h(T, N, esc), { vars: h.vars || '' }); }); }
+
   function part(p) {
     var J = p.data, st = J.stations, vars = partVars(p);
     var opArt = (CFG.partImg || {})[p.key];
@@ -287,6 +291,8 @@
       '<div class="task"><div class="box"></div><div><b>' + T(UI.task) + '</b><span>' + esc(strip(T(s.action)).replace(/^🏅\s*/, '')) + '</span></div></div>' +
       '<div class="talk"><b>' + (AR ? '🗣️ نتحاور:' : '🗣️ Let’s talk:') + '</b> ' + esc(S.talk) + '</div>' +
       '</div>', { vars: vars, part: p, fit: true });
+    /* optional: an explanation card page right after the lesson (only books that give CFG.cardPage, e.g. the explained edition of «أبطال الفتوح») */
+    if (CFG.cardPage) [].concat(CFG.cardPage(s, S, N, esc) || []).forEach(function (cpg, ci) { if (cpg) pg('act white ' + (ci ? 'scenepg' : 'cardpg'), cpg, { vars: vars, part: p }); });
     var th = S.third || {};
     if (th.type === 'img' || th.type === 'code') {
       var pic = th.type === 'img' ? '<div class="scene line-img"><img src="' + CFG.storyArt + th.src + '" alt=""></div>' : sceneHTML(CFG.scenes[th.scene], true);
@@ -485,11 +491,11 @@
   function go() {
     if (Q.get('cover') === 'wrap') {
       // count interior pages first so the spine width is right
-      front(); parts.forEach(part); back();
+      front(); intro(); parts.forEach(part); back();
       var n = pages.filter(function (p) { return !/cover|back/.test(p.cls); }).length;
       wrap(n); document.getElementById('loading').remove(); window.BOOK_READY = true; return;
     }
-    front(); parts.forEach(part); back();
+    front(); intro(); parts.forEach(part); back();
     var n = render();
     var done = function () { fit(); toolbar(pages.length); var l = document.getElementById('loading'); if (l) l.remove(); window.BOOK_READY = true; window.BOOK_PAGES = pages.length; };
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { setTimeout(done, 50); }); else setTimeout(done, 600);

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>القدسُ والأندلسُ والأمّة — قصص للأطفال</title>
+<meta name="description" content="كتابٌ مصوّر جاهز للطباعة: ٣٢ قصّةً مع يوسف ومريم وأنس ومحمد — المسجدُ الأقصى، والأندلس، والأمّةُ الواحدة، والتغييرُ يبدأُ منّي.">
+<link rel="icon" href="../../../favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Baloo+Bhaijaan+2:wght@700;800&family=Fredoka:wght@600;700&family=Tajawal:wght@500;600;700;800;900&family=Amiri:wght@400;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../corners/shared/book2/book2.css?v=20261119">
+<style>/* 32 stories in 4 parts: a slightly tighter contents page (book-local) */
+.pg.fm.toc .fm-card{padding-top:4mm}.pg.fm.toc h2.fm-h{margin-bottom:1mm}.pg.fm.toc .row{padding:1.3mm 0}.pg.fm.toc .srow{padding:.55mm 0;font-size:10.2pt}.pg.fm.toc .slist{margin:1mm 0 1.5mm}</style>
+</head>
+<body>
+<div id="loading">⏳ يُجهَّز الكتاب…</div>
+<main id="book"></main>
+<script src="../../../corners/shared/book2/art-core.js?v=20261119"></script>
+<script src="../../../corners/quds-ummah/data/aqsa-stations.js?v=20261119"></script>
+<script src="../../../corners/quds-ummah/data/andalus-stations.js?v=20261119"></script>
+<script src="../../../corners/quds-ummah/data/wahda-stations.js?v=20261119"></script>
+<script src="../../../corners/quds-ummah/data/taghyir-stations.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/quds-ayat.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-quds-1.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-quds-2.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-quds-3.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-quds-4.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/quds-book-data.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/fm-quds.js?v=20261119"></script>
+<script>
+(function () {
+  window.STORIES = window.QUDS_STORIES;
+  var ART_DIR = 'art/quds/';
+  var A32 = (window.QUDS_AYAT['quds-32'] || [])[0] || {};
+  var SUB = 'تقديرًا لإتمامِ قصصِ «القدس والأندلس والأمّة» الاثنتين والثلاثين';
+  window.BOOK2 = {
+    kicker: { ar: 'قصصٌ مصوَّرة للأطفال · ٥–١٠ سنوات' },
+    title: { ar: 'القدسُ والأندلسُ والأمّة' },
+    sub: { ar: '٣٢ قصّةً مع يوسفَ ومريمَ وأنسٍ ومحمد و«صندوقِ جدّي»: نحبُّ الأقصى، ونتعلّمُ من الأندلس، ونكونُ أمّةً واحدة، ونبدأُ التغييرَ بأنفسِنا' },
+    brand: { ar: 'تربية أطفال المسلمين' },
+    storyWord: { ar: 'القصّة ' },
+    girls: ['مريم'],
+    heroes: { ar: { 'يوسف': 'يوسف · ٩ سنوات', 'مريم': 'مريم · ٧ سنوات', 'أنس': 'أنس · ٥ سنوات', 'محمد': 'محمد · ٣ سنوات', 'الجميع': 'يوسف ومريم وأنس ومحمد' } },
+    ui: { task: { ar: '🏅 مهمّتي اليوم — ضع ✓ لكلِّ عملٍ تُنجزه', en: '🏅 My task today' }, learn: { ar: '📘 أتعلّم', en: '📘 I learn' }, proof: { ar: '📜 الدليلُ والدعاء', en: '📜 Evidence and du‘a' }, key: { ar: '🔑 خلاصة القصّة', en: '🔑 The key idea' } },
+    coverImg: ART_DIR + 'cover.jpg',
+    fm: window.BOOK_FM_QUDS,
+    parchment: true,
+    twoPage: true,
+    logo: '../../../assets/icon-192.png',
+    partImg: { qd1: ART_DIR + 'c05.jpg', qd2: ART_DIR + 'c10.jpg', qd3: ART_DIR + 'c19.jpg', qd4: ART_DIR + 'c31.jpg' },
+    titleImg: ART_DIR + 'heroes.jpg',
+    certPlain: true,
+    certs: [
+      { cls: 'boy', seal: 'صديقُ<br>الأقصى', img: ART_DIR + 'c32.jpg', title: 'شهادةُ «صديقِ الأقصى والأمّة»', sub: SUB, to: 'تُمنَحُ هذه الشهادةُ للبطل:',
+        ayah: A32.text, ayahRef: A32.ref,
+        text: 'الذي أتمَّ قصصَ هذا الكتاب، فعرفَ المسجدَ الأقصى وأحبَّه ودعا له، وتعلّمَ من قصّةِ الأندلس، وأحبَّ إخوانَه في الأمّةِ الواحدة، وكتبَ عهدَه ليبدأَ التغييرَ بنفسِه. نسألُ اللهَ أن يجعلَه من جيلِ النهضة، وأن يرزقَه الصلاةَ في المسجدِ الأقصى.' },
+      { cls: 'girl', seal: 'صديقةُ<br>الأقصى', img: ART_DIR + 'c32.jpg', title: 'شهادةُ «صديقةِ الأقصى والأمّة»', sub: SUB, to: 'تُمنَحُ هذه الشهادةُ للبطلة:',
+        ayah: A32.text, ayahRef: A32.ref,
+        text: 'التي أتمّت قصصَ هذا الكتاب، فعرفت المسجدَ الأقصى وأحبّته ودعت له، وتعلّمت من قصّةِ الأندلس، وأحبّت إخوانَها في الأمّةِ الواحدة، وكتبت عهدَها لتبدأَ التغييرَ بنفسِها. نسألُ اللهَ أن يجعلَها من جيلِ النهضة، وأن يرزقَها الصلاةَ في المسجدِ الأقصى.' }
+    ],
+    backImgs: [ART_DIR + 'c07.jpg', ART_DIR + 'c14.jpg', ART_DIR + 'c18.jpg', ART_DIR + 'c25.jpg'],
+    storyArt: ART_DIR,
+    openers: {}, scenes: {}, coloring: {}, words: {},
+    parts: window.QUDS_BOOK,
+    activities: {
+      qd4: [{ t: 'spot', n: 3, a: ART_DIR + 'spotA.jpg', b: ART_DIR + 'spotB.jpg', key: ART_DIR + 'spotKey.jpg' }, 'tf']
+    },
+    blurb: { ar: 'مع يوسفَ ومريمَ وأنسٍ ومحمدٍ و«صندوقِ جدّي» يعيشُ طفلُك ٣٢ قصّةً مصوَّرة: يعرفُ المسجدَ الأقصى معرفةً صحيحة، ويسافرُ إلى الأندلسِ حين أضاءت قرطبةُ بالعلمِ والجمال، ويشعرُ أنّه ابنُ أمّةٍ واحدةٍ كالجسد، ثمّ يبدأُ التغييرَ بنفسِه بأعمالٍ صغيرةٍ دائمة. وبعد كلِّ قصّةٍ صفحةُ تلوينٍ أو نشاط.' },
+    bullets: { ar: ['٣٢ قصّةً بصورٍ ملوّنة في أربعةِ أقسام', 'الآياتُ من النصِّ الموثّق، والأحاديثُ بأرقامِها', 'تصحيحُ الأفكارِ الخاطئة بلطف', '«مهمّتي اليوم»: أعمالٌ يقدرُ عليها الطفل', 'شهادتا «صديق» و«صديقة» الأقصى والأمّة'] }
+  };
+})();
+</script>
+<script src="../../../corners/shared/book2/book2.js?v=20261119"></script>
+</body>
+</html>

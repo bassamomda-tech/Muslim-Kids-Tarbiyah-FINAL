@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>علماءُ المسلمين — منارات العلم: قصص للأطفال</title>
+<meta name="description" content="كتابٌ مصوّر جاهز للطباعة: ٢٤ قصّةً مع يوسف ومريم وأنس ومحمد عن علماء المسلمين في الطبّ والضوء والحساب والفلك والخرائط والاختراع — يسمعون خبرَ العالِم ثمّ يفعلون مثلَه: يلاحظون ويجرّبون بأمان ويتثبّتون.">
+<link rel="icon" href="../../../favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Baloo+Bhaijaan+2:wght@700;800&family=Fredoka:wght@600;700&family=Tajawal:wght@500;600;700;800;900&family=Amiri:wght@400;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../corners/shared/book2/book2.css?v=20261119">
+</head>
+<body>
+<div id="loading">⏳ يُجهَّز الكتاب…</div>
+<main id="book"></main>
+<script src="../../../corners/shared/book2/art-core.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/ulama-ayat.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-ulama-1.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-ulama-2.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-ulama-3.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-ulama-4.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/ulama-book-data.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/fm-ulama.js?v=20261119"></script>
+<script>
+(function () {
+  window.STORIES = window.ULAMA_STORIES;
+  var ART_DIR = 'art/ulama/';
+  var MUJ = ((window.ULAMA_AYAT || {}).mujadala || [{}])[0];
+  window.BOOK2 = {
+    kicker: { ar: 'قصصٌ مصوَّرة للأطفال · ٥–١٠ سنوات' },
+    title: { ar: 'علماءُ المسلمين' },
+    sub: { ar: '«منارات العلم» — ٢٤ قصّةً مع يوسفَ ومريمَ وأنسٍ ومحمد: نسمعُ أخبارَ علمائِنا، ثمّ نلاحظُ ونجرّبُ بأمانٍ ونتثبّت، ونتعلّمُ لنُرضيَ اللهَ وننفعَ الناس' },
+    brand: { ar: 'تربية أطفال المسلمين' },
+    storyWord: { ar: 'القصّة ' },
+    girls: ['مريم'],
+    heroes: { ar: { 'يوسف': 'يوسف · ٩ سنوات', 'مريم': 'مريم · ٧ سنوات', 'أنس': 'أنس · ٥ سنوات', 'محمد': 'محمد · ٣ سنوات', 'الجميع': 'يوسف ومريم وأنس ومحمد' } },
+    ui: { task: { ar: '🔬 مهمّةُ اليوم — ضع ✓ لكلِّ مهمّةٍ تُنجزها', en: '🔬 Today’s mission' }, learn: { ar: '📘 مَن العالِم؟ وماذا اكتشف؟', en: '📘 Who was the scholar?' }, proof: { ar: '📜 الدليل', en: '📜 The evidence' }, key: { ar: '🔑 خلاصة القصّة', en: '🔑 The key idea' } },
+    coverImg: ART_DIR + 'cover.jpg',
+    fm: window.BOOK_FM_ULAMA,
+    parchment: true,
+    twoPage: true,
+    logo: '../../../assets/icon-192.png',
+    /* the part openers reuse story pictures (no extra pictures — see the deferred decisions in the plan) */
+    partImg: { ulm1: ART_DIR + 'c02.jpg', ulm2: ART_DIR + 'c07.jpg', ulm3: ART_DIR + 'c12.jpg', ulm4: ART_DIR + 'c19.jpg' },
+    titleImg: ART_DIR + 'heroes.jpg',
+    certPlain: true,
+    certs: [
+      { cls: 'boy', seal: 'عالِمُ<br>المستقبل', img: ART_DIR + 'c24.jpg', title: 'شهادةُ «عالِمِ المستقبل»', sub: 'تقديرًا لإتمامِ «علماء المسلمين — منارات العلم» (٢٤ قصّة)', to: 'تُمنَحُ هذه الشهادةُ للبطل:',
+        ayah: MUJ.text, ayahRef: MUJ.ref,
+        text: 'الذي أتمَّ قصصَ هذا الكتاب، فعرفَ علماءَ أمّتِه، ولاحظَ وجرّبَ بأمانٍ وتثبّتَ وأتقن، ونوى أن يتعلّمَ ليُرضيَ اللهَ وينفعَ الناس. نسألُ اللهَ أن يرزقَه علمًا نافعًا، ويجعلَه منارةً للخير.' },
+      { cls: 'girl', seal: 'عالِمةُ<br>المستقبل', img: ART_DIR + 'c24.jpg', title: 'شهادةُ «عالِمةِ المستقبل»', sub: 'تقديرًا لإتمامِ «علماء المسلمين — منارات العلم» (٢٤ قصّة)', to: 'تُمنَحُ هذه الشهادةُ للبطلة:',
+        ayah: MUJ.text, ayahRef: MUJ.ref,
+        text: 'التي أتمّت قصصَ هذا الكتاب، فعرفت علماءَ أمّتِها، ولاحظت وجرّبت بأمانٍ وتثبّتت وأتقنت، ونوت أن تتعلّمَ لتُرضيَ اللهَ وتنفعَ الناس. نسألُ اللهَ أن يرزقَها علمًا نافعًا، ويجعلَها منارةً للخير.' }
+    ],
+    backImgs: [ART_DIR + 'c04.jpg', ART_DIR + 'c09.jpg', ART_DIR + 'c17.jpg', ART_DIR + 'c21.jpg'],
+    storyArt: ART_DIR,
+    openers: {}, scenes: {}, coloring: {}, words: {},
+    parts: window.ULAMA_BOOK,
+    activities: {
+      ulm4: [{ t: 'spot', n: 4, a: ART_DIR + 'spotA.jpg', b: ART_DIR + 'spotB.jpg', key: ART_DIR + 'spotKey.jpg' }, 'tf']
+    },
+    blurb: { ar: 'مع يوسفَ ومريمَ وأنسٍ ومحمدٍ يعيشُ طفلُك ٢٤ قصّةً مصوَّرة مع علماءِ المسلمين: بيتِ الحكمة، وابنِ سينا والرازيّ والزهراويّ، وابنِ الهيثمِ والخوارزميّ والبيرونيّ، والإدريسيّ وابنِ بطّوطة والجزريّ. يسمعُ خبرَ كلِّ عالِم، ثمّ يفعلُ مثلَه في يومِه: يلاحظُ، ويجرّبُ بأمان، ويقيس، ويتثبّتُ قبل أن يصدّق. وبعد كلِّ قصّةٍ صفحةُ تلوينٍ أو نشاط.' },
+    bullets: { ar: ['٢٤ قصّةً بصورٍ ملوّنة', 'أخبارُ العلماءِ بدقّة، و«يُروى» لما لم يثبت', 'الآيةُ من النصِّ الموثّق، والحديثُ بمصدره', '«مهمّةُ اليوم»: تجربةٌ آمنةٌ أو عادةٌ نافعة', 'شهادتا «عالِم» و«عالِمة» المستقبل'] }
+  };
+})();
+</script>
+<script src="../../../corners/shared/book2/book2.js?v=20261119"></script>
+</body>
+</html>

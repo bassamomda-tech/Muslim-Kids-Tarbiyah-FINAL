@@ -5,7 +5,7 @@ html, body { margin: 0; background: #E9E4DA; color: #22314A; font-family: 'Tajaw
 #book { display: flex; flex-direction: column; align-items: center; gap: 8mm; padding: 8mm 0 }
 .pg { width: 210mm; height: 297mm; background: #FFFDF8; position: relative; overflow: hidden; padding: 16mm 15mm 18mm;
   display: flex; flex-direction: column; box-shadow: 0 2mm 6mm rgba(0,0,0,.15); --pc: #1F8A5B; --pcl: #E6F4EC }
-@media print { #book { padding: 0; gap: 0; background: none } .pg { box-shadow: none; break-after: page } .tb { display: none } html, body { background: #fff } }
+@media print { #book { padding: 0; gap: 0; background: none } .pg { box-shadow: none; break-after: page } .pg:last-child { break-after: auto } .tb { display: none } html, body { background: #fff } }
 .num { position: absolute; bottom: 7mm; left: 0; right: 0; text-align: center; font: 800 11pt Tajawal; color: #8A7F70 }
 .draft { position: absolute; top: 5mm; left: 6mm; font: 700 8.5pt Tajawal; padding: .6mm 2.4mm; border-radius: 99px }
 .draft.ok { background: #E3F5E9; color: #1E7A44 } .draft.check { background: #FFF3D6; color: #8A5A00 } .draft.todo { background: #FDE4E4; color: #A12A2A }
@@ -14,6 +14,11 @@ html, body { margin: 0; background: #E9E4DA; color: #22314A; font-family: 'Tajaw
 .ph { border: .7mm dashed #B9AE9C; border-radius: 4mm; background: repeating-linear-gradient(45deg, #F6F1E7 0 4mm, #FBF8F1 4mm 8mm);
   display: grid; place-items: center; text-align: center; color: #8A7F70; font: 700 11pt Tajawal }
 .ph b { display: block; font: 900 14pt Tajawal; color: #6E6253 }
+.ph { position: relative; overflow: hidden }
+.ph img.art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block }
+.ph.big img.art { object-fit: contain; background: #fff }           /* colouring pages: never crop */
+.ph.hasimg, .cover .ph.hasimg { border: 0; background: none }
+.ph.hasimg > div { display: none }
 
 /* cover / title */
 .cover { background: #0F3B33; color: #FFF3C8; padding: 0 }
@@ -100,3 +105,74 @@ html, body { margin: 0; background: #E9E4DA; color: #22314A; font-family: 'Tajaw
 .cp span:first-child, .cp span:last-child { text-align: center }
 .verses.two { display: block; column-count: 2; column-gap: 8mm; column-rule: .3mm dotted #D8CDB8; padding-top: 4mm }
 .verses.two .cp { break-inside: avoid; column-gap: 5mm; line-height: 1.85 }
+
+/* ── young-reader text (ages 4–7): big, vowelled, well spaced ── */
+.nsh .ph { height: 80mm }
+.verses { --fs: 22pt; justify-content: space-evenly; padding: 2mm 0 }
+.cp, .ln { font: 700 var(--fs)/2.25 Amiri; word-spacing: .12em; letter-spacing: .01em }
+.cp { grid-template-columns: auto auto; justify-content: center; column-gap: var(--gap, 20mm) }
+.nsh.cont .verses { justify-content: flex-start; gap: 1mm; padding-top: 6mm }
+.mean { font-size: 15pt; line-height: 2 } .words div { font-size: 13.5pt } .sec > b { font-size: 13pt }
+
+/* ── varied activities ── */
+.trace { display: grid; gap: 4mm; margin-top: 2mm } .tr { display: grid; grid-template-columns: repeat(3, 1fr) 1.1fr; gap: 3mm; align-items: center }
+.tr svg { width: 100%; height: auto; background: #fff; border: .4mm solid #E5DCCB; border-radius: 3mm }
+.tr text { font: 700 74px Amiri; } .tr .model { fill: var(--pc) } .tr .dot { fill: none; stroke: #8A7F70; stroke-width: 2; stroke-dasharray: 3 5; stroke-linecap: round }
+.tr .own { height: 100%; min-height: 22mm; border-bottom: .6mm dotted #A99E8C }
+.tf { display: grid; gap: 6mm; margin-top: 4mm } .tf div { display: grid; grid-template-columns: 1fr 18mm 18mm; gap: 4mm; align-items: center; font: 800 17pt/1.7 Tajawal; background: #fff; border: .5mm solid #E5DCCB; border-radius: 4mm; padding: 3mm 5mm }
+.tf b { display: grid; place-items: center; height: 16mm; border: .7mm solid var(--pc); border-radius: 50%; font: 900 20pt Tajawal; color: var(--pc) }
+.pick { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6mm; align-content: center } .pick div { background: #fff; border: .5mm solid #E5DCCB; border-radius: 5mm; padding: 4mm; text-align: center }
+.pick i { display: block; font-style: normal; font-size: 46pt; line-height: 1.3 } .pick span { font: 800 15pt Tajawal; color: #1B2A40 }
+.maze { flex: 1; display: grid; place-items: center } .maze svg { width: 100%; max-height: 205mm } .maze path { fill: none; stroke: var(--pc); stroke-width: 5; stroke-linecap: round }
+.maze text { font-size: 30px }
+/* activities fill the whole page, with big parts for small hands */
+.act .match, .act .tf, .act .order, .act .trace, .act .fill { flex: 1; align-content: space-evenly }
+.match { gap: 12mm } .match > div { display: grid; gap: 10mm; align-content: space-evenly }
+.match span { font: 800 20pt/1.5 Tajawal !important; padding: 6mm 4mm !important }
+.tf div { font-size: 19pt; padding: 7mm 6mm } .tf b { height: 20mm; font-size: 24pt }
+.order { justify-content: center } .order div { font-size: 21pt; gap: 6mm } .order i { width: 18mm; height: 18mm }
+.tr svg { border-color: #D8CDB8 } .tr text { font-size: 92px } .tr .dot { stroke: #5E5446; stroke-width: 2.6; stroke-dasharray: 5 4 }
+.tr .own { min-height: 30mm }
+.fill .cp, .fill .ln { font-size: 19pt !important; line-height: 2.6 } .bank span { font-size: 17pt !important; padding: 2mm 6mm !important }
+.blank { min-width: 34mm }
+.fill .cp { grid-template-columns: 1fr !important; row-gap: 0; margin-bottom: 4mm; text-align: center } .fill .cp > span { text-align: center !important }
+.tr { grid-template-columns: repeat(3, 1fr) !important; } .tr text { font-size: 118px !important } .tr .own { grid-column: 1 / -1; min-height: 14mm }
+
+/* ── meaning page: summary on top, big cards, spread over the whole page ── */
+.pg.mng { justify-content: space-between }
+.mng .sec, .mng .lh { margin: 0 }
+.sum { background: var(--pc); color: #fff; border-radius: 6mm; padding: 4mm 7mm 5mm; text-align: center; box-shadow: 0 1.2mm 0 rgba(0,0,0,.12) }
+.sum span { display: inline-block; font: 900 12.5pt Tajawal; background: rgba(255,255,255,.2); border-radius: 99px; padding: .6mm 4mm }
+.sum p { margin: 2mm 0 0; font: 700 21pt/1.75 Amiri }
+.mng .words { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm } .mng .words div { font-size: 14.5pt; padding: 3mm 4mm; border-radius: 4mm }
+.mng .mean { font-size: 16pt; line-height: 2 }
+.mng .ev .t { font-size: 19pt } .mng .ev { padding: 4mm 6mm }
+.mng .task { font-size: 16pt; padding: 4.5mm 5mm; border-width: .8mm } .mng .task i { width: 12mm; height: 12mm }
+.mng .mine { margin: 0 } .mng .mine b { font-size: 14pt } .mng .mine i { height: 13mm }
+.rate { display: flex; align-items: center; justify-content: center; gap: 4mm; font: 800 14pt Tajawal; color: #6E6253 } .rate span { font-size: 26pt; color: var(--pc); line-height: 1 }
+.mng.dense .words div { font-size: 12.5pt; padding: 2mm 3mm } .mng.dense .mean { font-size: 14pt; line-height: 1.85 } .mng.dense .sum p { font-size: 18pt } .mng.dense .ev .t { font-size: 16pt }
+.mng.denser .rate { display: none } .mng.denser .mine i { height: 8mm }
+.pg.ans { display: block; column-count: 2; column-gap: 8mm; column-fill: auto } .pg.ans h2 { column-span: all; margin-bottom: 3mm }
+.pg.ans h3 { font-size: 12pt; margin: 2.5mm 0 .5mm; break-after: avoid } .pg.ans p { font-size: 10.5pt; line-height: 1.7; margin: 0 }
+
+/* wisdom pages (book 2) */
+.hkp .hk { margin-bottom: 5mm } .hk .st { font: 600 11.5pt/1.8 Tajawal; color: #5C5245; margin-top: 1.5mm }
+.pg.hkp { justify-content: space-between }
+
+/* long books (40+ lessons): compact contents and tracker */
+.toc.many h2 { margin-bottom: 1mm } .toc.many .prt { margin: 1.6mm 0 .4mm; font-size: 12pt } .toc.many .prt .d { width: 5mm; height: 5mm }
+.toc.many .r { font-size: 9.6pt; line-height: 1.4; padding: .45mm 0 } .toc.many .r b { width: 5.5mm; height: 5.5mm; font-size: 7.5pt } .toc.many .r em { font-size: 9pt }
+.many .trk { grid-template-columns: repeat(6, 1fr); gap: 2mm } .many .trk div { min-height: 15mm; font-size: 8pt; padding: 1.2mm } .many .trk b { font-size: 10pt }
+
+.opimg { width: 150mm; margin-top: 6mm } .opimg .ph { height: 95mm; border-radius: 6mm; border-color: rgba(255,255,255,.6) }
+.pg.hafl { justify-content: space-between } .hafl .ph { height: 100mm; flex: none } .hafl .tf div { font-size: 15pt; padding: 3mm 5mm } .hafl .tf b { height: 13mm; font-size: 18pt }
+
+.mng.densest .words { grid-template-columns: 1fr 1fr 1fr; gap: 2mm } .mng.densest .words div { font-size: 11pt; padding: 1.5mm 2.5mm }
+.mng.densest .mean { font-size: 12.5pt; line-height: 1.75 } .mng.densest .sum p { font-size: 16pt } .mng.densest .ev .t { font-size: 14pt } .mng.densest .mine { display: none }
+
+.vsub { text-align: center; font: 800 13pt Tajawal; color: var(--pc); margin: 3mm 0 1mm; border-top: .4mm dotted var(--pc); padding-top: 2mm }
+
+/* equal hemistichs: every half-verse in a poem block is as wide as the widest one, justified to both edges */
+.verses.eq .cp { grid-template-columns: var(--w) var(--w) }
+.verses.eq .cp > span { text-align: justify !important; text-align-last: justify; -moz-text-align-last: justify }
+.verses.eq .cp > span.w1 { text-align: center !important; text-align-last: center }

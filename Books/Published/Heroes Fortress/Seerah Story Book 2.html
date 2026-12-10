@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رحلةُ السيرة (٢): من أُحُدٍ إلى المحبّة — أعرفُ نبيّي ﷺ وأحبُّه</title>
+<meta name="description" content="كتابٌ مصوّر جاهز للطباعة: ٢٠ قصّةً (القصص ٢١–٤٠) من سيرة النبيّ ﷺ وشمائله وأخلاقه مع يوسف ومريم وأنس ومحمد — مع الآية والحديث الصحيح، وتصحيح الأفكار، وعملٍ يوميٍّ نقتدي فيه بنبيّنا ﷺ.">
+<link rel="icon" href="../../../favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Baloo+Bhaijaan+2:wght@700;800&family=Fredoka:wght@600;700&family=Tajawal:wght@500;600;700;800;900&family=Amiri:wght@400;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../corners/shared/book2/book2.css?v=20261119">
+<style>
+/* a long «رتّب» list (10+ steps, e.g. the seerah timeline) is set tighter so it fits one page */
+.sact .order .step:first-child:nth-last-child(n+10), .sact .order .step:first-child:nth-last-child(n+10) ~ .step { padding: 1.6mm 3mm; margin-bottom: 1.8mm; font-size: 12.5pt; }
+.sact .order .step:first-child:nth-last-child(n+10) .box, .sact .order .step:first-child:nth-last-child(n+10) ~ .step .box { width: 10mm; height: 10mm; }
+</style>
+</head>
+<body>
+<div id="loading">⏳ يُجهَّز الكتاب…</div>
+<main id="book"></main>
+<script>window.SEERAH_VOLUME = 2;</script>
+<script src="../../../corners/shared/book2/art-core.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/seerah-ayat.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-seerah-v2-1.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-seerah-v2-2.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/seerah-book-data.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/fm-seerah.js?v=20261119"></script>
+<script>
+(function () {
+  window.STORIES = window.SEERAH_STORIES;
+  var VOL = window.SEERAH_VOLUME === 2 ? 2 : 1, V1 = VOL === 1;
+  var ART_DIR = 'art/seerah/';
+  var AY = (window.SEERAH_AYAT || {}).fm_qalam, Q = (AY && AY[0]) || { text: '﴿وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ﴾', ref: 'سورة القلم · ٤' };
+  var VOLW = V1 ? 'الجزء الأوّل' : 'الجزء الثاني', RANGE = V1 ? '(القصص ١–٢٠)' : '(القصص ٢١–٤٠)';
+  var PARTS = window.SEERAH_BOOK || [], LAST = PARTS.length ? PARTS[PARTS.length - 1].key : null;
+  /* «أناشيد السيرة» — they are in the nasheed books, so this book only points to them (not reprinted) */
+  var NASHEED = [
+    ['المنيرة في السيرة (١): من المولدِ إلى الزواج', 'أناشيدي الأولى', 'القصص ١–٤'],
+    ['المنيرة في السيرة (٢): البعثةُ وأهلُ بيتِه ﷺ', 'أناشيدي الأولى', 'القصّتان ٦ و٢٩'],
+    ['هذا الحِمالُ لا حِمالَ خيبر', 'أناشيدي (الكتاب الثاني)', 'القصّة ١٨ — بناءُ المسجد'],
+    ['واللهِ لولا اللهُ ما اهتدينا · يومُ الخندق', 'أناشيدي الأولى، وأناشيدي (الكتاب الثاني)', 'القصّة ٢٢ — حفرُ الخندق'],
+    ['وفينا رسولُ اللهِ يتلو كتابَه', 'أناشيدي (الكتاب الثاني)', 'القصّة ٣٢ — قيامُ الليل'],
+    ['طلعَ البدرُ علينا', 'أناشيدي الأولى', 'نشيدٌ تراثيّ — ولا يصحُّ أنّه أُنشدَ يومَ وصولِه ﷺ (القصّة ١٧)']
+  ];
+  function AN(n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; }); }
+  var nasheedPage = { t: 'html', title: { ar: '🎵 أناشيدُ السيرة في كتابِ «أناشيدي»' }, hint: { ar: 'هذه أناشيدُ عن السيرة تجدونها في كتابَي «أناشيدي». اقرؤوها بعدَ القصّةِ التي تناسبُها، ولوّنْ نجمةً لكلِّ نشيدٍ تحفظُه.' },
+    body: function () {
+      return '<div style="display:flex;flex-direction:column;gap:4mm;margin-top:4mm">' + NASHEED.map(function (x, i) {
+        return '<div style="display:flex;align-items:center;gap:4mm;border:.5mm solid var(--pc);border-radius:4mm;padding:3.5mm 4mm;background:#fff">' +
+          '<span style="flex:none;width:10mm;height:10mm;border-radius:50%;background:var(--pc);color:#fff;display:grid;place-items:center;font:900 12pt Tajawal">' + AN(i + 1) + '</span>' +
+          '<span style="flex:1"><b style="display:block;font:900 13pt/1.6 Tajawal;color:var(--pcd)">' + x[0] + '</b><small style="font:700 10.5pt/1.6 Tajawal;color:#6b5e4e">📗 ' + x[1] + ' · ' + x[2] + '</small></span>' +
+          '<span style="flex:none;font:400 20pt Tajawal;color:var(--pc)">☆</span></div>';
+      }).join('') + '</div><p style="font:700 11pt/1.8 Tajawal;color:#6b5e4e;margin-top:6mm;text-align:center">أناشيدُ بلا موسيقى. ونحفظُ معها الصلاةَ على النبيّ ﷺ: اللهمّ صلِّ وسلّمْ على نبيّنا محمّد.</p>';
+    } };
+  var acts = {};
+  if (LAST) acts[LAST] = [{ t: 'spot', n: 4, a: ART_DIR + 'spotA' + VOL + '.jpg', b: ART_DIR + 'spotB' + VOL + '.jpg', key: ART_DIR + 'spotKey' + VOL + '.jpg' }, 'tf', nasheedPage];
+  var partImg = V1 ? { sr1: ART_DIR + 'c01.jpg', sr2: ART_DIR + 'c06.jpg', sr3: ART_DIR + 'c15.jpg' } : { sr4: ART_DIR + 'c25.jpg', sr5: ART_DIR + 'c28.jpg', sr6: ART_DIR + 'c38.jpg' };
+  var certImg = ART_DIR + (V1 ? 'c20.jpg' : 'c40.jpg');
+  window.BOOK2 = {
+    kicker: { ar: 'قصصٌ مصوَّرة للأطفال · ٣–١٠ سنوات · ' + VOLW },
+    title: { ar: 'رحلةُ السيرة' },
+    sub: { ar: V1 ? '«أعرفُ نبيّي ﷺ وأحبُّه» — من المولدِ إلى بدر: ٢٠ قصّةً يحكيها الجدُّ والجدّةُ والأبُ والأمُّ ليوسفَ ومريمَ وأنسٍ ومحمد'
+      : '«أعرفُ نبيّي ﷺ وأحبُّه» — من أُحُدٍ إلى المحبّة: ٢٠ قصّةً في سيرتِه وشمائلِه وأخلاقِه مع يوسفَ ومريمَ وأنسٍ ومحمد' },
+    brand: { ar: 'تربية أطفال المسلمين' },
+    storyWord: { ar: 'القصّة ' },
+    girls: ['مريم'],
+    heroes: { ar: { 'يوسف': 'يوسف · ٩ سنوات', 'مريم': 'مريم · ٧ سنوات', 'أنس': 'أنس · ٥ سنوات', 'محمد': 'محمّدٌ الصغير · ٣ سنوات', 'الجميع': 'يوسف ومريم وأنس ومحمّدٌ الصغير' } },
+    ui: { part: { ar: 'القسم', en: 'Section' }, task: { ar: '🤍 أقتدي بنبيّي ﷺ — ضع ✓ لكلِّ عملٍ تُنجزه', en: '🤍 I follow my Prophet ﷺ' }, learn: { ar: '📘 من السيرة', en: '📘 From the Seerah' }, proof: { ar: '📜 من القرآنِ والسنّة', en: '📜 From the Qur’an and Sunnah' }, key: { ar: '🔑 خلاصة القصّة', en: '🔑 The key idea' } },
+    coverImg: ART_DIR + 'cover' + VOL + '.jpg',
+    fm: window.BOOK_FM_SEERAH,
+    parchment: true,
+    twoPage: true,
+    logo: '../../../assets/icon-192.png',
+    partImg: partImg,
+    titleImg: ART_DIR + 'heroes.jpg',
+    certPlain: true,
+    certs: [
+      { cls: 'boy', seal: 'محبُّ<br>النبيّ ﷺ', img: certImg, title: 'شهادةُ «محبِّ النبيّ ﷺ وحافظِ سيرتِه»', sub: 'تقديرًا لإتمامِ «رحلة السيرة» — ' + VOLW + ' ' + RANGE, to: 'تُمنَحُ هذه الشهادةُ للبطل:',
+        ayah: Q.text, ayahRef: Q.ref,
+        text: 'الذي أتمَّ قصصَ هذا الجزء، وعرفَ سيرةَ نبيِّه ﷺ، وأحبَّه، وصلّى عليه، واقتدى بأخلاقِه في يومِه. نسألُ اللهَ أن يجعلَه من أتباعِه، وأن يسقيَه من حوضِه، ويجمعَه به في الجنّة.' },
+      { cls: 'girl', seal: 'محبّةُ<br>النبيّ ﷺ', img: certImg, title: 'شهادةُ «محبّةِ النبيّ ﷺ وحافظةِ سيرتِه»', sub: 'تقديرًا لإتمامِ «رحلة السيرة» — ' + VOLW + ' ' + RANGE, to: 'تُمنَحُ هذه الشهادةُ للبطلة:',
+        ayah: Q.text, ayahRef: Q.ref,
+        text: 'التي أتمّت قصصَ هذا الجزء، وعرفت سيرةَ نبيِّها ﷺ، وأحبّته، وصلّت عليه، واقتدت بأخلاقِه في يومِها. نسألُ اللهَ أن يجعلَها من أتباعِه، وأن يسقيَها من حوضِه، ويجمعَها به في الجنّة.' }
+    ],
+    backImgs: V1 ? [ART_DIR + 'c03.jpg', ART_DIR + 'c09.jpg', ART_DIR + 'c13.jpg', ART_DIR + 'c18.jpg'] : [ART_DIR + 'c22.jpg', ART_DIR + 'c30.jpg', ART_DIR + 'c33.jpg', ART_DIR + 'c39.jpg'],
+    storyArt: ART_DIR,
+    openers: {}, scenes: {}, coloring: {}, words: {},
+    parts: PARTS,
+    activities: acts,
+    blurb: { ar: V1 ? 'مع يوسفَ ومريمَ وأنسٍ ومحمّدٍ الصغير يعيشُ طفلُك ٢٠ قصّةً مصوّرة من سيرةِ نبيّنا ﷺ، يحكيها الجدُّ والجدّةُ والأبُ والأمّ: من عامِ الفيل، إلى غارِ حراء، إلى الهجرةِ ويومِ بدر. لكلِّ قصّةٍ آيتُها وحديثُها الصحيح، وتصحيحُ فكرةٍ منتشرة، وثلاثةُ أعمالٍ يقتدي فيها الطفلُ بنبيّه ﷺ، ثمّ صفحةُ تلوينٍ أو نشاط.'
+      : 'مع يوسفَ ومريمَ وأنسٍ ومحمّدٍ الصغير يعيشُ طفلُك ٢٠ قصّةً مصوّرة: من أُحُدٍ والخندقِ وفتحِ مكّة إلى الرفيقِ الأعلى، ثمّ يعرفُ نبيَّه ﷺ: اسمَه ونسبَه، وصفتَه بكلامِ أصحابِه، وبيتَه وأهلَه، ورحمتَه بالأطفالِ والحيوان. لكلِّ قصّةٍ آيتُها وحديثُها الصحيح، وأعمالٌ يوميّةٌ نقتدي فيها به ﷺ.' },
+    bullets: { ar: V1 ? ['٢٠ قصّةً بصورٍ ملوّنة — بلا تصويرٍ للنبيّ ﷺ ولا لأصحابه', 'الأحداثُ من الصحيحين وكتبِ السيرةِ المعتمدة', 'الآيةُ من النصِّ الموثّق، والحديثُ برقمه', '«أقتدي بنبيّي ﷺ»: أعمالٌ يوميّة', 'شهادتا «محبّ» و«محبّة» النبيّ ﷺ']
+      : ['٢٠ قصّةً بصورٍ ملوّنة — بلا تصويرٍ للنبيّ ﷺ ولا لأصحابه', 'السيرةُ ثمّ الشمائلُ والأخلاق', 'الآيةُ من النصِّ الموثّق، والحديثُ برقمه', '«أقتدي بنبيّي ﷺ»: أعمالٌ يوميّة', 'شهادتا «محبّ» و«محبّة» النبيّ ﷺ'] }
+  };
+})();
+</script>
+<script src="../../../corners/shared/book2/book2.js?v=20261119"></script>
+</body>
+</html>

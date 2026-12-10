@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الصيام وكنز العطاء — قصص للأطفال</title>
+<meta name="description" content="كتابٌ مصوّر جاهز للطباعة من «واحة العبادة»: ٢٤ قصّةً في الصيام والزكاة والصدقة مع يوسف ومريم وأنس ومحمد — الشرح، والدليل بمصدره، وتصحيح فكرة، ومهمّة اليوم، وصفحات تلوين ونشاط.">
+<link rel="icon" href="../../../favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Baloo+Bhaijaan+2:wght@700;800&family=Fredoka:wght@600;700&family=Tajawal:wght@500;600;700;800;900&family=Amiri:wght@400;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../corners/shared/book2/book2.css?v=20261119">
+</head>
+<body>
+<div id="loading">⏳ يُجهَّز الكتاب…</div>
+<main id="book"></main>
+<script src="../../../corners/little-district/pages/data/ibada-fasting.js?v=20261119"></script>
+<script src="../../../corners/little-district/pages/data/ibada-zakah.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/art-core.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/siyam-ayat.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/siyam-extra.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-siyam-1.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-siyam-2.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/siyam-book-data.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/fm-siyam.js?v=20261119"></script>
+<script>
+(function () {
+  window.STORIES = window.SIYAM_STORIES;
+  var ART_DIR = 'art/siyam/', AY = window.SIYAM_AYAT || {};
+  var CERT_AYAH = (AY.insan9 || {}).text, CERT_REF = (AY.insan9 || {}).ref;
+  function lines(prompts) { return '<div class="write">' + prompts.map(function (p) { return '<div class="ln">' + p + '</div><div class="ln"></div>'; }).join('') + '</div>'; }
+  window.BOOK2 = {
+    kicker: { ar: 'قصصٌ مصوَّرة للأطفال · ٣–١٠ سنوات · واحة العبادة (١)' },
+    title: { ar: 'الصيامُ وكنزُ العطاء' },
+    sub: { ar: '٢٤ قصّةً مع يوسفَ ومريمَ وأنسٍ ومحمد: نتدرّبُ على الصيامِ في رمضان، ونفتحُ كنزَ الزكاةِ والصدقة' },
+    brand: { ar: 'تربية أطفال المسلمين' },
+    storyWord: { ar: 'القصّة ' },
+    girls: ['مريم'],
+    heroes: { ar: { 'يوسف': 'يوسف · ٩ سنوات', 'مريم': 'مريم · ٧ سنوات', 'أنس': 'أنس · ٥ سنوات', 'محمد': 'محمد · ٣ سنوات', 'الجميع': 'يوسف ومريم وأنس ومحمد' } },
+    ui: { task: { ar: '🏅 مهمّتي اليوم — ضع ✓ حين تُنجزها' }, learn: { ar: '📘 أتعلّم' }, proof: { ar: '📜 الدليل' }, key: { ar: '🔑 خلاصة القصّة' } },
+    coverImg: ART_DIR + 'cover.jpg',
+    fm: window.BOOK_FM_SIYAM,
+    parchment: true,
+    twoPage: true,
+    logo: '../../../assets/icon-192.png',
+    partImg: { sawm: ART_DIR + 'c05.jpg', ataa: ART_DIR + 'c13.jpg' },
+    titleImg: ART_DIR + 'heroes.jpg',
+    certPlain: true,
+    certs: [
+      { cls: 'boy', seal: 'بطلُ<br>الصبرِ والعطاء', img: ART_DIR + 'c24.jpg', title: 'شهادةُ «بطلِ الصبرِ والعطاء»', sub: 'تقديرًا لإتمامِ «الصيام وكنز العطاء» — ٢٤ قصّة', to: 'تُمنَحُ هذه الشهادةُ للبطل:',
+        ayah: CERT_AYAH, ayahRef: CERT_REF,
+        text: 'الذي أتمَّ قصصَ هذا الكتاب، فتدرّبَ على الصيامِ صابرًا، وعرفَ الزكاةَ والصدقة، وأعطى ممّا يحبُّ لوجهِ الله. نسألُ اللهَ أن يجعلَه من أهلِ الريّان، ومن أهلِ اليدِ العليا التي تعطي.' },
+      { cls: 'girl', seal: 'بطلةُ<br>الصبرِ والعطاء', img: ART_DIR + 'c22.jpg', title: 'شهادةُ «بطلةِ الصبرِ والعطاء»', sub: 'تقديرًا لإتمامِ «الصيام وكنز العطاء» — ٢٤ قصّة', to: 'تُمنَحُ هذه الشهادةُ للبطلة:',
+        ayah: CERT_AYAH, ayahRef: CERT_REF,
+        text: 'التي أتمّت قصصَ هذا الكتاب، فتدرّبت على الصيامِ صابرة، وعرفت الزكاةَ والصدقة، وأعطت ممّا تحبُّ لوجهِ الله. نسألُ اللهَ أن يجعلَها من أهلِ الريّان، ومن أهلِ اليدِ العليا التي تعطي.' }
+    ],
+    backImgs: [ART_DIR + 'c03.jpg', ART_DIR + 'c11.jpg', ART_DIR + 'c14.jpg', ART_DIR + 'c23.jpg'],
+    storyArt: ART_DIR,
+    openers: {}, scenes: {}, coloring: {},
+    parts: window.SIYAM_BOOK,
+    words: {
+      sawm: { ar: ['صيام', 'سحور', 'افطار', 'رمضان', 'الريان', 'صبر', 'قران', 'تمر', 'هلال', 'دعاء'] },
+      ataa: { ar: ['زكاة', 'صدقة', 'عطاء', 'بركة', 'خير', 'جار', 'شجرة', 'حصالة', 'كرم', 'فطر'] }
+    },
+    activities: {
+      sawm: ['ws',
+        { t: 'html', title: { ar: '🌙 تقويمُ رمضان' }, hint: { ar: 'لوّنْ هلالَ كلِّ يومٍ صمتَه (أو صمتَ جزءًا منه)، وتذكّرْ خيرًا فعلتَه فيه.' },
+          body: function (T, N) { var o = '<div class="month">'; for (var i = 1; i <= 30; i++) o += '<div><b>' + N(i) + '</b><svg viewBox="0 0 40 40"><path d="M26 6 a16 16 0 1 0 0 28 a12 12 0 1 1 0 -28z" fill="none" stroke="#8E44AD" stroke-width="2.5"/></svg></div>'; return o + '</div>'; } }],
+      ataa: ['ws',
+        { t: 'html', title: { ar: '🎁 دفترُ عطائي' }, hint: { ar: 'كلُّ معروفٍ صدقة: ابتسامة، مساعدة، كلمةٌ طيّبة، طبقٌ لجار… اكتبْ ما قدّمتَه هذا الأسبوع.' },
+          body: function (T, N) { return '<div style="width:96mm;height:58mm;margin:0 auto 4mm;border-radius:3mm;overflow:hidden;background:#EEF7F0"><img src="' + ART_DIR + 'c18.jpg" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></div>' + lines(['السبت', 'الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة'].map(function (d) { return d + ' — '; })); } },
+        { t: 'spot', n: 4, a: ART_DIR + 'spotA.jpg', b: ART_DIR + 'spotB.jpg', key: ART_DIR + 'spotKey.jpg' }, 'tf']
+    },
+    blurb: { ar: 'مع يوسفَ ومريمَ وأنسٍ ومحمدٍ يعيشُ طفلُك ٢٤ قصّةً مصوَّرة: يتدرّبُ على الصيامِ خطوةً خطوة، ويعرفُ بركةَ السحورِ ودعوةَ الصائمِ وليلةَ القدر، ثمّ يفتحُ كنزَ العطاء: زكاةَ الفطر، والزكاةَ ركنًا، والصدقةَ التي لا تُنقِصُ المال، وطبقَ الجيران، والصدقةَ الجارية. وبعد كلِّ قصّةٍ ما تعلّمه البطلُ بدليله، وصفحةُ تلوينٍ أو نشاط.' },
+    bullets: { ar: ['٢٤ قصّةً بصورٍ ملوّنة في جزأين', 'الدليلُ من القرآنِ الموثّقِ والسنّةِ الصحيحةِ برقمِه', 'تقويمُ رمضانَ ودفترُ عطائي ونشاطات', 'شهادتا «بطل» و«بطلة» الصبرِ والعطاء'] }
+  };
+})();
+</script>
+<script src="../../../corners/shared/book2/book2.js?v=20261119"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قصصُ الأنبياء عليهم السلام — قصص للأطفال</title>
+<meta name="description" content="كتابٌ مصوّر جاهز للطباعة: ٢٦ قصّةً من قصص الأنبياء عليهم السلام، من آدم إلى عيسى، وخاتمتُها نبيُّنا محمّد ﷺ، مع يوسف ومريم وأنس ومحمد — من القرآن والسنّة الصحيحة، مع الآية والحديث وخُلُقٍ نعيشُه في يومنا.">
+<link rel="icon" href="../../../favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Baloo+Bhaijaan+2:wght@700;800&family=Fredoka:wght@600;700&family=Tajawal:wght@500;600;700;800;900&family=Amiri:wght@400;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../corners/shared/book2/book2.css?v=20261119">
+</head>
+<body>
+<div id="loading">⏳ يُجهَّز الكتاب…</div>
+<main id="book"></main>
+<script src="../../../corners/shared/book2/art-core.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/adam.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/idris.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/nuh.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/hud.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/salih.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ibrahim.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ismail.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/lut.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/yaqub.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/yusuf.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/shuayb.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ayyub.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/musa.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/harun.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/dawud.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/sulayman.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/yunus.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/zakariyya.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/yahya.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/isa.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/anbiya-ayat.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-anbiya-1.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-anbiya-2.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-anbiya-3.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/anbiya-book-data.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/fm-anbiya.js?v=20261119"></script>
+<script>
+(function () {
+  window.STORIES = window.ANBIYA_STORIES;
+  var ART_DIR = 'art/anbiya/';
+  var SALAM = ((window.ANBIYA_AYAT || {}).fm_salam || [{}])[0];
+  /* «شجرةُ الأنبياء» — the 25 prophets as leaves, then six manners to match with their prophet */
+  var NAMES = ['آدم', 'إدريس', 'نوح', 'هود', 'صالح', 'إبراهيم', 'إسماعيل', 'لوط', 'إسحاق', 'يعقوب', 'يوسف', 'شعيب', 'أيّوب',
+    'ذو الكفل', 'موسى', 'هارون', 'داود', 'سليمان', 'إلياس', 'اليسع', 'يونس', 'زكريّا', 'يحيى', 'عيسى', 'محمّد ﷺ'];
+  var MANNERS = [['🐪', 'الرحمةُ بالحيوان', 'صالح'], ['🍽️', 'إكرامُ الضيف', 'إبراهيم'], ['🌿', 'الحياءُ والصحبةُ الصالحة', 'لوط'],
+    ['🤒', 'الصبرُ على المرض', 'أيّوب'], ['🔧', 'العملُ باليدِ والتسبيح', 'داود'], ['🐜', 'شكرُ النعمةِ والرفقُ بالصغير', 'سليمان']];
+  function tree(T, N) {
+    var rows = [[24], [21, 22, 23], [17, 18, 19, 20], [12, 13, 14, 15, 16], [6, 7, 8, 9, 10, 11], [0, 1, 2, 3, 4, 5]];
+    var leaf = function (i) {
+      var last = i === 24;
+      return '<span style="display:inline-flex;align-items:center;gap:1.2mm;padding:2mm 4mm;border:.6mm solid ' + (last ? '#C9962A' : '#2E8B57') +
+        ';border-radius:60% 6% 60% 6%;background:' + (last ? '#FFF3C8' : '#fff') + ';font:800 13pt/1.5 Tajawal;color:#1E3A2A"><b style="font:900 9.5pt Tajawal;color:' + (last ? '#9A6B00' : '#2E8B57') + '">' + N(i + 1) + '</b>' + NAMES[i] + '</span>';
+    };
+    var crown = '<div style="position:relative;margin:0 auto;width:178mm;padding:4mm 3mm 0;border-radius:50% 50% 12mm 12mm / 30mm 30mm 12mm 12mm;background:radial-gradient(ellipse at 50% 40%,#E8F5EC,#F7FBF8 70%);border:.5mm dashed #9CC9AE">' +
+      rows.map(function (r) { return '<div style="display:flex;justify-content:center;gap:2mm;margin:0 0 3.4mm">' + r.map(leaf).join('') + '</div>'; }).join('') + '</div>' +
+      '<div style="width:18mm;height:16mm;margin:0 auto 5mm;background:#8B5A2B;border-radius:0 0 3mm 3mm"></div>';
+    var box = MANNERS.map(function (m) {
+      return '<div style="border:.5mm solid #E3D3B8;background:#fff;border-radius:4mm;padding:2.4mm 3mm;display:flex;flex-direction:column;gap:2mm"><b style="font:800 11.5pt/1.5 Tajawal;color:#5A3412">' + m[0] + ' ' + m[1] + '</b><i style="display:block;height:11mm;border-bottom:.45mm solid #bbb"></i></div>';
+    }).join('');
+    return crown + '<div style="font:900 12.5pt/1.6 Tajawal;color:#2E6B4A;text-align:center;margin:0 0 2.5mm">✍️ اكتبْ تحت كلِّ خُلُقٍ اسمَ النبيِّ الذي تعلّمناه من قصّتِه</div>' +
+      '<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3mm">' + box + '</div>';
+  }
+  window.BOOK2 = {
+    kicker: { ar: 'قصصٌ مصوَّرة للأطفال · ٣–١٠ سنوات · حصن الأبطال' },
+    title: { ar: 'قصصُ الأنبياء' },
+    sub: { ar: '٢٦ قصّةً من آدمَ إلى عيسى عليهم السلام، مع يوسفَ ومريمَ وأنسٍ ومحمّد: نسمعُ القصّةَ صحيحةً من القرآنِ والسنّة، ونعيشُ خُلُقَها في يومِنا' },
+    brand: { ar: 'تربية أطفال المسلمين' },
+    storyWord: { ar: 'القصّة ' },
+    girls: ['مريم'],
+    heroes: { ar: { 'يوسف': 'يوسف · ٩ سنوات', 'مريم': 'مريم · ٧ سنوات', 'أنس': 'أنس · ٥ سنوات', 'محمد': 'محمد · ٣ سنوات', 'الجميع': 'يوسف ومريم وأنس ومحمد' } },
+    ui: {
+      task: { ar: '🏅 مهمّةُ اليوم — ضع ✓ لكلِّ عملٍ تُنجزه', en: '🏅 Today’s task — tick each one you do' },
+      learn: { ar: '📘 مَن هو؟ وماذا نتعلّم؟', en: '📘 Who was he? What do we learn?' },
+      proof: { ar: '📜 من القرآنِ والسنّة', en: '📜 From the Qur’an and Sunnah' },
+      key: { ar: '🔑 خلاصة القصّة', en: '🔑 The key idea' },
+      stations: { ar: 'قصص', en: 'stories' }
+    },
+    coverImg: ART_DIR + 'cover.jpg',
+    fm: window.BOOK_FM_ANBIYA,
+    parchment: true,
+    twoPage: true,
+    logo: '../../../assets/icon-192.png',
+    partImg: { anb1: ART_DIR + 'c07.jpg', anb2: ART_DIR + 'c11.jpg', anb3: ART_DIR + 'c19.jpg' },
+    titleImg: ART_DIR + 'heroes.jpg',
+    certPlain: true,
+    certs: [
+      { cls: 'boy', seal: 'صديقُ<br>الأنبياء', img: ART_DIR + 'c26.jpg', title: 'شهادةُ «صديقِ الأنبياء»', sub: 'تقديرًا لإتمامِ «قصص الأنبياء عليهم السلام» (٢٦ قصّة)', to: 'تُمنَحُ هذه الشهادةُ للبطل:',
+        ayah: SALAM.text, ayahRef: SALAM.ref,
+        text: 'الذي سمعَ قصصَ الأنبياءِ عليهم السلام من آدمَ إلى عيسى، وأحبَّهم جميعًا، وتعلّمَ منهم التوبةَ والصبرَ والتوكّلَ والعفوَ والأمانة. نسألُ اللهَ أن يجعلَه على طريقِهم، وأن يحشرَه مع نبيِّنا محمّدٍ ﷺ خاتمِ النبيّين.' },
+      { cls: 'girl', seal: 'صديقةُ<br>الأنبياء', img: ART_DIR + 'c26.jpg', title: 'شهادةُ «صديقةِ الأنبياء»', sub: 'تقديرًا لإتمامِ «قصص الأنبياء عليهم السلام» (٢٦ قصّة)', to: 'تُمنَحُ هذه الشهادةُ للبطلة:',
+        ayah: SALAM.text, ayahRef: SALAM.ref,
+        text: 'التي سمعت قصصَ الأنبياءِ عليهم السلام من آدمَ إلى عيسى، وأحبّتهم جميعًا، وتعلّمت منهم التوبةَ والصبرَ والتوكّلَ والعفوَ والأمانة. نسألُ اللهَ أن يجعلَها على طريقِهم، وأن يحشرَها مع نبيِّنا محمّدٍ ﷺ خاتمِ النبيّين.' }
+    ],
+    backImgs: [ART_DIR + 'c04.jpg', ART_DIR + 'c09.jpg', ART_DIR + 'c16.jpg', ART_DIR + 'c22.jpg'],
+    storyArt: ART_DIR,
+    openers: {}, scenes: {}, coloring: {}, words: {},
+    parts: window.ANBIYA_BOOK,
+    activities: {
+      anb3: [
+        { t: 'html', title: { ar: '🌳 شجرةُ الأنبياء' }, hint: { ar: 'لوّنْ ورقةَ كلِّ نبيٍّ سمعتَ قصّتَه، وقلْ بعد اسمِه: عليه السلام. والورقةُ الذهبيّةُ لخاتمِهم نبيِّنا محمّدٍ ﷺ.' },
+          body: function (T, N) { return tree(T, N); },
+          answer: function (T, N) { return MANNERS.map(function (m, k) { return N(k + 1) + ') ' + m[1] + ' ← ' + m[2]; }).join(' · '); } },
+        { t: 'spot', n: 4, a: ART_DIR + 'spotA.jpg', b: ART_DIR + 'spotB.jpg', key: ART_DIR + 'spotKey.jpg' },
+        'tf'
+      ]
+    },
+    blurb: { ar: 'مع يوسفَ ومريمَ وأنسٍ ومحمّدٍ يسمعُ طفلُك ٢٦ قصّةً مصوّرة من قصصِ الأنبياءِ عليهم السلام، يحكيها الجدُّ والجدّةُ والأبُ والأمّ: من آدمَ ونوحٍ وإبراهيم، إلى يوسفَ وموسى ويونس، ثمّ مريمَ وعيسى، وخاتمتُها نبيُّنا محمّدٌ ﷺ. القصصُ من القرآنِ والسنّةِ الصحيحة، ومع كلِّ قصّةٍ آيةٌ وحديثٌ وخُلُقٌ يعيشُه الطفلُ في يومِه، وصفحةُ تلوينٍ أو نشاط.' },
+    bullets: { ar: ['٢٦ قصّةً بصورٍ ملوّنة', 'من القرآنِ والسنّةِ الصحيحة، بلا إسرائيليّات', 'الآيةُ من النصِّ الموثّق، والحديثُ بمصدره', '«مهمّةُ اليوم»: خُلُقُ النبيِّ في يومِ الطفل', 'شجرةُ الأنبياء، وشهادتا «صديق» و«صديقة» الأنبياء'] }
+  };
+})();
+</script>
+<script src="../../../corners/shared/book2/book2.js?v=20261119"></script>
+</body>
+</html>

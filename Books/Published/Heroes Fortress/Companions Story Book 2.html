@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قصص الصحابة (٢): حَمَلةُ النور — قصص للأطفال</title>
+<meta name="description" content="كتابٌ مصوّر جاهز للطباعة: ٢٩ قصّةً (القصص ٣١–٥٩) عن الصحابة الكرام رضي الله عنهم مع يوسف ومريم وأنس ومحمد — قصّةٌ صحيحة بمصدرها، والآية، والحديث، وكيف نعملُ بخُلُق الصحابيّ في يومنا.">
+<link rel="icon" href="../../../favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Baloo+Bhaijaan+2:wght@700;800&family=Fredoka:wght@600;700&family=Tajawal:wght@500;600;700;800;900&family=Amiri:wght@400;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../corners/shared/book2/book2.css?v=20261119">
+</head>
+<body>
+<div id="loading">⏳ يُجهَّز الكتاب…</div>
+<main id="book"></main>
+<script>window.SAHABA_VOLUME = 2;</script>
+<script src="../../../corners/shared/book2/art-core.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/heroes.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/aisha.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/fatima.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/hasanayn.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ummsulaym.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/nusayba.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/rufayda.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/shifa.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ummharam.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/khansa.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/anas.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ibnabbas.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ibnumar.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/usama.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/zaydthabit.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/abuhurayra.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/muadh.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ubayy.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/abumusa.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ibnzubayr.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/hudhayfa.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/abudarda.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/bara.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/khalid.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/amribnas.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ikrima.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/talha_asadi.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/qaqa.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ala_hadrami.js?v=20261119"></script>
+<script src="../../../corners/heroes-fortress/data/chapters/ribi.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/sahaba-ayat.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-sahaba-v2-1.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-sahaba-v2-2.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-sahaba-v2-3.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/sahaba-book-data.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/fm-sahaba.js?v=20261119"></script>
+<script>
+(function () {
+  window.STORIES = window.SAHABA_STORIES;
+  var ART_DIR = 'art/sahaba/', VOL = window.SAHABA_VOLUME, V1 = VOL === 1;
+  var AY = window.SAHABA_AYAT || {}, PARTS = window.SAHABA_BOOK || [], ALL = window.SAHABA_VOL_STATIONS || [];
+  function AN(n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; }); }
+  function pic(n) { return ART_DIR + 'c' + ('0' + n).slice(-2) + '.jpg'; }
+  var VOLW = V1 ? 'الجزء الأوّل' : 'الجزء الثاني', VOLT = V1 ? 'السابقون الأوّلون' : 'حَمَلةُ النور';
+  var CNT = ALL.length, RANGE = CNT ? 'القصص ' + AN(ALL[0].n) + '–' + AN(ALL[CNT - 1].n) : '';
+  var AYAH = (AY.hashr10 || {}).text, AYREF = (AY.hashr10 || {}).ref;
+  var partImg = {}; PARTS.forEach(function (p) { partImg[p.key] = pic(p.data.stations[0].n); });
+  var back = [0, 1, 2, 3].map(function (k) { var s = ALL[Math.floor(k * CNT / 4)]; return s ? pic(s.n) : null; }).filter(Boolean);
+  var last = CNT ? pic(ALL[CNT - 1].n) : ART_DIR + 'heroes.jpg';
+  /* «صِل الصحابيَّ بلقبه» — pairs from the volume's companions that have a known title (activities-heroes.js + heroes.js) */
+  var LQ = ALL.filter(function (s) { return s.laqab; }), PAIRS = [];
+  for (var i = 0; i < 5 && LQ.length; i++) { var s = LQ[Math.floor(i * LQ.length / Math.min(5, LQ.length))]; if (PAIRS.indexOf(s) < 0) PAIRS.push(s); }
+  var ORD = PAIRS.map(function (_, k) { return (k + 2) % PAIRS.length; });   /* a rotation: no title stays beside its companion */
+  var LET = 'أبجدهوز';
+  var match = { t: 'html', title: { ar: '🏷️ صِلِ الصحابيَّ بلقبِه' }, hint: { ar: 'ارسمْ خطًّا من اسمِ الصحابيِّ إلى لقبِه، ثمّ قلْ: رضيَ اللهُ عنه.' },
+    body: function () {
+      return '<div class="sact"><div class="match"><div>' + PAIRS.map(function (s) { return '<div class="ml"><span>' + s.laqab[0] + '</span><i></i></div>'; }).join('') + '</div><div>' +
+        ORD.map(function (ri, pos) { return '<div class="mr"><i></i><span><b>' + LET.charAt(pos) + '</b> ' + PAIRS[ri].laqab[1] + '</span></div>'; }).join('') + '</div></div></div>';
+    },
+    answer: function (T, N) { return PAIRS.map(function (s, k) { return N(k + 1) + ' ← ' + LET.charAt(ORD.indexOf(k)); }).join(' · '); } };
+  var acts = {}; if (PARTS.length) acts[PARTS[PARTS.length - 1].key] = [{ t: 'spot', n: 4, a: ART_DIR + 'spotA' + VOL + '.jpg', b: ART_DIR + 'spotB' + VOL + '.jpg', key: ART_DIR + 'spotKey' + VOL + '.jpg' }, 'tf'].concat(PAIRS.length > 2 ? [match] : []);
+  window.BOOK2 = {
+    kicker: { ar: 'قصصٌ مصوَّرة للأطفال · ٣–١٠ سنوات · ' + VOLW },
+    title: { ar: 'قصصُ الصحابة' },
+    sub: { ar: '«' + VOLT + '» — ' + AN(CNT) + ' قصّةً مع يوسفَ ومريمَ وأنسٍ ومحمد: نسمعُ قصّةَ الصحابيِّ بمصدرِها، ونحبُّه، ونعملُ بخُلُقِه' },
+    brand: { ar: 'تربية أطفال المسلمين' },
+    storyWord: { ar: 'القصّة ' },
+    girls: ['مريم'],
+    heroes: { ar: { 'يوسف': 'يوسف · ٩ سنوات', 'مريم': 'مريم · ٧ سنوات', 'أنس': 'أنس · ٥ سنوات', 'محمد': 'محمد · ٣ سنوات', 'الجميع': 'يوسف ومريم وأنس ومحمد' } },
+    ui: { task: { ar: '🌟 أعملُ بخُلُقِه — ضع ✓ لكلِّ عملٍ تُنجزه', en: '🌟 I follow his example' }, learn: { ar: '📘 مَن هو؟', en: '📘 Who was he?' }, proof: { ar: '📜 الدليل', en: '📜 The evidence' }, key: { ar: '🔑 خلاصة القصّة', en: '🔑 The key idea' }, station: { ar: 'القصّة', en: 'Story' }, stations: { ar: 'قصص', en: 'stories' } },
+    coverImg: ART_DIR + 'cover' + VOL + '.jpg',
+    fm: window.BOOK_FM_SAHABA,
+    parchment: true,
+    twoPage: true,
+    logo: '../../../assets/icon-192.png',
+    partImg: partImg,
+    titleImg: ART_DIR + 'heroes.jpg',
+    certPlain: true,
+    certs: [
+      { cls: 'boy', seal: 'محبُّ<br>الصحابة', img: last, title: 'شهادةُ «محبِّ الصحابة»', sub: 'تقديرًا لإتمامِ «قصص الصحابة» — ' + VOLW + ' (' + RANGE + ')', to: 'تُمنَحُ هذه الشهادةُ للبطل:',
+        ayah: AYAH, ayahRef: AYREF,
+        text: 'الذي أتمَّ قصصَ هذا الجزء، وأحبَّ أصحابَ النبيِّ ﷺ، وقال: رضيَ اللهُ عنهم، وعملَ بخُلُقِهم في يومِه. نسألُ اللهَ أن يجمعَه بهم في الجنّة.' },
+      { cls: 'girl', seal: 'محبّةُ<br>الصحابة', img: last, title: 'شهادةُ «محبّةِ الصحابة»', sub: 'تقديرًا لإتمامِ «قصص الصحابة» — ' + VOLW + ' (' + RANGE + ')', to: 'تُمنَحُ هذه الشهادةُ للبطلة:',
+        ayah: AYAH, ayahRef: AYREF,
+        text: 'التي أتمّت قصصَ هذا الجزء، وأحبّت أصحابَ النبيِّ ﷺ وصحابيّاتِه، وقالت: رضيَ اللهُ عنهم، وعملت بخُلُقِهم في يومِها. نسألُ اللهَ أن يجمعَها بهم في الجنّة.' }
+    ],
+    backImgs: back,
+    storyArt: ART_DIR,
+    openers: {}, scenes: {}, coloring: {}, words: {},
+    parts: PARTS,
+    activities: acts,
+    blurb: { ar: 'مع يوسفَ ومريمَ وأنسٍ ومحمدٍ يعيشُ طفلُك ' + AN(CNT) + ' قصّةً مصوّرة عن أصحابِ النبيِّ ﷺ: يقعُ للبطلِ موقفٌ في يومِه، فيحكي له جدُّه أو جدّتُه أو أبوه أو أمُّه قصّةَ صحابيٍّ صحيحةً بمصدرِها، فيعملُ بما سمع. وبعد كلِّ قصّةٍ صفحةُ «ماذا تعلّم البطل؟» وصفحةُ تلوينٍ أو نشاط.' },
+    bullets: { ar: [AN(CNT) + ' قصّةً بصورٍ ملوّنة', 'كلُّ قصّةٍ بمصدرِها، وما فيه كلامٌ كُتبَ «يُروى»', 'الآيةُ من النصِّ الموثّق، والحديثُ برقمِه', '«أعملُ بخُلُقِه»: أعمالٌ يوميّة', 'شهادتا «محبّ» و«محبّة» الصحابة'] }
+  };
+})();
+</script>
+<script src="../../../corners/shared/book2/book2.js?v=20261119"></script>
+</body>
+</html>

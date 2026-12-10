@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>درعُ الأذكار — قصص للأطفال</title>
+<meta name="description" content="كتابٌ مصوّر جاهز للطباعة: ٢٤ قصّةً في الأذكار مع يوسف ومريم وأنس ومحمد — معنى كلِّ ذكرٍ وأجرُه وكيف نعيشُه، من الاستيقاظ إلى النوم، بألفاظ الأذكار من الصحيحين والسنن.">
+<link rel="icon" href="../../../favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Baloo+Bhaijaan+2:wght@700;800&family=Fredoka:wght@600;700&family=Tajawal:wght@500;600;700;800;900&family=Amiri:wght@400;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../corners/shared/book2/book2.css?v=20261119">
+</head>
+<body>
+<div id="loading">⏳ يُجهَّز الكتاب…</div>
+<main id="book"></main>
+<script src="../../../corners/shared/book2/art-core.js?v=20261119"></script>
+<script src="../../../corners/little-district/pages/data/ibada-adhkar.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/adhkar-ayat.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-adhkar-1.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-adhkar-2.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-adhkar-3.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/adhkar-book-data.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/fm-adhkar.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/adhkar-en-text.js?v=20261125"></script>
+<script src="../../../corners/shared/book2/adhkar-en-data.js?v=20261125"></script>
+<script src="../../../corners/shared/book2/fm-adhkar-en.js?v=20261125"></script>
+<script>
+(function () {
+  window.STORIES = window.ADHKAR_STORIES;
+  var ART_DIR = 'art/adhkar/';
+  var CERT = (window.ADHKAR_AYAT || {})._cert || {};
+  var EN = new URLSearchParams(location.search).get('lang') === 'en';
+  var DAYS = EN ? ['Sat', 'Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri'] : ['السبت', 'الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة'];
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+  /* a week × 4 times-of-day tracker (morning · evening · after prayer · bedtime) */
+  function table(cols) {
+    return '<div class="trk"><table><tr><th></th>' + cols.map(function (c) { return '<th>' + c + '</th>'; }).join('') + '</tr>' +
+      DAYS.map(function (d) { return '<tr><td class="d">' + d + '</td>' + cols.map(function () { return '<td><span class="circle"></span></td>'; }).join('') + '</tr>'; }).join('') + '</table></div>';
+  }
+  /* part 2: the eight treasures, a star to colour for each one the child knows and says */
+  var TREASURES = [['«سبحانَ اللهِ العظيمِ وبحمدِه»', 'تُغرَسُ لك بها نخلةٌ في الجنّة'], ['«الحمدُ لله»', 'تملأُ الميزان'], ['«لا إلهَ إلا الله»', 'أفضلُ الذِّكر'], ['«اللهُ أكبر»', 'من أحبِّ الكلامِ إلى الله'],
+    ['«سبحانَ اللهِ وبحمدِه» مئةَ مرّة', 'تُحطُّ بها الخطايا ولو كانت مثلَ زبدِ البحر'], ['«لا حولَ ولا قوّةَ إلا بالله»', 'كنزٌ من كنوزِ الجنّة'], ['«أستغفرُ اللهَ وأتوبُ إليه»', 'كان النبيُّ ﷺ يقولُها أكثرَ من سبعين مرّةً في اليوم'], ['«اللهمّ صلِّ على محمد»', 'يصلّي اللهُ عليك بها عشرًا']];
+  if (EN) TREASURES = [['“Subhan Allahi al-‘Azim wa bihamdihi”', 'a palm tree is planted for you in Paradise'], ['“Alhamdulillah”', 'fills the Scales'], ['“La ilaha illa Allah”', 'the best dhikr'], ['“Allahu Akbar”', 'among the words most beloved to Allah'],
+    ['“Subhan Allahi wa bihamdihi” a hundred times', 'sins are wiped away, even if they are like the foam of the sea'], ['“La hawla wa la quwwata illa billah”', 'a treasure from the treasures of Paradise'], ['“Astaghfirullaha wa atubu ilayh”', 'the Prophet ﷺ said it more than seventy times a day'], ['“Allahumma salli ‘ala Muhammad”', 'Allah sends blessings on you ten times for it']];
+  /* end of the book: true or false over all four parts */
+  var TF = [['الذِّكرُ درعٌ للقلب، ومَن ذكرَ اللهَ كان اللهُ معه.', true], ['معنى «سبحانَ الله»: اللهُ كبيرٌ جدًّا.', false],
+    ['مَن قال «سبحانَ اللهِ العظيمِ وبحمدِه» غُرست له نخلةٌ في الجنّة.', true], ['إذا نسيتُ «بسمِ الله» في أوّلِ الطعامِ فلا شيءَ أقولُه بعدَها.', false],
+    ['بعد الصلاةِ نسبّحُ ونحمدُ ونكبّرُ ثلاثًا وثلاثين، ونُتمُّ المئة.', true], ['أذكارُ الصباحِ نقولُها قبلَ النومِ فقط.', false],
+    ['نقرأُ آيةَ الكرسيّ إذا أوينا إلى الفراش.', true], ['أحبُّ الأعمالِ إلى اللهِ أدومُها وإن قلّ.', true]];
+  if (EN) TF = [['Dhikr is a shield for the heart, and whoever remembers Allah, Allah is with him.', true], ['“Subhan Allah” means: Allah is very big.', false],
+    ['Whoever says “Subhan Allahi al-‘Azim wa bihamdihi” has a palm tree planted for him in Paradise.', true], ['If I forget “Bismillah” at the start of a meal, there is nothing I can say afterwards.', false],
+    ['After prayer we say Subhan Allah, Alhamdulillah and Allahu Akbar thirty-three times each, and complete the hundred.', true], ['We say the morning adhkar only before sleeping.', false],
+    ['We recite Ayat al-Kursi when we go to bed.', true], ['The deeds most beloved to Allah are the most regular, even if they are small.', true]];
+
+  window.BOOK2 = {
+    kicker: { ar: 'قصصٌ مصوَّرة للأطفال · ٣–١٠ سنوات · واحة العبادة', en: 'Illustrated stories for children · ages 3–10 · Worship Oasis' },
+    title: { ar: 'درعُ الأذكار', en: 'The Shield of Adhkar' },
+    sub: { ar: '٢٤ قصّةً مع يوسفَ ومريمَ وأنسٍ ومحمد: نذكرُ اللهَ من الاستيقاظِ إلى النوم، ونعرفُ معنى كلِّ ذكرٍ وأجرَه وكيف نعيشُه', en: '24 stories with Yusuf, Maryam, Anas and Muhammad: we remember Allah from waking up to sleeping, and learn the meaning of every dhikr, its reward and how to live it' },
+    brand: { ar: 'تربية أطفال المسلمين', en: 'Muslim Kids’ Tarbiyah' },
+    storyWord: { ar: 'القصّة ', en: 'Story ' },
+    girls: ['مريم', 'Maryam'],
+    heroes: { ar: { 'يوسف': 'يوسف · ٩ سنوات', 'مريم': 'مريم · ٧ سنوات', 'أنس': 'أنس · ٥ سنوات', 'محمد': 'محمد · ٣ سنوات', 'الجميع': 'يوسف ومريم وأنس ومحمد' }, en: { 'Yusuf': 'Yusuf, age 9', 'Maryam': 'Maryam, age 7', 'Anas': 'Anas, age 5', 'Muhammad': 'Muhammad, age 3', 'All': 'Yusuf, Maryam, Anas and Muhammad' } },
+    ui: { task: { ar: '🛡️ أقوّي درعي اليوم — ضع ✓ حين تُنجزه', en: '🛡️ I strengthen my shield today' }, learn: { ar: '📘 أتعلّم', en: '📘 I learn' }, proof: { ar: '📜 الذِّكرُ ودليلُه', en: '📜 The dhikr and its evidence' }, key: { ar: '🔑 خلاصة القصّة', en: '🔑 The key idea' } },
+    coverImg: ART_DIR + 'cover.jpg',
+    fm: window.BOOK_FM_ADHKAR,
+    fmEn: window.BOOK_FM_ADHKAR_EN,
+    parchment: true,
+    twoPage: true,
+    logo: '../../../assets/icon-192.png',
+    partImg: { adh1: ART_DIR + 'c01.jpg', adh2: ART_DIR + 'c06.jpg', adh3: ART_DIR + 'c14.jpg', adh4: ART_DIR + 'c22.jpg' },
+    titleImg: ART_DIR + 'heroes.jpg',
+    certPlain: true,
+    certs: [
+      { cls: 'boy', seal: 'حاملُ<br>درعِ الأذكار', img: ART_DIR + 'c24.jpg', title: 'شهادةُ «حاملِ درعِ الأذكار»', sub: 'تقديرًا لإتمامِ «درع الأذكار» — ٢٤ قصّة', to: 'تُمنَحُ هذه الشهادةُ للبطل:',
+        ayah: CERT.text, ayahRef: CERT.ref,
+        text: 'الذي أتمَّ قصصَ هذا الكتاب، فعرفَ معانيَ الأذكارِ وأجورَها، وحفظَ أذكارَ يومِه من الاستيقاظِ إلى النوم، وصنعَ خطّةَ درعِه. نسألُ اللهَ أن يجعلَه من الذاكرين اللهَ كثيرًا، وأن يبقى لسانُه رطبًا من ذكرِ الله.' },
+      { cls: 'girl', seal: 'حاملةُ<br>درعِ الأذكار', img: ART_DIR + 'c24.jpg', title: 'شهادةُ «حاملةِ درعِ الأذكار»', sub: 'تقديرًا لإتمامِ «درع الأذكار» — ٢٤ قصّة', to: 'تُمنَحُ هذه الشهادةُ للبطلة:',
+        ayah: CERT.text, ayahRef: CERT.ref,
+        text: 'التي أتمّت قصصَ هذا الكتاب، فعرفت معانيَ الأذكارِ وأجورَها، وحفظت أذكارَ يومِها من الاستيقاظِ إلى النوم، وصنعت خطّةَ درعِها. نسألُ اللهَ أن يجعلَها من الذاكراتِ اللهَ كثيرًا، وأن يبقى لسانُها رطبًا من ذكرِ الله.' }
+    ],
+    certsEn: [
+      { cls: 'boy', seal: 'Shield<br>Bearer', img: ART_DIR + 'c24.jpg', title: 'Shield of Adhkar Certificate', sub: 'For completing «The Shield of Adhkar» — 24 stories', to: 'This certificate is proudly awarded to the champion:',
+        ayah: CERT.text, ayahRef: 'Surah Al-Jumu‘ah 62:10 — “And remember Allah often so that you may succeed.”',
+        text: 'who completed the stories of this book, learned the meanings and rewards of the adhkar, memorised the adhkar of his day from waking up to sleeping, and made his Shield Plan. We ask Allah to make him among those who remember Allah often, and to keep his tongue moist with the remembrance of Allah.' },
+      { cls: 'girl', seal: 'Shield<br>Bearer', img: ART_DIR + 'c24.jpg', title: 'Shield of Adhkar Certificate', sub: 'For completing «The Shield of Adhkar» — 24 stories', to: 'This certificate is proudly awarded to the champion:',
+        ayah: CERT.text, ayahRef: 'Surah Al-Jumu‘ah 62:10 — “And remember Allah often so that you may succeed.”',
+        text: 'who completed the stories of this book, learned the meanings and rewards of the adhkar, memorised the adhkar of her day from waking up to sleeping, and made her Shield Plan. We ask Allah to make her among those who remember Allah often, and to keep her tongue moist with the remembrance of Allah.' }
+    ],
+    backImgs: [ART_DIR + 'c05.jpg', ART_DIR + 'c09.jpg', ART_DIR + 'c16.jpg', ART_DIR + 'c21.jpg'],
+    storyArt: ART_DIR,
+    openers: {}, scenes: {}, coloring: {},
+    words: {
+      adh1: { ar: ['ذكر', 'درع', 'قلب', 'ميزان', 'تسبيح', 'جبل', 'نبتة', 'رعد'], en: ['DHIKR', 'SHIELD', 'HEART', 'SCALES', 'TASBIH', 'MOUNTAIN', 'PLANT', 'THUNDER'] },
+      adh3: { ar: ['صباح', 'مساء', 'نوم', 'حصن', 'تسمية', 'كفان', 'سيارة', 'صلاة'], en: ['MORNING', 'EVENING', 'SLEEP', 'FORTRESS', 'BISMILLAH', 'HANDS', 'CAR', 'PRAYER'] }
+    },
+    parts: window.ADHKAR_BOOK,
+    activities: {
+      adh1: ['ws'],
+      adh2: [{ t: 'html', title: { ar: '🏆 كنوزي الثمانية', en: '🏆 My eight treasures' }, hint: { ar: 'لوّنْ النجمةَ أمامَ كلِّ كنزٍ تحفظُه وتقولُه كلَّ يوم.', en: 'Colour the star next to every treasure you know and say every day.' },
+        body: function (T, N) { return '<div class="tf">' + TREASURES.map(function (t, k) { return '<div class="item"><span class="n">' + N(k + 1) + '</span><span class="q"><b>' + esc(t[0]) + '</b> — ' + esc(t[1]) + '</span><span class="ch"><span>☆</span></span></div>'; }).join('') + '</div>'; } }],
+      adh3: [{ t: 'html', title: { ar: '📿 جدولُ أذكاري', en: '📿 My adhkar tracker' }, hint: { ar: 'لوّنِ الدائرةَ كلّما قلتَ أذكارَ ذلك الوقت.', en: 'Colour the circle each time you say the adhkar for that time.' },
+        body: function () { return table(EN ? ['Morning', 'Evening', 'After prayer', 'Bedtime'] : ['الصباح', 'المساء', 'بعد الصلاة', 'قبل النوم']); } }, 'ws'],
+      adh4: [{ t: 'spot', n: 4, a: ART_DIR + 'spotA.jpg', b: ART_DIR + 'spotB.jpg', key: ART_DIR + 'spotKey.jpg' },
+        { t: 'html', title: { ar: '✔️ صحّ أم خطأ؟', en: '✔️ True or false?' }, hint: { ar: 'اقرأ كلَّ جملة، ثمّ ضع دائرةً حول «صحّ» أو «خطأ».', en: 'Read each sentence, then circle “True” or “False”.' },
+          body: function (T, N) { return '<div class="tf">' + TF.map(function (it, k) { return '<div class="item"><span class="n">' + N(k + 1) + '</span><span class="q">' + esc(it[0]) + '</span><span class="ch"><span>' + (EN ? 'True' : 'صحّ') + '</span><span>' + (EN ? 'False' : 'خطأ') + '</span></span></div>'; }).join('') + '</div>'; },
+          answer: function (T, N) { return TF.map(function (it, k) { return N(k + 1) + ') ' + (it[1] ? (EN ? 'True' : 'صحّ') : (EN ? 'False' : 'خطأ')); }).join(' · '); } }]
+    },
+    blurb: { ar: 'مع يوسفَ ومريمَ وأنسٍ ومحمدٍ يعيشُ طفلُك ٢٤ قصّةً مصوَّرة مع الأذكار: يلبسُ «الدرعَ الذي لا يُرى»، ويعرفُ معنى أشهرِ كلماتِ الذِّكرِ وأجرَها، ويحفظُ أذكارَ يومِه من الاستيقاظِ إلى النوم بألفاظِها الصحيحة، ثمّ يصنعُ مع أسرتِه خطّةَ ذكرٍ يوميّة. وبعد كلِّ قصّةٍ صفحةُ تلوينٍ أو نشاط.', en: 'With Yusuf, Maryam, Anas and Muhammad your child lives 24 illustrated stories with the adhkar: putting on «the invisible shield», learning the meaning and reward of the best-known words of dhikr, memorising the adhkar of the day from waking up to sleeping in their authentic wording, and then making a daily dhikr plan with the family. After every story there is a colouring page or an activity.' },
+    bullets: { ar: ['٢٤ قصّةً بصورٍ ملوّنة في أربعةِ أقسام', 'معنى كلِّ ذكرٍ وأجرُه وكيف نعيشُه', 'ألفاظُ الأذكارِ من الصحيحين والسنن بأرقامِها', 'أذكارُ اليوم: الاستيقاظ، الصباح، الخروج، بعد الصلاة، المساء، النوم', 'شهادتا «حامل» و«حاملة» درع الأذكار'], en: ['24 stories with colour pictures in four parts', 'The meaning and reward of every dhikr, and how to live it', 'The wording of the adhkar from the two Sahihs and the Sunan, with numbers', 'The adhkar of the day: waking up, morning, going out, after prayer, evening, sleep', 'Two «Shield of Adhkar» certificates'] }
+  };
+})();
+</script>
+<script src="../../../corners/shared/book2/book2.js?v=20261119"></script>
+</body>
+</html>

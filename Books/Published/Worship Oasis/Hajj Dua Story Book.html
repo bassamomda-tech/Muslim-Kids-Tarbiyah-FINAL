@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الرحلة الكبرى وخيط النور: الحجّ والعمرة والدعاء — قصص للأطفال</title>
+<meta name="description" content="كتابٌ مصوّر جاهز للطباعة: ٢٤ قصّةً مع يوسف ومريم وأنس ومحمد — الحجّ والعمرة (الجدّان يحجّان والأسرة تتابع، ثمّ عمرة العائلة) والدعاء: آدابه وأوقاته وأدعية القرآن والسنّة، مع صفحات تلوين ونشاطات.">
+<link rel="icon" href="../../../favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Baloo+Bhaijaan+2:wght@700;800&family=Fredoka:wght@600;700&family=Tajawal:wght@500;600;700;800;900&family=Amiri:wght@400;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../corners/shared/book2/book2.css?v=20261119">
+</head>
+<body>
+<div id="loading">⏳ يُجهَّز الكتاب…</div>
+<main id="book"></main>
+<script src="../../../corners/shared/book2/art-core.js?v=20261119"></script>
+<script src="../../../corners/little-district/pages/data/ibada-hajj.js?v=20261119"></script>
+<script src="../../../corners/little-district/pages/data/ibada-dua.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/hajj-ayat.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-hajj-1.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/stories-hajj-2.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/hajj-book-data.js?v=20261119"></script>
+<script src="../../../corners/shared/book2/fm-hajj.js?v=20261119"></script>
+<script>
+(function () {
+  window.STORIES = window.HAJJ_STORIES;
+  var ART_DIR = 'art/hajj/';
+  var AY = window.HAJJ_AYAT || {}, CERT = AY.ghafir60 || {};
+  /* «رتّب خطوات الحجّ» — the rites in order from the site's own list (ibada-hajj.js → hajjOrder), shown shuffled as text boxes */
+  var HJ = (window.IBADA_JOURNEYS.hajj.stations || []).reduce(function (o, s) { return s.hajjOrder || o; }, null) || { steps: [] };
+  var STEPS = HJ.steps.map(function (x) { return x.icon + ' ' + x.ar; });
+  var SHUF = [4, 0, 6, 2, 7, 1, 5, 3];   /* display position → index of the step */
+  function AN(n) { return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; }); }
+  window.BOOK2 = {
+    kicker: { ar: 'قصصٌ مصوَّرة للأطفال · ٣–١٠ سنوات · واحةُ العبادة' },
+    title: { ar: 'الرحلةُ الكبرى وخيطُ النور' },
+    sub: { ar: '٢٤ قصّةً مع يوسفَ ومريمَ وأنسٍ ومحمد: نتابعُ الجدَّين في الحجّ، ونعتمرُ معًا، ونتعلّمُ كيف ندعو ربَّنا ولا نيأس' },
+    brand: { ar: 'تربية أطفال المسلمين' },
+    storyWord: { ar: 'القصّة ' },
+    girls: ['مريم'],
+    heroes: { ar: { 'يوسف': 'يوسف · ٩ سنوات', 'مريم': 'مريم · ٧ سنوات', 'أنس': 'أنس · ٥ سنوات', 'محمد': 'محمد · ٣ سنوات', 'الجميع': 'يوسف ومريم وأنس ومحمد' } },
+    ui: { key: { ar: '🔑 خلاصة القصّة', en: '🔑 The key idea' } },
+    coverImg: ART_DIR + 'cover.jpg',
+    fm: window.BOOK_FM_HAJJ,
+    parchment: true,
+    twoPage: true,
+    logo: '../../../assets/icon-192.png',
+    partImg: { hajj: ART_DIR + 'c06.jpg', dua: ART_DIR + 'c16.jpg' },
+    titleImg: ART_DIR + 'heroes.jpg',
+    certPlain: true,
+    certs: [
+      { cls: 'boy', seal: 'حاملُ<br>خيطِ النور', img: ART_DIR + 'c12.jpg', title: 'شهادةُ «حاملِ خيطِ النور»', sub: 'تقديرًا لإتمامِ «الرحلة الكبرى وخيط النور» — ٢٤ قصّة', to: 'تُمنَحُ هذه الشهادةُ للبطل:',
+        ayah: CERT.text, ayahRef: CERT.ref,
+        text: 'الذي أتمَّ قصصَ هذا الكتاب، فعرفَ الحجَّ والعمرةَ وأحبَّ بيتَ اللهِ الحرام، وتعلّمَ آدابَ الدعاءِ وأوقاتَه، ودعا لوالديه وللمسلمين ولم ييأس. نسألُ اللهَ أن يرزقَه حجَّ بيتِه، وأن يستجيبَ دعاءَه، وألّا ينقطعَ خيطُ النورِ بينه وبين ربِّه.' },
+      { cls: 'girl', seal: 'حاملةُ<br>خيطِ النور', img: ART_DIR + 'c24.jpg', title: 'شهادةُ «حاملةِ خيطِ النور»', sub: 'تقديرًا لإتمامِ «الرحلة الكبرى وخيط النور» — ٢٤ قصّة', to: 'تُمنَحُ هذه الشهادةُ للبطلة:',
+        ayah: CERT.text, ayahRef: CERT.ref,
+        text: 'التي أتمّت قصصَ هذا الكتاب، فعرفت الحجَّ والعمرةَ وأحبّت بيتَ اللهِ الحرام، وتعلّمت آدابَ الدعاءِ وأوقاتَه، ودعت لوالديها وللمسلمين ولم تيأس. نسألُ اللهَ أن يرزقَها حجَّ بيتِه، وأن يستجيبَ دعاءَها، وألّا ينقطعَ خيطُ النورِ بينها وبين ربِّها.' }
+    ],
+    backImgs: [ART_DIR + 'c04.jpg', ART_DIR + 'c10.jpg', ART_DIR + 'c13.jpg', ART_DIR + 'c23.jpg'],
+    storyArt: ART_DIR,
+    openers: {}, scenes: {}, coloring: {},
+    words: { hajj: { ar: ['حج', 'كعبة', 'احرام', 'تلبية', 'طواف', 'سعي', 'زمزم', 'عرفة', 'منى', 'عمرة'] } },
+    parts: window.HAJJ_BOOK,
+    activities: {
+      hajj: ['ws',
+        { t: 'html', title: { ar: '🕌 رتّبْ خطواتِ الحجّ' }, hint: { ar: 'هذه مناسكُ الحجّ. اكتب في المربّعِ رقمَ كلِّ خطوةٍ حسبَ ترتيبِها (من ١ إلى ٨).' },
+          body: function () { return '<div class="order">' + SHUF.map(function (i) { return '<div class="step"><span class="box"></span><span>' + STEPS[i] + '</span></div>'; }).join('') + '</div>'; },
+          answer: function () { return SHUF.map(function (i) { return HJ.steps[i].ar + ' = ' + AN(i + 1); }).join(' · '); } },
+        { t: 'maze', hint: { ar: 'ساعدِ الحاجَّ أن يصلَ إلى المسجدِ الحرام.' }, from: '👣', to: '🕌' }],
+      dua: [{ t: 'spot', n: 5, a: ART_DIR + 'spotA.jpg', b: ART_DIR + 'spotB.jpg', key: ART_DIR + 'spotKey.jpg' }, 'tf']
+    },
+    blurb: { ar: 'مع يوسفَ ومريمَ وأنسٍ ومحمدٍ يعيشُ طفلُك ٢٤ قصّةً مصوَّرة: يتابعُ جدَّيه في الحجّ خطوةً خطوة — الكعبة، والإحرام، والتلبية، والطواف، والسعي، وعرفة، والعيد — ثمّ يعتمرُ مع أسرتِه، ويتعلّمُ «خيطَ النور»: آدابَ الدعاءِ وأوقاتَه، وأدعيةَ القرآنِ والسنّة، والدعاءَ للوالدين، وألّا ييأس. وبعد كلِّ قصّةٍ ما تعلّمه البطلُ بدليلِه، وصفحةُ تلوينٍ أو نشاط.' },
+    bullets: { ar: ['٢٤ قصّةً بصورٍ ملوّنة', 'الحجُّ والعمرةُ خطوةً خطوة', 'آدابُ الدعاءِ وأوقاتُه وأدعيةُ القرآنِ والسنّة', 'الآياتُ من النصِّ الموثّق، والأحاديثُ بأرقامها', 'شهادتا «حامل» و«حاملة» خيطِ النور'] }
+  };
+})();
+</script>
+<script src="../../../corners/shared/book2/book2.js?v=20261119"></script>
+</body>
+</html>
