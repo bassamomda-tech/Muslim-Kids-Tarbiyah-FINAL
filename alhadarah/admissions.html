@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admissions & enrolment — Alhadarah Academy</title>
+<meta name="description" content="Apply for a place at Alhadarah Academy, Manchester. Book a visit or volunteer with us.">
+<!-- LAUNCH: remove the next line when the school is ready for Google to list the site -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4b2a70">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@600;700&family=Noto+Kufi+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+<header id="top"></header>
+<main id="main">
+<section>
+  <div class="wrap" style="max-width:860px">
+    <div class="eyebrow" data-ar="التسجيل">Admissions</div>
+    <h1 data-ar="طلب تسجيل">Apply for a place</h1>
+    <p class="lead" data-ar="املأ النموذج وسنتواصل معكم لتحديد موعد زيارة وتقييم بسيط. تقديم الطلب لا يُلزمكم بشيء.">Fill in the form and we will contact you to arrange a visit and a friendly assessment. Applying does not commit you to anything.</p>
+    <form data-form="Enrolment application" style="margin-top:24px">
+      <fieldset><legend data-ar="بيانات الطفل">Child</legend>
+        <div class="row">
+          <div class="field"><label for="a1" data-ar="الاسم الكامل للطفل">Child’s full name</label><input id="a1" name="childName" required></div>
+          <div class="field"><label for="a2" data-ar="تاريخ الميلاد">Date of birth</label><input id="a2" name="dob" type="date" required></div>
+          <div class="field"><label for="a3" data-ar="الجنس">Gender</label><select id="a3" name="gender"><option value="" data-ar="اختر">Choose</option><option value="Girl" data-ar="بنت">Girl</option><option value="Boy" data-ar="ولد">Boy</option></select></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="a4" data-ar="مستوى العربية">Arabic level</label><select id="a4" name="arabicLevel"><option value="Beginner" data-ar="مبتدئ تمامًا">Complete beginner</option><option value="Understands, cannot read" data-ar="يفهم ولا يقرأ">Understands but cannot read</option><option value="Reads a little" data-ar="يقرأ قليلًا">Reads a little</option><option value="Reads and writes" data-ar="يقرأ ويكتب">Reads and writes</option><option value="Fluent" data-ar="متمكّن">Fluent</option></select></div>
+          <div class="field"><label for="a5" data-ar="اللغة في البيت">Language spoken at home</label><input id="a5" name="homeLanguage"></div>
+          <div class="field"><label for="a6" data-ar="المدرسة النظامية">Weekday school</label><input id="a6" name="daySchool"></div>
+        </div>
+        <div class="field"><label for="a7" data-ar="حالات صحية، حساسية أو احتياجات تعلّم إضافية">Medical conditions, allergies or additional learning needs</label><textarea id="a7" name="medical" data-ar-ph="اكتب «لا يوجد» إن لم توجد" placeholder="Write “none” if there are none"></textarea></div>
+      </fieldset>
+      <fieldset><legend data-ar="وليّ الأمر">Parent / carer</legend>
+        <div class="row">
+          <div class="field"><label for="a8" data-ar="الاسم الكامل">Full name</label><input id="a8" name="parentName" required autocomplete="name"></div>
+          <div class="field"><label for="a9" data-ar="صلة القرابة">Relationship to child</label><input id="a9" name="relationship"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="a10" data-ar="الهاتف">Mobile</label><input id="a10" name="phone" type="tel" required autocomplete="tel"></div>
+          <div class="field"><label for="a11" data-ar="البريد الإلكتروني">Email</label><input id="a11" name="email" type="email" required autocomplete="email"></div>
+          <div class="field"><label for="a12" data-ar="الرمز البريدي">Postcode</label><input id="a12" name="postcode" autocomplete="postal-code"></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="a13" data-ar="جهة اتصال للطوارئ (الاسم)">Emergency contact (name)</label><input id="a13" name="emergencyName"></div>
+          <div class="field"><label for="a14" data-ar="هاتف الطوارئ">Emergency phone</label><input id="a14" name="emergencyPhone" type="tel"></div>
+        </div>
+      </fieldset>
+      <fieldset><legend data-ar="الموافقات">Consent</legend>
+        <label class="check field"><input type="checkbox" name="consentData" value="yes" required><span data-ar="أوافق على أن تحتفظ أكاديمية الحضارة بهذه البيانات لمعالجة الطلب، وفق سياسة الخصوصية.">I agree to Alhadarah Academy holding this information to process the application, as set out in the <a href="policies.html#privacy">privacy notice</a>.</span></label>
+        <label class="check field"><input type="checkbox" name="consentPhotos" value="yes"><span data-ar="(اختياري) أوافق على استخدام صور ابني في مطبوعات المدرسة وموقعها.">(Optional) I am happy for photos of my child to be used in school publications and on its website.</span></label>
+        <label class="check field"><input type="checkbox" name="consentFirstAid" value="yes"><span data-ar="(اختياري) أوافق على تقديم الإسعافات الأولية لابني عند الحاجة.">(Optional) I consent to first aid being given to my child if needed.</span></label>
+      </fieldset>
+      <input name="website" tabindex="-1" autocomplete="off" class="sr" aria-hidden="true">
+      <button class="btn gold" type="submit" data-ar="إرسال الطلب">Send application</button>
+    </form>
+  </div>
+</section>
+<section class="band" id="visit">
+  <div class="wrap grid g2">
+    <form class="card" data-form="Visit booking">
+      <h2 style="font-size:1.4rem" data-ar="👀 احجز زيارة">👀 Book a visit</h2>
+      <div class="field"><label for="v1" data-ar="الاسم">Your name</label><input id="v1" name="name" required></div>
+      <div class="row"><div class="field"><label for="v2" data-ar="الهاتف">Phone</label><input id="v2" name="phone" type="tel" required></div>
+      <div class="field"><label for="v3" data-ar="يوم الأحد المفضّل">Preferred Sunday</label><select id="v3" name="date" required></select></div></div>
+      <div class="field"><label for="v4" data-ar="عدد الأطفال وأعمارهم">Number of children & ages</label><input id="v4" name="children"></div>
+      <input name="website" tabindex="-1" autocomplete="off" class="sr" aria-hidden="true">
+      <button class="btn" type="submit" data-ar="احجز">Request visit</button>
+    </form>
+    <form class="card" data-form="Volunteer / teaching interest" id="volunteer">
+      <h2 style="font-size:1.4rem" data-ar="🙋 تطوّع أو درّس معنا">🙋 Volunteer or teach with us</h2>
+      <div class="field"><label for="w1" data-ar="الاسم">Your name</label><input id="w1" name="name" required></div>
+      <div class="row"><div class="field"><label for="w2" data-ar="البريد الإلكتروني">Email</label><input id="w2" name="email" type="email" required></div>
+      <div class="field"><label for="w3" data-ar="المجال">I can help with</label><select id="w3" name="role"><option data-ar="تدريس العربية">Teaching Arabic</option><option data-ar="القرآن والتربية الإسلامية">Qur’an & Islamic Studies</option><option data-ar="منهج تفكّر">Tafakkur (thinking skills)</option><option data-ar="مهارات الحياة / الأعمال / البقاء">Life / business / survival skills</option><option data-ar="مساعد صف">Classroom assistant</option><option data-ar="الإدارة والفعاليات">Admin & events</option></select></div></div>
+      <div class="field"><label for="w4" data-ar="خبرتك باختصار">A little about your experience</label><textarea id="w4" name="experience"></textarea></div>
+      <p class="muted small" data-ar="جميع الأدوار تخضع لإجراءات التوظيف الآمن (مراجع وفحص DBS).">All roles are subject to safer-recruitment checks (references and DBS).</p>
+      <input name="website" tabindex="-1" autocomplete="off" class="sr" aria-hidden="true">
+      <button class="btn" type="submit" data-ar="أرسل">Send</button>
+    </form>
+  </div>
+</section>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var fill = function () { var s = document.getElementById('v3'), today = ALHSite.iso(new Date());
+    s.innerHTML = ALH_CAL.study.filter(function (d) { return d >= today; }).slice(0, 8).map(function (d) { return '<option value="' + d + '">' + ALHSite.fmt(d, { weekday: 'short', day: 'numeric', month: 'long', year: 'numeric' }) + '</option>'; }).join(''); };
+  fill(); document.addEventListener('alh:lang', fill);
+});
+</script>
+</main>
+<footer id="foot"></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/calendar-data.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

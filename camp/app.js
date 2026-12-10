@@ -41,10 +41,22 @@
 
   /* ── مواقيت الصلاة ── */
   function times(date) {
-    var f = S.state.family || {}, c = f.city;
-    if (!c || c.lat == null) return null;
-    return C.prayerTimes(date || new Date(), +c.lat, +c.lng, { method: f.method || 'MWL', hanafi: !!f.hanafi, offsets: f.offsets || {} });
+    date = date || new Date();
+    var f = S.state.family || {}, c = f.city, calc = (c && c.lat != null) ? C.prayerTimes(date, +c.lat, +c.lng, { method: f.method || 'MWL', hanafi: !!f.hanafi, offsets: f.offsets || {} }) : null;
+    var dk = C.dkey(date), md = C.MOSQUE && C.MOSQUE.days && C.MOSQUE.days[dk];
+    var zk = f.msrc !== 'towfiiq' && f.msrc !== 'calc' && C.ZAKARIYYA ? C.ZAKARIYYA.day(dk) : null;   // مسجد زكريا هو المصدر الافتراضي
+    if (f.msrc === 'calc') md = null;
+    var row = (S.state.tt || {})[dk] || (zk && zk.t) || (f.msrc === 'towfiiq' ? md && md.t : null);   // الجدول المستورد ثم مسجد زكريا ثم مسجد التوفيق ثم الحساب الفلكي
+    if (!calc && zk === null && C.ZAKARIYYA && f.msrc !== 'towfiiq' && f.msrc !== 'calc') calc = C.prayerTimes(date, C.ZAKARIYYA.lat, C.ZAKARIYYA.lng, { method: 'ISNA', hanafi: true, offsets: {} });
+    if (!row) return calc;
+    var out = {}; ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'].forEach(function (k, i) {
+      var m = /^(\d{1,2}):(\d{2})$/.exec(row[i] || '');
+      out[k] = m ? new Date(date.getFullYear(), date.getMonth(), date.getDate(), +m[1], +m[2]) : (calc ? calc[k] : null);
+    });
+    out.mosque = true; if (zk && row === zk.t) { out.jam = {}; ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'].forEach(function (k, i) { var m = /^(\d{1,2}):(\d{2})$/.exec(zk.j[i] || ''); if (m) out.jam[k] = new Date(date.getFullYear(), date.getMonth(), date.getDate(), +m[1], +m[2]); }); out.src = 'zak'; }
+    return out;
   }
+  C.times = times;
   function nextPrayer() {
     var t = times(); if (!t) return null;
     var now = new Date(), order = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'];
@@ -56,14 +68,14 @@
   function prayStrip() {
     var np = nextPrayer(); if (!np) return '<p class="muted">' + T('city') + ' — ' + T('settings') + '</p>';
     return '<div class="pray">' + ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'].map(function (k) {
-      return '<div class="' + (k === np.k && np.at === np.t[k] ? 'next' : '') + '">' + L(C.I18N.prayers[k]) + '<b>' + hm(np.t[k]) + '</b></div>';
+      return '<div class="' + (k === np.k && np.at === np.t[k] ? 'next' : '') + '">' + L(C.I18N.prayers[k]) + '<b>' + hm(np.t[k]) + '</b>' + (np.t.jam && np.t.jam[k] ? '<small class="jam">' + (lang ? 'Jamaat ' : 'الجماعة ') + hm(np.t.jam[k]) + '</small>' : '') + '</div>';
     }).join('') + '</div>';
   }
-  function hijri() { try { return new Intl.DateTimeFormat((lang ? 'en' : 'ar') + '-u-ca-islamic-umalqura', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()).replace(/\d+/g, N); } catch (e) { return ''; } }
+  function hijri() { try { return C.hijriText(lang).replace(/\d+/g, N); } catch (e) { return ''; } }
   function greg() { return new Intl.DateTimeFormat(lang ? 'en-GB' : 'ar-EG', { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date()).replace(/\d+/g, N); }
 
   /* ── الهيكل ── */
-  var NAV = [['home', '⛺'], ['missions', '🎯'], ['plan', '🗓️'], ['goals', '🏅'], ['rewards', '💰'], ['radio', '📻'], ['library', '📚'], ['shura', '🏛️'], ['banner', '🚩']];
+  var NAV = [['home', '⛺'], ['school', '🍎'], ['study', '📒'], ['missions', '🎯'], ['plan', '🗓️'], ['goals', '🏅'], ['rewards', '💰'], ['radio', '📻'], ['library', '📚'], ['shura', '🏛️'], ['banner', '🚩']];
   function shell(route, kid, body) {
     var links = NAV.map(function (n) { return '<a href="#/' + n[0] + '" class="' + (route === n[0] ? 'on' : '') + '"><b>' + n[1] + '</b><span>' + T(n[0]) + '</span></a>'; }).join('');
     var st = C.stats(kid.id), syncIc = S.sync === 'on' ? '☁️' : S.sync === 'error' ? '⚠️' : '📱';
@@ -79,7 +91,7 @@
     var kids = C.kids(), f = S.state.family || {};
     return '<div class="full"><div style="font-size:3.5rem">⛺</div><h1>' + esc(f.name || T('appName')) + '</h1><p class="sub">' + esc(f.motto || T('tagline')) + '</p><h2 style="color:#fff">' + T('who') + '</h2><div class="whos">' +
       kids.map(function (k) { var r = C.rankOf(C.stats(k.id).life); return '<button class="whoc" data-act="pick" data-id="' + k.id + '"><div class="av">' + esc(k.avatar) + '</div>' + esc(k.name) + '<small>' + r.rank.icon + ' ' + L(r.rank.n) + '</small></button>'; }).join('') +
-      '</div><div class="row" style="justify-content:center"><button class="btn gold" data-act="parent">🔒 ' + T('parent') + '</button><a class="btn ghost" href="#/tv">📺 ' + T('tv') + '</a><button class="btn ghost" data-act="lang">🌐 ' + T('lang') + '</button></div></div>';
+      '</div><div class="row" style="justify-content:center"><button class="btn gold" data-act="parent">🔒 ' + T('parent') + '</button><a class="btn ghost" href="#/tv">📺 ' + T('tv') + '</a><a class="btn ghost" href="#/remote">📱 ' + (lang ? 'TV remote' : 'ريموت التلفاز') + '</a><button class="btn ghost" data-act="lang">🌐 ' + T('lang') + '</button></div></div>';
   }
 
   /* ── الإعداد الأول ── */
@@ -97,7 +109,16 @@
   }
   function authForm() {
     if (S.user) return '<p><span class="pill g">☁️ ' + T('syncOn') + '</span> ' + esc(S.user.email || '') + ' <button class="btn sm ghost" data-act="signout">' + T('signOut') + '</button></p>';
-    return '<div class="form"><label>' + T('email') + '<input type="email" data-k="em" autocomplete="username"></label><label>' + T('pass') + '<input type="password" data-k="pw" autocomplete="current-password"></label></div><div class="row" style="margin-top:.6rem"><button class="btn sm" data-act="signin">' + T('signIn') + '</button><button class="btn sm ghost" data-act="signup">' + T('signUp') + '</button></div>';
+    return '<div class="form"><label>' + T('email') + '<input type="email" data-k="em" autocomplete="username"></label><label>' + T('pass') + '<input type="password" data-k="pw" autocomplete="current-password"></label></div><div class="row" style="margin-top:.6rem"><button class="btn sm" data-act="signin">' + T('signIn') + '</button><button class="btn sm ghost" data-act="signup">' + T('signUp') + '</button><button class="btn sm ghost" data-act="forgot">' + (lang ? 'Forgot password?' : 'نسيت كلمة المرور؟') + '</button></div>';
+  }
+  function authErr(c) {
+    var m = { 'empty': ['اكتب البريد وكلمة المرور', 'Type your email and password'],
+      'auth/invalid-credential': ['البريد أو كلمة المرور غير صحيحة — جرّب «نسيت كلمة المرور»', 'Wrong email or password — try "Forgot password"'],
+      'auth/wrong-password': ['كلمة المرور غير صحيحة', 'Wrong password'], 'auth/user-not-found': ['لا يوجد حساب بهذا البريد', 'No account with this email'],
+      'auth/invalid-email': ['صيغة البريد غير صحيحة', 'The email looks wrong'], 'auth/too-many-requests': ['محاولات كثيرة — انتظر دقائق ثم أعد', 'Too many tries — wait a few minutes'],
+      'auth/network-request-failed': ['لا يوجد اتصال بالإنترنت', 'No internet connection'], 'auth/email-already-in-use': ['هذا البريد له حساب — اضغط «دخول»', 'This email already has an account — tap Sign in'],
+      'auth/weak-password': ['كلمة المرور قصيرة (٦ أحرف على الأقل)', 'Password too short (6+ characters)'] };
+    return (m[c] || ['تعذّر الدخول: ' + (c || ''), 'Could not sign in: ' + (c || '')])[lang];
   }
   function val(k) { var e = app.querySelector('[data-k="' + k + '"]'); return e ? e.value.trim() : ''; }
   function tierOf(age) { return age >= 8 ? 'big' : age >= 4 ? 'mid' : 'small'; }
@@ -113,6 +134,7 @@
       '<div class="bar"><i style="width:' + r.pct + '%"></i></div><div class="muted" style="color:#CFE0DB">' + (r.next ? T('nextRank') + ': ' + N(r.left) + ' ⭐' : '👑') + '</div>' +
       '<div class="stats"><div class="stat"><b>' + N(st.balance) + '</b><span>' + T('balance') + '</span></div><div class="stat"><b>' + N(st.today) + '</b><span>' + T('todayStars') + '</span></div><div class="stat"><b>' + N(doneN) + '/' + N(ms.length) + '</b><span>' + T('missions') + '</span></div><div class="stat"><b>' + N(st.streak) + '</b><span>' + T('streak') + '</span></div></div></section>' +
       '<h2>🕌 ' + (np ? T('nextPrayer') + ': ' + L(C.I18N.prayers[np.k]) + ' — ' + T('after') + ' ' + countdown(np.at) : T('nextPrayer')) + '</h2>' + prayStrip() + '<p class="muted">' + greg() + ' · ' + hijri() + '</p>' +
+      (C.schoolToday ? (function () { var sc = C.schoolToday(kid); return '<a class="card sch-cta" href="#/school"><span style="font-size:2rem">🦉</span><span><b>' + T('school') + '</b><small>' + (sc.done >= sc.total ? (lang ? 'Today’s lessons are done — well done!' : 'أنهيت دروس اليوم، أحسنت!') : (lang ? sc.done + ' of ' + sc.total + ' lessons done today — let’s learn!' : 'أنجزت ' + N(sc.done) + ' من ' + N(sc.total) + ' دروس اليوم — هيا نتعلّم!')) + '</small></span><span class="btn sm gold">' + (lang ? 'Go' : 'هيا') + '</span></a>'; })() : '') +
       '<div class="grid g2" style="margin-top:1rem"><div><h2>🎯 ' + T('missions') + '</h2>' + (left.length ? left.map(function (m) { return missionRow(kid, m, day[m.id], C.dkey()); }).join('') : '<div class="card">🎉 ' + T('allDone') + '</div>') + '<a class="btn ghost sm" href="#/missions">' + T('missions') + (lang ? ' →' : ' ←') + '</a></div>' +
       '<div><h2>🌿 ' + T('weekKhuluq') + ': ' + esc(lang ? we[1] : w.k) + '</h2><div class="pw"><div class="pill">🔑 ' + T('password') + '</div><div class="ay">' + esc(w.p[0]) + '</div><div class="muted">' + T('childSays') + ': <b class="ay" style="color:var(--pine)">' + esc(w.p[1]) + '</b></div></div>' +
       '<div class="card" style="margin-top:.7rem"><h3>🎯 ' + T('myGoal') + '</h3>' + esc(nm(goal)) + '</div><div class="card" style="margin-top:.7rem"><h3>' + L(C.THEMES[new Date().getDay()]) + '</h3><span class="muted">' + T('tonight') + ':</span> ' + esc(nm(w.d[new Date().getDay()])) + '</div></div></div>';
@@ -142,13 +164,26 @@
 
   /* ── التوجيه والرسم ── */
   function route() { return (location.hash.replace(/^#\//, '') || 'home').split('?')[0]; }
+  /* أي إعادة رسم (ساعة، طقس، مزامنة، مواقيت) تحفظ ما كُتب في الحقول ومكان المؤشر — حتى لا تختفي بيانات الدخول أثناء الكتابة */
   function render() {
+    var keep = {}, f = document.activeElement, fk = null, ss = null, se = null;
+    if (Date.now() - lastAct > 600) app.querySelectorAll('input[data-k], textarea[data-k]').forEach(function (e) { if (!/^(file|checkbox|radio|button|submit)$/.test(e.type)) keep[e.dataset.k] = e.value; });
+    if (f && app.contains(f) && f.dataset && f.dataset.k) { fk = f.dataset.k; try { ss = f.selectionStart; se = f.selectionEnd; } catch (e) {} }
+    draw();
+    if (C.fitTV) try { C.fitTV(); } catch (e) { }
+    Object.keys(keep).forEach(function (k) { var e = app.querySelector('input[data-k="' + k + '"], textarea[data-k="' + k + '"]'); if (e && e.value !== keep[k] && keep[k] !== '') e.value = keep[k]; });
+    if (fk && Date.now() - lastAct > 600) { var e = app.querySelector('[data-k="' + fk + '"]'); if (e) { try { e.focus({ preventScroll: true }); if (ss != null) e.setSelectionRange(ss, se); } catch (x) {} } }
+  }
+  var lastAct = 0;   // بعد ضغط زر (دخول، إرسال…) نترك الشاشة كما يرسمها الزر
+  document.addEventListener('click', function (ev) { if (ev.target.closest && ev.target.closest('[data-act]')) lastAct = Date.now(); }, true);
+  function draw() {
     var fl = (S.state.family || {}).lang;          // اللغة إعداد للأسرة كلها: تتبع ما في الحساب
     if (fl) { lang = fl === 'en' ? 1 : 0; try { localStorage.setItem('camp-lang', fl); } catch (e) {} }
     setLang();
     var r = route(), st = S.state, hasKids = C.kids().length > 0;
     if (!hasKids || !(st.family || {}).pin) { app.innerHTML = setupView(); return; }
     if (r === 'tv') { app.innerHTML = V.tv(); return; }
+    if (r === 'remote') { if (!parentOpen()) { app.innerHTML = whoView(); if (!document.getElementById('pinv')) askPin(render); return; } app.innerHTML = V.remote(); return; }
     if (r === 'parent') { if (!parentOpen()) { location.hash = '#/who'; return; } app.innerHTML = V.parent(); return; }
     var kid = curKid();
     if (r === 'who' || !kid) { app.innerHTML = whoView(); return; }
@@ -165,6 +200,7 @@
 
   /* ── الأحداث ── */
   var ACT = C.actions = {
+    langSet: function (el) { var l = el.dataset.l === 'en' ? 'en' : 'ar'; lang = l === 'en' ? 1 : 0; localStorage.setItem('camp-lang', l); if ((S.state.family || {}).pin) S.set(['family', 'lang'], l); else render(); toast('🌐 ✓'); },
     lang: function () {
       lang = lang ? 0 : 1; localStorage.setItem('camp-lang', lang ? 'en' : 'ar');
       if ((S.state.family || {}).pin) S.set(['family', 'lang'], lang ? 'en' : 'ar'); else render();
@@ -189,10 +225,12 @@
       S.set(['family'], { name: val('fname') || T('appName'), pin: C.pinHash(pin), city: { name: c[0], lat: c[1], lng: c[2] }, method: 'MWL', lang: lang ? 'en' : 'ar', start: C.dkey(sat), starValue: 2, sadaqaPct: 20, causes: lang ? 'Our local mosque\nOrphans\nPalestine relief' : 'مسجد الحي\nكفالة يتيم\nإغاثة فلسطين' });
       location.hash = '#/who';
     },
-    signin: function () { S.signIn(val('em'), val('pw')).catch(function (e) { toast(e.message); }); },
-    signup: function () { S.signUp(val('em'), val('pw')).catch(function (e) { toast(e.message); }); },
+    signin: function () { if (!val('em') || !val('pw')) return toast(authErr('empty')); toast('…'); S.signIn(val('em'), val('pw')).catch(function (e) { toast(authErr(e && e.code)); }); },
+    signup: function () { if (!val('em') || !val('pw')) return toast(authErr('empty')); S.signUp(val('em'), val('pw')).catch(function (e) { toast(authErr(e && e.code)); }); },
+    forgot: function () { if (!val('em')) return toast(lang ? 'Type your email first' : 'اكتب بريدك أولًا'); firebase.auth().sendPasswordResetEmail(val('em')).then(function () { toast(lang ? '✓ Reset link sent — check your email (and spam)' : '✓ أرسلنا رابط تعيين كلمة المرور — افحص بريدك (والرسائل غير المرغوبة)'); }, function (e) { toast(authErr(e && e.code)); }); },
     signout: function () { S.signOut(); }
   };
+  document.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target && /^(em|pw)$/.test((e.target.dataset || {}).k || '') ) { e.preventDefault(); ACT.signin(); } });
   document.addEventListener('click', function (e) {
     var el = e.target.closest('[data-act]'); if (!el) return;
     var f = ACT[el.dataset.act]; if (f) { e.preventDefault(); f(el); }

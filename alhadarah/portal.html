@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal — Alhadarah Academy</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4b2a70">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@600;700&family=Noto+Kufi+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<style>
+.p-shell{display:grid;grid-template-columns:250px 1fr;min-height:100vh}
+.p-side{background:var(--purple-d);color:#e9e0f3;min-width:0}
+.p-in{padding:18px 14px;display:flex;flex-direction:column;gap:6px;position:sticky;top:0;max-height:100vh;min-height:min(100vh,560px);overflow:auto}
+.p-side .brand{color:#fff;margin:0 0 10px}.p-side .brand span{color:var(--gold)}
+.p-side .brand img{background:#fff;border-radius:10px;padding:4px}
+.p-nav{display:flex;flex-direction:column;gap:2px}
+.p-nav a{display:flex;gap:10px;align-items:center;padding:.6em .8em;border-radius:10px;color:#e9e0f3;text-decoration:none;font-weight:500;font-size:.95rem;white-space:nowrap}
+.p-nav a:hover{background:rgba(255,255,255,.1)}.p-nav a[aria-current]{background:var(--gold);color:var(--purple-d)}
+.p-who{background:rgba(255,255,255,.08);border-radius:12px;padding:10px 12px;font-size:.88rem;margin-bottom:6px}
+.p-who select{margin-top:6px;padding:.4em .5em;font-size:.88rem}
+.p-side .btn{width:100%}.p-foot{margin-top:auto;display:grid;gap:6px;padding-top:12px}
+.p-foot button{background:none;border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:.45em;cursor:pointer;font:inherit;font-size:.88rem}
+.p-main{padding:26px clamp(14px,3vw,36px) 60px;min-width:0}
+.p-main h1{font-size:1.7rem}.p-head{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:18px}
+.stat{font:700 1.8rem var(--serif);color:var(--purple-d);line-height:1}
+.list{list-style:none;margin:0;padding:0}.list li{padding:12px 0;border-bottom:1px solid var(--line)}.list li:last-child{border:0}
+.rowx{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.flash{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.fc{background:var(--purple-l);border:0;border-radius:14px;min-height:110px;padding:10px;cursor:pointer;font:inherit;display:grid;place-items:center;text-align:center}
+.fc b{font:700 1.7rem var(--arabic);color:var(--purple-d)}.fc.flip{background:var(--gold-l)}
+.quiz fieldset{margin-bottom:12px}.quiz label{font-weight:400;display:flex;gap:8px;padding:6px 0;align-items:center}
+.letters{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px;direction:rtl}
+.letters button,.opts button{font:700 1.8rem var(--arabic);background:#fff;border:2px solid var(--purple-m);border-radius:14px;padding:.3em;cursor:pointer;color:var(--purple-d)}
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:340px}.opts button{font-size:2.6rem;padding:.2em}
+.opts .ok{background:var(--green-l);border-color:var(--green)}.opts .no{background:var(--red-l);border-color:var(--red)}
+.thread{display:flex;flex-direction:column;gap:10px;max-height:52vh;overflow:auto;padding:4px}
+.msg{max-width:78%;padding:10px 14px;border-radius:16px;background:#fff;border:1px solid var(--line);align-self:flex-start}
+.msg.mine{align-self:flex-end;background:var(--purple-l);border-color:var(--purple-m)}.msg small{display:block;color:var(--muted);font-size:.75rem;margin-top:4px}
+.seg{display:inline-flex;border:1px solid var(--purple-m);border-radius:999px;overflow:hidden}
+.seg label{margin:0;padding:.35em .8em;cursor:pointer;font-size:.85rem;font-weight:600}.seg input{position:absolute;opacity:0}
+.seg input:checked+span{color:#fff}.seg label:has(input:checked){background:var(--purple);color:#fff}
+.seg label:has(input:focus-visible){outline:3px solid var(--gold)}
+.badge{display:grid;place-items:center;text-align:center;gap:4px;padding:14px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.badge .e{font-size:2rem}.badge.off{opacity:.4;filter:grayscale(1)}
+.bar{height:10px;border-radius:99px;background:var(--purple-l);overflow:hidden}.bar i{display:block;height:100%;background:var(--green);border-radius:99px}
+.login{max-width:440px;margin:6vh auto;padding:0 16px}
+.persona{display:grid;gap:10px}.persona button{display:flex;gap:12px;align-items:center;text-align:start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;font:inherit}
+.persona button:hover{border-color:var(--purple);background:var(--purple-l)}.persona .e{font-size:1.8rem}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--purple-d);color:#fff;padding:.7em 1.2em;border-radius:999px;z-index:99;box-shadow:var(--shadow)}
+details.form{background:var(--purple-l);border-color:var(--purple-m)}
+@media(max-width:860px){
+  .p-shell{grid-template-columns:1fr}
+  .p-in{position:static;min-height:0;max-height:none;padding:10px 12px;gap:8px}
+  .p-side .brand{margin:0}.p-side .brand img{width:34px}
+  .p-top{display:flex;align-items:center;gap:8px;justify-content:space-between}
+  .p-nav{flex-direction:row;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}.p-nav a{padding:.45em .7em;font-size:.88rem}
+  .p-who{margin:0;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:6px 10px}.p-who select{margin:0;width:auto}.p-who .btn{width:auto}
+  .p-foot{margin:0;padding:0;display:flex}.p-foot button{padding:.3em .7em}
+  .msg{max-width:92%}
+}
+@media print{.p-side{display:none!important}.p-shell{display:block}}
+</style>
+</head>
+<body>
+<div id="demo-bar" class="demo-bar" hidden></div>
+<div id="app"><p class="center muted" style="padding:20vh 0">Loading…</p></div>
+<noscript><p class="center" style="padding:40px">The portal needs JavaScript. Please enable it and reload.</p></noscript>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/calendar-data.js"></script>
+<script src="assets/js/demo-data.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/portal-i18n.js"></script>
+<script src="assets/js/portal-i18n-2.js"></script>
+<script src="assets/js/portal.js"></script>
+<script src="assets/js/games.js"></script>
+<script src="assets/js/portal-staff.js"></script>
+</body>
+</html>
