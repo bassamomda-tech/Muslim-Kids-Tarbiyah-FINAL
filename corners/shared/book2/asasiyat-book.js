@@ -35,14 +35,16 @@
   function paras(a) { return (a || []).map(function (t) { return '<p>' + safe(t) + '</p>'; }).join(''); }
   function partVars(p) { return '--pc:' + p.color; }
 
-  /* ── front matter ── */
-  pg('cover', '<div class="art"><img src="' + ART + 'cover.jpg" alt=""></div><div class="ttl"><div class="kick">كتابٌ مصوَّرٌ للأطفال · ٦–١٠ سنوات</div><h1>ما لا يسعُ الطفلَ المسلمَ جهلُه</h1><div class="sub">عقيدتي · طهارتي · صلاتي حركةً حركة · صيامي · زكاتي · الحجّ · أذكاري · سوري</div><div class="brand">🌙 تربية أطفال المسلمين</div></div>', { nonum: 1 });
-  pg('title-pg white nobar', '<div class="bism">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><h1>ما لا يسعُ الطفلَ المسلمَ جهلُه</h1><div class="sub">أساسيّاتُ الدينِ لكلِّ طفلٍ مسلم: ما يعتقدُه، وكيف يتطهّرُ ويصلّي، وأركانُ الإسلام، وأذكارُ يومِه، وسورٌ يحفظُها — مع يوسفَ ومريمَ وأنسٍ ومحمد</div><div class="heroes"><img src="' + ART + 'heroes.jpg" alt=""></div><div class="sub">تربية أطفال المسلمين · tarbiyahkids.uk</div>', { nonum: 1 });
-  pg('fm white nobar', '<h2>إلى الوالدين الكريمين</h2>' +
+  /* ── front matter (text can be overridden by window.ASAS.meta) ── */
+  var M = D.meta || {};
+  var TITLE = M.title || 'ما لا يسعُ الطفلَ المسلمَ جهلُه';
+  pg('cover', '<div class="art"><img src="' + ART + 'cover.jpg" alt=""></div><div class="ttl"><div class="kick">' + (M.kicker || 'كتابٌ مصوَّرٌ للأطفال · ٦–١٠ سنوات') + '</div><h1>' + TITLE + '</h1><div class="sub">' + (M.coverSub || 'عقيدتي · طهارتي · صلاتي حركةً حركة · صيامي · زكاتي · الحجّ · أذكاري · سوري') + '</div><div class="brand">🌙 تربية أطفال المسلمين</div></div>', { nonum: 1 });
+  pg('title-pg white nobar', '<div class="bism">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><h1>' + TITLE + '</h1><div class="sub">' + (M.titleSub || 'أساسيّاتُ الدينِ لكلِّ طفلٍ مسلم: ما يعتقدُه، وكيف يتطهّرُ ويصلّي، وأركانُ الإسلام، وأذكارُ يومِه، وسورٌ يحفظُها — مع يوسفَ ومريمَ وأنسٍ ومحمد') + '</div><div class="heroes"><img src="' + ART + 'heroes.jpg" alt=""></div><div class="sub">تربية أطفال المسلمين · tarbiyahkids.uk</div>', { nonum: 1 });
+  pg('fm white nobar', M.parentsHTML || ('<h2>إلى الوالدين الكريمين</h2>' +
     '<p>هذا الكتابُ يجمعُ لطفلِك <b>أساسيّاتِ دينِه</b> التي لا يسعُ مسلمًا جهلُها: معرفةَ ربِّه ودينِه ونبيِّه ﷺ، وأركانَ الإسلامِ والإيمان، والطهارةَ والوضوء، و<b>الصلاةَ حركةً حركةً</b> بما يُقالُ في كلِّ حركة، ومبادئَ الصيامِ والزكاةِ والصدقةِ والحجّ، وأذكارَ اليوم، وسورًا قصيرةً يحفظُها.</p>' +
     '<p><b>منهجُ الكتاب:</b> نكتبُ ما أجمعَ عليه العلماء، وإذا اختلفوا اخترنا <b>مذهبَ الإمامِ الشافعيّ</b> رحمه الله، ونبّهنا على ذلك. والقرآنُ الكريمُ منقولٌ بالرسمِ العثمانيّ من نصِّ الموقعِ المراجَع، وما لم يكن فيه ذكرنا معناه مع موضعِه. ولا نذكرُ من الأحاديثِ إلا الصحيحَ والحسن، مع مصدرِه ورقمِه.</p>' +
     '<p><b>كيف تستخدمونه؟</b></p><ul><li>صفحةٌ واحدةٌ في اليوم تكفي: اقرآها معًا، وانظرا إلى الصورة، واحفظا سطرَ «أحفظ».</li><li>في فصلِ الصلاة: صلِّ أمامَ طفلِك وهو ينظرُ إلى الصورة، ثمّ ليصلِّ هو وأنت تتابعُه.</li><li>في آخرِ كلِّ فصلٍ نشاطٌ أو صفحةُ تلوين، والحلولُ في آخرِ الكتاب.</li></ul>' +
-    '<p class="note">عن الصور: لا نرسمُ نبيًّا ولا صحابيًّا ولا مَلَكًا، ولا نرسمُ الكعبة. والمصلّون في الصورِ متّجهون إلى اليسار، وصلاةُ البنتِ بلباسٍ ساتر.</p>', { nonum: 1 });
+    '<p class="note">عن الصور: لا نرسمُ نبيًّا ولا صحابيًّا ولا مَلَكًا، ولا نرسمُ الكعبة. والمصلّون في الصورِ متّجهون إلى اليسار، وصلاةُ البنتِ بلباسٍ ساتر.</p>'), { nonum: 1 });
 
   /* ── body ── */
   var cur = null, num = 0;
@@ -53,7 +55,7 @@
       toc.push({ part: p });
       pg('opener nobar', '<div class="art"><img src="' + ART + p.img + '" alt="" onerror="this.style.display=\'none\'"></div><div class="body"><span class="pill">الفصلُ ' + N(p.no) + ' · ' + p.icon + '</span><h2>' + esc(p.title) + '</h2><div class="tag">' + esc(p.tag) + '</div><div class="intro">' + safe(p.intro) + '</div></div>', { part: p, anchor: 'part-' + p.key });
     }
-    var run = '<div class="run"><span>ما لا يسعُ الطفلَ المسلمَ جهلُه</span><b>' + esc(p.title) + '</b></div>';
+    var run = '<div class="run"><span>' + (M.run || TITLE) + '</span><b>' + esc(p.title) + '</b></div>';
     if (L.act) { act(L, p, run); toc.push({ t: L.t, act: 1, idx: pages.length - 1 }); return; }
     num++;
     toc.push({ t: L.t, idx: pages.length });
@@ -105,8 +107,8 @@
   /* ── back matter ── */
   var A = '<h2>✅ الحلول</h2>' + answers.map(function (x) { return '<div class="box" style="--c:' + x.p.color + '"><h3>' + esc(x.p.title) + ' — ' + esc(x.t) + '</h3><p>' + x.a + '</p></div>'; }).join('');
   pg('ans white nobar', A);
-  pg('cert white nobar', '<div class="frame"><div class="bism">۞</div><h2>شهادةُ «عرفتُ ديني»</h2><div class="lbl">تُمنَحُ هذه الشهادةُ للبطل / للبطلة:</div><div class="name"></div><p>الذي أتمَّ قراءةَ هذا الكتاب، فعرفَ ربَّه ودينَه ونبيَّه ﷺ، وتعلّمَ الوضوءَ والصلاةَ وأذكارَ يومِه. نسألُ اللهَ أن يجعلَه من المحافظين على الصلاة، وأن يُقرَّ به عينَ والديه.</p><div class="seal"><span>التاريخ</span><span>توقيعُ وليِّ الأمر</span></div></div>', { nonum: 1 });
-  pg('back nobar', '<h2>ما لا يسعُ الطفلَ المسلمَ جهلُه</h2><div class="imgs"><img src="' + ART + 'c13.jpg" alt=""><img src="' + ART + 'b04.jpg" alt=""><img src="' + ART + 'g02.jpg" alt=""><img src="' + ART + 'f01.jpg" alt=""></div><p>كتابٌ مصوَّرٌ يجمعُ للطفلِ أساسيّاتِ دينِه: العقيدة، والطهارة، والصلاة حركةً حركة، والصيام، والزكاة والصدقة، والحجّ والعمرة، والأذكار، وسورًا قصيرة — بما أجمعَ عليه العلماء، وعلى مذهبِ الإمامِ الشافعيّ فيما اختلفوا فيه، وبالأدلّةِ الصحيحةِ ومصادرِها.</p><p>🌙 تربية أطفال المسلمين · tarbiyahkids.uk</p>', { nonum: 1 });
+  pg('cert white nobar', '<div class="frame"><div class="bism">۞</div><h2>' + (M.certTitle || 'شهادةُ «عرفتُ ديني»') + '</h2><div class="lbl">تُمنَحُ هذه الشهادةُ للبطل / للبطلة:</div><div class="name"></div><p>' + (M.certText || 'الذي أتمَّ قراءةَ هذا الكتاب، فعرفَ ربَّه ودينَه ونبيَّه ﷺ، وتعلّمَ الوضوءَ والصلاةَ وأذكارَ يومِه. نسألُ اللهَ أن يجعلَه من المحافظين على الصلاة، وأن يُقرَّ به عينَ والديه.') + '</p><div class="seal"><span>التاريخ</span><span>توقيعُ وليِّ الأمر</span></div></div>', { nonum: 1 });
+  pg('back nobar', '<h2>' + TITLE + '</h2><div class="imgs">' + (M.backImgs || ['c13.jpg', 'b04.jpg', 'g02.jpg', 'f01.jpg']).map(function (f) { return '<img src="' + ART + f + '" alt="">'; }).join('') + '</div><p>' + (M.backText || 'كتابٌ مصوَّرٌ يجمعُ للطفلِ أساسيّاتِ دينِه: العقيدة، والطهارة، والصلاة حركةً حركة، والصيام، والزكاة والصدقة، والحجّ والعمرة، والأذكار، وسورًا قصيرة — بما أجمعَ عليه العلماء، وعلى مذهبِ الإمامِ الشافعيّ فيما اختلفوا فيه، وبالأدلّةِ الصحيحةِ ومصادرِها.') + '</p><p>🌙 تربية أطفال المسلمين · tarbiyahkids.uk</p>', { nonum: 1 });
 
   /* ── table of contents (inserted after the parents' letter) ── */
   var FRONT = 3;
@@ -116,9 +118,9 @@
       return '<div class="row"><span>' + esc(t.t) + '</span><span class="dots"></span><span>' + N(t.idx + 1 + TOCN) + '</span></div>';
     }).join('');
   }
-  var TOCN = 2;
-  pages.splice(FRONT, 0, { cls: 'toc white nobar', html: '<h2 style="font:900 21pt Tajawal;color:#1B5E3F;text-align:center;margin-bottom:4mm">الفهرس</h2><div class="cols" id="toc1"></div>', nonum: 1 },
-    { cls: 'toc white nobar', html: '<div class="cols" id="toc2"></div>', nonum: 1 });
+  var TOCN = M.tocPages || 2, tocPgs = [];
+  for (var ti = 1; ti <= TOCN; ti++) tocPgs.push({ cls: 'toc white nobar', html: (ti === 1 ? '<h2 style="font:900 21pt Tajawal;color:#1B5E3F;text-align:center;margin-bottom:4mm">الفهرس</h2>' : '') + '<div class="cols" id="toc' + ti + '"></div>', nonum: 1 });
+  pages.splice.apply(pages, [FRONT, 0].concat(tocPgs));
   toc.forEach(function (t) { if (t.idx != null && t.idx >= FRONT) { /* indexes were taken before the TOC pages were inserted */ } });
 
   /* ── render ── */
@@ -127,10 +129,12 @@
     return '<section class="pg ' + P.cls + '"' + st + (P.anchor ? ' id="' + P.anchor + '"' : '') + '>' + P.html + (P.nonum ? '' : '<div class="num"><i>' + N(i + 1) + '</i></div>') + '</section>';
   }).join('');
   var rowsHTML = tocRows(), tmp = document.createElement('div'); tmp.innerHTML = rowsHTML;
-  var all = [].slice.call(tmp.children), t1 = document.getElementById('toc1'), t2 = document.getElementById('toc2');
+  var all = [].slice.call(tmp.children), t1 = document.getElementById('toc1');
   all.forEach(function (r) { t1.appendChild(r); });
-  var pg1 = t1.closest('.pg');
-  while (pg1.scrollHeight > pg1.clientHeight + 1 && t1.lastChild) t2.insertBefore(t1.lastChild, t2.firstChild);
+  for (var tk = 1; tk < TOCN; tk++) {
+    var ta = document.getElementById('toc' + tk), tb = document.getElementById('toc' + (tk + 1)), pga = ta.closest('.pg');
+    while (pga.scrollHeight > pga.clientHeight + 1 && ta.lastChild) tb.insertBefore(ta.lastChild, tb.firstChild);
+  }
   var ld = document.getElementById('loading'); if (ld) ld.remove();
 
   /* ── fit: shrink type, then the picture, until each lesson fits ── */
@@ -141,6 +145,14 @@
       while (over() && f > 0.74) { f -= 0.03; s.style.setProperty('--fs', f.toFixed(2)); }
       if (pic) { var h = parseFloat(pic.style.height); while (over() && h > 40) { h -= 4; pic.style.height = h + 'mm'; } }
     });
+    /* answers longer than one page continue on the next page */
+    var pa = document.querySelector('.pg.ans');
+    while (pa && pa.scrollHeight > pa.clientHeight + 1) {
+      var np = document.createElement('section'); np.className = pa.className;
+      np.innerHTML = '<h2>✅ الحلول (تابع)</h2>'; pa.parentNode.insertBefore(np, pa.nextSibling);
+      while (pa.scrollHeight > pa.clientHeight + 1 && pa.children.length > 2) np.insertBefore(pa.lastElementChild, np.children[1] || null);
+      pa = np;
+    }
     window.BOOK_READY = true;
   }
   var imgs = [].slice.call(document.images);

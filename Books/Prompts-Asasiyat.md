@@ -19,7 +19,7 @@ Never draw Allah or any symbol, light-figure or shape standing for Him; never dr
 CHARACTERS — match the attached character sheet exactly: YUSUF, boy aged 9, the tallest child, white thobe, white embroidered kufi, short brown hair. MARYAM, girl aged 7, full light-blue floral hijab covering all hair and neck, long loose light-blue dress. ANAS, boy aged 5, small and round-faced, short white thobe, small white kufi. MUHAMMAD, three-year-old toddler (not a baby) who walks on his own, the smallest, chubby cheeks, tiny white thobe, tiny white kufi. Adults (not on the sheet, keep them the same in every picture): FATHER — kind man about 40 with a short dark beard, white thobe; MOTHER — plain dark-green headscarf covering hair and neck and a plain dark-green long loose jilbab (never floral, never light blue — only MARYAM wears the light-blue floral hijab); GRANDMOTHER — older woman, full white headscarf, long loose dress; GRANDFATHER — white beard, white thobe.
 ```
 
-## 2) `o1.jpg` — افتتاحُ الفصل undefined: عقيدتي
+## 2) `o1.jpg` — افتتاحُ الفصل: عقيدتي
 
 **ارفع:** `heroes.jpg`
 
@@ -141,7 +141,7 @@ Black-and-white colouring book page for children aged 4-10, landscape 4:3. A DRA
 Never draw Allah or any symbol, light-figure or shape standing for Him; never draw a prophet, companion or angel, nor any figure of light; never draw the Ka‘bah or a black cube. Girls' and women's hijabs fully cover hair and neck. Prayer always faces LEFT, with the RIGHT hand placed over the LEFT; men and women are never in one prayer row. No famous green-dome mosque (domes are white or sand-coloured). No musical instruments, no toys with faces, no dolls or teddies. Absolutely no text, letters, words or numbers anywhere, including on books, papers, walls, screens, clocks and signs.
 ```
 
-## 15) `o2.jpg` — افتتاحُ الفصل undefined: طهارتي
+## 15) `o2.jpg` — افتتاحُ الفصل: طهارتي
 
 **ارفع:** `لا شيء`
 
@@ -229,7 +229,7 @@ Never draw Allah or any symbol, light-figure or shape standing for Him; never dr
 CHARACTERS — match the attached character sheet exactly: YUSUF, boy aged 9, the tallest child, white thobe, white embroidered kufi, short brown hair. MARYAM, girl aged 7, full light-blue floral hijab covering all hair and neck, long loose light-blue dress. ANAS, boy aged 5, small and round-faced, short white thobe, small white kufi. MUHAMMAD, three-year-old toddler (not a baby) who walks on his own, the smallest, chubby cheeks, tiny white thobe, tiny white kufi. Adults (not on the sheet, keep them the same in every picture): FATHER — kind man about 40 with a short dark beard, white thobe; MOTHER — plain dark-green headscarf covering hair and neck and a plain dark-green long loose jilbab (never floral, never light blue — only MARYAM wears the light-blue floral hijab); GRANDMOTHER — older woman, full white headscarf, long loose dress; GRANDFATHER — white beard, white thobe.
 ```
 
-## 24) `o3.jpg` — افتتاحُ الفصل undefined: صلاتي
+## 24) `o3.jpg` — افتتاحُ الفصل: صلاتي
 
 **ارفع:** `heroes.jpg`
 
@@ -477,7 +477,7 @@ Never draw Allah or any symbol, light-figure or shape standing for Him; never dr
 CHARACTERS — match the attached character sheet exactly: YUSUF, boy aged 9, the tallest child, white thobe, white embroidered kufi, short brown hair. MARYAM, girl aged 7, full light-blue floral hijab covering all hair and neck, long loose light-blue dress. ANAS, boy aged 5, small and round-faced, short white thobe, small white kufi. MUHAMMAD, three-year-old toddler (not a baby) who walks on his own, the smallest, chubby cheeks, tiny white thobe, tiny white kufi. Adults (not on the sheet, keep them the same in every picture): FATHER — kind man about 40 with a short dark beard, white thobe; MOTHER — plain dark-green headscarf covering hair and neck and a plain dark-green long loose jilbab (never floral, never light blue — only MARYAM wears the light-blue floral hijab); GRANDMOTHER — older woman, full white headscarf, long loose dress; GRANDFATHER — white beard, white thobe.
 ```
 
-## 49) `o4.jpg` — افتتاحُ الفصل undefined: صيامي
+## 49) `o4.jpg` — افتتاحُ الفصل: صيامي
 
 **ارفع:** `heroes.jpg`
 
@@ -517,7 +517,7 @@ Never draw Allah or any symbol, light-figure or shape standing for Him; never dr
 CHARACTERS — match the attached character sheet exactly: YUSUF, boy aged 9, the tallest child, white thobe, white embroidered kufi, short brown hair. MARYAM, girl aged 7, full light-blue floral hijab covering all hair and neck, long loose light-blue dress. ANAS, boy aged 5, small and round-faced, short white thobe, small white kufi. MUHAMMAD, three-year-old toddler (not a baby) who walks on his own, the smallest, chubby cheeks, tiny white thobe, tiny white kufi. Adults (not on the sheet, keep them the same in every picture): FATHER — kind man about 40 with a short dark beard, white thobe; MOTHER — plain dark-green headscarf covering hair and neck and a plain dark-green long loose jilbab (never floral, never light blue — only MARYAM wears the light-blue floral hijab); GRANDMOTHER — older woman, full white headscarf, long loose dress; GRANDFATHER — white beard, white thobe.
 ```
 
-## 53) `o5.jpg` — افتتاحُ الفصل undefined: زكاتي وصدقتي
+## 53) `o5.jpg` — افتتاحُ الفصل: زكاتي وصدقتي
 
 **ارفع:** `heroes.jpg`
 
@@ -566,7 +566,7 @@ Never draw Allah or any symbol, light-figure or shape standing for Him; never dr
 CHARACTERS — match the attached character sheet exactly: YUSUF, boy aged 9, the tallest child, white thobe, white embroidered kufi, short brown hair. MARYAM, girl aged 7, full light-blue floral hijab covering all hair and neck, long loose light-blue dress. ANAS, boy aged 5, small and round-faced, short white thobe, small white kufi. MUHAMMAD, three-year-old toddler (not a baby) who walks on his own, the smallest, chubby cheeks, tiny white thobe, tiny white kufi. Adults (not on the sheet, keep them the same in every picture): FATHER — kind man about 40 with a short dark beard, white thobe; MOTHER — plain dark-green headscarf covering hair and neck and a plain dark-green long loose jilbab (never floral, never light blue — only MARYAM wears the light-blue floral hijab); GRANDMOTHER — older woman, full white headscarf, long loose dress; GRANDFATHER — white beard, white thobe.
 ```
 
-## 58) `o6.jpg` — افتتاحُ الفصل undefined: الحجُّ والعمرة
+## 58) `o6.jpg` — افتتاحُ الفصل: الحجُّ والعمرة
 
 **ارفع:** `لا شيء`
 
@@ -623,7 +623,7 @@ Never draw Allah or any symbol, light-figure or shape standing for Him; never dr
 CHARACTERS — match the attached character sheet exactly: YUSUF, boy aged 9, the tallest child, white thobe, white embroidered kufi, short brown hair. MARYAM, girl aged 7, full light-blue floral hijab covering all hair and neck, long loose light-blue dress. ANAS, boy aged 5, small and round-faced, short white thobe, small white kufi. MUHAMMAD, three-year-old toddler (not a baby) who walks on his own, the smallest, chubby cheeks, tiny white thobe, tiny white kufi. Adults (not on the sheet, keep them the same in every picture): FATHER — kind man about 40 with a short dark beard, white thobe; MOTHER — plain dark-green headscarf covering hair and neck and a plain dark-green long loose jilbab (never floral, never light blue — only MARYAM wears the light-blue floral hijab); GRANDMOTHER — older woman, full white headscarf, long loose dress; GRANDFATHER — white beard, white thobe.
 ```
 
-## 64) `o7.jpg` — افتتاحُ الفصل undefined: أذكاري
+## 64) `o7.jpg` — افتتاحُ الفصل: أذكاري
 
 **ارفع:** `heroes.jpg`
 
@@ -713,7 +713,7 @@ Never draw Allah or any symbol, light-figure or shape standing for Him; never dr
 CHARACTERS — match the attached character sheet exactly: YUSUF, boy aged 9, the tallest child, white thobe, white embroidered kufi, short brown hair. MARYAM, girl aged 7, full light-blue floral hijab covering all hair and neck, long loose light-blue dress. ANAS, boy aged 5, small and round-faced, short white thobe, small white kufi. MUHAMMAD, three-year-old toddler (not a baby) who walks on his own, the smallest, chubby cheeks, tiny white thobe, tiny white kufi. Adults (not on the sheet, keep them the same in every picture): FATHER — kind man about 40 with a short dark beard, white thobe; MOTHER — plain dark-green headscarf covering hair and neck and a plain dark-green long loose jilbab (never floral, never light blue — only MARYAM wears the light-blue floral hijab); GRANDMOTHER — older woman, full white headscarf, long loose dress; GRANDFATHER — white beard, white thobe.
 ```
 
-## 73) `o8.jpg` — افتتاحُ الفصل undefined: سوري القصيرة
+## 73) `o8.jpg` — افتتاحُ الفصل: سوري القصيرة
 
 **ارفع:** `heroes.jpg`
 
