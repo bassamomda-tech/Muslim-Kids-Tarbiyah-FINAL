@@ -74,8 +74,8 @@
   <div class="card" id="card"></div>
 
   <div class="hint">
-    <span class="ar-only">☁️ سجِّل بحسابِ العائلة لِيُحفَظَ تقدّمُ أطفالِك ومشترياتُك على كلِّ أجهزتك. تُضيفُ أطفالَك من داخلِ حسابك بعدَ الدخول.</span>
-    <span class="en-only">☁️ Sign in with your family account to save your children\u2019s progress &amp; purchases across all your devices. Add your children from inside the account after you log in.</span>
+    <span class="ar-only">☁️ سجِّل بحسابِ العائلة لِيُحفَظَ تقدّمُ أطفالِك على كلِّ أجهزتك. تُضيفُ أطفالَك من داخلِ حسابك بعدَ الدخول.</span>
+    <span class="en-only">☁️ Sign in with your family account to save your children\u2019s progress across all your devices. Add your children from inside the account after you log in.</span>
   </div>
 
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
@@ -157,7 +157,7 @@
         +'<div class="avi-big">'+avatar+'</div>'
         +'<h2>'+t('أهلاً، ','Welcome, ')+escapeHtml(name)+'</h2>'
         +'<div class="email">'+escapeHtml(currentUser.email||'')+'</div>'
-        +'<div class="badge">☁️ '+t('حسابُك متّصلٌ بالسحابة — تقدّمُ أطفالك ومشترياتك محفوظةٌ على كلِّ أجهزتك.','Your account is connected — your children\u2019s progress &amp; purchases are saved across all your devices.')+'</div>'
+        +'<div class="badge">☁️ '+t('حسابُك متّصلٌ بالسحابة — تقدّمُ أطفالك محفوظٌ على كلِّ أجهزتك.','Your account is connected — your children\u2019s progress is saved across all your devices.')+'</div>'
         +'<div class="kids-sec"><div class="kids-h">🏡 '+t('أطفالُك على هذا الجهاز','Your children on this device')+'</div>'
         +'<div class="kids-grid">'+kidsHtml
         +'<button class="kid-card add" id="addKid"><span class="kid-avi add">＋</span><span class="kid-nm">'+t('إضافة طفل','Add child')+'</span></button>'
@@ -166,12 +166,31 @@
         +'<a class="row-btn ghost" href="community.html?lang='+lang+'">👥 '+t('مجتمعُ العائلات','Family Community')+'</a>'
         +(isAdmin?('<a class="row-btn" style="background:linear-gradient(135deg,#E8B530,#c79518);color:#10243d;border:none" href="admin-report.html">📊 '+t('تقرير نشاط الأعضاء (للمشرف)','Member activity report (admin)')+'</a>'):'')
         +'<button class="row-btn ghost" id="logoutBtn">🚪 '+t('تسجيل الخروج','Log out')+'</button>'
+        +'<button class="row-btn ghost" id="deleteAccBtn" style="color:#ff9b9b;border-color:rgba(255,120,120,.45)">🗑️ '+t('حذف الحساب وبياناته نهائيًّا','Delete my account and its data')+'</button>'
         +'</div>';
       card.querySelectorAll('.kid-card[data-kid]').forEach(function(b){
         b.onclick=function(){ if(window.MK){ MK.snapshotActive&&MK.snapshotActive(); MK.setActive(b.dataset.kid); } location.href='../../index.html?lang='+lang; };
       });
       var addK=document.getElementById('addKid');
       if(addK) addK.onclick=function(){ if(window.MK)MK.snapshotActive&&MK.snapshotActive(); location.href='login.html?lang='+lang; };
+      document.getElementById('deleteAccBtn').onclick=function(){
+        if(!confirm(t('سيُحذَف حسابُك وكلُّ بياناته المحفوظة (الأطفال والتقدّم) نهائيًّا ولا يمكن استرجاعها. هل أنت متأكّد؟','Your account and all its saved data (children & progress) will be deleted permanently. Are you sure?'))) return;
+        var u=auth&&auth.currentUser; if(!u) return;
+        var uid=u.uid;
+        var wipe=db?Promise.all([
+          db.collection('users').doc(uid).delete().catch(function(){}),
+          db.collection('progress').doc(uid).delete().catch(function(){})
+        ]):Promise.resolve();
+        wipe.then(function(){ return u.delete(); }).then(function(){
+          try{ ['mkPaid','mkCart'].forEach(function(k){ localStorage.removeItem(k); }); }catch(e){}
+          alert(t('تمّ حذفُ حسابك وبياناته.','Your account and data have been deleted.'));
+          location.href='../../index.html?lang='+lang;
+        }).catch(function(e){
+          if(e&&e.code==='auth/requires-recent-login'){
+            alert(t('لأمانك: سجِّل الخروج ثم الدخول مرّةً أخرى، ثم اضغط «حذف الحساب».','For your security: log out, log in again, then press “Delete my account”.'));
+          } else { alert(t('تعذّر الحذف — حاول مرّةً أخرى.','Could not delete — please try again.')); }
+        });
+      };
       document.getElementById('logoutBtn').onclick=function(){
         /* push a final cloud backup of kids + progress BEFORE signing out */
         var out=false; var go=function(){ if(out) return; out=true; if(auth) auth.signOut(); };
@@ -185,7 +204,7 @@
     card.innerHTML =
       '<div class="logo">🏡</div>'
       +'<h1>'+t('حسابُ العائلة','Family Account')+'</h1>'
-      +'<div class="sub">'+t('سجِّل لِتحفظَ تقدّمَ أطفالِك ومشترياتك على كلِّ أجهزتك','Sign in to save your children\u2019s progress & purchases across all your devices')+'</div>'
+      +'<div class="sub">'+t('سجِّل لِتحفظَ تقدّمَ أطفالِك على كلِّ أجهزتك','Sign in to save your children\u2019s progress across all your devices')+'</div>'
       +'<div class="tabs"><button id="tabLogin" class="'+(!isReg?'active':'')+'">'+t('دخول','Log in')+'</button>'
         +'<button id="tabReg" class="'+(isReg?'active':'')+'">'+t('حساب جديد','Sign up')+'</button></div>'
       +(isReg?(
