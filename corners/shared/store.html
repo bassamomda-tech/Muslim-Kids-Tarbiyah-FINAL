@@ -116,7 +116,6 @@
   <div class="header">
     <a href="../../index.html" class="back-btn"><span class="ar-only">↩️ المدينة</span><span class="en-only">↩️ City</span></a>
     <div style="display:flex;align-items:center;gap:.6rem">
-      <button class="cart-btn" onclick="openCart()" hidden style="display:none">🛒 <span class="ar-only">السلة</span><span class="en-only">Cart</span> <span class="cart-count" id="cartCount">0</span></button>
       <button class="auth-btn" id="authBtn" onclick="onAuthBtn()">👤 <span id="authLabel"><span class="ar-only">دخول</span><span class="en-only">Login</span></span></button>
       <div class="lang"><button data-lang="en">EN</button><button data-lang="ar" class="active">عربي</button></div>
     </div>
@@ -152,36 +151,6 @@
 
   <div class="toast" id="toast"></div>
 
-  <div class="cart-ov" id="cartOv" onclick="if(event.target===this)closeCart()">
-    <div class="cart-card">
-      <h2><span><span class="ar-only">🛒 سلّة الدعم</span><span class="en-only">🛒 Support Cart</span></span><button class="x" onclick="closeCart()">✕</button></h2>
-      <div id="cartList"></div>
-      <div class="cart-pay">
-        <p class="cart-note"><span class="ar-only">راجِع موادّك المختارة، ثمّ أكمِل الدعمَ عبر الزرّ الآمن أدناه. بعد الدفعِ تُفتَح الموادّ المميّزة.</span><span class="en-only">Review your selected materials, then complete your support via the secure button below. Premium materials unlock after payment.</span></p>
-        <div style="display:flex;align-items:center;justify-content:space-between;font-weight:900;font-size:1.05rem;margin:.2rem 0 .9rem"><span><span class="ar-only">الإجمالي</span><span class="en-only">Total</span> <span style="color:var(--muted);font-weight:600;font-size:.78rem">(£5 × <span class="ar-only">حزمة</span><span class="en-only">bundle</span>)</span></span><b id="cartTotal" style="color:var(--gold-lt)">£0.00</b></div>
-        <div id="cartDisc" style="display:none;background:rgba(31,138,91,.16);border:1px solid rgba(31,138,91,.5);color:#a8f0c4;border-radius:.7rem;padding:.5rem .7rem;font-weight:800;font-size:.84rem;margin:-.4rem 0 .9rem;text-align:center">🎁 <span class="ar-only">خصمُ الحزمة الكاملة — كلُّ الأركان بـ £٢٠ (١٠٠٠ جنيه) بدلاً من £٥٥</span><span class="en-only">Full-bundle discount — all corners for £20 (1000 EGP) instead of £55</span></div>
-        <div id="authHint" class="cart-note" style="margin:.2rem 0 .8rem"></div>
-        <div id="paypal-btns"></div>
-        <div class="pay-or"><span><span class="ar-only">أو</span><span class="en-only">or</span></span></div>
-        <div class="vfcash">
-          <div class="vfcash-h">💳 <span class="ar-only">فودافون كاش أو إنستاباي</span><span class="en-only">Vodafone Cash or InstaPay</span></div>
-          <p class="cart-note" style="margin:.1rem 0 .5rem">
-            <span class="ar-only">حوِّل المبلغ (<b id="vfTotalAr">٥ جنيه</b>) على الرقم التالي عبر <b>فودافون كاش</b> أو <b>إنستاباي</b>، ثم أرسِل صورة الإيصال لتفعيل موادّك:</span>
-            <span class="en-only">Transfer the amount (<b id="vfTotalEn">£5</b>) to the number below via <b>Vodafone Cash</b> or <b>InstaPay</b>, then send the receipt screenshot to unlock your materials:</span>
-          </p>
-          <div class="vfcash-num">
-            <span class="vf-n" id="vfNum">01066324179</span>
-            <button type="button" class="vf-copy" onclick="copyVf()"><span class="ar-only">نسخ</span><span class="en-only">Copy</span></button>
-          </div>
-          <div class="vf-send">
-            <a class="vf-wa" id="vfWa" href="https://wa.me/447543774533" target="_blank" rel="noopener">💬 <span class="ar-only">إيصال عبر واتساب</span><span class="en-only">Receipt via WhatsApp</span></a>
-            <a class="vf-fb" id="vfFb" href="https://www.facebook.com/share/1Ae3VyssLb/?mibextid=wwXIfr" target="_blank" rel="noopener">📘 <span class="ar-only">إيصال عبر فيسبوك</span><span class="en-only">Receipt via Facebook</span></a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <div class="cart-ov" id="authOv" onclick="if(event.target===this)closeAuth()">
     <div class="cart-card" style="max-width:380px">
       <h2><span><span class="ar-only">👤 الحساب</span><span class="en-only">👤 Account</span></span><button class="x" onclick="closeAuth()">✕</button></h2>
@@ -192,7 +161,7 @@
       <input id="authEmail" class="auth-field" type="email" autocomplete="email" placeholder="Email">
       <input id="authPw" class="auth-field" type="password" autocomplete="current-password" placeholder="Password">
       <button class="auth-submit" id="authSubmitBtn" onclick="authSubmit()"><span class="ar-only">دخول</span><span class="en-only">Login</span></button>
-      <p class="cart-note" style="text-align:center;margin-top:.8rem"><span class="ar-only">يحفظ مشترياتِك ويفتحها على كلِّ أجهزتك.</span><span class="en-only">Saves your purchases and unlocks them on all your devices.</span></p>
+      <p class="cart-note" style="text-align:center;margin-top:.8rem"><span class="ar-only">كلُّ ما في المكتبة مجّاني، والحسابُ اختياري.</span><span class="en-only">Everything in the library is free; an account is optional.</span></p>
     </div>
   </div>
 
@@ -200,7 +169,6 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
 <script src="../shared/firebase-config.js"></script>
-<script src="https://www.paypal.com/sdk/js?client-id=AdDKk6Oh6nL0fOQdXMGj_ca2Hb3GG3VZcXAJ5XnaYZAODhx_uuZsgyBBE8O8u7StIGVZ6ZQfp3KEycUd&disable-funding=venmo&currency=GBP"></script>
 
   <div class="print-ov" id="printOv" onclick="if(event.target===this)closePrint()">
     <div class="print-tools">
@@ -377,10 +345,10 @@
     document.getElementById('itemGrid').innerHTML = ITEMS.map(function(it){
       var tag = it.kind==='free'
         ? '<span class="it-tag free">'+(ar?'مجّاني':'Free')+'</span>'
-        : '<span class="it-tag supp">'+(ar?'دعم':'Support')+'</span>';
+        : '';
       var btn = it.kind==='free'
         ? '<button class="it-btn get" onclick="doAction(\''+it.action+'\',\''+it.id+'\')">'+(ar?'⬇ تحميل / طباعة':'⬇ Download / Print')+'</button>'
-        : '<div class="it-price">'+txo(it.price)+'</div><button class="it-btn supp" onclick="addToCart(\''+it.id+'\')">'+(ar?'🛒 أضِف إلى السلة':'🛒 Add to cart')+'</button>';
+        : '';
       return '<div class="item">'+tag+'<div class="it-ic">'+it.icon+'</div>'
         +'<div class="it-t">'+txo(it.t)+'</div><div class="it-d">'+txo(it.d)+'</div>'+btn+'</div>';
     }).join('');
@@ -408,12 +376,12 @@
         ? '<span class="it-tag" style="background:rgba(255,255,255,.07);color:var(--muted)">'+(ar?'قريباً':'Soon')+'</span>'
         : owned
           ? '<span class="it-tag free">'+(ar?'مجّاني':'Free')+'</span>'
-          : '<span class="it-tag supp">£5</span>';
+          : '';
       var foot = (n===0)
         ? '<div class="bundle-owned" style="color:var(--muted)">'+(ar?'تُضافُ كتبُ هذا الركن قريباً بإذن الله':'Books for this corner are coming soon')+'</div>'
         : owned
           ? '<div class="bundle-owned">'+(ar?'✓ مجّانية — افتح أيَّ كتابٍ وحمِّله':'✓ Free — open & download any book')+'</div>'
-          : '<button class="it-btn supp" onclick="addToCart(\''+bundleId+'\')">🛒 '+(ar?'أضِف الحزمة — £٥':'Add bundle — £5')+'</button>';
+          : '';
       return '<div class="item bundle">'+tag
         +'<div class="it-ic">'+g.icon+'</div>'
         +'<div class="it-t">'+txo(g.grp)+'</div>'
@@ -438,17 +406,10 @@
 
   function doAction(action,id){
     if(action==='downloads'){ location.href='downloads.html?lang='+lang; return; }
-    if(action==='supp'){ supportFor(id); return; }
     if(action==='pguide'){ location.href='../../parents-guide/index.html?lang='+lang; return; }
     if(action==='plans'){ printPlans(); return; }
     if(action==='weekly'){ printWeekly(); return; }
   }
-  function supportFor(id){
-    // PayPal donate to the owner's account; item name carries what is being unlocked.
-    var url='https://www.paypal.com/donate/?business=bassamomda91@gmail.com&currency_code=USD&no_recurring=1&item_name='+encodeURIComponent('Unlock: '+id);
-    window.open(url,'_blank','noopener');
-  }
-
   function printPlans(){
     var ar=lang==='ar';
     var P=window.PARENTS_PROGRAMS||[];
@@ -486,15 +447,13 @@
   }
   // ---- Firebase Auth + Firestore (login / register / per-account unlocks) ----
   var auth=null, db=null, currentUser=null, authMode='login';
-  var PAID=[]; try{ PAID=JSON.parse(localStorage.getItem('mkPaid'))||[]; }catch(e){ PAID=[]; }
-  function savePaidLocal(){ try{localStorage.setItem('mkPaid',JSON.stringify(PAID));}catch(e){} }
   function isPaid(id){ return true; } // everything on the site is free
   function initFirebase(){
     if(!window.firebase||!window.firebaseConfig){ return; }
     try{
       firebase.initializeApp(window.firebaseConfig);
       auth=firebase.auth(); db=firebase.firestore();
-      auth.onAuthStateChanged(function(u){ currentUser=u; updateAuthUI(); if(u){ loadUnlocks(); } });
+      auth.onAuthStateChanged(function(u){ currentUser=u; updateAuthUI(); });
     }catch(e){}
   }
   function updateAuthUI(){
@@ -547,114 +506,9 @@
       default:                          return ar?'تعذّر تسجيل الدخول — حاول مرة أخرى':'Couldn\u2019t sign in — please try again';
     }
   }
-  var ADMIN_EMAILS=['bassamomda91@gmail.com']; // owner accounts: full access to every paid item
-  function isAdmin(){ return !!(currentUser && ADMIN_EMAILS.indexOf((currentUser.email||'').toLowerCase())>=0); }
-  function grantAllToAdmin(){
-    if(!isAdmin()) return false;
-    bundleIdsAll().forEach(function(id){ if(PAID.indexOf(id)<0) PAID.push(id); });
-    savePaidLocal(); saveUnlocks();
-    return true;
-  }
-  function loadUnlocks(){
-    if(!db||!currentUser) return;
-    if(isAdmin()){ grantAllToAdmin(); render(); return; } // owner sees everything, no purchase needed
-    db.collection('users').doc(currentUser.uid).get().then(function(d){
-      var server=(d.exists&&d.data().unlocks)||[];
-      var merged=[]; server.concat(PAID).forEach(function(x){ if(merged.indexOf(x)<0) merged.push(x); });
-      var changed = merged.length!==server.length;
-      PAID=merged; savePaidLocal();
-      if(changed) saveUnlocks();
-      render();
-    }).catch(function(){});
-  }
-  function saveUnlocks(){
-    if(!db||!currentUser) return;
-    db.collection('users').doc(currentUser.uid).set({unlocks:PAID,email:currentUser.email||'',updated:Date.now()},{merge:true}).catch(function(){});
-  }
-  function grantPaid(ids){
-    ids.forEach(function(id){ if(PAID.indexOf(id)<0) PAID.push(id); });
-    savePaidLocal();
-    if(currentUser) saveUnlocks();
-    render();
-  }
-  var CART=[]; var REG={}; var ppRendered=false;
-  try{ CART=JSON.parse(localStorage.getItem('mkCart'))||[]; }catch(e){ CART=[]; }
-  function saveCart(){ try{localStorage.setItem('mkCart',JSON.stringify(CART));}catch(e){} }
-  function addToCart(id){ if(CART.indexOf(id)<0){ CART.push(id); saveCart(); } updateCartUI(); toast(lang==='ar'?'أُضيف إلى السلة ✓':'Added to cart ✓'); }
-  function removeFromCart(id){ var i=CART.indexOf(id); if(i>=0){ CART.splice(i,1); saveCart(); } updateCartUI(); renderCart(); }
-  function updateCartUI(){ var c=document.getElementById('cartCount'); if(c) c.textContent=CART.length; }
-  function renderCart(){
-    var ar=lang==='ar', box=document.getElementById('cartList');
-    updateTotal();
-    if(!CART.length){ box.innerHTML='<p style="color:var(--muted);text-align:center;padding:1rem 0">'+(ar?'سلّتك فارغة':'Your cart is empty')+'</p>'; return; }
-    box.innerHTML=CART.map(function(id){
-      var t=REG[id]?txo(REG[id]):id;
-      return '<div class="cart-row"><span>'+t+'</span><button onclick="removeFromCart(\''+id+'\')" aria-label="remove">✕</button></div>';
-    }).join('');
-  }
-  function openCart(){ renderCart(); updateAuthHint(); document.getElementById('cartOv').classList.add('open'); renderPaypal(); }
-  function updateAuthHint(){
-    var h=document.getElementById('authHint'); if(!h) return; var ar=lang==='ar';
-    h.innerHTML = currentUser
-      ? (ar?'✓ مسجّلٌ الدخول — ستُحفَظ مشترياتُك وتُفتَح على كلِّ أجهزتك.':'✓ Signed in — your purchases will be saved and unlocked on all devices.')
-      : (ar?'💡 <a href="#" onclick="closeCart();openAuth();return false" style="color:var(--gold-lt);font-weight:800">سجِّل الدخول</a> لحفظِ مشترياتك على كلِّ أجهزتك.':'💡 <a href="#" onclick="closeCart();openAuth();return false" style="color:var(--gold-lt);font-weight:800">Log in</a> to save your purchases across devices.');
-  }
-  function closeCart(){ document.getElementById('cartOv').classList.remove('open'); }
-  function bundleIdsAll(){ var a=[]; for(var i=0;i<BOOKS.length;i++) a.push('bundle'+i); return a; }
-  function cartTotal(){
-    var bundles=0, others=0;
-    CART.forEach(function(id){ if(/^bundle\d+$/.test(id)) bundles++; else others++; });
-    var bundlesPrice = (bundles===BOOKS.length && BOOKS.length>0) ? 20 : bundles*5;
-    return bundlesPrice + others*5;
-  }
-  function allBundlesInCart(){
-    var have=bundleIdsAll().filter(function(id){ return CART.indexOf(id)>=0; }).length;
-    return BOOKS.length>0 && have===BOOKS.length;
-  }
-  function addAllBundles(){
-    bundleIdsAll().forEach(function(id){ if(!isPaid(id) && CART.indexOf(id)<0) CART.push(id); });
-    saveCart(); updateCartUI(); renderCart(); openCart();
-    toast(lang==='ar'?'أُضيفت كل الحزم — خصم! ✓':'All bundles added — discount! ✓');
-  }
-  function updateTotal(){
-    var e=document.getElementById('cartTotal'); if(e) e.textContent='£'+cartTotal().toFixed(2);
-    var egp=Math.round(cartTotal()*50);
-    var va=document.getElementById('vfTotalAr'); if(va) va.textContent=egp.toLocaleString('ar-EG')+' جنيه';
-    var ve=document.getElementById('vfTotalEn'); if(ve) ve.textContent='£'+cartTotal().toFixed(2)+' (~'+egp+' EGP)';
-    var dc=document.getElementById('cartDisc');
-    if(dc){ dc.style.display = allBundlesInCart() ? 'block' : 'none'; }
-  }
-  function copyVf(){
-    var num='01066324179';
-    if(navigator.clipboard){ navigator.clipboard.writeText(num); }
-    toast(lang==='ar'?'تم نسخ الرقم ✓':'Number copied ✓');
-  }
-  function renderPaypal(){
-    if(ppRendered) return;
-    if(!window.paypal||!paypal.Buttons){ setTimeout(renderPaypal,300); return; }
-    paypal.Buttons({
-      style:{ layout:'vertical', color:'gold', shape:'pill', label:'paypal' },
-      onClick:function(data,actions){ if(!CART.length){ toast(lang==='ar'?'سلّتك فارغة':'Your cart is empty'); return actions.reject(); } return actions.resolve(); },
-      createOrder:function(data,actions){
-        return actions.order.create({ purchase_units:[{
-          amount:{ currency_code:'GBP', value:cartTotal().toFixed(2) },
-          description: allBundlesInCart() ? 'All corner bundles (discount)' : (CART.length+' item(s)')
-        }] });
-      },
-      onApprove:function(data,actions){ return actions.order.capture().then(function(){ grantPaid(CART.slice()); CART=[]; saveCart(); updateCartUI(); renderCart(); updateAuthHint(); toast(lang==='ar'?'تمّ الدفع، جزاك الله خيرًا ✓':'Payment complete — JazakAllah khayr ✓'); }); }
-    }).render('#paypal-btns');
-    ppRendered=true;
-  }
+  var REG={};
   applyLang();
-  updateCartUI();
   initFirebase();
-  // Returning from a book preview with ?add=<bid> re-adds that book to the cart.
-  (function(){
-    try{
-      var add=new URLSearchParams(location.search).get('add');
-      if(add && !isPaid(add)){ addToCart(add); openCart(); }
-    }catch(e){}
-  })();
 </script>
 <script defer src="../shared/nav-fix.js"></script>
 <script src="mk-citynav.js"></script>

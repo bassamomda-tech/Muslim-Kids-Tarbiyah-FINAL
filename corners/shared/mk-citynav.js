@@ -4,6 +4,8 @@
    Load on any non-city page:  <script src="…/shared/mk-citynav.js"></script> */
 (function () {
   if (window.__mkCityNav) return; window.__mkCityNav = true;
+  /* inside the store app (Android TWA / installed PWA) the donation page is hidden */
+  (function(){try{if((document.referrer||'').indexOf('android-app://')===0)sessionStorage.setItem('mkApp','1');window.MK_IN_APP=sessionStorage.getItem('mkApp')==='1'||matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;}catch(e){window.MK_IN_APP=false;}})();
 
   function lang() { return (window.MK && MK.lang && MK.lang()) || localStorage.getItem('bunyanLang') || 'ar'; }
   function ar() { return lang() === 'ar'; }
@@ -63,7 +65,7 @@
       corners.map(function (c) { return row(c.icon, A ? c.name.ar : c.name.en, ROOT + c.base); }).join('');
     document.getElementById('mkcnSections').innerHTML =
       '<div class="mkcn-lbl">' + (A ? 'الأقسام' : 'Sections') + '</div>' +
-      SECTIONS.map(function (s) { return row(s.icon, A ? s.ar : s.en, ROOT + s.href, s.href.indexOf('community.html') >= 0); }).join('');
+      SECTIONS.filter(function (s) { return !(window.MK_IN_APP && s.href.indexOf('support.html') >= 0); }).map(function (s) { return row(s.icon, A ? s.ar : s.en, ROOT + s.href, s.href.indexOf('community.html') >= 0); }).join('');
     if (window.MKNotify) window.MKNotify.refresh();
   }
 
