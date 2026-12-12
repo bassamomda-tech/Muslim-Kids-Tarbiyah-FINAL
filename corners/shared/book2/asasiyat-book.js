@@ -17,7 +17,7 @@
   function pg(cls, html, o) { o = o || {}; pages.push({ cls: cls, html: html, part: o.part, nonum: o.nonum, run: o.run, anchor: o.anchor }); }
   function img(file, h) {
     if (!file) return '';
-    return '<div class="pic" style="height:' + h + 'mm"><img src="' + ART + file + '" alt="" onerror="this.parentNode.classList.add(\'ph\');this.parentNode.innerHTML=\'صورةٌ قادمة<br><code>' + file + '</code>\'"></div>';
+    return '<div class="pic"><img src="' + ART + file + '" alt="" onerror="this.parentNode.classList.add(\'ph\');this.parentNode.innerHTML=\'صورةٌ قادمة<br><code>' + file + '</code>\'"></div>';
   }
   function qtext(q) {
     var s = Q[q.s]; if (!s) return '';
@@ -142,8 +142,15 @@
     [].forEach.call(document.querySelectorAll('.pg.lesson'), function (s) {
       var lc = s.querySelector('.lc'), pic = lc.querySelector('.pic'), f = 1;
       function over() { return lc.scrollHeight > lc.clientHeight + 1; }
+      /* the picture is never cropped: it keeps its own shape, starts at full width,
+         and shrinks (width and height together) only as far as the text needs */
+      var W = lc.clientWidth, im = pic && pic.querySelector('img'), r = 0.75, h;
+      if (im && im.naturalWidth) r = im.naturalHeight / im.naturalWidth;
+      function set(x) { h = x; pic.style.height = h + 'px'; pic.style.width = (h / r) + 'px'; }
+      if (pic) { set(W * r); while (over() && h > W * r * 0.62) set(h - 6); }
+      while (over() && f > 0.8) { f -= 0.03; s.style.setProperty('--fs', f.toFixed(2)); }
+      if (pic) while (over() && h > 150) set(h - 6);
       while (over() && f > 0.74) { f -= 0.03; s.style.setProperty('--fs', f.toFixed(2)); }
-      if (pic) { var h = parseFloat(pic.style.height); while (over() && h > 40) { h -= 4; pic.style.height = h + 'mm'; } }
     });
     /* answers longer than one page continue on the next page */
     var pa = document.querySelector('.pg.ans');
