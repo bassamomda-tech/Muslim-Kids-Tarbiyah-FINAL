@@ -54,6 +54,27 @@
   .bk-act.pv{background:rgba(255,255,255,.08);color:var(--ink)}
   .bundle-owned{margin-top:.3rem;text-align:center;color:#a8f0c4;font-weight:800;font-size:.85rem}
 
+  /* library shelf */
+  .chips{display:flex;gap:.5rem;overflow-x:auto;padding:.3rem .1rem .8rem;margin:0 -.2rem;scrollbar-width:none;position:sticky;top:3.6rem;z-index:5;background:linear-gradient(var(--bg1),rgba(8,30,54,.92))}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1.5px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);border-radius:2rem;padding:.5rem 1.05rem;font-weight:800;font-family:inherit;font-size:.9rem;cursor:pointer;white-space:nowrap}
+  .chip.on{background:var(--gold);color:#10243d;border-color:var(--gold)}
+  .shelf-h{display:flex;align-items:center;gap:.5rem;margin:1.6rem 0 .8rem;font-size:1.15rem;font-weight:900;color:var(--gold-lt)}
+  .shelf-h .n{font-size:.78rem;color:var(--muted);font-weight:700}
+  .shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem}
+  @media(max-width:520px){.shelf{grid-template-columns:1fr 1fr;gap:.7rem}}
+  .bk{background:#FBF6EA;color:#3a2a14;border:1.5px solid #eadcbc;border-radius:1.1rem;padding:.7rem;display:flex;flex-direction:column;gap:.55rem;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+  .bk-cv{position:relative;aspect-ratio:794/1123;border-radius:.5rem;overflow:hidden;background:#efe6d0;border:1px solid #e2d3ad;cursor:pointer;box-shadow:3px 4px 0 #e2d3ad}
+  .bk-cv img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;display:block}
+  .bk-cv .ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;padding:.8rem;text-align:center;background:linear-gradient(160deg,#123a5e,#0b2742);color:var(--gold-lt);font-weight:900;font-size:.95rem;line-height:1.5}
+  .bk-cv .ph b{font-size:2.6rem}
+  .bk-new{position:absolute;z-index:2;top:.45rem;inset-inline-start:.45rem;background:#7a1f24;color:#fff;font-size:.68rem;font-weight:800;border-radius:1rem;padding:.15rem .55rem}
+  .bk-t{font-weight:800;font-size:.92rem;line-height:1.55;text-align:center;flex:1}
+  .bk-bt{display:flex;gap:.4rem;border-top:1px solid #eadcbc;padding-top:.55rem}
+  .bk-bt button{border-radius:.7rem;font-family:inherit;font-weight:800;cursor:pointer;font-size:.86rem;padding:.5rem .4rem}
+  .bk-read{flex:1;background:#7a1f24;color:#fff;border:none}
+  .bk-dl{flex:0 0 2.6rem;background:#fff;color:#7a1f24;border:1.5px solid #e2d3ad}
+  .soon{background:rgba(255,255,255,.05);border:1.5px dashed var(--line);border-radius:1.1rem;padding:1.4rem;text-align:center;color:var(--muted);font-weight:800}
   .ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:.5rem}
   .way{background:var(--card);border:1.5px solid var(--line);border-radius:1.3rem;padding:1.3rem;text-align:center}
   .way .w-ic{font-size:2.2rem}
@@ -196,25 +217,10 @@
   var PG='../../parents-guide/';
   // one bundle per corner + the goal journeys (exact corner names). Empty corners stay listed for later.
   var BOOKS=[
-    { grp:{ar:'منارة العقيدة',en:'Faith Minaret'}, icon:'🕋', items:[
-      {t:{ar:'قَصرُ المَلِكِ الواحِد — التوحيد',en:'City of Tawheed'}, p:CB+'Faith Minaret/Tawheed Book.html'},
-      {t:{ar:'جُنودُ النّور — الملائكة',en:'Soldiers of Light'}, p:CB+'Faith Minaret/Malaika Book.html'},
-      {t:{ar:'رِحلةُ البَلاغ — الكتب السماوية',en:'The Revealed Books'}, p:CB+'Faith Minaret/Kutub Book.html'},
-      {t:{ar:'سِلسِلةُ الأمان بالله',en:'The Chain of Security with Allah'}, p:CB+'Faith Minaret/Aman Book.html'},
-      {t:{ar:'رِحلةُ العُبور — الآخرة',en:'Journey of the Crossing'}, p:CB+'Faith Minaret/Akhira Book.html'},
-      {t:{ar:'سِرُّ التَّقدير — القَدَر',en:'The Secret of the Decree'}, p:CB+'Faith Minaret/Qadar Book.html'},
-      {t:{ar:'مُختبرُ كشفِ الحقائق',en:'The Truth-Revealing Lab'}, p:CB+'Faith Minaret/Lab Book.html'},
-      {t:{ar:'كيف عَرَفْنا الله؟',en:'How We Knew Allah'}, p:CB+'Faith Minaret/Maarifa Book.html'},
-      {t:{ar:'رِحلةُ الأبطال — الثبات',en:'Journey of the Heroes'}, p:CB+'Faith Minaret/Thabat Book.html'},
-      {t:{ar:'بدائعُ الخلق',en:'Wonders of Creation'}, p:CB+'Faith Minaret/Wonders of Creation Book Publish.html'},
-      {t:{ar:'أنشطةُ العقيدة — المستوى ١',en:'Aqeeda Activity Book — Level 1'}, p:AB+'Aqeeda Activity Book - Level 1.html'},
-      {t:{ar:'أنشطةُ العقيدة — المستوى ٢',en:'Aqeeda Activity Book — Level 2'}, p:AB+'Aqeeda Activity Book - Level 2.html'},
-      {t:{ar:'أنشطةُ العقيدة — المستوى ٣',en:'Aqeeda Activity Book — Level 3'}, p:AB+'Aqeeda Activity Book - Level 3.html'},
-      {t:{ar:'أنشطةُ العقيدة (إنجليزي) — المستوى ١',en:'Faith Minaret Activity (EN) — Level 1'}, p:AB+'Faith Minaret Activity Book -EN- - Level 1.html'},
-      {t:{ar:'أنشطةُ العقيدة (إنجليزي) — المستوى ٢',en:'Faith Minaret Activity (EN) — Level 2'}, p:AB+'Faith Minaret Activity Book -EN- - Level 2.html'},
-      {t:{ar:'أنشطةُ العقيدة (إنجليزي) — المستوى ٣',en:'Faith Minaret Activity (EN) — Level 3'}, p:AB+'Faith Minaret Activity Book -EN- - Level 3.html'},
-    ]},
+    { grp:{ar:'منارة العقيدة',en:'Faith Minaret'}, icon:'🕋', items:[]},
     { grp:{ar:'واحة العبادة',en:'Worship Oasis'}, icon:'🌙', items:[
+      {t:{ar:'⭐ صلاتي نوري — الدليلُ المصوَّر للصلاة (جديد)',en:'⭐ My Prayer, My Light — the illustrated prayer guide (new)'}, p:CB+'Worship Oasis/Salah Guide Book.html'},
+      {t:{ar:'⭐ ما لا يسعُ الطفلَ المسلمَ جهلُه (جديد)',en:'⭐ What Every Muslim Child Must Know (new)'}, p:CB+'Worship Oasis/Asasiyat Book.html'},
       {t:{ar:'⭐ رحلة الصلاة — ٣٤ قصّة مصوّرة (جديد)',en:'⭐ The Prayer Journey — 34 illustrated stories (new)'}, p:CB+'Worship Oasis/Salah Story Book.html'},
       {t:{ar:'⭐ الصيامُ وكنزُ العطاء — الصيام والزكاة والصدقة (جديد)',en:'⭐ Fasting & the Treasure of Giving (new)'}, p:CB+'Worship Oasis/Fasting Zakah Story Book.html'},
       {t:{ar:'⭐ الرحلةُ الكبرى وخيطُ النور — الحجّ والعمرة والدعاء (جديد)',en:'⭐ The Great Journey — Hajj, Umrah & Du\u2019a (new)'}, p:CB+'Worship Oasis/Hajj Dua Story Book.html'},
@@ -246,18 +252,7 @@
       {t:{ar:'⭐ التابعون والأئمّة (٢): أئمّةُ الهدى (جديد)',en:'⭐ The Successors & Imams (2) (new)'}, p:CB+'Heroes Fortress/Tabiin Story Book 2.html'},
       {t:{ar:'⭐ أبطالُ الفتوح — قادةُ المسلمين (جديد)',en:'⭐ Heroes of the Conquests (new)'}, p:CB+'Heroes Fortress/Heroes Conquests Story Book - Explained.html'},
     ]},
-    { grp:{ar:'النادي الرياضي',en:'Sports Club'}, icon:'🏊', items:[
-      {t:{ar:'سُنَنُ الفِطرة',en:'The Fitrah Sunnahs'}, p:CB+'Sports Club/Fitrah Sunnahs Book.html'},
-      {t:{ar:'الرِّياضةُ والقُوّة',en:'Sport & Strength'}, p:CB+'Sports Club/Sport and Strength Book.html'},
-      {t:{ar:'احذَر هذِهِ الآفات',en:'Beware These Dangers'}, p:CB+'Sports Club/Beware These Dangers Book.html'},
-      {t:{ar:'القُوّةُ والشَّخصيّةُ القِياديّة',en:'Strength & Leadership'}, p:CB+'Sports Club/Strength and Leadership Book.html'},
-      {t:{ar:'أنشطةُ الرياضة — المستوى ١',en:'Sports Club Activity Book — Level 1'}, p:AB+'Sports Club Activity Book - Level 1.html'},
-      {t:{ar:'أنشطةُ الرياضة — المستوى ٢',en:'Sports Club Activity Book — Level 2'}, p:AB+'Sports Club Activity Book - Level 2.html'},
-      {t:{ar:'أنشطةُ الرياضة — المستوى ٣',en:'Sports Club Activity Book — Level 3'}, p:AB+'Sports Club Activity Book - Level 3.html'},
-      {t:{ar:'أنشطةُ الرياضة (إنجليزي) — المستوى ١',en:'Sports Club Activity (EN) — Level 1'}, p:AB+'Sports Club Activity Book -EN- - Level 1.html'},
-      {t:{ar:'أنشطةُ الرياضة (إنجليزي) — المستوى ٢',en:'Sports Club Activity (EN) — Level 2'}, p:AB+'Sports Club Activity Book -EN- - Level 2.html'},
-      {t:{ar:'أنشطةُ الرياضة (إنجليزي) — المستوى ٣',en:'Sports Club Activity (EN) — Level 3'}, p:AB+'Sports Club Activity Book -EN- - Level 3.html'},
-    ]},
+    { grp:{ar:'النادي الرياضي',en:'Sports Club'}, icon:'🏊', items:[]},
     { grp:{ar:'أكاديمية المبدعين',en:"Innovators' Academy"}, icon:'🔭', items:[
       {t:{ar:'⭐ علماءُ المسلمين — منارات العلم (جديد)',en:'⭐ Muslim Scientists (new)'}, p:CB+'Innovators Academy/Muslim Scientists Story Book.html'},
     ]},
@@ -355,40 +350,46 @@
     renderBooks();
   }
 
+  var SHELF='all';
+  function covKey(s){var x=5381;for(var i=0;i<s.length;i++){x=((x<<5)+x+s.charCodeAt(i))>>>0;}return 'c'+x.toString(16);}
+  function cleanT(t){ return t.replace(/^⭐\s*/,'').replace(/\s*\((جديد|new)\)\s*$/,''); }
+  function bookCard(g,b){
+    var ar=lang==='ar', t=txo(b.t), isNew=/\((جديد|new)\)/.test(t);
+    var safe=encodeURI(b.p).replace(/'/g,"%27");
+    var dl=b.pdf?'downloadBook':'printBook';
+    return '<div class="bk"><div class="bk-cv" onclick="openBook(\''+safe+'\')">'
+      +'<div class="ph"><b>'+g.icon+'</b>'+cleanT(t)+'</div>'
+      +'<img loading="lazy" alt="" src="lib-covers/'+covKey(b.p)+'.jpg" onerror="this.remove()">'
+      +(isNew?'<span class="bk-new">'+(ar?'جديد':'New')+'</span>':'')+'</div>'
+      +'<div class="bk-t">'+cleanT(t)+'</div>'
+      +'<div class="bk-bt"><button class="bk-read" onclick="openBook(\''+safe+'\')">📖 '+(ar?'اقرأ':'Read')+'</button>'
+      +'<button class="bk-dl" title="'+(ar?'تحميل / طباعة':'Download / Print')+'" onclick="'+dl+'(\''+safe+'\')">⬇</button></div></div>';
+  }
   function renderBooks(){
     var ar=lang==='ar';
-    document.getElementById('bookGroups').innerHTML = '<div class="grid">'+BOOKS.map(function(g,gi){
-      var bundleId='bundle'+gi; REG[bundleId]=g.grp;
-      var owned=isPaid(bundleId);
+    var chips='<div class="chips"><button class="chip'+(SHELF==='all'?' on':'')+'" onclick="setShelf(\'all\')">'+(ar?'الكل':'All')+'</button>'
+      +BOOKS.map(function(g,gi){return '<button class="chip'+(SHELF===gi?' on':'')+'" onclick="setShelf('+gi+')">'+g.icon+' '+txo(g.grp)+'</button>';}).join('')+'</div>';
+    var body=BOOKS.map(function(g,gi){
+      if(SHELF!=='all'&&SHELF!==gi) return '';
       var n=g.items.length;
-      var rows=g.items.map(function(b,bi){
-        var safe=encodeURI(b.p).replace(/'/g,"%27");
-        var rel=encodeURIComponent(b.p.replace('../../Books/',''));
-        var pbid=bundleId+'_'+bi; REG[pbid]=b.t;
-        var right = owned
-          ? '<button class="bk-act dl" title="'+(ar?'تحميل':'Download')+'" onclick="'+(b.pdf?'downloadBook':'openBook')+'(\''+safe+'\')">⬇</button>'
-          : b.pdf
-            ? '<button class="bk-act pv" title="'+(ar?'معاينة':'Preview')+'" onclick="openBook(\''+safe+'\')">👁️</button>'
-            : '<button class="bk-act pv" title="'+(ar?'معاينة':'Preview')+'" onclick="openPreview(\''+rel+'\',\''+bundleId+'\')">👁️</button>';
-        return '<li class="bk-li"><span class="bk-nm">'+txo(b.t)+'</span>'+right+'</li>';
-      }).join('');
-      var tag = (n===0)
-        ? '<span class="it-tag" style="background:rgba(255,255,255,.07);color:var(--muted)">'+(ar?'قريباً':'Soon')+'</span>'
-        : owned
-          ? '<span class="it-tag free">'+(ar?'مجّاني':'Free')+'</span>'
-          : '';
-      var foot = (n===0)
-        ? '<div class="bundle-owned" style="color:var(--muted)">'+(ar?'تُضافُ كتبُ هذا الركن قريباً بإذن الله':'Books for this corner are coming soon')+'</div>'
-        : owned
-          ? '<div class="bundle-owned">'+(ar?'✓ مجّانية — افتح أيَّ كتابٍ وحمِّله':'✓ Free — open & download any book')+'</div>'
-          : '';
-      return '<div class="item bundle">'+tag
-        +'<div class="it-ic">'+g.icon+'</div>'
-        +'<div class="it-t">'+txo(g.grp)+'</div>'
-        +'<div class="bundle-meta">'+(n===0?(ar?'لا كتبَ بعد':'No books yet'):(ar?(n+' كتب في الحزمة'):(n+(n===1?' book':' books')+' in this bundle')))+'</div>'
-        +'<ul class="bk-ul">'+rows+'</ul>'
-        +foot+'</div>';
-    }).join('')+'</div>';
+      var head='<div class="shelf-h">'+g.icon+' '+txo(g.grp)+' <span class="n">'+(n?(ar?n+' كتاب':n+(n===1?' book':' books')):'')+'</span></div>';
+      if(!n) return head+'<div class="soon">'+(ar?'⏳ كتبُ هذا الركن الجديدة قريباً بإذن الله':'⏳ New books for this corner are coming soon')+'</div>';
+      return head+'<div class="shelf">'+g.items.map(function(b){return bookCard(g,b);}).join('')+'</div>';
+    }).join('');
+    document.getElementById('bookGroups').innerHTML=chips+body;
+  }
+  function setShelf(v){ SHELF=v; renderBooks(); var c=document.querySelector('.chip.on'); if(c&&c.scrollIntoView) c.scrollIntoView({inline:'center',block:'nearest'}); }
+  // open the book and, once it has finished laying out, show the print dialog (Save as PDF)
+  function printBook(p){
+    var w=window.open(p,'_blank'); if(!w){ openBook(p); return; }
+    var tries=0, t=setInterval(function(){
+      tries++;
+      try{
+        var d=w.document, ready=d&&d.readyState==='complete'&&(w.BOOK_READY||!d.querySelector('script[src*="book2"]'));
+        if(ready||tries>90){ clearInterval(t); setTimeout(function(){ try{ w.focus(); w.print(); }catch(e){} },800); }
+      }catch(e){ clearInterval(t); }
+    },500);
+    toast(lang==='ar'?'جارٍ تجهيز الكتاب للطباعة… اختر «حفظ PDF»':'Preparing the book… choose “Save as PDF”');
   }
   function openBook(p){ window.open(p,'_blank','noopener'); }
   // Force a real download (used for owned PDFs, which otherwise just preview in-tab).
