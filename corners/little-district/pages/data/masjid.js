@@ -36,7 +36,7 @@ window.HOUSES.masjid = {
       { icon:'📖', color:'#2E7D32', title:{ar:'تِلاوَةُ القُرآن', en:'Reciting Quran'},
         body:{ar:'المَسجِدُ أَفضَلُ مَكانٍ لِتِلاوَةِ القُرآنِ وحِفظِه. كانَ الصَّحابَةُ يَجلِسونَ فيه حِلَقاً لِتَعَلُّمِ كِتابِ الله.', en:'The masjid is the best place to recite and memorize Quran. The Companions used to sit in circles there to learn Allah\'s Book.'} },
       { icon:'🌙', color:'#00897B', title:{ar:'صَلاةُ الجُمُعَة', en:'Friday prayer'},
-        body:{ar:'يَومُ الجُمُعَةِ سَيِّدُ الأيَّام، وصَلاتُها فَريضَةٌ على كُلِّ مُسلِمٍ بالِغ. تَجتَمِعُ فيها الأُمَّةُ كالجَسَدِ الواحِد.', en:'Friday is the master of days, and its prayer is obligatory on every adult Muslim. The ummah gathers in it like one body.'} },
+        body:{ar:'يَومُ الجُمُعَةِ سَيِّدُ الأيَّام، وصَلاتُها فَريضَةٌ على كُلِّ مُسلِمٍ ذَكَرٍ بالِغٍ مُقيم. تَجتَمِعُ فيها الأُمَّةُ كالجَسَدِ الواحِد.', en:'Friday is the master of days, and its prayer is obligatory on every adult resident Muslim man. The ummah gathers in it like one body.'} },
       { icon:'🤲', color:'#43A047', title:{ar:'الدُّعاءُ والذِّكر', en:'Supplication and remembrance'},
         body:{ar:'المَسجِدُ مَكانُ رَفعِ الأَيدي إلى الله. والجُلوسُ فيه ذِكراً انتِظاراً للصَّلاةِ كالصَّلاةِ نَفسِها في الأَجر.', en:'The masjid is the place of raising hands to Allah. Sitting in it in remembrance while awaiting prayer carries the reward of prayer itself.'} },
       { icon:'🎓', color:'#388E3C', title:{ar:'حِلَقُ العِلم', en:'Knowledge circles'},
