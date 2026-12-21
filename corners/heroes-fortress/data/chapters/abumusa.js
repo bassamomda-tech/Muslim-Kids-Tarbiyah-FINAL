@@ -29,7 +29,7 @@ HISN.chapters.abumusa = {
  },
  "knowledge": {
   "didYouKnow": {
-   "ar": "علّمَ النبيُّ ﷺ أبا موسى كنزاً من كنوزِ الجنّة، فقال له: «قل: لا حولَ ولا قوّةَ إلا بالله» — رواه البخاري ومسلم.",
+   "ar": "علّمَ النبيُّ ﷺ أبا موسى كنزاً من كنوزِ الجنّة، فقال له: «قل: لا حولَ ولا قوّةَ إلا بالله» — رواه البخاري (٤٢٠٥) ومسلم (٢٧٠٤).",
    "en": "The Prophet ﷺ taught Abu Musa a treasure from the treasures of Paradise, saying: \"Say: La hawla wa la quwwata illa billah (there is no power nor strength except through Allah)\" — narrated by al-Bukhari and Muslim."
   },
   "who": {

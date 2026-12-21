@@ -117,7 +117,7 @@
       أي <strong>${rounds}</strong> سُبحةً كاملة (٣٣).</div>
       <div style="margin-top:var(--s-2); color:var(--muted); font-size:13px;">بمعدّل ${pace} ذِكر/ثانية</div>
       <div style="margin-top:var(--s-3); padding:10px; background:var(--bg-soft); border-radius:8px; font-size:13px;">
-        «كلمتان خفيفتان على اللسان، ثقيلتان في الميزان: سبحان الله وبحمده، سبحان الله العظيم» — متفق عليه (صحيح).
+        «كلمتان خفيفتان على اللسان، ثقيلتان في الميزان: سبحان الله وبحمده، سبحان الله العظيم» — متفق عليه (البخاري ٦٤٠٦، ومسلم ٢٦٩٤) (صحيح).
       </div>`;
     setTimeout(() => Modal.open("win-modal"), 450);
   }

@@ -691,7 +691,7 @@ HISN_STORIES.ibnmasud = [
     "scene": "scales",
     "character": "⚖️",
     "text": {
-     "ar": "وهذا المعنى جاءَ في القرآنِ والسنّة. قالَ اللهُ تعالى: <b>﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا لَا يَسْخَرْ قَوْمٌ مِّن قَوْمٍ عَسَىٰ أَن يَكُونُوا خَيْرًا مِّنْهُمْ ﴾</b>. وقالَ النبيُّ ﷺ: <b>«إنّ اللهَ لا ينظرُ إلى صورِكم وأموالِكم، ولكن ينظرُ إلى قلوبِكم وأعمالِكم»</b> (رواه مسلم).<br><br>فما الذي جعلَ ساقَي ابنِ مسعودٍ ثقيلتين؟ إنّها الأعمال: مشى بهما إلى الكعبةِ ليجهرَ بالقرآنِ أوّلَ مرّة، وسعى بهما في خدمةِ النبيِّ ﷺ، ووقفَ بهما في الصلاةِ الطويلة، وخرجَ بهما مع النبيِّ ﷺ في <b>بدرٍ</b> وما بعدَها.",
+     "ar": "وهذا المعنى جاءَ في القرآنِ والسنّة. قالَ اللهُ تعالى: <b>﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا لَا يَسْخَرْ قَوْمٌ مِّن قَوْمٍ عَسَىٰ أَن يَكُونُوا خَيْرًا مِّنْهُمْ ﴾</b>. وقالَ النبيُّ ﷺ: <b>«إنّ اللهَ لا ينظرُ إلى صورِكم وأموالِكم، ولكن ينظرُ إلى قلوبِكم وأعمالِكم»</b> (رواه مسلم (٢٥٦٤)).<br><br>فما الذي جعلَ ساقَي ابنِ مسعودٍ ثقيلتين؟ إنّها الأعمال: مشى بهما إلى الكعبةِ ليجهرَ بالقرآنِ أوّلَ مرّة، وسعى بهما في خدمةِ النبيِّ ﷺ، ووقفَ بهما في الصلاةِ الطويلة، وخرجَ بهما مع النبيِّ ﷺ في <b>بدرٍ</b> وما بعدَها.",
      "en": "This meaning comes in the Quran and the Sunnah. Allah says: <b>﴿ “O you who believe, let not a people ridicule another people; perhaps they may be better than them” ﴾</b>. And the Prophet ﷺ said: <b>“Allah does not look at your appearance or your wealth, but He looks at your hearts and your deeds”</b> (Muslim).<br><br>So what made Ibn Mas‘ud’s legs so heavy? His deeds: with them he walked to the Kaaba to recite the Quran aloud for the first time, he hurried in serving the Prophet ﷺ, he stood in long prayers, and he went out with the Prophet ﷺ to <b>Badr</b> and the battles after it."
     }
    },

@@ -14,7 +14,7 @@ HISN.chapters.jabbar = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'كلمةُ «الجَبْر» تعني <b>إصلاحَ الكسر</b>؛ يقولون: جَبَرَ الطبيبُ العظمَ المكسور. واللهُ «الجبّارُ» يَجبُرُ الضعيفَ والحزين! أمّا الكبرياءُ فهي <b>رداءُ اللهِ وحدَه</b>؛ قال اللهُ في الحديثِ القدسيّ: <b>«الكبرياءُ ردائي، والعظمةُ إزاري، فمَن نازعني واحداً منهما قذفتُه في النار»</b> (رواه أبو داود وابن ماجه، وأصلُه في مسلم).',
+      ar: 'كلمةُ «الجَبْر» تعني <b>إصلاحَ الكسر</b>؛ يقولون: جَبَرَ الطبيبُ العظمَ المكسور. واللهُ «الجبّارُ» يَجبُرُ الضعيفَ والحزين! أمّا الكبرياءُ فهي <b>رداءُ اللهِ وحدَه</b>؛ قال اللهُ في الحديثِ القدسيّ: <b>«الكبرياءُ ردائي، والعظمةُ إزاري، فمَن نازعني واحداً منهما قذفتُه في النار»</b> (رواه أبو داود (٤٠٩٠) وابن ماجه (٤١٧٥)، وأصلُه في مسلم).',
       en: 'The word "jabr" means <b>setting what is broken</b>; people say: the doctor set the broken bone. And Allah, "Al-Jabbar", mends the weak and the sad! As for supreme greatness, it is <b>Allah’s garment alone</b>; Allah said in a hadith qudsi: <b>"Pride is My cloak and greatness My garment; whoever contends with Me in either of them, I will cast him into the Fire"</b> (Abu Dawud and Ibn Majah; its origin is in Muslim).',
     },
     who: {
@@ -25,7 +25,7 @@ HISN.chapters.jabbar = {
       { ar: 'اللهُ يَجبُرُ كسرَ القلوبِ الحزينةِ ويُصلِحُ الأحوال.', en: 'Allah mends sad, broken hearts and sets things right.' },
       { ar: 'الجبّارُ هو العالي فوقَ خلقِه، القاهرُ الذي يَنفُذُ أمرُه.', en: 'Al-Jabbar is Most High above His creation, the Subduer whose command is done.' },
       { ar: 'المتكبِّرُ: المتعالي عن كلِّ نقصٍ وسوء، وهذا كمالٌ لله وحدَه.', en: 'Al-Mutakabbir: exalted above every flaw and evil — a perfection for Allah alone.' },
-      { ar: 'قال النبيُّ ﷺ: «ما تواضعَ أحدٌ للهِ إلا رفعَه الله» (رواه مسلم).', en: 'The Prophet ﷺ said: "No one humbles himself for Allah but Allah raises him" (Muslim).' },
+      { ar: 'قال النبيُّ ﷺ: «ما تواضعَ أحدٌ للهِ إلا رفعَه الله» (رواه مسلم (٢٥٨٨)).', en: 'The Prophet ﷺ said: "No one humbles himself for Allah but Allah raises him" (Muslim).' },
       { ar: 'كان النبيُّ ﷺ يَجبُرُ خواطرَ الصغارِ والضعفاء بكلمةٍ طيّبة.', en: 'The Prophet ﷺ comforted children and the weak with a kind word.' },
     ],
     ayah: { ar: '﴿ الْمَلِكُ الْقُدُّوسُ السَّلَامُ الْمُؤْمِنُ الْمُهَيْمِنُ الْعَزِيزُ الْجَبَّارُ الْمُتَكَبِّرُ ﴾', ref: { ar: 'الحشر ٢٣', en: 'Al-Hashr 23' } },

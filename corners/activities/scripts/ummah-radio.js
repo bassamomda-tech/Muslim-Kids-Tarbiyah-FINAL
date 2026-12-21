@@ -17,7 +17,7 @@
     statRead:    { ar: "فقرات أذعتها", en: "Segments aired" },
     sideTitle:   { ar: "كلمة الحقّ", en: "The word of truth" },
     sideQuote:   { ar: "«بلّغوا عنّي ولو آية»", en: "\"Convey from me, even one verse\"" },
-    sideSrc:     { ar: "رواه البخاري", en: "Narrated by al-Bukhari" },
+    sideSrc:     { ar: "رواه البخاري (٣٤٦١)", en: "Narrated by al-Bukhari" },
     tip:         { ar: "الإعلام مسؤولية: انقل الخير والحقّ، وادعُ لإخوانك، وعرّف بقضايا أمتك بأسلوبٍ صادقٍ جميل. الكلمة الطيبة صدقة.", en: "Media is a responsibility: convey good and truth, pray for your brothers, and share your Ummah's causes truthfully and beautifully. A kind word is charity." },
     winEyebrow:  { ar: "انتهت النشرة", en: "Bulletin over" },
     winTitle:    { ar: "أذعتَ نشرة الأمة كاملة!", en: "You aired the whole Ummah bulletin!" },

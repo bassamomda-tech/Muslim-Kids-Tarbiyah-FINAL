@@ -90,7 +90,7 @@ window.HOUSES.ihsan = {
         source: { ar:'[رواه مسلم]', en:'[Muslim]' } },
       { text: { ar:'«في كُلِّ كَبِدٍ رَطبَةٍ أَجرٌ»',
                 en:'"For every living creature there is reward."' },
-        source: { ar:'[رواه البخاري ومسلم]', en:'[Bukhari & Muslim]' } },
+        source: { ar:'[رواه البخاري (٢٣٦٣) ومسلم (٢٢٤٤)]', en:'[Bukhari & Muslim]' } },
     ],
     benefits: [
       { ar:'🌸 مَحَبَّةُ اللهِ — «إنَّ اللهَ يُحِبُّ المُحسِنين»',  en:'🌸 Allah\u2019s love — "Allah loves those who do ihsan"' },

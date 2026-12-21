@@ -14,7 +14,7 @@ window.HOUSES.permission = {
   knowledge: {
     didYouKnow: {
       title: { ar:'هل تَعلَمُ لِماذا شَرَعَ اللهُ الاستِئذان؟', en:'Did you know why Allah ordained seeking permission?' },
-      sub:   { ar:'«إنَّما جُعِلَ الاستِئذانُ مِن أَجلِ البَصَر» — قالَهُ النَّبيُّ ﷺ [رواه البخاري — حديث ٦٢٤١]', en:'"Permission was ordained only because of the gaze" — the Prophet ﷺ said [Sahih Bukhari — 6241]' },
+      sub:   { ar:'«إنَّما جُعِلَ الاستِئذانُ مِن أَجلِ البَصَر» — قالَهُ النَّبيُّ ﷺ [رواه البخاري (٦٢٤١) — حديث ٦٢٤١]', en:'"Permission was ordained only because of the gaze" — the Prophet ﷺ said [Sahih Bukhari — 6241]' },
     },
     definition: {
       linguistic: {

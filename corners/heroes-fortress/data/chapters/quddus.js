@@ -14,7 +14,7 @@ HISN.chapters.quddus = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'هل سمعتَ برقمِ <b>«غوغول»</b>؟ إنّه واحدٌ وبجانبِه مئةُ صفر! لكنّ أيَّ رقمٍ تستطيعُ أن تُحدِّدَه — مهما كَبُر — <b>قليلٌ جدّاً في حقِّ الله</b>، لأنّ كمالَه لا حدَّ له. ولهذا هو <b>«القدّوس»</b>. وكان النبيُّ ﷺ يقولُ في ركوعِه وسجودِه: <b>«سُبّوحٌ قُدّوسٌ ربُّ الملائكةِ والرُّوح»</b> (رواه مسلم).',
+      ar: 'هل سمعتَ برقمِ <b>«غوغول»</b>؟ إنّه واحدٌ وبجانبِه مئةُ صفر! لكنّ أيَّ رقمٍ تستطيعُ أن تُحدِّدَه — مهما كَبُر — <b>قليلٌ جدّاً في حقِّ الله</b>، لأنّ كمالَه لا حدَّ له. ولهذا هو <b>«القدّوس»</b>. وكان النبيُّ ﷺ يقولُ في ركوعِه وسجودِه: <b>«سُبّوحٌ قُدّوسٌ ربُّ الملائكةِ والرُّوح»</b> (رواه مسلم (٤٨٧)).',
       en: 'Have you heard of the number <b>"googol"</b>? It’s a one followed by a hundred zeros! But any number you can pin down — however huge — is <b>very little where Allah is concerned</b>, because His perfection has no limit. That is why He is <b>"Al-Quddus"</b>. And the Prophet ﷺ used to say in his ruku‘ and sujud: <b>"Glorified, Most Holy, Lord of the angels and the Spirit"</b> (Muslim).',
     },
     who: {

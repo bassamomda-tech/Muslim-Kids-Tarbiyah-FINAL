@@ -16,7 +16,7 @@ window.HOUSES.sleep = {
     didYouKnow: {
       title: { ar: 'هَل تَعلَمُ أنَّ نَومَكَ يُمكِنُ أن يَكونَ عِبادَة؟', en: 'Did you know your sleep can be an act of worship?' },
       sub: {
-        ar: '«إذا أَتَيتَ مَضجَعَكَ فَتَوَضَّأ وُضوءَكَ لِلصَّلاة، ثُمَّ اضطَجِع عَلى شِقِّكَ الأَيمَن» — قالَهُ النَّبيُّ ﷺ لِلبَراء بن عازب، رواه البخاري ومسلم',
+        ar: '«إذا أَتَيتَ مَضجَعَكَ فَتَوَضَّأ وُضوءَكَ لِلصَّلاة، ثُمَّ اضطَجِع عَلى شِقِّكَ الأَيمَن» — قالَهُ النَّبيُّ ﷺ لِلبَراء بن عازب، رواه البخاري (٢٤٧) ومسلم (٢٧١٠)',
         en: '"When you go to your bed, perform wudu as you do for prayer, then lie on your right side" — the Prophet ﷺ said to al-Bara\' ibn \'Azib. Agreed upon.',
       },
     },

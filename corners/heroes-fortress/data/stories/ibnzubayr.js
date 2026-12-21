@@ -71,7 +71,7 @@ HISN_STORIES.ibnzubayr = [
     "scene": "madinah",
     "character": "👩",
     "text": {
-     "ar": "ونشأَ عبدُ اللهِ محبوباً في بيتِ النبوّة. وكانت خالتُه <b>عائشةُ</b> أمُّ المؤمنينَ رضيَ اللهُ عنها تُحبُّه حبّاً شديداً، فلمّا طلبتْ من النبيِّ ﷺ أن يجعلَ لها <b>كُنيةً</b> كما لسائرِ النساء، قال لها: <b>«فاكتَني بابنِك عبدِ الله»</b> — يعني عبدَ اللهِ بنَ الزبير — رواه أبو داود. فصارتْ تُدعى <b>«أمَّ عبدِ الله»</b>.<br><br>وهكذا اجتمعَ لهذا الطفلِ شرفٌ كبير: جدُّه <b>أبو بكرٍ الصدّيق</b>، وأبوه <b>الزبير</b>، وأمُّه <b>أسماء</b>، وخالتُه <b>عائشة</b>، وأوّلُ طعامٍ دخلَ جوفَه من يدِ رسولِ اللهِ ﷺ.",
+     "ar": "ونشأَ عبدُ اللهِ محبوباً في بيتِ النبوّة. وكانت خالتُه <b>عائشةُ</b> أمُّ المؤمنينَ رضيَ اللهُ عنها تُحبُّه حبّاً شديداً، فلمّا طلبتْ من النبيِّ ﷺ أن يجعلَ لها <b>كُنيةً</b> كما لسائرِ النساء، قال لها: <b>«فاكتَني بابنِك عبدِ الله»</b> — يعني عبدَ اللهِ بنَ الزبير — رواه أبو داود (٤٩٧٠). فصارتْ تُدعى <b>«أمَّ عبدِ الله»</b>.<br><br>وهكذا اجتمعَ لهذا الطفلِ شرفٌ كبير: جدُّه <b>أبو بكرٍ الصدّيق</b>، وأبوه <b>الزبير</b>، وأمُّه <b>أسماء</b>، وخالتُه <b>عائشة</b>، وأوّلُ طعامٍ دخلَ جوفَه من يدِ رسولِ اللهِ ﷺ.",
      "en": "Abdullah grew up beloved in the household of prophethood. His maternal aunt <b>Aisha</b>, Mother of the Believers, may Allah be pleased with her, loved him dearly. When she asked the Prophet ﷺ to give her a <b>kunya</b> (an honorary name) like other women had, he told her: <b>“Then take your kunya from your son Abdullah”</b> — meaning Abdullah ibn az-Zubayr — narrated by Abu Dawud. So she came to be called <b>“Umm Abdullah”</b>.<br><br>So this child gathered great honour: his grandfather was <b>Abu Bakr as-Siddiq</b>, his father <b>az-Zubayr</b>, his mother <b>Asma’</b>, his aunt <b>Aisha</b> — and the first food that entered his body came from the hand of the Messenger of Allah ﷺ."
     }
    },
@@ -479,7 +479,7 @@ HISN_STORIES.ibnzubayr = [
     "scene": "mosque",
     "character": "🕊️",
     "text": {
-     "ar": "هل تُحبُّ أن تكونَ <b>حمامةَ المسجد</b>؟ ابدأْ بأن تُبكِّرَ إلى الصلاة، وتدخلَ المسجدَ برجلِك اليمنى، وتُصلّيَ ركعتين قبلَ أن تجلس. وإذا وقفتَ في الصلاةِ فاسكُنْ واخشعْ، ولا تلتفتْ ولا تعبثْ بيديك، وتذكّرْ أنّك واقفٌ بين يدَيِ الله.<br><br>وساعِدْ في خدمةِ المسجد: رتِّبِ المصاحف، وحافظْ على نظافتِه، ولا تُزعجِ المصلّين. فالنبيُّ ﷺ ذكرَ من <b>السبعةِ الذين يُظِلُّهمُ اللهُ في ظلِّه</b>: <b>«ورجلٌ قلبُه معلّقٌ في المساجد»</b> — متّفقٌ عليه.",
+     "ar": "هل تُحبُّ أن تكونَ <b>حمامةَ المسجد</b>؟ ابدأْ بأن تُبكِّرَ إلى الصلاة، وتدخلَ المسجدَ برجلِك اليمنى، وتُصلّيَ ركعتين قبلَ أن تجلس. وإذا وقفتَ في الصلاةِ فاسكُنْ واخشعْ، ولا تلتفتْ ولا تعبثْ بيديك، وتذكّرْ أنّك واقفٌ بين يدَيِ الله.<br><br>وساعِدْ في خدمةِ المسجد: رتِّبِ المصاحف، وحافظْ على نظافتِه، ولا تُزعجِ المصلّين. فالنبيُّ ﷺ ذكرَ من <b>السبعةِ الذين يُظِلُّهمُ اللهُ في ظلِّه</b>: <b>«ورجلٌ قلبُه معلّقٌ في المساجد»</b> — متّفقٌ عليه (البخاري ٦٦٠، ومسلم ١٠٣١).",
      "en": "Would you like to be <b>a dove of the mosque</b>? Start by coming early to prayer, entering the mosque with your right foot, and praying two rak‘ahs before you sit. When you stand in prayer, be still and humble; do not look around or fidget with your hands, and remember that you are standing before Allah.<br><br>And help serve the mosque: tidy the copies of the Quran, keep it clean, and do not disturb those praying. The Prophet ﷺ mentioned among <b>the seven whom Allah will shade in His shade</b>: <b>“a man whose heart is attached to the mosques”</b> — agreed upon."
     }
    }

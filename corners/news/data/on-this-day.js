@@ -38,7 +38,7 @@ window.MK_OTD = { H: [
    "The Day of Tasu'a"
   ],
   "s": [
-   "قال النبي ﷺ: «لئن بقيت إلى قابل لأصومنّ التاسع» (رواه مسلم)، فيُستحب صيام التاسع مع العاشر من محرّم.",
+   "قال النبي ﷺ: «لئن بقيت إلى قابل لأصومنّ التاسع» (رواه مسلم (١١٣٤))، فيُستحب صيام التاسع مع العاشر من محرّم.",
    "The Prophet ﷺ said: \"If I live until next year, I will surely fast the ninth\" (Muslim). So it is recommended to fast the 9th of Muharram together with the 10th."
   ],
   "lesson": [
@@ -676,7 +676,7 @@ window.MK_OTD = { H: [
    "The Last Ten Nights and Laylat al-Qadr"
   ],
   "s": [
-   "بدأت العشر الأواخر من رمضان، وكان النبي ﷺ يجتهد فيها ويعتكف، وقال: «تحرّوا ليلة القدر في الوتر من العشر الأواخر» (رواه البخاري). وهي خير من ألف شهر.",
+   "بدأت العشر الأواخر من رمضان، وكان النبي ﷺ يجتهد فيها ويعتكف، وقال: «تحرّوا ليلة القدر في الوتر من العشر الأواخر» (رواه البخاري (٢٠١٧)). وهي خير من ألف شهر.",
    "The last ten nights of Ramadan begin. The Prophet ﷺ worked hardest in them and stayed in the mosque for worship, and said: \"Seek Laylat al-Qadr in the odd nights of the last ten\" (Bukhari). It is better than a thousand months."
   ],
   "lesson": [
@@ -768,7 +768,7 @@ window.MK_OTD = { H: [
    "Six Days of Shawwal"
   ],
   "s": [
-   "قال النبي ﷺ: «من صام رمضان ثم أتبعه ستًّا من شوال كان كصيام الدهر» (رواه مسلم). ويمكن صيامها في أي أيام من شوّال بعد العيد.",
+   "قال النبي ﷺ: «من صام رمضان ثم أتبعه ستًّا من شوال كان كصيام الدهر» (رواه مسلم (١١٦٤)). ويمكن صيامها في أي أيام من شوّال بعد العيد.",
    "The Prophet ﷺ said: \"Whoever fasts Ramadan and follows it with six days of Shawwal, it is as if he fasted all year\" (Muslim). They can be any days of Shawwal after Eid."
   ],
   "lesson": [

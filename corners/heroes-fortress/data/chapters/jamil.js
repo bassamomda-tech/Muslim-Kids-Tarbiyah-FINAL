@@ -14,7 +14,7 @@ HISN.chapters.jamil = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'قال النبيُّ ﷺ: <b>«إنّ اللهَ جميلٌ يحبُّ الجمال»</b> (رواه مسلم)، وقال: <b>«إنّ اللهَ طيّبٌ لا يقبلُ إلا طيّبًا»</b> (رواه مسلم). فجمالُ كلِّ شيءٍ تراه في الدنيا هو <b>أثرٌ صغيرٌ</b> من آثارِ جمالِ الله، واللهُ أجملُ من كلِّ جميل!',
+      ar: 'قال النبيُّ ﷺ: <b>«إنّ اللهَ جميلٌ يحبُّ الجمال»</b> (رواه مسلم (٩١))، وقال: <b>«إنّ اللهَ طيّبٌ لا يقبلُ إلا طيّبًا»</b> (رواه مسلم (١٠١٥)). فجمالُ كلِّ شيءٍ تراه في الدنيا هو <b>أثرٌ صغيرٌ</b> من آثارِ جمالِ الله، واللهُ أجملُ من كلِّ جميل!',
       en: 'The Prophet ﷺ said: <b>"Allah is Beautiful and loves beauty"</b> (Muslim), and: <b>"Allah is Pure and accepts only what is pure"</b> (Muslim). The beauty of everything you see in this world is only <b>a small trace</b> of Allah’s beauty — and Allah is more beautiful than every beautiful thing!',
     },
     who: {

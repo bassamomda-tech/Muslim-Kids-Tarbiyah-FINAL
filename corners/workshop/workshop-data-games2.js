@@ -17,7 +17,7 @@ window.WS.acts.push(
     {ic:'⏳',ar:'مَن بقيَ متجمداً حتى نهايةِ الجولةِ ينضمُّ لفريقِ المسّاك.',en:'Still frozen at round\'s end? You join the tagger\'s team.'}],
   little:{ar:'المسّاكُ يمشي مشياً سريعاً فقط خلفَ الصغار.',en:'The tagger only speed-walks after little ones.'},
   big:{ar:'قاعدةُ الإيثار: مَن حرَّرَ ٣ زملاءَ يكسبُ لقبَ «المنقِذ».',en:'Altruism rule: free 3 teammates and earn the "Rescuer" title.'},
-  wisdom:{ar:'«المؤمنُ للمؤمنِ كالبنيانِ يشدُّ بعضُه بعضاً» — متفق عليه',en:'"Believers are like a building, parts supporting each other" — Agreed upon'} },
+  wisdom:{ar:'«المؤمنُ للمؤمنِ كالبنيانِ يشدُّ بعضُه بعضاً» — متفق عليه (البخاري ٤٨١، ومسلم ٢٥٨٥)',en:'"Believers are like a building, parts supporting each other" — Agreed upon'} },
 
 { id:'sayadeen', cat:'games', ic:'🎣', corner:'sport', themes:['laab'],
   ar:'صيادين السمك', en:'The Fishermen',

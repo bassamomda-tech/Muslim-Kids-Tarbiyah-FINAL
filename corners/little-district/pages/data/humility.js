@@ -14,7 +14,7 @@ window.HOUSES.humility = {
   knowledge: {
     didYouKnow: {
       title: { ar:'هل تَعلَمُ أنَّ التَّواضُعَ يَرفَعُكَ عند الله؟', en:'Did you know that humility raises you before Allah?' },
-      sub:   { ar:'«ما نَقَصَت صَدَقَةٌ مِن مالٍ، وما زادَ اللهُ عَبداً بِعَفوٍ إلَّا عِزّاً، وما تَواضَعَ أَحَدٌ للهِ إلَّا رَفَعَهُ الله» — رواه مسلم', en:'"Charity does not decrease wealth, Allah only increases a servant\'s honor by pardoning, and no one humbles himself before Allah except that Allah raises him." — Sahih Muslim' },
+      sub:   { ar:'«ما نَقَصَت صَدَقَةٌ مِن مالٍ، وما زادَ اللهُ عَبداً بِعَفوٍ إلَّا عِزّاً، وما تَواضَعَ أَحَدٌ للهِ إلَّا رَفَعَهُ الله» — رواه مسلم (٢٥٨٨)', en:'"Charity does not decrease wealth, Allah only increases a servant\'s honor by pardoning, and no one humbles himself before Allah except that Allah raises him." — Sahih Muslim' },
     },
     definition: {
       linguistic: {
@@ -156,7 +156,7 @@ window.HOUSES.humility = {
         },
         { scene:'mosque', character:'🌟',
           text:{
-            ar: 'كانَ النَّبيُّ ﷺ لا يُحِبُّ أَن يَقومَ النّاسُ له تَعظيماً كَما يُفعَلُ لِلمُلوك، وقالَ: «مَن أَحَبَّ أَن يَتَمَثَّلَ له الرِّجالُ قِياماً فَليَتَبَوَّأ مَقعَدَهُ مِنَ النّار.» (رواه أبو داود والترمذي)<br><br>رَفَضَ ﷺ أَن يُعامَلَ مُعامَلَةَ الكُبَراء، مَعَ أَنَّهُ سَيِّدُ الأَنبياءِ وأَشرَفُ الخَلقِ عند الله. <b>كُلَّما عَظُمَ الإنسانُ عند اللهِ ازدادَ تَواضُعاً للنّاس.</b><br><br>فَيا وَلَدي، إذا جَلَستَ في صَفِّكَ ولَم يَنتَبِه أَحَدٌ لَك، فَتَذَكَّر: النَّبيُّ ﷺ — سَيِّدُ البَشَر — كانَ يَجلِسُ بَينَ أَصحابِهِ مِثلَهُم تَماماً.',
+            ar: 'كانَ النَّبيُّ ﷺ لا يُحِبُّ أَن يَقومَ النّاسُ له تَعظيماً كَما يُفعَلُ لِلمُلوك، وقالَ: «مَن أَحَبَّ أَن يَتَمَثَّلَ له الرِّجالُ قِياماً فَليَتَبَوَّأ مَقعَدَهُ مِنَ النّار.» (رواه أبو داود (٥٢٢٩) والترمذي (٢٧٥٥))<br><br>رَفَضَ ﷺ أَن يُعامَلَ مُعامَلَةَ الكُبَراء، مَعَ أَنَّهُ سَيِّدُ الأَنبياءِ وأَشرَفُ الخَلقِ عند الله. <b>كُلَّما عَظُمَ الإنسانُ عند اللهِ ازدادَ تَواضُعاً للنّاس.</b><br><br>فَيا وَلَدي، إذا جَلَستَ في صَفِّكَ ولَم يَنتَبِه أَحَدٌ لَك، فَتَذَكَّر: النَّبيُّ ﷺ — سَيِّدُ البَشَر — كانَ يَجلِسُ بَينَ أَصحابِهِ مِثلَهُم تَماماً.',
             en: 'The Prophet ﷺ did not like people to stand for him in glorification the way people stand for kings, and he said: "Whoever loves that men stand up for him, let him take his seat in Hellfire." (Abu Dawud & at-Tirmidhi)<br><br>He ﷺ refused to be treated as royalty, even though he was the master of all prophets and the most honored of creation before Allah. <b>The greater a person is before Allah, the more humble he becomes toward people.</b><br><br>So dear child — when you sit in your row and no one notices you, remember: the Prophet ﷺ — master of all mankind — sat among his Companions just like them.'
           }
         },

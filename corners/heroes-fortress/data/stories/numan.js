@@ -283,7 +283,7 @@ HISN_STORIES.numan = [
     "scene": "pen",
     "character": "📖",
     "text": {
-     "ar": "قال النبيُّ ﷺ: <b>«فعليكم بسنّتي وسنّةِ الخلفاءِ الراشدينَ المهديّين»</b> (رواه أبو داود والترمذيّ). وقد فهمَ النعمانُ هذا جيّداً؛ فالقائدُ الذكيُّ لا يتركُ هديَ النبيِّ ﷺ ليتبعَ رأيَ نفسِه، حتى في ساعةِ القتال.<br><br>وأنتَ يا صديقي، تستطيعُ أن تتّبعَ السنّةَ في يومِك كلِّه: أن تبدأَ طعامَك باسمِ الله، وتأكلَ بيمينِك، وتبتسمَ في وجهِ أخيك، وتقولَ دعاءَ النومِ قبلَ أن تنام. كلُّ سنّةٍ تعملُ بها نورٌ في قلبِك وأجرٌ في ميزانِك.",
+     "ar": "قال النبيُّ ﷺ: <b>«فعليكم بسنّتي وسنّةِ الخلفاءِ الراشدينَ المهديّين»</b> (رواه أبو داود والترمذيّ (٢٦٧٦)). وقد فهمَ النعمانُ هذا جيّداً؛ فالقائدُ الذكيُّ لا يتركُ هديَ النبيِّ ﷺ ليتبعَ رأيَ نفسِه، حتى في ساعةِ القتال.<br><br>وأنتَ يا صديقي، تستطيعُ أن تتّبعَ السنّةَ في يومِك كلِّه: أن تبدأَ طعامَك باسمِ الله، وتأكلَ بيمينِك، وتبتسمَ في وجهِ أخيك، وتقولَ دعاءَ النومِ قبلَ أن تنام. كلُّ سنّةٍ تعملُ بها نورٌ في قلبِك وأجرٌ في ميزانِك.",
      "en": "The Prophet ﷺ said: <b>\"Hold fast to my Sunnah and the Sunnah of the rightly guided caliphs.\"</b> (Abu Dawud and at-Tirmidhi) An-Nu‘man understood this well: a wise leader does not abandon the Prophet’s ﷺ guidance to follow his own opinion, even in the hour of battle.<br><br>And you, my friend, can follow the Sunnah all through your day: begin your food with Bismillah, eat with your right hand, smile at your brother, and say the sleeping du‘a before you sleep. Every Sunnah you act upon is a light in your heart and a reward on your scale."
     }
    }
@@ -487,7 +487,7 @@ HISN_STORIES.numan = [
     "scene": "night",
     "character": "🤍",
     "text": {
-     "ar": "تعلّمْ من النعمانِ أن تدعوَ لإخوانِك قبلَ نفسِك. قال النبيُّ ﷺ: <b>«دعوةُ المرءِ المسلمِ لأخيه بظهرِ الغيبِ مستجابة، عندَ رأسِه ملَكٌ موكَّل، كلّما دعا لأخيه بخيرٍ قال الملَكُ الموكَّلُ به: آمين، ولك بمِثل»</b> (رواه مسلم).<br><br>وتعلّمْ من عمرَ أن تحبَّ إخوانَك في الله، وأن تحزنَ لفراقِهم وتدعوَ لهم. فالليلةَ قبلَ أن تنام، ادعُ لأبيك وأمِّك، ولمعلّمِك، ولصديقِك، وللمسلمينَ في كلِّ مكان — وسيقولُ الملَكُ لك: <b>ولك بمِثل</b>!",
+     "ar": "تعلّمْ من النعمانِ أن تدعوَ لإخوانِك قبلَ نفسِك. قال النبيُّ ﷺ: <b>«دعوةُ المرءِ المسلمِ لأخيه بظهرِ الغيبِ مستجابة، عندَ رأسِه ملَكٌ موكَّل، كلّما دعا لأخيه بخيرٍ قال الملَكُ الموكَّلُ به: آمين، ولك بمِثل»</b> (رواه مسلم (٢٧٣٢)).<br><br>وتعلّمْ من عمرَ أن تحبَّ إخوانَك في الله، وأن تحزنَ لفراقِهم وتدعوَ لهم. فالليلةَ قبلَ أن تنام، ادعُ لأبيك وأمِّك، ولمعلّمِك، ولصديقِك، وللمسلمينَ في كلِّ مكان — وسيقولُ الملَكُ لك: <b>ولك بمِثل</b>!",
      "en": "Learn from an-Nu‘man to pray for your brothers before yourself. The Prophet ﷺ said: <b>\"The prayer of a Muslim for his brother in his absence is answered. At his head is an angel appointed to him; whenever he prays for good for his brother, the appointed angel says: Ameen, and for you the same.\"</b> (Muslim)<br><br>And learn from Umar to love your brothers for the sake of Allah, to grieve when they part, and to pray for them. Tonight before you sleep, pray for your father and mother, your teacher, your friend, and the Muslims everywhere — and the angel will say to you: <b>And for you the same</b>!"
     }
    }

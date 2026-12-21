@@ -29,7 +29,7 @@ HISN.chapters.jafar = {
  },
  "knowledge": {
   "didYouKnow": {
-   "ar": "كان ابنُ عمرَ إذا سلّمَ على عبدِ اللهِ بنِ جعفرٍ قال: «السلامُ عليكَ يا ابنَ ذي الجناحين» — رواه البخاري.",
+   "ar": "كان ابنُ عمرَ إذا سلّمَ على عبدِ اللهِ بنِ جعفرٍ قال: «السلامُ عليكَ يا ابنَ ذي الجناحين» — رواه البخاري (٣٧٠٩).",
    "en": "Whenever Ibn Umar greeted Abdullah, Jafar’s son, he would say: “Peace be upon you, son of the one with two wings” — reported by al-Bukhari."
   },
   "who": {

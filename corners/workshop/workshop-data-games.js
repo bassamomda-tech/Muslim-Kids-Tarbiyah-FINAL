@@ -51,7 +51,7 @@ window.WS.acts.push(
     {ic:'🏆',ar:'أكملتُم البرج؟ صيحوا: «سبع طوبات!» ولكم نقطة.',en:'Tower complete? Shout "Seven stones!" — one point.'}],
   little:{ar:'٤ طوباتٍ فقط، ومسافةُ رميٍ قريبة.',en:'Only 4 stones, and a closer throwing line.'},
   big:{ar:'برجانِ في وقتٍ واحد — أيُّ فريقٍ يُكملُ أولاً؟',en:'Two towers at once — which team finishes first?'},
-  wisdom:{ar:'«يدُ اللهِ معَ الجماعة» — رواه الترمذي',en:'"Allah\'s hand is with the group" — Tirmidhi'} },
+  wisdom:{ar:'«يدُ اللهِ معَ الجماعة» — رواه الترمذي (٢١٦٦)',en:'"Allah\'s hand is with the group" — Tirmidhi'} },
 
 { id:'hopscotch', cat:'games', ic:'🦵', corner:'sport', themes:['laab'],
   ar:'الحَجلة (أولى)', en:'Hopscotch (Awwala)',
@@ -85,7 +85,7 @@ window.WS.acts.push(
     {ic:'🏆',ar:'مَن لمسَ الحبلَ يتبادلُ مع أحدِ اللافَّين — صاحبُ أعلى عددٍ يفوز.',en:'Touch the rope and you swap with a swinger — highest count wins.'}],
   little:{ar:'حبلٌ ثابتٌ منخفضٌ يقفزُ الصغيرُ من فوقِه ذهاباً وإياباً.',en:'Hold the rope low and still; little ones jump back and forth over it.'},
   big:{ar:'تحدي «الدخولُ والخروجُ» دونَ توقُّفِ الحبل.',en:'Challenge: run in and out without stopping the rope.'},
-  wisdom:{ar:'«المؤمنُ القويُّ خيرٌ وأحبُّ إلى اللهِ من المؤمنِ الضعيف» — رواه مسلم',en:'"The strong believer is better and more beloved to Allah than the weak believer" — Muslim'} },
+  wisdom:{ar:'«المؤمنُ القويُّ خيرٌ وأحبُّ إلى اللهِ من المؤمنِ الضعيف» — رواه مسلم (٢٦٦٤)',en:'"The strong believer is better and more beloved to Allah than the weak believer" — Muslim'} },
 
 { id:'tug', cat:'games', ic:'💪', corner:'sport', themes:['laab','amal'],
   ar:'شدُّ الحبل', en:'Tug of War',
@@ -136,7 +136,7 @@ window.WS.acts.push(
     {ic:'💚',ar:'أدخِلوا أسئلةَ الخير: «ماذا لو رأيتَ صديقَك حزيناً؟ ماذا لو وجدتَ نقوداً في الشارع؟».',en:'Slip in goodness questions: "What if you saw your friend sad? What if you found money on the street?"'}],
   little:{ar:'أسئلةٌ بسيطة: «ماذا لو كنتَ عصفوراً؟» ويجيبُ بالتمثيل.',en:'Simple ones: "What if you were a bird?" — they answer by acting it out.'},
   big:{ar:'أسئلةُ المواقف: «ماذا لو أخطأتَ وأنت وحدَك ولا يراك أحد؟».',en:'Dilemma questions: "What if you did wrong while completely alone?"'},
-  wisdom:{ar:'«اتَّقِ اللهَ حيثما كنت» — رواه الترمذي',en:'"Be mindful of Allah wherever you are" — Tirmidhi'} },
+  wisdom:{ar:'«اتَّقِ اللهَ حيثما كنت» — رواه الترمذي (١٩٨٧)',en:'"Be mindful of Allah wherever you are" — Tirmidhi'} },
 
 { id:'whisper', cat:'games', ic:'📞', corner:'heart', themes:['laab','tafakkur'],
   ar:'التليفون المكسور', en:'Broken Telephone',

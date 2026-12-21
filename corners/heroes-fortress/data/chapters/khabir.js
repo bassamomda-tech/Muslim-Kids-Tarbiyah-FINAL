@@ -24,7 +24,7 @@ HISN.chapters.khabir = {
     facts: [
       { ar: 'اللهُ يعلمُ كلَّ ورقةٍ تسقطُ من الشجر، وكلَّ حبّةٍ في ظلماتِ الأرض.', en: 'Allah knows every leaf that falls from a tree, and every seed in the darkness of the earth.' },
       { ar: 'الخبيرُ يعلمُ النيّةَ التي في قلبِك قبلَ أن تعمل.', en: 'Al-Khabir knows the intention in your heart before you act.' },
-      { ar: '«إنّ اللهَ لا ينظرُ إلى صوَرِكم وأموالِكم، ولكن ينظرُ إلى قلوبِكم وأعمالِكم» (رواه مسلم).', en: '"Allah does not look at your appearance or wealth, but He looks at your hearts and deeds" (Muslim).' },
+      { ar: '«إنّ اللهَ لا ينظرُ إلى صوَرِكم وأموالِكم، ولكن ينظرُ إلى قلوبِكم وأعمالِكم» (رواه مسلم (٢٥٦٤)).', en: '"Allah does not look at your appearance or wealth, but He looks at your hearts and deeds" (Muslim).' },
       { ar: 'المحيطُ: لا يخرجُ شيءٌ في الكونِ عن علمِه وقدرتِه.', en: 'Al-Muhit: nothing in the universe is outside His knowledge and power.' },
       { ar: 'إذا لم يفهمْك أحد، فاللهُ الخبيرُ يعلمُ حالَك تماماً.', en: 'If no one understands you, Allah Al-Khabir knows your state completely.' },
     ],

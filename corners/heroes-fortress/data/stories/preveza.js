@@ -80,7 +80,7 @@ HISN_STORIES.preveza = [
     "scene": "mosque",
     "character": "🤝",
     "text": {
-     "ar": "لم يكنْ خيرُ الدينِ يبحثُ عن مجدٍ لنفسِه، بل كان يرى أنّ حمايةَ المسلمينَ أمانةٌ في عنقِه: التاجرُ الذي يحملُ رزقَ أولادِه، والحاجُّ المسافرُ إلى مكّة، والأسرةُ الهاربةُ من الظلم. وقد قال النبيُّ ﷺ: <b>«المسلمُ أخو المسلم، لا يظلمُه ولا يُسلِمُه»</b> — رواه البخاريُّ ومسلم، أي لا يتركُه لمن يؤذيه.<br><br>وأنتَ أيضاً تستطيعُ أن تحميَ إخوانَك: أن تدافعَ عن زميلِك الصغيرِ إذا ضايقَه أحد، وأن تقفَ مع المظلومِ ولو بكلمةِ حقّ. فهذه هي بدايةُ الشجاعة.",
+     "ar": "لم يكنْ خيرُ الدينِ يبحثُ عن مجدٍ لنفسِه، بل كان يرى أنّ حمايةَ المسلمينَ أمانةٌ في عنقِه: التاجرُ الذي يحملُ رزقَ أولادِه، والحاجُّ المسافرُ إلى مكّة، والأسرةُ الهاربةُ من الظلم. وقد قال النبيُّ ﷺ: <b>«المسلمُ أخو المسلم، لا يظلمُه ولا يُسلِمُه»</b> — رواه البخاريُّ (٢٤٤٢) ومسلم (٢٥٨٠)، أي لا يتركُه لمن يؤذيه.<br><br>وأنتَ أيضاً تستطيعُ أن تحميَ إخوانَك: أن تدافعَ عن زميلِك الصغيرِ إذا ضايقَه أحد، وأن تقفَ مع المظلومِ ولو بكلمةِ حقّ. فهذه هي بدايةُ الشجاعة.",
      "en": "Khayr ad-Din was not seeking glory for himself; he saw protecting the Muslims as a trust on his shoulders: the trader carrying his children’s livelihood, the pilgrim travelling to Makkah, and the family fleeing injustice. The Prophet ﷺ said: <b>\"A Muslim is the brother of a Muslim: he does not wrong him, nor does he abandon him\"</b> — narrated by al-Bukhari and Muslim, meaning he does not leave him to those who would harm him.<br><br>You too can protect your brothers and sisters: stand up for a younger classmate if someone bothers him, and stand with the wronged, even with a word of truth. That is where courage begins."
     }
    }
@@ -488,7 +488,7 @@ HISN_STORIES.preveza = [
     "scene": "camel",
     "character": "🐪",
     "text": {
-     "ar": "يبقى الدرسُ الأكبرُ أنّ النصرَ بيدِ اللهِ وحدَه: <b>﴿ وَمَا النَّصْرُ إِلَّا مِنْ عِندِ اللَّهِ ﴾</b>. لكنّ اللهَ يحبُّ من عبدِه أن يأخذَ بالأسباب. فقد سألَ رجلٌ النبيَّ ﷺ عن ناقتِه: أأتركُها وأتوكّل؟ فقال: <b>«اعقِلْها وتوكّلْ»</b> — رواه الترمذيّ.<br><br>فاربطْ ناقتَك أنتَ أيضاً: ذاكرْ دروسَك، ورتّبْ وقتَك، وأتقنْ عملَك، ثمّ قلْ بقلبٍ مطمئنّ: <b>توكّلتُ على الله</b>. وإذا نجحتَ فلا تغترَّ بنفسِك، بل احمدِ اللهَ كما حمدَه المسلمونَ صباحَ بُروزة، واعلمْ أنّ كلَّ خيرٍ تنالُه هو من فضلِ اللهِ عليك.",
+     "ar": "يبقى الدرسُ الأكبرُ أنّ النصرَ بيدِ اللهِ وحدَه: <b>﴿ وَمَا النَّصْرُ إِلَّا مِنْ عِندِ اللَّهِ ﴾</b>. لكنّ اللهَ يحبُّ من عبدِه أن يأخذَ بالأسباب. فقد سألَ رجلٌ النبيَّ ﷺ عن ناقتِه: أأتركُها وأتوكّل؟ فقال: <b>«اعقِلْها وتوكّلْ»</b> — رواه الترمذيّ (٢٥١٧).<br><br>فاربطْ ناقتَك أنتَ أيضاً: ذاكرْ دروسَك، ورتّبْ وقتَك، وأتقنْ عملَك، ثمّ قلْ بقلبٍ مطمئنّ: <b>توكّلتُ على الله</b>. وإذا نجحتَ فلا تغترَّ بنفسِك، بل احمدِ اللهَ كما حمدَه المسلمونَ صباحَ بُروزة، واعلمْ أنّ كلَّ خيرٍ تنالُه هو من فضلِ اللهِ عليك.",
      "en": "The greatest lesson remains that victory is in Allah’s hand alone: <b>﴿ \"And victory is only from Allah\" ﴾</b>. Yet Allah loves His servant to take the means. A man asked the Prophet ﷺ about his camel: Should I leave it untied and trust in Allah? He said: <b>\"Tie it, and trust in Allah\"</b> — narrated by at-Tirmidhi.<br><br>So tie your own camel too: review your lessons, organize your time, master your work, and then say with a calm heart: <b>I put my trust in Allah</b>. And when you succeed, do not become proud; praise Allah as the Muslims praised Him on the morning after Preveza, and know that every good you receive is from Allah’s favor upon you."
     }
    }

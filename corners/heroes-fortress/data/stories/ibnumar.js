@@ -79,7 +79,7 @@ HISN_STORIES.ibnumar = [
     "scene": "mihrab",
     "character": "🌟",
     "text": {
-     "ar": "انظرْ كيف تلقّى ابنُ عمرَ <b>النصيحة</b>: لم يحزنْ ولم يغضب، بل فرحَ بها وعملَ بها فوراً. فإذا نصحَك أبوك أو أمُّك أو معلّمُك بكلمةِ خير، فاشكرْهم وابدأْ بها اليوم.<br><br>وقيامُ الليلِ ليس صعباً كما تظنّ: يمكنُك أن تُصلّيَ <b>ركعتينِ والوِترَ</b> قبلَ أن تنام، وتدعوَ اللهَ بما تحبّ. ابدأْ بالقليل وداوِمْ عليه، فقد قال رسولُ اللهِ ﷺ: <b>«أحبُّ الأعمالِ إلى اللهِ أدومُها وإن قلّ»</b> — متّفقٌ عليه. لعلّك يوماً تكونُ أنتَ أيضاً <b>«نِعمَ الرجل»</b>!",
+     "ar": "انظرْ كيف تلقّى ابنُ عمرَ <b>النصيحة</b>: لم يحزنْ ولم يغضب، بل فرحَ بها وعملَ بها فوراً. فإذا نصحَك أبوك أو أمُّك أو معلّمُك بكلمةِ خير، فاشكرْهم وابدأْ بها اليوم.<br><br>وقيامُ الليلِ ليس صعباً كما تظنّ: يمكنُك أن تُصلّيَ <b>ركعتينِ والوِترَ</b> قبلَ أن تنام، وتدعوَ اللهَ بما تحبّ. ابدأْ بالقليل وداوِمْ عليه، فقد قال رسولُ اللهِ ﷺ: <b>«أحبُّ الأعمالِ إلى اللهِ أدومُها وإن قلّ»</b> — متّفقٌ عليه (البخاري ٦٤٦٤، ومسلم ٧٨٣). لعلّك يوماً تكونُ أنتَ أيضاً <b>«نِعمَ الرجل»</b>!",
      "en": "Look at how Ibn Umar received <b>advice</b>: he was not upset or angry; he was glad of it and acted on it at once. So when your father, mother or teacher advises you with a good word, thank them and begin acting on it today.<br><br>Night prayer is not as hard as you think: you can pray <b>two rak‘ahs and the Witr</b> before you sleep, and ask Allah for whatever you love. Start small and keep it up, for the Messenger of Allah ﷺ said: <b>“The most beloved deeds to Allah are the most constant, even if they are few”</b> — agreed upon. Perhaps one day you too will be <b>“an excellent man”</b>!"
     }
    }
@@ -218,7 +218,7 @@ HISN_STORIES.ibnumar = [
     "scene": "palm",
     "character": "👦",
     "text": {
-     "ar": "عاشَ <b>عبدُ اللهِ بنُ عمر</b> قريباً من رسولِ اللهِ ﷺ منذ كان فتىً في المدينة، يراه يُصلّي ويتكلّمُ ويمشي ويُعامِلُ الناس، فامتلأَ قلبُه بحبِّه.<br><br>ومن أجملِ ما حفظَه منه أنّ النبيَّ ﷺ <b>أخذَ بمنكبِه</b> يوماً وقال له: <b>«كُنْ في الدنيا كأنّك غريبٌ أو عابرُ سبيل»</b> — رواه البخاري. فكانت هذه الكلمةُ مصباحاً في حياتِه، وكان ابنُ عمرَ يقول: <b>«إذا أمسيتَ فلا تنتظرِ الصباح، وإذا أصبحتَ فلا تنتظرِ المساء، وخُذْ من صحّتِك لمرضِك، ومن حياتِك لموتِك»</b>.",
+     "ar": "عاشَ <b>عبدُ اللهِ بنُ عمر</b> قريباً من رسولِ اللهِ ﷺ منذ كان فتىً في المدينة، يراه يُصلّي ويتكلّمُ ويمشي ويُعامِلُ الناس، فامتلأَ قلبُه بحبِّه.<br><br>ومن أجملِ ما حفظَه منه أنّ النبيَّ ﷺ <b>أخذَ بمنكبِه</b> يوماً وقال له: <b>«كُنْ في الدنيا كأنّك غريبٌ أو عابرُ سبيل»</b> — رواه البخاري (٦٤١٦). فكانت هذه الكلمةُ مصباحاً في حياتِه، وكان ابنُ عمرَ يقول: <b>«إذا أمسيتَ فلا تنتظرِ الصباح، وإذا أصبحتَ فلا تنتظرِ المساء، وخُذْ من صحّتِك لمرضِك، ومن حياتِك لموتِك»</b>.",
      "en": "<b>Abdullah ibn Umar</b> lived close to the Messenger of Allah ﷺ from the time he was a youth in Madinah. He watched him pray, speak, walk and deal with people, and his heart filled with love for him.<br><br>Among the most beautiful things he kept from him is that the Prophet ﷺ <b>took him by the shoulder</b> one day and said: <b>“Be in this world as though you were a stranger or a traveller passing by”</b> — narrated by al-Bukhari. These words became a lamp in his life, and Ibn Umar used to say: <b>“When evening comes, do not wait for the morning; when morning comes, do not wait for the evening. Take from your health for your sickness, and from your life for your death.”</b>"
     }
    },

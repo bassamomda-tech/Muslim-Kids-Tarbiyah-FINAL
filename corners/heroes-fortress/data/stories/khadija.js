@@ -691,7 +691,7 @@ HISN_STORIES.khadija = [
     "scene": "garden",
     "character": "🌷",
     "text": {
-     "ar": "والوفاءُ خُلُقٌ نتعلّمُه من النبيِّ ﷺ. وقد قال ﷺ: <b>«إنّ أبرَّ البِرِّ صلةُ الولدِ أهلَ وُدِّ أبيه»</b>، رواه مسلم. أي إنّ من أعظمِ البرِّ أن تُكرِمَ أصدقاءَ أبيك وأمِّك، حتى بعدَ موتِهما.<br><br>فكّرْ في جدّتِك وجدّك، ومعلّمِك الأوّل، وكلِّ مَن أحسنَ إليك. اذكرهم بالخير، وادعُ لهم، وزُرْ مَن يحبّونَهم. فالقلبُ الوفيُّ لا ينسى المعروف، <b>كما لم ينسَ النبيُّ ﷺ خديجةَ</b> طوالَ حياتِه.",
+     "ar": "والوفاءُ خُلُقٌ نتعلّمُه من النبيِّ ﷺ. وقد قال ﷺ: <b>«إنّ أبرَّ البِرِّ صلةُ الولدِ أهلَ وُدِّ أبيه»</b>، رواه مسلم (٢٥٥٢). أي إنّ من أعظمِ البرِّ أن تُكرِمَ أصدقاءَ أبيك وأمِّك، حتى بعدَ موتِهما.<br><br>فكّرْ في جدّتِك وجدّك، ومعلّمِك الأوّل، وكلِّ مَن أحسنَ إليك. اذكرهم بالخير، وادعُ لهم، وزُرْ مَن يحبّونَهم. فالقلبُ الوفيُّ لا ينسى المعروف، <b>كما لم ينسَ النبيُّ ﷺ خديجةَ</b> طوالَ حياتِه.",
      "en": "Loyalty is a trait we learn from the Prophet ﷺ. He said: <b>“The finest act of kindness is for a son to keep up ties with the loved ones of his father,”</b> reported by Muslim. That is, among the greatest kindness is to honour your parents’ friends, even after they have passed away.<br><br>Think of your grandmother and grandfather, your first teacher, and everyone who has been good to you. Mention them with good, pray for them, and visit those they love. A loyal heart never forgets a kindness, <b>just as the Prophet ﷺ never forgot Khadija</b> all his life."
     }
    }

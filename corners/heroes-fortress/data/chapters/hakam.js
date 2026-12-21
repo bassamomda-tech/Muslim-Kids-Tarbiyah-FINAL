@@ -14,7 +14,7 @@ HISN.chapters.hakam = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'قال النبيُّ ﷺ: <b>«إنّ اللهَ هو الحَكَمُ وإليه الحُكم»</b> (رواه أبو داود والنسائي، صحيح). ولهذا غيّرَ ﷺ كُنيةَ رجلٍ كان يُكنّى «أبا الحَكَم»، لأنّ الحَكَمَ الكاملَ <b>هو اللهُ وحدَه</b>.',
+      ar: 'قال النبيُّ ﷺ: <b>«إنّ اللهَ هو الحَكَمُ وإليه الحُكم»</b> (رواه أبو داود (٤٩٥٥) والنسائي (٥٣٨٧)، صحيح). ولهذا غيّرَ ﷺ كُنيةَ رجلٍ كان يُكنّى «أبا الحَكَم»، لأنّ الحَكَمَ الكاملَ <b>هو اللهُ وحدَه</b>.',
       en: 'The Prophet ﷺ said: <b>"Allah is Al-Hakam, and to Him belongs judgment"</b> (Abu Dawud and an-Nasa’i, sahih). That is why he ﷺ changed the nickname of a man called "Abu al-Hakam", because the perfect Judge <b>is Allah alone</b>.',
     },
     who: {

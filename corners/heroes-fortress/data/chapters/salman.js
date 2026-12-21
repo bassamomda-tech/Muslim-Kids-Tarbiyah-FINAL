@@ -29,7 +29,7 @@ HISN.chapters.salman = {
  },
  "knowledge": {
   "didYouKnow": {
-   "ar": "وضعَ النبيُّ ﷺ يدَه على سلمان وقال: «لو كان الإيمانُ عند الثُّريّا لنالَه رجالٌ من هؤلاء» (رواه البخاري ومسلم) — تكريماً له لعلمِه وإيمانِه وحبِّه.",
+   "ar": "وضعَ النبيُّ ﷺ يدَه على سلمان وقال: «لو كان الإيمانُ عند الثُّريّا لنالَه رجالٌ من هؤلاء» (رواه البخاري (٤٨٩٧) ومسلم (٢٥٤٦)) — تكريماً له لعلمِه وإيمانِه وحبِّه.",
    "en": "The Prophet ﷺ placed his hand on Salman and said: \"Even if faith were at the Pleiades, men from these people would reach it\" (al-Bukhari & Muslim) — honoring him for his knowledge, faith, and love."
   },
   "who": {

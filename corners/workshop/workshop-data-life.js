@@ -35,7 +35,7 @@ window.WS.acts.push(
     {ic:'⭐',ar:'أسبوعٌ كاملٌ هكذا — ولقبُ «أميرِ السفرة» لك.',en:'A full week like this — and the "Prince of the Table" title is yours.'}],
   little:{ar:'يوزِّعُ الملاعقَ ويذكِّرُ الجميعَ بالتسمية.',en:'Little ones place the spoons and remind everyone of Bismillah.'},
   big:{ar:'أضفْ فنَّ الضيافة: كيف تستقبلُ ضيفاً وتقدِّمُ له قبلَ نفسِك؟',en:'Add hosting skills: how to receive a guest and serve them before yourself.'},
-  wisdom:{ar:'«يا غلام، سمِّ اللهَ وكلْ بيمينِك وكلْ مما يليك» — متفق عليه',en:'"O boy, say Bismillah, eat with your right hand, eat from what is near you" — Agreed upon'} },
+  wisdom:{ar:'«يا غلام، سمِّ اللهَ وكلْ بيمينِك وكلْ مما يليك» — متفق عليه (البخاري ٥٣٧٦، ومسلم ٢٠٢٢)',en:'"O boy, say Bismillah, eat with your right hand, eat from what is near you" — Agreed upon'} },
 
 { id:'pocket-money', cat:'life', ic:'🪙', corner:'social', themes:['amal','ilm'],
   ar:'صرّاف المصروف الأمين', en:'The Trustworthy Allowance Keeper',
@@ -103,7 +103,7 @@ window.WS.acts.push(
     {ic:'🤲',ar:'سلِّمِ الغسيلَ المطويَّ لأمِّك — وانظرْ فرحتَها.',en:'Deliver the folded laundry to mom — and watch her delight.'}],
   little:{ar:'مسؤولُ الجواربِ الرسمي: جمعُ التوائمِ لعبتُه.',en:'The official sock matcher: twin-hunting is their game.'},
   big:{ar:'تعلمْ طيَّ «كونماري» العمودي — دولابُك سيدهشُ الجميع.',en:'Learn the vertical KonMari fold — your wardrobe will amaze everyone.'},
-  wisdom:{ar:'«كان ﷺ يكونُ في مهنةِ أهلِه» — رواه البخاري',en:'"He ﷺ used to serve his family" — Bukhari'} },
+  wisdom:{ar:'«كان ﷺ يكونُ في مهنةِ أهلِه» — رواه البخاري (٦٧٦)',en:'"He ﷺ used to serve his family" — Bukhari'} },
 
 /* ═══ أعمال الخير (+٦) ═══ */
 { id:'water-cooler', cat:'khair', ic:'🚰', corner:'ibada', themes:['amal'],
@@ -155,7 +155,7 @@ window.WS.acts.push(
     {ic:'📸',ar:'صورةُ قبلَ وبعد — وشاهدوا أثرَ ربعِ ساعةٍ من الخير!',en:'Before & after photos — see what fifteen minutes of good can do!'}],
   little:{ar:'يلتقطُ الورقَ الكبيرَ الواضحَ فقط ويمسكُ الكيس.',en:'Little ones pick only big obvious paper and hold the bag.'},
   big:{ar:'اقترحْ على الجيران: يومُ نظافةٍ شهريٌّ ثابتٌ للحارةِ كلِّها.',en:'Propose to the neighbors: a fixed monthly cleanup day for the whole street.'},
-  wisdom:{ar:'«وتميطُ الأذى عن الطريقِ صدقة» — متفق عليه',en:'"Removing harm from the path is charity" — Agreed upon'} },
+  wisdom:{ar:'«وتميطُ الأذى عن الطريقِ صدقة» — متفق عليه (البخاري ٢٩٨٩، ومسلم ١٠٠٩)',en:'"Removing harm from the path is charity" — Agreed upon'} },
 
 { id:'grandparents-day', cat:'khair', ic:'👴', corner:'heart', themes:['amal'],
   ar:'يوم في خدمة الأجداد', en:'A Day Serving the Grandparents',
@@ -172,7 +172,7 @@ window.WS.acts.push(
     {ic:'🤲',ar:'قبلَ النوم: اطلبْ منهما الدعاءَ لك — دعوةُ الأجدادِ كنز.',en:'Before bed: ask them to make du\'a for you — a grandparent\'s prayer is treasure.'}],
   little:{ar:'مهمتانِ حلوتان: توصيلُ النظارةِ وحكايةٌ في حضنِ جدته.',en:'Two sweet jobs: fetching the glasses and a story in grandma\'s lap.'},
   big:{ar:'سجِّلْ حكاياتِ جدِّك صوتاً أو كتابةً — أنتَ مؤرخُ العائلةِ الآن.',en:'Record grandpa\'s stories in audio or writing — you\'re the family historian now.'},
-  wisdom:{ar:'«ليس منّا من لم يرحمْ صغيرَنا ويوقّرْ كبيرَنا» — رواه الترمذي',en:'"He is not one of us who does not show mercy to our young and respect to our elders" — Tirmidhi'} },
+  wisdom:{ar:'«ليس منّا من لم يرحمْ صغيرَنا ويوقّرْ كبيرَنا» — رواه الترمذي (١٩١٩)',en:'"He is not one of us who does not show mercy to our young and respect to our elders" — Tirmidhi'} },
 
 { id:'dua-list', cat:'khair', ic:'📜', corner:'ibada', themes:['amal','tafakkur'],
   ar:'قائمة دعائي للناس', en:'My Du\'a List for People',
@@ -189,7 +189,7 @@ window.WS.acts.push(
     {ic:'✅',ar:'إذا استُجيبَ لأحدِهم علِّمْ بجانبِ اسمِه ⭐ واشكرِ الله.',en:'When one is answered, mark a ⭐ by the name and thank Allah.'}],
   little:{ar:'يرسمُ وجوهَ مَن يحبُّهم ويدعو: «اللهم اجعلْهم سعداء».',en:'Little ones draw faces of loved ones and pray: "O Allah make them happy".'},
   big:{ar:'خصِّصْ صفحةً لأطفالِ المسلمينَ المكروبينَ حولَ العالم.',en:'Dedicate a page to suffering Muslim children around the world.'},
-  wisdom:{ar:'«دعوةُ المرءِ المسلمِ لأخيه بظهرِ الغيبِ مستجابة» — رواه مسلم',en:'"A Muslim\'s du\'a for his brother in his absence is answered" — Muslim'} },
+  wisdom:{ar:'«دعوةُ المرءِ المسلمِ لأخيه بظهرِ الغيبِ مستجابة» — رواه مسلم (٢٧٣٢)',en:'"A Muslim\'s du\'a for his brother in his absence is answered" — Muslim'} },
 
 { id:'salam-mission', cat:'khair', ic:'👋', corner:'social', themes:['amal','laab'],
   ar:'تحدي إفشاء السلام', en:'The Salam-Spreading Challenge',

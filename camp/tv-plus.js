@@ -161,7 +161,7 @@
     var x = rm().hero; if (!x || !x.k) return show('<div style="font-size:6rem">🏅</div><h1 class="huge">' + tx('بطل خُلق الأسبوع', 'Character hero of the week') + '</h1><p class="soft">' + tx('يُعلن في مجلس الجمعة', 'Announced at the Friday council') + '</p>');
     var k = kidOf(x.k);
     return show('<div class="medal">🏅</div>' + pill('🌿 ' + tx('بطل خُلق الأسبوع', 'Character hero of the week')) + '<div class="who-big"><div class="av">' + esc(k.avatar) + '</div><h1 class="huge">' + esc(k.name) + '</h1></div>' +
-      (x.why ? '<div class="panel wide" style="text-align:center;font-size:clamp(1.4rem,3vw,2.6rem);font-weight:900">' + esc(x.why) + '</div>' : '') + '<p class="soft">' + tx('«إنّ من أحبّكم إليّ أحسنَكم أخلاقًا» — رواه البخاري', '«The most beloved of you to me are those best in character» — al-Bukhari') + '</p>');
+      (x.why ? '<div class="panel wide" style="text-align:center;font-size:clamp(1.4rem,3vw,2.6rem);font-weight:900">' + esc(x.why) + '</div>' : '') + '<p class="soft">' + tx('«إنّ من أحبّكم إليّ أحسنَكم أخلاقًا» — رواه البخاري (٣٧٥٩)', '«The most beloved of you to me are those best in character» — al-Bukhari') + '</p>');
   };
   /* شجرة الأسرة: ورقة لكل مهمة معتمدة هذا الأسبوع، وثمرة لكل ٢٠ */
   function weekDone() {

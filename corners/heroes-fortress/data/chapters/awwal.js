@@ -14,7 +14,7 @@ HISN.chapters.awwal = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'النبيُّ ﷺ شرحَ هذه الأسماءَ بنفسِه في دعائه: <b>«اللّهمّ أنتَ الأوّلُ فليس قبلَك شيء، وأنتَ الآخِرُ فليس بعدَك شيء، وأنتَ الظاهرُ فليس فوقَك شيء، وأنتَ الباطنُ فليس دونَك شيء»</b> (رواه مسلم). فكلُّ اسمٍ معه معناه!',
+      ar: 'النبيُّ ﷺ شرحَ هذه الأسماءَ بنفسِه في دعائه: <b>«اللّهمّ أنتَ الأوّلُ فليس قبلَك شيء، وأنتَ الآخِرُ فليس بعدَك شيء، وأنتَ الظاهرُ فليس فوقَك شيء، وأنتَ الباطنُ فليس دونَك شيء»</b> (رواه مسلم (٢٧١٣)). فكلُّ اسمٍ معه معناه!',
       en: 'The Prophet ﷺ explained these names himself in his du‘a: <b>"O Allah, You are the First — nothing is before You; You are the Last — nothing is after You; You are the Most High (Az-Zahir) — nothing is above You; You are the Most Near (Al-Batin) — nothing is beneath or hidden from You"</b> (Muslim). Each name comes with its meaning!',
     },
     who: {

@@ -72,7 +72,7 @@ HISN_STORIES.khansa = [
     "scene": "night",
     "character": "💧",
     "text": {
-     "ar": "طالَ حزنُ الخنساءِ على صخرٍ سنينَ طويلة، وكانت قصائدُها تنتقلُ بين القبائل، حتى صارَ علماءُ الأدبِ يعدّونَها في المرتبةِ الأولى بين شاعراتِ العرب. لكنّ هذا الحزنَ كان حزناً بلا عزاء؛ فلم تكن تعرفُ أنّ وراءَ هذه الدنيا داراً يلتقي فيها المؤمنونَ ولا يفترقون.<br><br>والحزنُ في ذاتِه ليس عيباً؛ فقد بكى النبيُّ ﷺ حين ماتَ ابنُه إبراهيم وقال: <b>«إنّ العينَ تدمع، والقلبَ يحزن، ولا نقولُ إلا ما يُرضي ربَّنا»</b>، رواه البخاري. فالدمعُ رحمة، أمّا الجزعُ والاعتراضُ فهو الذي لا يُرضي الله.",
+     "ar": "طالَ حزنُ الخنساءِ على صخرٍ سنينَ طويلة، وكانت قصائدُها تنتقلُ بين القبائل، حتى صارَ علماءُ الأدبِ يعدّونَها في المرتبةِ الأولى بين شاعراتِ العرب. لكنّ هذا الحزنَ كان حزناً بلا عزاء؛ فلم تكن تعرفُ أنّ وراءَ هذه الدنيا داراً يلتقي فيها المؤمنونَ ولا يفترقون.<br><br>والحزنُ في ذاتِه ليس عيباً؛ فقد بكى النبيُّ ﷺ حين ماتَ ابنُه إبراهيم وقال: <b>«إنّ العينَ تدمع، والقلبَ يحزن، ولا نقولُ إلا ما يُرضي ربَّنا»</b>، رواه البخاري (١٣٠٣). فالدمعُ رحمة، أمّا الجزعُ والاعتراضُ فهو الذي لا يُرضي الله.",
      "en": "Al-Khansa’s grief for Sakhr lasted many long years, and her poems travelled between the tribes, until scholars of literature placed her first among the poetesses of the Arabs. But this was grief without comfort, for she did not yet know that beyond this world there is an abode where believers meet and never part.<br><br>Sadness in itself is not a fault. The Prophet ﷺ wept when his son Ibrahim died and said: <b>“The eye sheds tears and the heart grieves, but we say only what pleases our Lord,”</b> reported by al-Bukhari. Tears are a mercy; it is despair and objecting to Allah’s decree that do not please Him."
     }
    },

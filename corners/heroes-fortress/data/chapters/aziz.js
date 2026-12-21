@@ -14,7 +14,7 @@ HISN.chapters.aziz = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'قال قومُ عادٍ: <b>﴿مَنْ أَشَدُّ مِنَّا قُوَّةً﴾</b>! فنسوا أنّ الذي خلقَهم <b>أشدُّ منهم قوّة</b>، فأهلكَهم اللهُ بريحٍ باردة. أمّا كلمةُ <b>«لا حولَ ولا قوّةَ إلا بالله»</b> فهي <b>كنزٌ من كنوزِ الجنّة</b> (رواه البخاري ومسلم)، لأنّ فيها: لا قوّةَ لي إلا بالقويّ.',
+      ar: 'قال قومُ عادٍ: <b>﴿مَنْ أَشَدُّ مِنَّا قُوَّةً﴾</b>! فنسوا أنّ الذي خلقَهم <b>أشدُّ منهم قوّة</b>، فأهلكَهم اللهُ بريحٍ باردة. أمّا كلمةُ <b>«لا حولَ ولا قوّةَ إلا بالله»</b> فهي <b>كنزٌ من كنوزِ الجنّة</b> (رواه البخاري (٤٢٠٥) ومسلم (٢٧٠٤))، لأنّ فيها: لا قوّةَ لي إلا بالقويّ.',
       en: 'The people of ‘Ad said: <b>"Who is greater than us in strength?"</b> They forgot that the One who created them is <b>greater than them in strength</b>, and Allah destroyed them with a freezing wind. And the words <b>"La hawla wa la quwwata illa billah"</b> are <b>a treasure from the treasures of Paradise</b> (Bukhari & Muslim), because they mean: I have no strength except through Al-Qawiyy.',
     },
     who: {
@@ -25,7 +25,7 @@ HISN.chapters.aziz = {
       { ar: 'اللهُ لا يتعبُ من خلقِ السماواتِ والأرضِ ولا من حفظِهما.', en: 'Allah never tires from creating or holding the heavens and earth.' },
       { ar: '«المتين» ورد في القرآنِ مرّةً واحدةً في سورةِ الذاريات.', en: '"Al-Matin" appears once in the Qur’an, in Surah Adh-Dhariyat.' },
       { ar: 'العزّةُ لله ولرسولِه وللمؤمنين، فالمؤمنُ عزيزٌ بطاعةِ ربِّه.', en: 'Honor belongs to Allah, His Messenger and the believers — a believer is honored by obeying his Lord.' },
-      { ar: '«المؤمنُ القويُّ خيرٌ وأحبُّ إلى اللهِ من المؤمنِ الضعيف» (رواه مسلم).', en: '"The strong believer is better and dearer to Allah than the weak believer" (Muslim).' },
+      { ar: '«المؤمنُ القويُّ خيرٌ وأحبُّ إلى اللهِ من المؤمنِ الضعيف» (رواه مسلم (٢٦٦٤)).', en: '"The strong believer is better and dearer to Allah than the weak believer" (Muslim).' },
       { ar: '«لا حولَ ولا قوّةَ إلا بالله» كنزٌ من كنوزِ الجنّة.', en: '"La hawla wa la quwwata illa billah" is a treasure of Paradise.' },
     ],
     ayah: { ar: '﴿ إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ ﴾', ref: { ar: 'الذاريات ٥٨', en: 'Adh-Dhariyat 58' } },

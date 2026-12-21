@@ -14,7 +14,7 @@ HISN.chapters.rabb = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'جاءَ وفدٌ إلى النبيِّ ﷺ فقالوا له: أنتَ <b>سيّدُنا</b>! فقال ﷺ: <b>«السيّدُ اللهُ تباركَ وتعالى»</b> (رواه أبو داود وصحّحه الألباني). فاللهُ هو <b>السيّدُ الكاملُ</b> الذي لا سيّدَ فوقَه.',
+      ar: 'جاءَ وفدٌ إلى النبيِّ ﷺ فقالوا له: أنتَ <b>سيّدُنا</b>! فقال ﷺ: <b>«السيّدُ اللهُ تباركَ وتعالى»</b> (رواه أبو داود (٤٨٠٦) وصحّحه الألباني). فاللهُ هو <b>السيّدُ الكاملُ</b> الذي لا سيّدَ فوقَه.',
       en: 'A delegation came to the Prophet ﷺ and said: you are <b>our master</b>! He ﷺ said: <b>"The Master is Allah, Blessed and Exalted"</b> (Abu Dawud, authenticated by al-Albani). Allah is <b>the perfect Master</b>, with no master above Him.',
     },
     who: {

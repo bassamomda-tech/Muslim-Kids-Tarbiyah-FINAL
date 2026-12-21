@@ -132,7 +132,7 @@ acts: [
   ],
   little:{ar:'الأهلُ يقصّونَ القارورة، والصغيرُ يرتِّبُ الطبقاتِ ويسكب.', en:'Parents cut the bottle; little ones layer and pour.'},
   big:{ar:'جرِّبْ ترتيباً مختلفاً للطبقات — أيُّ ترتيبٍ يصفّي أفضل؟ سجِّلْ نتيجتَك.', en:'Try a different layer order — which filters best? Record your result.'},
-  wisdom:{ar:'«الطُّهورُ شطرُ الإيمان» — رواه مسلم', en:'"Purity is half of faith" — Muslim'},
+  wisdom:{ar:'«الطُّهورُ شطرُ الإيمان» — رواه مسلم (٢٢٣)', en:'"Purity is half of faith" — Muslim'},
 },
 
 /* ═══ زراعة وعناية ═══ */
@@ -181,7 +181,7 @@ acts: [
   ],
   little:{ar:'يسقي الصغيرُ النبتةَ ويعدُّ أوراقَها كلَّ جمعة.', en:'Little ones water the plant and count its leaves every Friday.'},
   big:{ar:'أضفْ عشبةً ثانيةً (بقدونس أو ريحان) وقارنْ سرعةَ نموِّهما.', en:'Add a second herb (parsley or basil) and compare their growth speed.'},
-  wisdom:{ar:'«ما أكلَ أحدٌ طعاماً قطُّ خيراً من أن يأكلَ من عملِ يدِه» — رواه البخاري', en:'"No one eats better food than what he earns by his own hands" — Bukhari'},
+  wisdom:{ar:'«ما أكلَ أحدٌ طعاماً قطُّ خيراً من أن يأكلَ من عملِ يدِه» — رواه البخاري (٢٠٧٢)', en:'"No one eats better food than what he earns by his own hands" — Bukhari'},
 },
 
 /* ═══ استكشاف الطبيعة ═══ */
@@ -253,7 +253,7 @@ acts: [
   ],
   little:{ar:'مهمتانِ فقط للصغار: السريرُ والألعاب.', en:'Just two jobs for little ones: bed and toys.'},
   big:{ar:'أضفْ مهمةً أسبوعية: ترتيبُ خزانتِك أو رفِّ كتبِك كلَّ جمعة.', en:'Add a weekly task: organize your wardrobe or bookshelf every Friday.'},
-  wisdom:{ar:'«إنَّ اللهَ جميلٌ يحبُّ الجمال» — رواه مسلم', en:'"Allah is beautiful and loves beauty" — Muslim'},
+  wisdom:{ar:'«إنَّ اللهَ جميلٌ يحبُّ الجمال» — رواه مسلم (٩١)', en:'"Allah is beautiful and loves beauty" — Muslim'},
 },
 {
   id:'cook', cat:'life', ic:'🥗', corner:'social', themes:['amal','laab'],
@@ -277,7 +277,7 @@ acts: [
   ],
   little:{ar:'الصغيرُ يغسلُ الخضارَ ويخلطُ ويزيِّنُ الطبق.', en:'Little ones wash, mix, and decorate the plate.'},
   big:{ar:'خطِّطْ وجبةً كاملةً بسيطةً وأشرفْ على تحضيرِها من الألفِ إلى الياء.', en:'Plan a simple full meal and lead its preparation start to finish.'},
-  wisdom:{ar:'«ما زالَ جبريلُ يوصيني بالجارِ حتى ظننتُ أنه سيورِّثُه» — متفق عليه', en:'"Jibreel kept advising me about the neighbor until I thought he would inherit" — Agreed upon'},
+  wisdom:{ar:'«ما زالَ جبريلُ يوصيني بالجارِ حتى ظننتُ أنه سيورِّثُه» — متفق عليه (البخاري ٦٠١٤، ومسلم ٢٦٢٤)', en:'"Jibreel kept advising me about the neighbor until I thought he would inherit" — Agreed upon'},
 },
 
 /* ═══ أعمال الخير ═══ */
@@ -302,7 +302,7 @@ acts: [
   ],
   little:{ar:'يلوِّنُ الصغيرُ الصندوقَ ويضعُ القرشَ بيدِه كلَّ جمعة.', en:'Little ones color the box and drop the coin themselves every Friday.'},
   big:{ar:'احسبْ: لو وفَّرتَ قرشاً يومياً، كم تجمعُ في رمضانَ كامل؟', en:'Calculate: saving one coin a day, how much do you gather in a full Ramadan?'},
-  wisdom:{ar:'«الصدقةُ تُطفئُ الخطيئةَ كما يُطفئُ الماءُ النار» — رواه الترمذي', en:'"Charity extinguishes sin as water extinguishes fire" — Tirmidhi'},
+  wisdom:{ar:'«الصدقةُ تُطفئُ الخطيئةَ كما يُطفئُ الماءُ النار» — رواه الترمذي (٦١٤)', en:'"Charity extinguishes sin as water extinguishes fire" — Tirmidhi'},
 },
 {
   id:'birr', cat:'khair', ic:'💐', corner:'heart', themes:['amal'], print:'kindness',

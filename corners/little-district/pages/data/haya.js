@@ -15,7 +15,7 @@ window.HOUSES.haya = {
   knowledge: {
     didYouKnow: {
       title: { ar:'هل تَعلَمُ أنَّ الحَياءَ شُعبَةٌ مِن شُعَبِ الإيمان؟', en:'Did you know haya is a branch of faith?' },
-      sub:   { ar:'«الحَياءُ لا يَأتي إلّا بِخَير» — قالَهُ النَّبيُّ ﷺ، رواهُ البُخاريُّ — حَديث ٦١١٧', en:'"Haya brings nothing but good" — the Prophet ﷺ said this; narrated by al-Bukhari — hadith 6117' },
+      sub:   { ar:'«الحَياءُ لا يَأتي إلّا بِخَير» — قالَهُ النَّبيُّ ﷺ، رواهُ البُخاريُّ (٦١١٧) — حَديث ٦١١٧', en:'"Haya brings nothing but good" — the Prophet ﷺ said this; narrated by al-Bukhari — hadith 6117' },
     },
     definition: {
       linguistic: {

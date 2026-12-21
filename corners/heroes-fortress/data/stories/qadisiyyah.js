@@ -72,7 +72,7 @@ HISN_STORIES.qadisiyyah = [
     "scene": "desert",
     "character": "🏹",
     "text": {
-     "ar": "فاختارَ عمرُ <b>سعدَ بنَ أبي وقّاص</b>، أحدَ العشرةِ المبشّرينَ بالجنّة، وأوّلَ من رمى بسهمٍ في سبيلِ الله. وكان النبيُّ ﷺ قد قال له يومَ أُحُد: <b>«ارمِ فداكَ أبي وأمّي»</b> — رواه البخاريّ.<br><br>فسارَ سعدٌ بالجيشِ حتى نزلَ القادسيّة، ولم يبدأْ بالقتال، بل أرسلَ رجالاً من أصحابِه إلى ملكِ فارسَ ثمّ إلى قائدِه <b>رُستم</b> يدعونَهم إلى الإسلام. فالمسلمونَ يبدأونَ بالكلمةِ الطيّبة قبلَ أيِّ شيء.",
+     "ar": "فاختارَ عمرُ <b>سعدَ بنَ أبي وقّاص</b>، أحدَ العشرةِ المبشّرينَ بالجنّة، وأوّلَ من رمى بسهمٍ في سبيلِ الله. وكان النبيُّ ﷺ قد قال له يومَ أُحُد: <b>«ارمِ فداكَ أبي وأمّي»</b> — رواه البخاريّ (٤٠٥٥).<br><br>فسارَ سعدٌ بالجيشِ حتى نزلَ القادسيّة، ولم يبدأْ بالقتال، بل أرسلَ رجالاً من أصحابِه إلى ملكِ فارسَ ثمّ إلى قائدِه <b>رُستم</b> يدعونَهم إلى الإسلام. فالمسلمونَ يبدأونَ بالكلمةِ الطيّبة قبلَ أيِّ شيء.",
      "en": "Umar chose <b>Sa’d ibn Abi Waqqas</b>, one of the ten promised Paradise and the first to shoot an arrow in the cause of Allah. On the day of Uhud the Prophet ﷺ had said to him: <b>\"Shoot — may my father and mother be your ransom!\"</b> — narrated by al-Bukhari.<br><br>Sa’d marched with the army until he camped at al-Qadisiyyah. He did not start with fighting; instead he sent men from among his companions to the king of Persia and then to his commander <b>Rustam</b>, inviting them to Islam. The Muslims begin with a good word before anything else."
     }
    },

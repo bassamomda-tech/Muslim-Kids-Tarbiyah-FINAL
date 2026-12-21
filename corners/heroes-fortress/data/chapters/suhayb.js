@@ -29,7 +29,7 @@ HISN.chapters.suhayb = {
  },
  "knowledge": {
   "didYouKnow": {
-   "ar": "صهيبٌ هو راوي حديثِ «عجباً لأمرِ المؤمن، إنّ أمرَه كلَّه خير» — رواه مسلم.",
+   "ar": "صهيبٌ هو راوي حديثِ «عجباً لأمرِ المؤمن، إنّ أمرَه كلَّه خير» — رواه مسلم (٢٩٩٩).",
    "en": "Suhayb is the narrator of the hadith “How wonderful is the affair of the believer — all of it is good” — reported by Muslim."
   },
   "who": {

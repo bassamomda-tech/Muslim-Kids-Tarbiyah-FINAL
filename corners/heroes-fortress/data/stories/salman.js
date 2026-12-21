@@ -275,7 +275,7 @@ HISN_STORIES.salman = [
     "scene": "axe",
     "character": "⛏️",
     "text": {
-     "ar": "وعملَ النبيُّ ﷺ بيدِه مع أصحابِه في الحفر، يقولُ <b>البراءُ بنُ عازب</b>: رأيتُه ينقلُ الترابَ حتى غطّى الغبارُ جلدَ بطنِه (رواه البخاري). وكان الصحابةُ يحفرونَ في البردِ والجوع، وهم يُنشِدون، والنبيُّ ﷺ يجيبُهم: <b>«اللهمَّ لا عيشَ إلّا عيشُ الآخرة، فاغفرْ للأنصارِ والمهاجرة»</b> (رواه البخاري).<br><br>وكان سلمانُ قويّاً نشيطاً في الحفر، حتى اختلفَ فيه المهاجرونَ والأنصار، كلٌّ يقول: سلمانُ منّا!",
+     "ar": "وعملَ النبيُّ ﷺ بيدِه مع أصحابِه في الحفر، يقولُ <b>البراءُ بنُ عازب</b>: رأيتُه ينقلُ الترابَ حتى غطّى الغبارُ جلدَ بطنِه (رواه البخاري). وكان الصحابةُ يحفرونَ في البردِ والجوع، وهم يُنشِدون، والنبيُّ ﷺ يجيبُهم: <b>«اللهمَّ لا عيشَ إلّا عيشُ الآخرة، فاغفرْ للأنصارِ والمهاجرة»</b> (رواه البخاري (٣٧٩٧)).<br><br>وكان سلمانُ قويّاً نشيطاً في الحفر، حتى اختلفَ فيه المهاجرونَ والأنصار، كلٌّ يقول: سلمانُ منّا!",
      "en": "The Prophet ﷺ worked with his own hands alongside his Companions in the digging. <b>Al-Bara' ibn 'Azib</b> said: I saw him carrying earth until the dust covered the skin of his belly (al-Bukhari). The Companions dug in the cold and hunger, chanting verses, and the Prophet ﷺ answered them: <b>“O Allah, there is no life but the life of the Hereafter, so forgive the Ansar and the Muhajirun”</b> (al-Bukhari).<br><br>Salman was strong and energetic in the digging, so much so that the Muhajirun and the Ansar disagreed about him, each saying: Salman is one of us!"
     }
    },
@@ -283,7 +283,7 @@ HISN_STORIES.salman = [
     "scene": "wind",
     "character": "🌬️",
     "text": {
-     "ar": "وذكّرَ اللهُ المؤمنينَ بهذه النعمةِ في سورةِ الأحزاب، فقال: ﴿فَأَرْسَلْنَا عَلَيْهِمْ رِيحًا وَجُنُودًا لَّمْ تَرَوْهَا﴾. فرجعت الأحزابُ خائبة، وقال النبيُّ ﷺ بعدَها: <b>«الآنَ نغزوهم ولا يغزونَنا»</b> (رواه البخاري).<br><br>والدرسُ لنا: النبيُّ ﷺ — وهو أعظمُ الخلق — <b>استشارَ أصحابَه</b> وأخذَ برأيِ رجلٍ جاءَ من بلادٍ بعيدة. فلا تحتقرْ فكرةً لأنّ صاحبَها صغيرٌ أو غريب، ولا تخجلْ أن تقترحَ فكرةً نافعةً في بيتِك أو صفِّك. والنصرُ من عندِ الله، لكنّنا نعملُ ونفكّرُ ونأخذُ بالأسباب.",
+     "ar": "وذكّرَ اللهُ المؤمنينَ بهذه النعمةِ في سورةِ الأحزاب، فقال: ﴿فَأَرْسَلْنَا عَلَيْهِمْ رِيحًا وَجُنُودًا لَّمْ تَرَوْهَا﴾. فرجعت الأحزابُ خائبة، وقال النبيُّ ﷺ بعدَها: <b>«الآنَ نغزوهم ولا يغزونَنا»</b> (رواه البخاري (٤١١٠)).<br><br>والدرسُ لنا: النبيُّ ﷺ — وهو أعظمُ الخلق — <b>استشارَ أصحابَه</b> وأخذَ برأيِ رجلٍ جاءَ من بلادٍ بعيدة. فلا تحتقرْ فكرةً لأنّ صاحبَها صغيرٌ أو غريب، ولا تخجلْ أن تقترحَ فكرةً نافعةً في بيتِك أو صفِّك. والنصرُ من عندِ الله، لكنّنا نعملُ ونفكّرُ ونأخذُ بالأسباب.",
      "en": "Allah reminded the believers of this blessing in Surat al-Ahzab, saying: ﴿So We sent against them a wind and armies you did not see﴾. The Confederates went back empty-handed, and afterwards the Prophet ﷺ said: <b>“Now we will go out to them, and they will not come out against us”</b> (al-Bukhari).<br><br>The lesson for us: the Prophet ﷺ — the greatest of creation — <b>consulted his Companions</b> and took the opinion of a man who had come from a faraway land. So never look down on an idea because the one who suggests it is young or a stranger, and don't be shy to suggest a useful idea at home or in class. Victory comes from Allah, but we work, think and take the means."
     }
    }
@@ -479,7 +479,7 @@ HISN_STORIES.salman = [
     "scene": "sprout",
     "character": "🤲",
     "text": {
-     "ar": "تأمّلْ هذا المشهد: النبيُّ ﷺ قائدُ الأمّة يحفرُ ويغرسُ بيدِه لِيُحرّرَ رجلاً فقيراً غريباً، والصحابةُ يتسابقونَ كلٌّ بما يستطيع، ولو بعشرِ فسائلَ صغيرة. لم يقلْ أحدٌ: «هذه مشكلةُ سلمانَ وحدَه».<br><br>وقد قالَ النبيُّ ﷺ: <b>«واللهُ في عونِ العبدِ ما كانَ العبدُ في عونِ أخيه»</b> (رواه مسلم). فإذا رأيتَ زميلاً يحتاجُ إلى مساعدةٍ في درسِه أو حملِ حقيبتِه، أو جاراً محتاجاً، فقدّمْ ما تستطيع، ولو كان قليلاً، فالقليلُ من الكثيرينَ يصنعُ شيئاً عظيماً.",
+     "ar": "تأمّلْ هذا المشهد: النبيُّ ﷺ قائدُ الأمّة يحفرُ ويغرسُ بيدِه لِيُحرّرَ رجلاً فقيراً غريباً، والصحابةُ يتسابقونَ كلٌّ بما يستطيع، ولو بعشرِ فسائلَ صغيرة. لم يقلْ أحدٌ: «هذه مشكلةُ سلمانَ وحدَه».<br><br>وقد قالَ النبيُّ ﷺ: <b>«واللهُ في عونِ العبدِ ما كانَ العبدُ في عونِ أخيه»</b> (رواه مسلم (٢٦٩٩)). فإذا رأيتَ زميلاً يحتاجُ إلى مساعدةٍ في درسِه أو حملِ حقيبتِه، أو جاراً محتاجاً، فقدّمْ ما تستطيع، ولو كان قليلاً، فالقليلُ من الكثيرينَ يصنعُ شيئاً عظيماً.",
      "en": "Picture this scene: the Prophet ﷺ, leader of the nation, digging and planting with his own hand to free a poor stranger, while the Companions race to help, each with what he can — even ten small saplings. No one said, “This is Salman's problem alone.”<br><br>The Prophet ﷺ said: <b>“Allah helps His servant as long as the servant is helping his brother”</b> (Muslim). So if you see a classmate who needs help with a lesson or carrying his bag, or a neighbor in need, offer what you can, even if it is little. A little from many people makes something great."
     }
    }
@@ -871,7 +871,7 @@ HISN_STORIES.salman = [
     "scene": "sprout",
     "character": "🌿",
     "text": {
-     "ar": "لقد فهمَ سلمانُ أنّ الإمارةَ <b>خدمةٌ وأمانة</b>، لا تكبّرٌ على الناس. وقد قالَ النبيُّ ﷺ: <b>«وما تواضعَ أحدٌ للهِ إلّا رفعَه الله»</b> (رواه مسلم). فكلّما تواضعَ سلمانُ ازدادَ في قلوبِ الناسِ حبّاً واحتراماً.<br><br>وتوفّي سلمانُ في المدائنِ في خلافةِ عثمانَ رضي الله عنهما، وما يزالُ الناسُ يذكرونَ تواضعَه إلى اليوم. وأنتَ يا صغيري: إذا صرتَ رئيسَ فريقٍ أو عريفَ صفّ، فلا تتكبّرْ على أصحابِك، بل ساعدْهم واحملْ معهم، وتذكّرْ أنّ أعظمَ الناسِ أكثرُهم خدمةً لغيرِه.",
+     "ar": "لقد فهمَ سلمانُ أنّ الإمارةَ <b>خدمةٌ وأمانة</b>، لا تكبّرٌ على الناس. وقد قالَ النبيُّ ﷺ: <b>«وما تواضعَ أحدٌ للهِ إلّا رفعَه الله»</b> (رواه مسلم (٢٥٨٨)). فكلّما تواضعَ سلمانُ ازدادَ في قلوبِ الناسِ حبّاً واحتراماً.<br><br>وتوفّي سلمانُ في المدائنِ في خلافةِ عثمانَ رضي الله عنهما، وما يزالُ الناسُ يذكرونَ تواضعَه إلى اليوم. وأنتَ يا صغيري: إذا صرتَ رئيسَ فريقٍ أو عريفَ صفّ، فلا تتكبّرْ على أصحابِك، بل ساعدْهم واحملْ معهم، وتذكّرْ أنّ أعظمَ الناسِ أكثرُهم خدمةً لغيرِه.",
      "en": "Salman understood that leadership is <b>service and a trust</b>, not looking down on people. The Prophet ﷺ said: <b>“No one humbles himself for Allah except that Allah raises him”</b> (Muslim). The more humble Salman was, the more love and respect he gained in people's hearts.<br><br>Salman died in al-Mada'in during the caliphate of Uthman, may Allah be pleased with them both, and people still remember his humility today. And you, young one: if you become a team captain or class monitor, don't be arrogant toward your friends. Help them and carry the load with them, and remember that the greatest of people are those who serve others the most."
     }
    }

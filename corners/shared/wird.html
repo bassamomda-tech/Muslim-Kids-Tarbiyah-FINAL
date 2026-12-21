@@ -90,7 +90,7 @@
 
   function render() {
     var s = st(), today = J.dayKey(), doneToday = !!s.days[today], P = portion(s), stk = streak(s);
-    var h = '<h1>📖 ' + T('وِردي من القرآن', 'My Quran Wird') + '</h1><p class="lead">' + T('«اقرؤوا القرآنَ فإنّه يأتي يومَ القيامة شفيعًا لأصحابه» (رواه مسلم). آياتٌ قليلة كلَّ يوم… تصنع صاحبَ القرآن.', '"Recite the Quran, for it will come on the Day of Resurrection as an intercessor for its companions" (Muslim). A few ayat every day make a companion of the Quran.') + '</p>' +
+    var h = '<h1>📖 ' + T('وِردي من القرآن', 'My Quran Wird') + '</h1><p class="lead">' + T('«اقرؤوا القرآنَ فإنّه يأتي يومَ القيامة شفيعًا لأصحابه» (رواه مسلم (٨٠٤)). آياتٌ قليلة كلَّ يوم… تصنع صاحبَ القرآن.', '"Recite the Quran, for it will come on the Day of Resurrection as an intercessor for its companions" (Muslim). A few ayat every day make a companion of the Quran.') + '</p>' +
       '<div class="stats"><div><b>' + N(stk) + ' 🔥</b><span>' + T('أيّام متتالية', 'days in a row') + '</span></div><div><b>' + N(Object.keys(s.days).length) + '</b><span>' + T('يومًا قرأتُ وِردي', 'days of wird') + '</span></div><div><b>' + N(J.purseStars('wird')) + ' ⭐</b><span>' + T('نجوم الوِرد', 'wird stars') + '</span></div></div>' +
       '<div class="bar" title="' + T('تقدّمي', 'My progress') + '"><i style="width:' + Math.min(100, (s.pos % TOTAL) / TOTAL * 100) + '%"></i></div>';
     if (!s.plan) {

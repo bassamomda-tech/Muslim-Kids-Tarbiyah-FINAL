@@ -71,7 +71,7 @@ HISN_STORIES.suhayb = [
     "scene": "sprout",
     "character": "🤝",
     "text": {
-     "ar": "تأمّلْ كيف بدأتْ هدايةُ صهيب: سمعَ عن الحقِّ فذهبَ إليه بنفسِه، ووجدَ عند البابِ صديقاً يريدُ الخيرَ مثلَه، فدخلا معاً. والصديقُ الصالحُ كنزٌ عظيم، وقد قالَ النبيُّ ﷺ: <b>«المرءُ على دينِ خليلِه، فلينظرْ أحدُكم مَن يُخالِل»</b> (رواه أبو داود والترمذيّ وحسّنه).<br><br>فلا تقلْ: «ظروفي صعبة» أو «أنا بعيدٌ عن الخير»؛ فصهيبٌ خُطِفَ طفلاً ونشأَ في بلادٍ غريبة، ومع ذلك وصلَ إلى النور لأنّه بحثَ عنه. ابحثْ أنتَ أيضاً عن الخير، واخترْ أصدقاءَ يمشونَ معك إليه.",
+     "ar": "تأمّلْ كيف بدأتْ هدايةُ صهيب: سمعَ عن الحقِّ فذهبَ إليه بنفسِه، ووجدَ عند البابِ صديقاً يريدُ الخيرَ مثلَه، فدخلا معاً. والصديقُ الصالحُ كنزٌ عظيم، وقد قالَ النبيُّ ﷺ: <b>«المرءُ على دينِ خليلِه، فلينظرْ أحدُكم مَن يُخالِل»</b> (رواه أبو داود (٤٨٣٣) والترمذيّ (٢٣٧٨) وحسّنه).<br><br>فلا تقلْ: «ظروفي صعبة» أو «أنا بعيدٌ عن الخير»؛ فصهيبٌ خُطِفَ طفلاً ونشأَ في بلادٍ غريبة، ومع ذلك وصلَ إلى النور لأنّه بحثَ عنه. ابحثْ أنتَ أيضاً عن الخير، واخترْ أصدقاءَ يمشونَ معك إليه.",
      "en": "Think about how Suhayb's guidance began: he heard about the truth and went to it himself, and at the door he found a friend who wanted good just like him, and they went in together. A righteous friend is a great treasure. The Prophet ﷺ said: <b>“A person is upon the religion of his close friend, so let each of you look at whom he befriends”</b> (Abu Dawud and at-Tirmidhi, who graded it hasan).<br><br>So never say: “My situation is hard” or “I'm far from good.” Suhayb was kidnapped as a child and grew up in a foreign land, yet he reached the light because he searched for it. You too — search for good, and choose friends who walk to it with you."
     }
    }
@@ -267,7 +267,7 @@ HISN_STORIES.suhayb = [
     "scene": "table",
     "character": "😊",
     "text": {
-     "ar": "في هذا الحوارِ درسانِ جميلان: الأوّلُ من <b>عمر</b>: فقد نصحَ صاحبَه بصراحةٍ ووجهاً لوجه، لا من وراءِ ظهرِه. والثاني من <b>صهيب</b>: فقد سمعَ النقدَ بهدوء، ولم يغضبْ، وأجابَ بالدليلِ من كلامِ النبيِّ ﷺ.<br><br>والحديثُ جمعَ بين إطعامِ الطعامِ وردِّ السلام، وقد قالَ النبيُّ ﷺ أيضاً: <b>«أوَلا أدلُّكم على شيءٍ إذا فعلتموه تحاببتم؟ أفشوا السلامَ بينكم»</b> (رواه مسلم). فشارِكْ طعامَك مع زملائِك، وسلّمْ على من عرفتَ ومن لم تعرف، وإذا انتقدَك أحدٌ فأجبْه بلطفٍ وبالدليل.",
+     "ar": "في هذا الحوارِ درسانِ جميلان: الأوّلُ من <b>عمر</b>: فقد نصحَ صاحبَه بصراحةٍ ووجهاً لوجه، لا من وراءِ ظهرِه. والثاني من <b>صهيب</b>: فقد سمعَ النقدَ بهدوء، ولم يغضبْ، وأجابَ بالدليلِ من كلامِ النبيِّ ﷺ.<br><br>والحديثُ جمعَ بين إطعامِ الطعامِ وردِّ السلام، وقد قالَ النبيُّ ﷺ أيضاً: <b>«أوَلا أدلُّكم على شيءٍ إذا فعلتموه تحاببتم؟ أفشوا السلامَ بينكم»</b> (رواه مسلم (٥٤)). فشارِكْ طعامَك مع زملائِك، وسلّمْ على من عرفتَ ومن لم تعرف، وإذا انتقدَك أحدٌ فأجبْه بلطفٍ وبالدليل.",
      "en": "There are two beautiful lessons in this conversation. The first is from <b>Umar</b>: he advised his companion frankly and face to face, not behind his back. The second is from <b>Suhayb</b>: he listened to the criticism calmly, did not get angry, and answered with evidence from the words of the Prophet ﷺ.<br><br>The hadith joined feeding others with returning greetings, and the Prophet ﷺ also said: <b>“Shall I not tell you of something which, if you do it, you will love one another? Spread the greeting of peace among yourselves”</b> (Muslim). So share your food with your classmates, greet those you know and those you don't, and if someone criticizes you, answer gently and with evidence."
     }
    }

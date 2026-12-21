@@ -14,7 +14,7 @@ HISN.chapters.jawad = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'قال النبيُّ ﷺ: <b>«إنّ اللهَ جوادٌ يحبُّ الجود، ويحبُّ معاليَ الأخلاق، ويكرهُ سَفسافَها»</b> (رواه البيهقي وصحّحه الألباني)، وقال: <b>«واللهُ المُعطي وأنا القاسم»</b> (رواه البخاري). وعطاءُ اللهِ يصلُ إلى المؤمنِ وغيرِه، والطيرِ والنملِ والسمك: <b>﴿وَمَا كَانَ عَطَاءُ رَبِّكَ مَحْظُورًا﴾</b>.',
+      ar: 'قال النبيُّ ﷺ: <b>«إنّ اللهَ جوادٌ يحبُّ الجود، ويحبُّ معاليَ الأخلاق، ويكرهُ سَفسافَها»</b> (رواه البيهقي وصحّحه الألباني)، وقال: <b>«واللهُ المُعطي وأنا القاسم»</b> (رواه البخاري (٣١١٦)). وعطاءُ اللهِ يصلُ إلى المؤمنِ وغيرِه، والطيرِ والنملِ والسمك: <b>﴿وَمَا كَانَ عَطَاءُ رَبِّكَ مَحْظُورًا﴾</b>.',
       en: 'The Prophet ﷺ said: <b>"Allah is Generous and loves generosity, and loves noble manners and dislikes petty ones"</b> (al-Bayhaqi, graded sahih by al-Albani), and: <b>"Allah is the Giver and I am the distributor"</b> (Bukhari). Allah’s giving reaches believers and others, birds, ants and fish: <b>"And the gift of your Lord is never withheld."</b>',
     },
     who: {
@@ -37,7 +37,7 @@ HISN.chapters.jawad = {
   story: [
     { scene: 'wind', tag: { ar: 'من السيرة النبوية', en: 'From the Seerah' },
       title: { ar: 'أجودُ من الريحِ المُرسَلة', en: 'More generous than the sent wind' },
-      text: { ar: 'كان النبيُّ ﷺ <b>أجودَ الناس</b>، وكان أجودَ ما يكونُ في رمضان، فكان <b>«أجودَ بالخيرِ من الريحِ المُرسَلة»</b> (رواه البخاري ومسلم). وما سُئلَ شيئًا قطُّ فقال: لا. تعلّمَ الجودَ من معرفتِه بربِّه <b>الجواد</b>، فكان يُعطي ولا يخافُ الفقر.', en: 'The Prophet ﷺ was <b>the most generous of people</b>, and most generous in Ramadan — <b>"more generous with good than the sent wind"</b> (Bukhari and Muslim). He was never asked for something and said "no". He learned generosity from knowing his Lord <b>Al-Jawad</b>, so he gave without fearing poverty.' } },
+      text: { ar: 'كان النبيُّ ﷺ <b>أجودَ الناس</b>، وكان أجودَ ما يكونُ في رمضان، فكان <b>«أجودَ بالخيرِ من الريحِ المُرسَلة»</b> (رواه البخاري (٦) ومسلم (٢٣٠٨)). وما سُئلَ شيئًا قطُّ فقال: لا. تعلّمَ الجودَ من معرفتِه بربِّه <b>الجواد</b>، فكان يُعطي ولا يخافُ الفقر.', en: 'The Prophet ﷺ was <b>the most generous of people</b>, and most generous in Ramadan — <b>"more generous with good than the sent wind"</b> (Bukhari and Muslim). He was never asked for something and said "no". He learned generosity from knowing his Lord <b>Al-Jawad</b>, so he gave without fearing poverty.' } },
     { scene: 'rain', tag: { ar: 'في عطاءِ الكون', en: 'In the gifts of creation' },
       title: { ar: 'المطرُ للجميع', en: 'Rain for everyone' },
       text: { ar: 'نزلَ المطرُ على القرية، فشربت <b>العصافيرُ</b>، وارتوت الأشجار، وامتلأت الآبار، وفرحَ الفلّاحُ والراعي. قال الجدُّ لحفيدِه: «انظُرْ، اللهُ <b>المُعطي</b> أعطى كلَّ شيءٍ ما يحتاجُه: للنملةِ طعامَها وللسمكةِ ماءَها». فقال الحفيد: «الحمدُ لله الجواد!»', en: 'Rain fell on the village: the <b>sparrows</b> drank, the trees were watered, the wells filled, and the farmer and shepherd rejoiced. Grandpa told his grandson: "Look, Allah <b>the Giver</b> gave everything what it needs: the ant its food and the fish its water." The grandson said: "Praise be to Allah, the Generous!"' } },

@@ -14,7 +14,7 @@ HISN.chapters.mannan = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'سمعَ النبيُّ ﷺ رجلًا يدعو: «…لا إلهَ إلّا أنتَ <b>المنّانُ، بديعُ السماواتِ والأرض</b>، يا ذا الجلالِ والإكرام…» فقال: «لقد دعا اللهَ باسمِه العظيم» (رواه أبو داود والنسائي، صحيح). وقال ﷺ: <b>«إنّ اللهَ محسنٌ يحبُّ الإحسان»</b> (رواه الطبراني وصحّحه الألباني).',
+      ar: 'سمعَ النبيُّ ﷺ رجلًا يدعو: «…لا إلهَ إلّا أنتَ <b>المنّانُ، بديعُ السماواتِ والأرض</b>، يا ذا الجلالِ والإكرام…» فقال: «لقد دعا اللهَ باسمِه العظيم» (رواه أبو داود (١٤٩٥) والنسائي (١٣٠٠)، صحيح). وقال ﷺ: <b>«إنّ اللهَ محسنٌ يحبُّ الإحسان»</b> (رواه الطبراني وصحّحه الألباني).',
       en: 'The Prophet ﷺ heard a man supplicating: "…there is no god but You, <b>al-Mannan, Originator of the heavens and the earth</b>, O Possessor of Majesty and Honor…" and said: "He has called upon Allah by His great name" (Abu Dawud and an-Nasa’i, sahih). And he ﷺ said: <b>"Allah is Muhsin and loves ihsan (excellence)"</b> (at-Tabarani, graded sahih by al-Albani).',
     },
     who: {
@@ -24,7 +24,7 @@ HISN.chapters.mannan = {
     facts: [
       { ar: '«المنّان» ثبتَ في حديثِ الدعاءِ الذي رواه أبو داود والنسائي.', en: '"Al-Mannan" is established in the du‘a hadith reported by Abu Dawud and an-Nasa’i.' },
       { ar: 'آيةُ هذه المحطّة تُخبرُ أنّ اللهَ مَنَّ علينا ببعثةِ النبيِّ ﷺ.', en: 'This station’s verse tells that Allah favored us by sending the Prophet ﷺ.' },
-      { ar: 'قال ﷺ: «إنّ اللهَ كتبَ الإحسانَ على كلِّ شيء» (رواه مسلم).', en: 'He ﷺ said: "Allah has prescribed ihsan (excellence) in everything" (Muslim).' },
+      { ar: 'قال ﷺ: «إنّ اللهَ كتبَ الإحسانَ على كلِّ شيء» (رواه مسلم (١٩٥٥)).', en: 'He ﷺ said: "Allah has prescribed ihsan (excellence) in everything" (Muslim).' },
       { ar: 'اللهُ يُعطي قبلَ أن نسأل، وهذا من مَنِّه وفضلِه.', en: 'Allah gives before we ask — this is His favor and grace.' },
       { ar: 'لا نُذكِّرُ الناسَ بما أعطيناهم، بل نُحسِنُ ونَنسى.', en: 'We don’t remind people of what we gave them; we do good and forget it.' },
     ],

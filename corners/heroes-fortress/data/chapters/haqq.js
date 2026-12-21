@@ -14,7 +14,7 @@ HISN.chapters.haqq = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'كان النبيُّ ﷺ إذا قامَ يُصلّي في الليلِ يقول: <b>«أنتَ الحقُّ، ووعدُك الحقُّ، ولقاؤُك حقٌّ، والجنّةُ حقٌّ، والنارُ حقٌّ»</b> (رواه البخاري ومسلم). وجاء الاسمانِ معاً في قولِه تعالى: <b>﴿وَيَعْلَمُونَ أَنَّ اللَّهَ هُوَ الْحَقُّ الْمُبِينُ﴾</b>.',
+      ar: 'كان النبيُّ ﷺ إذا قامَ يُصلّي في الليلِ يقول: <b>«أنتَ الحقُّ، ووعدُك الحقُّ، ولقاؤُك حقٌّ، والجنّةُ حقٌّ، والنارُ حقٌّ»</b> (رواه البخاري (١١٢٠) ومسلم (٧٦٩)). وجاء الاسمانِ معاً في قولِه تعالى: <b>﴿وَيَعْلَمُونَ أَنَّ اللَّهَ هُوَ الْحَقُّ الْمُبِينُ﴾</b>.',
       en: 'When the Prophet ﷺ stood to pray at night he would say: <b>"You are the Truth, Your promise is true, meeting You is true, Paradise is true, and the Fire is true"</b> (Bukhari and Muslim). Both names come together in His words: <b>"And they will know that Allah is the Clear Truth."</b>',
     },
     who: {
@@ -37,7 +37,7 @@ HISN.chapters.haqq = {
   story: [
     { scene: 'kaaba', tag: { ar: 'من السيرة', en: 'From the Seerah' },
       title: { ar: 'يومَ فتحِ مكّة', en: 'The day Makkah was opened' },
-      text: { ar: 'دخلَ النبيُّ ﷺ مكّةَ فاتحاً، وحولَ الكعبةِ <b>أصنامٌ كثيرة</b> كان الناسُ يعبدونها. فجعلَ يُشيرُ إليها بعودٍ في يدِه ويقول: <b>«جاءَ الحقُّ وزهقَ الباطل»</b> (رواه البخاري ومسلم). فسقطت الأصنام، وبقيَ الحقُّ: لا إلهَ إلّا الله.', en: 'The Prophet ﷺ entered Makkah victorious, and around the Ka‘bah were <b>many idols</b> people used to worship. He pointed at them with a stick in his hand, saying: <b>"Truth has come and falsehood has vanished"</b> (Bukhari and Muslim). The idols fell, and the truth remained: there is no god but Allah.' } },
+      text: { ar: 'دخلَ النبيُّ ﷺ مكّةَ فاتحاً، وحولَ الكعبةِ <b>أصنامٌ كثيرة</b> كان الناسُ يعبدونها. فجعلَ يُشيرُ إليها بعودٍ في يدِه ويقول: <b>«جاءَ الحقُّ وزهقَ الباطل»</b> (رواه البخاري (٢٤٧٨) ومسلم (١٧٨٠)). فسقطت الأصنام، وبقيَ الحقُّ: لا إلهَ إلّا الله.', en: 'The Prophet ﷺ entered Makkah victorious, and around the Ka‘bah were <b>many idols</b> people used to worship. He pointed at them with a stick in his hand, saying: <b>"Truth has come and falsehood has vanished"</b> (Bukhari and Muslim). The idols fell, and the truth remained: there is no god but Allah.' } },
     { scene: 'idols', tag: { ar: 'في قصص الأنبياء', en: 'In the prophets’ stories' },
       title: { ar: 'إبراهيمُ يُبيِّنُ الحقّ', en: 'Ibrahim makes the truth clear' },
       text: { ar: 'كان قومُ إبراهيمَ عليه السلام يعبدون أصناماً لا تسمعُ ولا تنفع. فكسرَها إلّا كبيرَها، ثم قال لهم: اسألوهم إن كانوا ينطقون! فعرفوا في أنفسِهم أنّها <b>لا تنطقُ ولا تنفع</b>. هكذا بيّنَ إبراهيمُ أنّ <b>اللهَ وحدَه هو الحقّ</b>.', en: 'The people of Ibrahim (peace be upon him) worshipped idols that could neither hear nor help. He broke them all except the biggest, then said: ask them, if they can speak! They knew inside that the idols <b>could not speak or help</b>. So Ibrahim made it clear that <b>Allah alone is the Truth</b>.' } },

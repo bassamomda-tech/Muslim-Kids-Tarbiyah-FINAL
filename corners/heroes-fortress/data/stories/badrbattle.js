@@ -625,7 +625,7 @@ HISN_STORIES.badrbattle = [
     "en": "Badr is the most famous battle in which the angels came down to fight alongside the Muslims — Source: Tafsir Ibn Kathir"
    },
    {
-    "ar": "قولُ النبيِّ ﷺ: «هذا جبريلُ آخذٌ برأسِ فرسِه عليه أداةُ الحرب» رواه البخاريُّ — المصدر: صحيح البخاري",
+    "ar": "قولُ النبيِّ ﷺ: «هذا جبريلُ آخذٌ برأسِ فرسِه عليه أداةُ الحرب» رواه البخاريُّ (٣٩٩٥) — المصدر: صحيح البخاري",
     "en": "The Prophet’s ﷺ words “This is Jibril holding the head of his horse, equipped for war” are reported by al-Bukhari — Source: Sahih al-Bukhari"
    }
   ]

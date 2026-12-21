@@ -291,7 +291,7 @@ window.WS.acts.push(
     {ic:'🔍',ar:'افحصْه من بعيد: أعوادٌ مسدودةٌ بالطين؟ نحلةٌ برّيةٌ سكنتْ عندَك!',en:'Inspect from afar: mud-sealed stems? A wild bee moved in!'}],
   little:{ar:'يجمعُ الأعوادَ والأقماعَ ويحشو الغرف.',en:'Little ones gather stems and cones and stuff the rooms.'},
   big:{ar:'ابحثْ: لماذا الدعسوقةُ صديقةُ المزارع؟ وماذا تأكل؟',en:'Research: why is the ladybug the farmer\'s friend? What does it eat?'},
-  wisdom:{ar:'«في كلِّ كبدٍ رطبةٍ أجر» — متفق عليه',en:'"In every living creature there is reward" — Agreed upon'} },
+  wisdom:{ar:'«في كلِّ كبدٍ رطبةٍ أجر» — متفق عليه (البخاري ٢٣٦٣، ومسلم ٢٢٤٤)',en:'"In every living creature there is reward" — Agreed upon'} },
 
 { id:'weather-station', cat:'nature', ic:'🌡️', corner:'academy', themes:['ilm','amal'],
   ar:'محطة الأرصاد المنزلية', en:'The Home Weather Station',

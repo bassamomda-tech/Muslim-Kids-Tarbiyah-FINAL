@@ -489,7 +489,7 @@ HISN.nameDiffs = {
    }
   ],
   "diff": {
-   "ar": "المعنيانِ متقاربان؛ فالعظيمُ تملأُ عظمتُه القلوبَ هيبةً، والكبيرُ يصغُرُ أمامَه كلُّ شيء، وذكرَ بعضُ العلماءِ أنّ الكبرياءَ أكملُ من العظمة — ولذلك نقولُ في الأذانِ والصلاة «اللهُ أكبر»، وفي الحديثِ القدسيّ: «الكبرياءُ ردائي، والعظمةُ إزاري» (رواه أبو داود، وأصلُه في صحيح مسلم).",
+   "ar": "المعنيانِ متقاربان؛ فالعظيمُ تملأُ عظمتُه القلوبَ هيبةً، والكبيرُ يصغُرُ أمامَه كلُّ شيء، وذكرَ بعضُ العلماءِ أنّ الكبرياءَ أكملُ من العظمة — ولذلك نقولُ في الأذانِ والصلاة «اللهُ أكبر»، وفي الحديثِ القدسيّ: «الكبرياءُ ردائي، والعظمةُ إزاري» (رواه أبو داود (٤٠٩٠)، وأصلُه في صحيح مسلم).",
    "en": "The two are close: Al-‘Azim’s magnificence fills hearts with awe, while before Al-Kabir everything becomes small; some scholars note that “kibriya’” (greatness) is even more complete than “‘azama” (magnificence) — that is why we say “Allahu Akbar” in the adhan and prayer, and in the hadith qudsi: “Greatness is My cloak and magnificence is My garment” (Abu Dawud; its origin is in Sahih Muslim)."
   }
  },
@@ -781,7 +781,7 @@ HISN.nameDiffs = {
    }
   ],
   "diff": {
-   "ar": "اسمانِ للزمانِ واسمانِ للإحاطة: «الأوّلُ» لا شيءَ قبلَه و«الآخِرُ» لا شيءَ بعدَه، و«الظاهرُ» لا شيءَ فوقَه و«الباطنُ» لا شيءَ دونَه — كما فسّرَها النبيُّ ﷺ في دعائِه: «أنتَ الأوّلُ فليس قبلك شيء، وأنتَ الآخرُ فليس بعدك شيء، وأنت الظاهرُ فليس فوقك شيء، وأنت الباطنُ فليس دونك شيء» (رواه مسلم).",
+   "ar": "اسمانِ للزمانِ واسمانِ للإحاطة: «الأوّلُ» لا شيءَ قبلَه و«الآخِرُ» لا شيءَ بعدَه، و«الظاهرُ» لا شيءَ فوقَه و«الباطنُ» لا شيءَ دونَه — كما فسّرَها النبيُّ ﷺ في دعائِه: «أنتَ الأوّلُ فليس قبلك شيء، وأنتَ الآخرُ فليس بعدك شيء، وأنت الظاهرُ فليس فوقك شيء، وأنت الباطنُ فليس دونك شيء» (رواه مسلم (٢٧١٣)).",
    "en": "Two names about time and two about His encompassing: Al-Awwal has nothing before Him and Al-Akhir nothing after Him, Az-Zahir has nothing above Him and Al-Batin nothing nearer than Him — exactly as the Prophet ﷺ explained them in his du‘a: You are the First, nothing is before You; You are the Last, nothing is after You; You are the Manifest, nothing is above You; You are the Hidden, nothing is beneath You (Muslim)."
   }
  },

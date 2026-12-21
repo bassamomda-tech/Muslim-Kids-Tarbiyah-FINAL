@@ -114,7 +114,7 @@ window.MK_QUESTS = [
     title:{ ar:'أسبوعُ الكلمة الطيّبة', en:'The week of good words' },
     why:{ ar:'قال النبيُّ ﷺ: «وَالْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ».',
           en:'The Prophet ﷺ said: "And a good word is charity."',
-          src:{ ar:'متّفقٌ عليه (البخاريّ ومسلم)', en:'Agreed upon (al-Bukhari and Muslim)' } },
+          src:{ ar:'متّفقٌ عليه (البخاريّ (٢٩٨٩) ومسلم (١٠٠٩))', en:'Agreed upon (al-Bukhari and Muslim)' } },
     tasks:[
       { icon:'🌷', ar:'هيّا نقولُ كلمةً جميلةً لشخصٍ مختلفٍ كلَّ يوم.', en:'Let\'s say something kind to a different person every day.' },
       { icon:'🙏', ar:'لنستعملْ «من فضلك» و«شكرًا» و«عفوًا».', en:'Let\'s use "please", "thank you" and "sorry".' },

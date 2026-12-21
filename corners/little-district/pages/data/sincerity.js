@@ -230,7 +230,7 @@ window.HOUSES.sincerity = {
           text:{ ar:'جاءَ يَوماً إلى النَّبيِّ ﷺ لابِساً رِداءً مِن جِلدِ كَبش! فَنَظَرَ النَّبيُّ ﷺ إليهِ بِرَحمةٍ وَقال: <b>«انظُروا إلى هذا الرَّجُلِ الذي نَوَّرَ اللهُ قَلبَه! لَقَد رَأَيتُهُ بَينَ أَبَوَين يُغَذِّيانِهِ بأَطيَبِ الطَّعامِ وَالشَّراب، فَدَعاهُ حُبُّ اللهِ وَرَسولِهِ إلى ما تَرَون!»</b>',
                  en:'He came to the Prophet ﷺ one day wearing a sheepskin cloak! The Prophet ﷺ looked at him with mercy and said: <b>"Look at this man whose heart Allah illuminated! I saw him between parents who fed him the finest food and drink, but love of Allah and His Messenger led him to what you see!"</b>' } },
         { scene:'desert', character:'⚔️',
-          text:{ ar:'وَفي غَزوَةِ أُحُد، حَمَلَ مُصعَبٌ رايةَ المُسلمين. قاتَلَ وَدافَعَ عن النَّبيِّ ﷺ حتَّى استُشهِد.<br><br>لَمّا أَرادوا تَكفينَه لم يَجِدوا إلّا بُردةً قَصيرة — إن غَطَّوا رَأسَهُ ظَهَرَت قَدَماه، وَإن غَطَّوا قَدَمَيهِ ظَهَرَ رَأسُه! فَقالَ النَّبيُّ ﷺ: <b>«غَطّوا بِها رَأسَه، وَاجعَلوا على رِجلَيهِ الإذخِر»</b> — رواه البخاري.',
+          text:{ ar:'وَفي غَزوَةِ أُحُد، حَمَلَ مُصعَبٌ رايةَ المُسلمين. قاتَلَ وَدافَعَ عن النَّبيِّ ﷺ حتَّى استُشهِد.<br><br>لَمّا أَرادوا تَكفينَه لم يَجِدوا إلّا بُردةً قَصيرة — إن غَطَّوا رَأسَهُ ظَهَرَت قَدَماه، وَإن غَطَّوا قَدَمَيهِ ظَهَرَ رَأسُه! فَقالَ النَّبيُّ ﷺ: <b>«غَطّوا بِها رَأسَه، وَاجعَلوا على رِجلَيهِ الإذخِر»</b> — رواه البخاري (٤٠٨٢).',
                  en:'At the Battle of Uhud, Mus’ab carried the Muslims’ banner. He fought and defended the Prophet ﷺ until he was martyred.<br><br>When they wanted to shroud him, they found only a short cloak — if they covered his head, his feet showed; if they covered his feet, his head showed! The Prophet ﷺ said: <b>"Cover his head with it, and put idhkhir grass over his feet"</b> — al-Bukhari.' } },
       ],
       quiz: [
@@ -345,7 +345,7 @@ window.HOUSES.sincerity = {
       title: { ar:'أبو بَكرٍ — يُنفِقُ كُلَّ مالِه لله!', en:'Abu Bakr — spending all his wealth for Allah!' },
       pages: [
         { scene:'madinah', character:'😊',
-          text:{ ar:'جاءَ النَّبيُّ ﷺ ذاتَ يومٍ يَطلُبُ من الصَّحابةِ التَّبَرُّعَ لِجَيشِ المُسلمين في غَزوَةِ تَبوك. كانَت الحاجةُ شَديدة — وَالطَّريقُ طَويل!<br><br>وَقالَ ﷺ: <b>«مَن جَهَّزَ جَيشَ العُسرَةِ فَلَهُ الجَنَّة»</b> — رواه البخاري.',
+          text:{ ar:'جاءَ النَّبيُّ ﷺ ذاتَ يومٍ يَطلُبُ من الصَّحابةِ التَّبَرُّعَ لِجَيشِ المُسلمين في غَزوَةِ تَبوك. كانَت الحاجةُ شَديدة — وَالطَّريقُ طَويل!<br><br>وَقالَ ﷺ: <b>«مَن جَهَّزَ جَيشَ العُسرَةِ فَلَهُ الجَنَّة»</b> — رواه البخاري (٢٧٧٨).',
                  en:'The Prophet ﷺ came one day asking the Companions to donate for the Muslim army in the Tabuk campaign. The need was dire — and the journey long!<br><br>He ﷺ said: <b>"Whoever equips the army of hardship will have Paradise"</b> — al-Bukhari.' } },
         { scene:'madinah', character:'💰',
           text:{ ar:'فَقامَ عُمَرُ بنُ الخَطَّابِ رَضِيَ اللهُ عنه — وَأَحضَرَ <b>نِصفَ مالِه!</b> كانَ فَخوراً بِما فَعَل، وَقالَ في نَفسِه: «اليَومَ سَأَسبِقُ أبا بَكر!»<br><br>سَأَلَهُ النَّبيُّ ﷺ: «ماذا أَبقَيتَ لأَهلِك؟» قالَ عُمَر: <b>«أَبقَيتُ لَهُم نِصفَ مالي يا رَسولَ الله!»</b>',

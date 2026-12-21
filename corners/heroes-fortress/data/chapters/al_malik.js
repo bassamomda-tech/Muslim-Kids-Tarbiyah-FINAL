@@ -14,7 +14,7 @@ HISN.chapters.al_malik = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'يومَ القيامة يطوي اللهُ السماءَ بيمينِه، ثم يقول: <b>«أنا الملِك، أين ملوكُ الأرض؟»</b> (رواه البخاري ومسلم). واسمُ «المليك» ورد مرّةً واحدةً في القرآن: <b>﴿فِي مَقْعَدِ صِدْقٍ عِنْدَ مَلِيكٍ مُقْتَدِرٍ﴾</b>.',
+      ar: 'يومَ القيامة يطوي اللهُ السماءَ بيمينِه، ثم يقول: <b>«أنا الملِك، أين ملوكُ الأرض؟»</b> (رواه البخاري (٤٨١٢) ومسلم (٢٧٨٧)). واسمُ «المليك» ورد مرّةً واحدةً في القرآن: <b>﴿فِي مَقْعَدِ صِدْقٍ عِنْدَ مَلِيكٍ مُقْتَدِرٍ﴾</b>.',
       en: 'On the Day of Resurrection Allah will fold up the heavens in His right hand and say: <b>"I am the King! Where are the kings of the earth?"</b> (Bukhari & Muslim). The name "Al-Malik" (the Sovereign) appears once in the Qur’an: <b>"In a seat of truth, near a Sovereign, Perfect in Ability."</b>',
     },
     who: {

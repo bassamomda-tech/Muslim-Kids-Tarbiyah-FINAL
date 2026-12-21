@@ -14,7 +14,7 @@ HISN.chapters.hayiy = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'قال النبيُّ ﷺ: <b>«إنّ ربَّكم حَيِيٌّ كريم، يستحيي من عبدِه إذا رفعَ يديه إليه أن يَرُدَّهما صِفرًا»</b> (رواه أبو داود والترمذي، صحيح)، وقال: <b>«إنّ اللهَ حَيِيٌّ ستّير، يحبُّ الحياءَ والستر»</b> (رواه أبو داود والنسائي). فلا تتعبْ من الدعاء أبدًا!',
+      ar: 'قال النبيُّ ﷺ: <b>«إنّ ربَّكم حَيِيٌّ كريم، يستحيي من عبدِه إذا رفعَ يديه إليه أن يَرُدَّهما صِفرًا»</b> (رواه أبو داود (١٤٨٨) والترمذي (٣٥٥٦)، صحيح)، وقال: <b>«إنّ اللهَ حَيِيٌّ ستّير، يحبُّ الحياءَ والستر»</b> (رواه أبو داود (٤٠١٢) والنسائي (٤٠٦)). فلا تتعبْ من الدعاء أبدًا!',
       en: 'The Prophet ﷺ said: <b>"Your Lord is Modest and Generous; He is too shy, when His servant raises his hands to Him, to return them empty"</b> (Abu Dawud and at-Tirmidhi, sahih), and: <b>"Allah is Modest and Concealing; He loves modesty and covering"</b> (Abu Dawud and an-Nasa’i). So never tire of making du‘a!',
     },
     who: {
@@ -24,8 +24,8 @@ HISN.chapters.hayiy = {
     facts: [
       { ar: '«الحَيِيّ» اسمٌ ثبتَ في أحاديثَ صحيحةٍ في السنن.', en: '"Al-Hayiy" is a name established in authentic hadiths in the Sunan.' },
       { ar: 'آيةُ هذه المحطّة تصفُ فتاةً صالحةً تمشي على استحياء، وهو الحياءُ الذي يحبُّه الله.', en: 'This station’s verse describes a righteous girl walking with modesty — the modesty Allah loves.' },
-      { ar: 'قال ﷺ: «الحياءُ لا يأتي إلا بخير» (رواه البخاري ومسلم).', en: 'He ﷺ said: "Modesty brings nothing but good" (Bukhari and Muslim).' },
-      { ar: 'قال ﷺ: «مَن سترَ مسلمًا سترَه اللهُ يومَ القيامة» (رواه البخاري ومسلم).', en: 'He ﷺ said: "Whoever covers a Muslim, Allah will cover him on the Day of Resurrection" (Bukhari and Muslim).' },
+      { ar: 'قال ﷺ: «الحياءُ لا يأتي إلا بخير» (رواه البخاري (٦١١٧) ومسلم (٣٧)).', en: 'He ﷺ said: "Modesty brings nothing but good" (Bukhari and Muslim).' },
+      { ar: 'قال ﷺ: «مَن سترَ مسلمًا سترَه اللهُ يومَ القيامة» (رواه البخاري (٢٤٤٢) ومسلم (٢٥٨٠)).', en: 'He ﷺ said: "Whoever covers a Muslim, Allah will cover him on the Day of Resurrection" (Bukhari and Muslim).' },
       { ar: 'اللهُ لا يَرُدُّ يدَي الداعي صِفرًا، فأكثِرْ من الدعاء.', en: 'Allah does not return the caller’s hands empty, so make much du‘a.' },
     ],
     ayah: { ar: '﴿ فَجَاءَتْهُ إِحْدَاهُمَا تَمْشِي عَلَى اسْتِحْيَاءٍ ﴾', ref: { ar: 'القصص ٢٥', en: 'Al-Qasas 25' } },
@@ -40,7 +40,7 @@ HISN.chapters.hayiy = {
       text: { ar: 'عند <b>بئرِ مَدْيَن</b> سقى موسى عليه السلام لفتاتينِ غنمَهما، ثم جلسَ في الظلِّ يدعو ربَّه. فجاءته إحداهما <b>تمشي على استحياء</b>، وقالت بأدب: «إنّ أبي يدعوك ليَجزيَك أجرَ ما سقيتَ لنا». فمدحَ اللهُ حياءَها في القرآن، لأنّ <b>الحَيِيَّ يحبُّ الحياء</b>.', en: 'At the <b>well of Madyan</b>, Musa (peace be upon him) watered two girls’ flock, then sat in the shade calling on his Lord. One of them came to him <b>walking with modesty</b> and said politely: "My father invites you to reward you for watering for us." Allah praised her modesty in the Qur’an, because <b>Al-Hayiy loves modesty</b>.' } },
     { scene: 'madinah', tag: { ar: 'من السيرة والصحابة', en: 'From the Seerah and companions' },
       title: { ar: 'أشدُّ حياءً من العذراءِ في خِدرِها', en: 'More modest than a maiden in her chamber' },
-      text: { ar: 'كان النبيُّ ﷺ <b>«أشدَّ حياءً من العذراءِ في خِدرِها»</b> (رواه البخاري ومسلم)، فلا يقولُ كلمةً قبيحة ولا يُحرِجُ أحدًا. وكان عثمانُ بنُ عفّانَ رضي الله عنه شديدَ الحياء، حتى قال ﷺ عنه: <b>«ألا أستحيي من رجلٍ تستحيي منه الملائكة»</b> (رواه مسلم). الحياءُ زينةُ الأخيار!', en: 'The Prophet ﷺ was <b>"more modest than a maiden in her private chamber"</b> (Bukhari and Muslim): he never said an ugly word or embarrassed anyone. And Uthman ibn Affan (may Allah be pleased with him) was so modest that the Prophet ﷺ said of him: <b>"Should I not feel shy before a man whom the angels feel shy before?"</b> (Muslim). Modesty is the adornment of the best people!' } },
+      text: { ar: 'كان النبيُّ ﷺ <b>«أشدَّ حياءً من العذراءِ في خِدرِها»</b> (رواه البخاري (٣٥٦٢) ومسلم (٢٣٢٠))، فلا يقولُ كلمةً قبيحة ولا يُحرِجُ أحدًا. وكان عثمانُ بنُ عفّانَ رضي الله عنه شديدَ الحياء، حتى قال ﷺ عنه: <b>«ألا أستحيي من رجلٍ تستحيي منه الملائكة»</b> (رواه مسلم). الحياءُ زينةُ الأخيار!', en: 'The Prophet ﷺ was <b>"more modest than a maiden in her private chamber"</b> (Bukhari and Muslim): he never said an ugly word or embarrassed anyone. And Uthman ibn Affan (may Allah be pleased with him) was so modest that the Prophet ﷺ said of him: <b>"Should I not feel shy before a man whom the angels feel shy before?"</b> (Muslim). Modesty is the adornment of the best people!' } },
     { scene: 'mihrab', tag: { ar: 'في حياتنا', en: 'In our life' },
       title: { ar: 'اليدانِ المرفوعتان', en: 'The raised hands' },
       text: { ar: 'مرضت جدّةُ هدى، فحزنت هدى كثيرًا. قالت لها أمُّها: «ارفعي يديكِ وادعي، فإنّ ربَّكِ <b>حَيِيٌّ كريم</b> لا يَرُدُّ يدَي عبدِه صِفرًا». صارت هدى تدعو كلَّ ليلة. وكانت مطمئنّةً أنّ دعاءَها <b>لا يضيع</b>: فإمّا أن يُعجِّلَ اللهُ الإجابة، أو يدّخرَها لها، أو يصرفَ عنها سوءًا.', en: 'Huda’s grandmother fell ill, and Huda was very sad. Her mother said: "Raise your hands and pray, for your Lord is <b>Modest and Generous</b> and never returns His servant’s hands empty." Huda began praying every night, at peace that her du‘a <b>is never lost</b>: Allah either answers it soon, saves its reward for her, or turns away some harm from her.' } },

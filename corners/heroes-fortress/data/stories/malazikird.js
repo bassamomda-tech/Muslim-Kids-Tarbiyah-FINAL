@@ -284,7 +284,7 @@ HISN_STORIES.malazikird = [
     "scene": "sprout",
     "character": "🌱",
     "text": {
-     "ar": "وقد قال النبيُّ ﷺ: <b>«وما تواضعَ أحدٌ للهِ إلا رفعَه الله»</b>، رواه مسلم. فلم يكن لبسُ الكفنِ حبّاً في الموت، بل كان <b>استعداداً صادقاً</b> للقاءِ الله، وإخلاصاً للنيّة: أنّه يقاتلُ لتكونَ كلمةُ اللهِ هي العليا، لا لمُلكٍ أو شهرة.<br><br>وأنتَ قبلَ أيِّ أمرٍ مهمّ — امتحانٍ أو مسابقةٍ أو عملٍ صعب — توضّأْ وصلِّ وادعُ الله، واستعدَّ جيّداً، ثم اعملْ بكلِّ جهدِك. وإذا نجحتَ فقل: <b>الحمدُ لله</b>، ولا تتكبّرْ على أحد.",
+     "ar": "وقد قال النبيُّ ﷺ: <b>«وما تواضعَ أحدٌ للهِ إلا رفعَه الله»</b>، رواه مسلم (٢٥٨٨). فلم يكن لبسُ الكفنِ حبّاً في الموت، بل كان <b>استعداداً صادقاً</b> للقاءِ الله، وإخلاصاً للنيّة: أنّه يقاتلُ لتكونَ كلمةُ اللهِ هي العليا، لا لمُلكٍ أو شهرة.<br><br>وأنتَ قبلَ أيِّ أمرٍ مهمّ — امتحانٍ أو مسابقةٍ أو عملٍ صعب — توضّأْ وصلِّ وادعُ الله، واستعدَّ جيّداً، ثم اعملْ بكلِّ جهدِك. وإذا نجحتَ فقل: <b>الحمدُ لله</b>، ولا تتكبّرْ على أحد.",
      "en": "The Prophet ﷺ said: <b>“No one humbles himself for Allah except that Allah raises him,”</b> reported by Muslim. Wearing the shroud was not a love of death; it was <b>sincere readiness</b> to meet Allah and a purifying of intention: that he fought so that Allah’s word would be highest, not for a kingdom or fame.<br><br>Before anything important — a test, a competition or a hard task — make wudu, pray and ask Allah, prepare well, then work with all your effort. And if you succeed, say: <b>Alhamdulillah</b>, and never look down on anyone."
     }
    }

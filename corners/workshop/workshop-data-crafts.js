@@ -52,7 +52,7 @@ window.WS.acts.push(
     {ic:'📿',ar:'بعدَ كلِّ صلاة: سبحانَ الله ×٣٣ بلونِها، الحمدُ لله ×٣٣، اللهُ أكبر ×٣٣.',en:'After each prayer: SubhanAllah ×33 on its color, Alhamdulillah ×33, Allahu Akbar ×33.'}],
   little:{ar:'خرزٌ كبيرٌ وعشرُ خرزاتٍ تكفي لتسبيحِ الصغير.',en:'Big beads, and ten are enough for a little one\'s tasbih.'},
   big:{ar:'اصنعْ مسابحَ هديةً لأجدادِك — واشرحْ لهم نظامَ ألوانِك.',en:'Make tasbihs as gifts for your grandparents — explain your color system.'},
-  wisdom:{ar:'«كلمتانِ خفيفتانِ على اللسانِ ثقيلتانِ في الميزان» — متفق عليه',en:'"Two phrases light on the tongue, heavy on the scale" — Agreed upon'} },
+  wisdom:{ar:'«كلمتانِ خفيفتانِ على اللسانِ ثقيلتانِ في الميزان» — متفق عليه (البخاري ٦٤٠٦، ومسلم ٢٦٩٤)',en:'"Two phrases light on the tongue, heavy on the scale" — Agreed upon'} },
 
 { id:'prayer-mat-art', cat:'crafts', ic:'🕌', corner:'ibada', themes:['amal'],
   ar:'لوحة زخرفة إسلامية', en:'Islamic Pattern Art',
@@ -137,7 +137,7 @@ window.WS.acts.push(
     {ic:'📖',ar:'ضعْه عندَ وِردِك — وحرِّكْه كلَّ يومٍ صفحةً على الأقل!',en:'Place it at your portion — move it at least a page every day!'}],
   little:{ar:'يضفرُ خيطَينِ فقط بمساعدةِ الأم.',en:'Little ones braid just two strands with mom\'s help.'},
   big:{ar:'تعلَّمْ ضفيرةَ الأربعِ خيوطٍ — واصنعْ فواصلَ هديةً لحلقةِ التحفيظ.',en:'Learn the four-strand braid — gift bookmarks to your Quran circle.'},
-  wisdom:{ar:'«اقرأْ وارتقِ ورتِّلْ كما كنتَ ترتِّلُ في الدنيا» — رواه الترمذي',en:'"Read, ascend, and recite as you recited in the world" — Tirmidhi'} },
+  wisdom:{ar:'«اقرأْ وارتقِ ورتِّلْ كما كنتَ ترتِّلُ في الدنيا» — رواه الترمذي (٢٩١٤)',en:'"Read, ascend, and recite as you recited in the world" — Tirmidhi'} },
 
 { id:'sundial', cat:'crafts', ic:'☀️', corner:'ibada', themes:['ilm','amal'],
   ar:'مزولة الظل (ساعة الشمس)', en:'The Shadow Sundial',
@@ -206,7 +206,7 @@ window.WS.acts.push(
     {ic:'🌴',ar:'اصبرْ: النخلةُ تكبرُ ببطء... لكنها تعيشُ مئةَ عام!',en:'Be patient: palms grow slowly... but live a hundred years!'}],
   little:{ar:'ينقعُ النوى ويفحصُ القطنَ باحثاً عن «الذيل الأبيض».',en:'Little ones soak pits and check the cotton for the "white tail".'},
   big:{ar:'اقرأْ: لماذا شبَّهَ النبيُّ ﷺ المؤمنَ بالنخلة؟ اكتبْ ٣ أوجهِ شبه.',en:'Read: why did the Prophet ﷺ liken the believer to a palm? List 3 parallels.'},
-  wisdom:{ar:'«إنَّ مِنَ الشَّجَرِ شَجَرةً لا يَسقُطُ وَرَقُها، وإنَّها مَثَلُ المُسلِم» — متفق عليه',en:'"Among the trees is a tree whose leaves do not fall, and it is like the Muslim" — Agreed upon'} },
+  wisdom:{ar:'«إنَّ مِنَ الشَّجَرِ شَجَرةً لا يَسقُطُ وَرَقُها، وإنَّها مَثَلُ المُسلِم» — متفق عليه (البخاري ٦١، ومسلم ٢٨١١)',en:'"Among the trees is a tree whose leaves do not fall, and it is like the Muslim" — Agreed upon'} },
 
 { id:'compost', cat:'garden', ic:'🍂', corner:'academy', themes:['ilm','amal'],
   ar:'مصنع السماد الصغير', en:'The Little Compost Factory',
@@ -240,7 +240,7 @@ window.WS.acts.push(
     {ic:'🥗',ar:'بعدَ أسبوعَين: احصدْ وقدِّمْ سلطةَ «مزرعتي» للعائلة.',en:'After two weeks: harvest and serve the family your "my farm" salad.'}],
   little:{ar:'الرشُّ اليوميُّ بالبخاخِ مهمتُه المفضلة.',en:'Daily misting with the spray bottle is their favorite job.'},
   big:{ar:'ازرعْ دفعةً جديدةً كلَّ أسبوع — محصولٌ لا ينقطعُ طوالَ الموسم.',en:'Sow a new batch weekly — a nonstop harvest all season.'},
-  wisdom:{ar:'«ما من مسلمٍ يغرسُ غرساً إلا كان له صدقة» — متفق عليه',en:'"No Muslim plants a plant except it counts as charity" — Agreed upon'} },
+  wisdom:{ar:'«ما من مسلمٍ يغرسُ غرساً إلا كان له صدقة» — متفق عليه (البخاري ٢٣٢٠، ومسلم ١٥٥٢)',en:'"No Muslim plants a plant except it counts as charity" — Agreed upon'} },
 
 );
 })();

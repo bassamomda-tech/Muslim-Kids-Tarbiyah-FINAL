@@ -452,7 +452,7 @@ window.HOUSES.generosity = {
         ref: { ar:'[رواه البخاري — حديث ١٤٤٢]', en:'[Sahih al-Bukhari — 1442]' } },
       { text: { ar:'«ما نَقَصَت صَدَقَةٌ مِن مال»',
                 en:'"Charity never decreases wealth."' },
-        ref: { ar:'[رواه مسلم — حديث ٢٥٨٨]', en:'[Sahih Muslim — 2588]' } },
+        ref: { ar:'[رواه مسلم (٢٥٨٨) — حديث ٢٥٨٨]', en:'[Sahih Muslim — 2588]' } },
     ],
     pledge: {
       title: { ar:'عَهدُ الكَرَم', en:'Pledge of Generosity' },

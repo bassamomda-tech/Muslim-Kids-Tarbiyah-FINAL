@@ -14,7 +14,7 @@ HISN.chapters.wahid = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'سورةُ <b>الإخلاص</b> القصيرةُ تَعدِلُ <b>ثُلُثَ القرآن</b>، كما أخبرَ النبيُّ ﷺ (رواه البخاري)! لأنّها كلَّها عن صفةِ الرحمن. وقال ﷺ: <b>«إنّ اللهَ وِترٌ يُحبُّ الوِتر»</b> (رواه البخاري ومسلم).',
+      ar: 'سورةُ <b>الإخلاص</b> القصيرةُ تَعدِلُ <b>ثُلُثَ القرآن</b>، كما أخبرَ النبيُّ ﷺ (رواه البخاري)! لأنّها كلَّها عن صفةِ الرحمن. وقال ﷺ: <b>«إنّ اللهَ وِترٌ يُحبُّ الوِتر»</b> (رواه البخاري ومسلم (٢٦٧٧)).',
       en: 'Little Surah <b>Al-Ikhlas</b> equals <b>a third of the Qur’an</b>, as the Prophet ﷺ told us (Bukhari)! Because all of it describes Ar-Rahman. And he ﷺ said: <b>"Allah is Witr (Single) and loves what is odd."</b> (Bukhari & Muslim).',
     },
     who: {
@@ -40,7 +40,7 @@ HISN.chapters.wahid = {
       text: { ar: 'كان بلالٌ رضي الله عنه يُعذَّبُ في رمضاءِ مكّةَ الحارّة، ويُوضَعُ على صدرِه حجرٌ ثقيل، ليتركَ الإسلام. لكنّه كان يقولُ بثبات: <b>«أحدٌ أحد»</b>! لأنّ قلبَه عرفَ أنّ ربَّه واحدٌ لا شريكَ له. ثم صارَ بلالٌ <b>مؤذّنَ رسولِ الله ﷺ</b>.', en: 'Bilal (may Allah be pleased with him) was tortured on the burning sand of Makkah, a heavy rock on his chest, to make him leave Islam. But he kept saying firmly: <b>"One, One!"</b> — his heart knew his Lord is One without partner. Later Bilal became <b>the mu’adhdhin of the Messenger of Allah ﷺ</b>.' } },
     { scene: 'mosque', tag: { ar: 'من الصحابة', en: 'From the companions' },
       title: { ar: 'الصحابيُّ الذي أحبَّ «قل هو اللهُ أحد»', en: 'The companion who loved "Say: He is Allah, One"' },
-      text: { ar: 'كان صحابيٌّ يؤمُّ أصحابَه، فيختمُ كلَّ قراءةٍ بـ<b>«قل هو اللهُ أحد»</b>. سألوه فقال: لأنّها <b>صفةُ الرحمن</b>، وأنا أُحبُّ أن أقرأَ بها. فقال النبيُّ ﷺ: <b>«أخبِروه أنّ اللهَ يُحبُّه»</b> (رواه البخاري ومسلم). مَن أحبَّ صفاتِ اللهِ أحبَّه الله!', en: 'A companion leading his friends in prayer always ended his recitation with <b>"Say: He is Allah, One"</b>. Asked why, he said: it is <b>the description of Ar-Rahman</b>, and I love to recite it. The Prophet ﷺ said: <b>"Tell him that Allah loves him."</b> (Bukhari & Muslim). Whoever loves Allah’s attributes, Allah loves him!' } },
+      text: { ar: 'كان صحابيٌّ يؤمُّ أصحابَه، فيختمُ كلَّ قراءةٍ بـ<b>«قل هو اللهُ أحد»</b>. سألوه فقال: لأنّها <b>صفةُ الرحمن</b>، وأنا أُحبُّ أن أقرأَ بها. فقال النبيُّ ﷺ: <b>«أخبِروه أنّ اللهَ يُحبُّه»</b> (رواه البخاري (٧٣٧٥) ومسلم (٨١٣)). مَن أحبَّ صفاتِ اللهِ أحبَّه الله!', en: 'A companion leading his friends in prayer always ended his recitation with <b>"Say: He is Allah, One"</b>. Asked why, he said: it is <b>the description of Ar-Rahman</b>, and I love to recite it. The Prophet ﷺ said: <b>"Tell him that Allah loves him."</b> (Bukhari & Muslim). Whoever loves Allah’s attributes, Allah loves him!' } },
     { scene: 'night', tag: { ar: 'في حياتنا', en: 'In our life' },
       title: { ar: 'ركعةُ الوِترِ قبلَ النوم', en: 'The Witr rak‘ah before sleep' },
       text: { ar: 'قبلَ أن ينامَ عمر، يقفُ مع أبيه فيُصلّي <b>ركعةَ الوِتر</b>. قال له أبوه: إنّ اللهَ <b>وِترٌ يُحبُّ الوِتر</b>، فنحن نفعلُ ما يُحبُّه ربُّنا. صارَ عمرُ ينتظرُ هذه الركعةَ كلَّ ليلة، ثم ينامُ مطمئنَّ القلب.', en: 'Before Umar sleeps, he stands with his father to pray <b>the Witr rak‘ah</b>. His father told him: Allah <b>is Witr and loves the odd</b>, so we do what our Lord loves. Umar began to look forward to this rak‘ah every night, then sleep with a calm heart.' } },

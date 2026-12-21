@@ -29,7 +29,7 @@ HISN.chapters.ibnrawaha = {
  },
  "knowledge": {
   "didYouKnow": {
-   "ar": "كان النبيُّ ﷺ يومَ الخندقِ ينقلُ الترابَ بيدِه الشريفةِ ويردّدُ كلماتِ ابنِ رواحة: «اللهمّ لولا أنتَ ما اهتدينا» — رواه البخاري.",
+   "ar": "كان النبيُّ ﷺ يومَ الخندقِ ينقلُ الترابَ بيدِه الشريفةِ ويردّدُ كلماتِ ابنِ رواحة: «اللهمّ لولا أنتَ ما اهتدينا» — رواه البخاري (٢٨٣٦).",
    "en": "On the day of the Trench, the Prophet ﷺ carried earth with his own blessed hands while repeating Ibn Rawaha's words: \"O Allah, were it not for You we would not have been guided\" — narrated by al-Bukhari."
   },
   "who": {

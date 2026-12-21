@@ -17,7 +17,7 @@
     statStreak:  { ar: "إجابات صحيحة", en: "Correct echoes" },
     sideTitle:   { ar: "فضل الترديد", en: "The reward of echoing" },
     sideQuote:   { ar: "«إذا سمعتم المؤذن فقولوا مثل ما يقول»", en: "\"When you hear the mu'adhin, say as he says\"" },
-    sideSrc:     { ar: "رواه مسلم", en: "Narrated by Muslim" },
+    sideSrc:     { ar: "رواه مسلم (٣٨٤)", en: "Narrated by Muslim" },
     tip:         { ar: "من السنة أن نردّد خلف المؤذن، إلا عند «حيّ على الصلاة» و«حيّ على الفلاح» فنقول: «لا حول ولا قوة إلا بالله».", en: "It is Sunnah to repeat after the mu'adhin — except at \"Hayya 'ala-s-salah\" and \"Hayya 'ala-l-falah\", where we say: \"La hawla wa la quwwata illa billah\"." },
     winEyebrow:  { ar: "مؤذّن المستقبل", en: "Future Mu'adhin" },
     winTitle:    { ar: "حفظتَ ترتيب الأذان كاملاً!", en: "You know the whole adhan order!" },

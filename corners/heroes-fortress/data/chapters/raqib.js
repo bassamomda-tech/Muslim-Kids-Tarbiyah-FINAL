@@ -14,7 +14,7 @@ HISN.chapters.raqib = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'قال عيسى عليه السلام لربِّه: <b>﴿كُنْتَ أَنْتَ الرَّقِيبَ عَلَيْهِمْ وَأَنْتَ عَلَىٰ كُلِّ شَيْءٍ شَهِيدٌ﴾</b>. وسألَ جبريلُ النبيَّ ﷺ عن الإحسان فقال: <b>«أن تعبدَ اللهَ كأنّك تراه، فإن لم تكنْ تراه فإنّه يراك»</b> (رواه البخاري ومسلم).',
+      ar: 'قال عيسى عليه السلام لربِّه: <b>﴿كُنْتَ أَنْتَ الرَّقِيبَ عَلَيْهِمْ وَأَنْتَ عَلَىٰ كُلِّ شَيْءٍ شَهِيدٌ﴾</b>. وسألَ جبريلُ النبيَّ ﷺ عن الإحسان فقال: <b>«أن تعبدَ اللهَ كأنّك تراه، فإن لم تكنْ تراه فإنّه يراك»</b> (رواه البخاري (٥٠) ومسلم (٨)).',
       en: '‘Isa, peace be upon him, said to his Lord: <b>"You were the Watcher over them, and You are Witness over all things."</b> And Jibril asked the Prophet ﷺ about ihsan, and he said: <b>"To worship Allah as if you see Him, and if you do not see Him, He surely sees you"</b> (Bukhari and Muslim).',
     },
     who: {

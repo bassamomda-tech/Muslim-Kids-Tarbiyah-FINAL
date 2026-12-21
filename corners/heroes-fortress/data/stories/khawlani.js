@@ -487,7 +487,7 @@ HISN_STORIES.khawlani = [
     "scene": "scales",
     "character": "⚖️",
     "text": {
-     "ar": "وقد قال النبيُّ ﷺ: <b>«الدينُ النصيحة»</b>، قلنا: لمن؟ قال: <b>«للهِ ولكتابِه ولرسولِه ولأئمّةِ المسلمينَ وعامّتِهم»</b>، رواه مسلم. فالنصيحةُ الصادقةُ حبٌّ وخير، وليستْ إهانةً أو تكبّراً.<br><br>وللنصيحةِ آداب: أن تكونَ بكلامٍ طيّب، وبنيّةٍ صادقة، ويُستحَبُّ أن تكونَ بينك وبين صاحبِك. وإذا نصحَك أحدٌ — أبوك أو معلّمُك أو صديقُك — فلا تغضبْ، بل كن مثلَ معاويةَ <b>واسعَ الصدر</b>، واشكرْ مَن أهدى إليك عيوبَك.",
+     "ar": "وقد قال النبيُّ ﷺ: <b>«الدينُ النصيحة»</b>، قلنا: لمن؟ قال: <b>«للهِ ولكتابِه ولرسولِه ولأئمّةِ المسلمينَ وعامّتِهم»</b>، رواه مسلم (٥٥). فالنصيحةُ الصادقةُ حبٌّ وخير، وليستْ إهانةً أو تكبّراً.<br><br>وللنصيحةِ آداب: أن تكونَ بكلامٍ طيّب، وبنيّةٍ صادقة، ويُستحَبُّ أن تكونَ بينك وبين صاحبِك. وإذا نصحَك أحدٌ — أبوك أو معلّمُك أو صديقُك — فلا تغضبْ، بل كن مثلَ معاويةَ <b>واسعَ الصدر</b>، واشكرْ مَن أهدى إليك عيوبَك.",
      "en": "The Prophet ﷺ said: <b>“Religion is sincere advice.”</b> We asked: To whom? He said: <b>“To Allah, His Book, His Messenger, the leaders of the Muslims and their common folk,”</b> reported by Muslim. Sincere advice is love and goodness, not insult or arrogance.<br><br>Advice has manners: it should be in kind words, with a sincere intention, and preferably private between you and the other person. And when someone advises you — your father, your teacher or your friend — do not get angry. Be like Mu‘awiya, <b>big-hearted</b>, and thank the one who showed you your faults."
     }
    }

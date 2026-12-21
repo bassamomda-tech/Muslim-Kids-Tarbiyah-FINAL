@@ -16,7 +16,7 @@ Object.assign(window.ASMA_STORIES, {
     'وفي الطريق، نظرَ يوسفُ إلى السماءِ الواسعة، وقال في نفسِه: «رحمةُ ربّي أوسعُ من هذه السماء… وسأجعلُ قلبي واسعًا للناسِ أيضًا.» 🌍'],
     key: 'اللهُ الواسعُ وسِعَت رحمتُه وعطاؤه كلَّ شيء، فأُفسحُ لغيري وأتصدّقُ ولو بالقليل.',
     talk: 'لمن تستطيعُ أن تُفسحَ مكانًا بجانبِك هذا الأسبوع؟ وبماذا تتصدّق؟',
-    flip: { claim: 'الصدقةُ الصغيرةُ لا قيمةَ لها، فلا داعيَ لها.', bust: 'اللهُ الواسعُ يُضاعفُ الخيرَ الصغيرَ أضعافًا كثيرة، كالحبّةِ التي أنبتت سبعَ سنابل. وقال النبيُّ ﷺ: «اتّقوا النارَ ولو بشِقِّ تمرة» (متّفقٌ عليه).' },
+    flip: { claim: 'الصدقةُ الصغيرةُ لا قيمةَ لها، فلا داعيَ لها.', bust: 'اللهُ الواسعُ يُضاعفُ الخيرَ الصغيرَ أضعافًا كثيرة، كالحبّةِ التي أنبتت سبعَ سنابل. وقال النبيُّ ﷺ: «اتّقوا النارَ ولو بشِقِّ تمرة» (متّفقٌ عليه (البخاري ١٤١٧، ومسلم ١٠١٦)).' },
     third: { type: 'img', src: 's40.png', cap: 'يوسفُ يُفسحُ مكانًا لصديقِه الجديدِ في حلقةِ القرآن.' },
     pic: 'A bright mosque hall in soft afternoon light: a circle of boys sits on the patterned carpet with Qur’an copies on small wooden stands. YUSUF (9) slides aside with a warm smile and pats the empty spot, inviting a shy new boy holding a Qur’an to sit beside him, while the other boys also shift to widen the circle. Friendly, welcoming mood.',
     line: 'Simple black-and-white colouring line art: YUSUF sitting cross-legged in a circle of boys on a mosque carpet, moving aside and patting an empty spot for a new boy who holds a Qur’an; thick clean outlines, large areas to colour, no shading, no text.' },

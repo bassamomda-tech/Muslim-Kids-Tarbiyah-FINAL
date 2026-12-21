@@ -328,7 +328,7 @@
         ${PILLARS_INFO.map(p => `<span style="background:var(--brand);color:#fff;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:700;">${p.ic} ${p.name}</span>`).join("")}
       </div>
       <div style="margin-top:var(--s-3); padding:10px; background:var(--bg-soft); border-radius:8px; font-size:13px;">
-        «بُنِيَ الإسلامُ على خمسٍ» — رواه البخاري ومسلم (صحيح).
+        «بُنِيَ الإسلامُ على خمسٍ» — رواه البخاري (٨) ومسلم (صحيح).
       </div>`;
     setTimeout(() => Modal.open("win-modal"), 400);
   }
