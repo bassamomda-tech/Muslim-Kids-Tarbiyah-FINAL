@@ -9,7 +9,7 @@
     crumbSection:{ ar: "صنّاع الغد", en: "Makers of Tomorrow" },
     crumbTitle:  { ar: "سباق الفروسية", en: "Horse Race" },
     title:       { ar: "سباق الفروسية", en: "The Horse Race" },
-    desc:        { ar: "«علّموا أولادكم السباحة والرماية وركوب الخيل»! امتطِ جوادك واقفز فوق الحواجز في الميدان. الوقت يقترب — اقفز في اللحظة الصحيحة لتُكمل الشوط!", en: "\"Teach your children swimming, archery, and horse-riding!\" Mount your horse and leap the hurdles in the arena. Jump at the right moment to finish the race!" },
+    desc:        { ar: "قال عمر رضي الله عنه: «علّموا أولادكم السباحة والرماية وركوب الخيل»! امتطِ جوادك واقفز فوق الحواجز في الميدان. الوقت يقترب — اقفز في اللحظة الصحيحة لتُكمل الشوط!", en: "Umar (may Allah be pleased with him) said: \"Teach your children swimming, archery, and horse-riding!\" Mount your horse and leap the hurdles in the arena. Jump at the right moment to finish the race!" },
     startTitle:  { ar: "إلى الميدان!", en: "To the arena!" },
     startDesc:   { ar: "اقطع 500 متر واقفز فوق الحواجز. انقر أو اضغط المسافة للقفز في الوقت المناسب.", en: "Cover 500 meters and jump the hurdles. Tap or press Space to jump at the right time." },
     startBtn:    { ar: "انطلق!", en: "Go!" },
