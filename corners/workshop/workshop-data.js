@@ -82,7 +82,7 @@ acts: [
   ],
   little:{ar:'يكفي التغليفُ بالأسودِ ولصقُ شريطٍ واحد.', en:'Wrapping it black and adding one band is enough.'},
   big:{ar:'ابحثْ: كم مرةً يطوفُ الحاجُّ حولَ الكعبة؟ واكتبِ الجوابَ على بطاقةٍ بجانبِ المجسَّم.', en:'Research: how many times do pilgrims circle the Kaaba? Write it on a card next to your model.'},
-  wisdom:{ar:'﴿فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ﴾ — البقرة:144', en:'"So turn your face toward al-Masjid al-Haram" — 2:144'},
+  wisdom:{ar:'﴿فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ﴾ [البقرة: ١٤٤] — البقرة:144', en:'"So turn your face toward al-Masjid al-Haram" — 2:144'},
 },
 
 /* ═══ تجارب علمية ═══ */

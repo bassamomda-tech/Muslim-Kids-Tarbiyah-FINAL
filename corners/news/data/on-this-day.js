@@ -82,7 +82,7 @@ window.MK_OTD = { H: [
    "On 10 February 1258, Baghdad, the city of learning and the House of Wisdom, fell to the Mongols. But two years later the Muslims stopped the Mongols at Ain Jalut, and later many Mongols themselves became Muslim."
   ],
   "lesson": [
-   "بعد كل محنة يأتي فرج؛ ﴿إِنَّ مَعَ الْعُسْرِ يُسْرًا﴾.",
+   "بعد كل محنة يأتي فرج؛ ﴿إِنَّ مَعَ الْعُسْرِ يُسْرًا﴾ [الشرح: ٥–٦].",
    "After every hardship comes relief: \"Indeed, with hardship comes ease.\""
   ],
   "link": "corners/treasures/landmarks.html#baghdad",

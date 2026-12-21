@@ -111,7 +111,7 @@ HISN_STORIES.shurayh = [
        "scene": "dwellings",
        "character": "❤️",
        "text": {
-        "ar": "لم يكنْ شُريحٌ قاسياً على ابنِه، بل كان يحبُّه حبّاً شديداً كما قال. لكنّه علّمَه درساً لا يُنسى: أنّ <b>الحبَّ لا يجعلُنا نظلمُ الآخرين</b>، وأنّ رضا اللهِ أغلى من رضا أيِّ أحد. فالقاضي العادلُ يحفظُ حقَّ الغريبِ كما يحفظُ حقَّ القريب.<br><br>وأنتَ يا صغيري قد تقفُ يوماً بين أخيك وصديقِك، أو بين أختِك وجارتِك، فتميلُ نفسُك إلى من تحبّ. فتذكّرْ شُريحاً، وقلْ الحقَّ ولو على من تحبّ، فاللهُ يحبُّ العادلين، وقد قال: ﴿إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ﴾.",
+        "ar": "لم يكنْ شُريحٌ قاسياً على ابنِه، بل كان يحبُّه حبّاً شديداً كما قال. لكنّه علّمَه درساً لا يُنسى: أنّ <b>الحبَّ لا يجعلُنا نظلمُ الآخرين</b>، وأنّ رضا اللهِ أغلى من رضا أيِّ أحد. فالقاضي العادلُ يحفظُ حقَّ الغريبِ كما يحفظُ حقَّ القريب.<br><br>وأنتَ يا صغيري قد تقفُ يوماً بين أخيك وصديقِك، أو بين أختِك وجارتِك، فتميلُ نفسُك إلى من تحبّ. فتذكّرْ شُريحاً، وقلْ الحقَّ ولو على من تحبّ، فاللهُ يحبُّ العادلين، وقد قال: ﴿إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ﴾ [المائدة: ٤٢].",
         "en": "Shurayh was not harsh with his son — he loved him dearly, as he said. But he taught him an unforgettable lesson: that <b>love must never make us wrong others</b>, and that Allah's pleasure is more precious than anyone's pleasure. A just judge protects the stranger's right just as he protects the relative's.<br><br>You too, young one, may one day stand between your brother and your friend, or between your sister and your neighbor, and your heart will lean toward the one you love. Remember Shurayh, and say the truth even against those you love, for Allah loves the just, and He said: ﴿Indeed, Allah loves those who act justly﴾."
        }
       }

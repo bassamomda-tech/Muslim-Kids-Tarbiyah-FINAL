@@ -14,7 +14,7 @@ HISN.chapters.azim = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'السماواتُ السبعُ والأرضُ كلُّها في يدِ اللهِ يومَ القيامةِ <b>كحبّةِ خردلٍ في يدِ أحدِنا</b>! وكلُّ النجومِ والمجرّاتِ والبحارِ صغيرةٌ جدّاً أمامَ عظمةِ الله. <b>﴿وَهُوَ الْعَلِيُّ الْعَظِيمُ﴾</b>.',
+      ar: 'السماواتُ السبعُ والأرضُ كلُّها في يدِ اللهِ يومَ القيامةِ <b>كحبّةِ خردلٍ في يدِ أحدِنا</b>! وكلُّ النجومِ والمجرّاتِ والبحارِ صغيرةٌ جدّاً أمامَ عظمةِ الله. <b>﴿وَهُوَ الْعَلِيُّ الْعَظِيمُ﴾</b> [البقرة: ٢٥٥].',
       en: 'The seven heavens and the earth are all in Allah’s hand on the Day of Judgement <b>like a mustard seed in one of our hands</b>! All the stars, galaxies, and seas are tiny before Allah’s greatness. <b>"And He is the Most High, the Magnificent."</b>',
     },
     who: {

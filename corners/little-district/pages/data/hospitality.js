@@ -233,7 +233,7 @@ window.HOUSES.hospitality = {
         { q:{ar:'ما الآيَةُ الَّتي نَزَلَت في أبي طَلحَةَ وأُمِّ سُلَيم؟', en:'What verse was revealed about Abu Talha and Umm Sulaym?'},
           opts:[
             { t:{ar:'﴿ وَيُؤْثِرُونَ عَلَى أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ﴾ [الحشر: ٩]', en:'﴿ "They prefer others over themselves even when in need" ﴾'}, c:true },
-            { t:{ar:'﴿ إِنَّ اللَّهَ مَعَ الصَّابِرِين ﴾', en:'﴿ "Indeed Allah is with the patient" ﴾'}, c:false },
+            { t:{ar:'﴿ إِنَّ اللَّهَ مَعَ الصَّابِرِين ﴾ [البقرة: ١٥٣]', en:'﴿ "Indeed Allah is with the patient" ﴾'}, c:false },
             { t:{ar:'﴿ وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ ﴾', en:'﴿ "Establish prayer and give zakat" ﴾'}, c:false },
           ] },
         { q:{ar:'ماذا قالَ النَّبيُّ ﷺ حينَ عَلِمَ بِفِعلِ أبي طَلحَةَ وأُمِّ سُلَيم؟', en:'What did the Prophet ﷺ say when he learned what Abu Talha and Umm Sulaym had done?'},
@@ -383,7 +383,7 @@ window.HOUSES.hospitality = {
           opts:[
             { t:{ar:'﴿ وَيُؤْثِرُونَ عَلَى أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ﴾ [الحشر: ٩]', en:'﴿ They prefer others over themselves even when in need ﴾'}, c:true },
             { t:{ar:'﴿ قَد أَفلَحَ المُؤمِنون ﴾', en:'﴿ Successful indeed are the believers ﴾'}, c:false },
-            { t:{ar:'﴿ إنَّ اللهَ يُحِبُّ المُحسِنين ﴾', en:'﴿ Indeed Allah loves the doers of good ﴾'}, c:false },
+            { t:{ar:'﴿ إنَّ اللهَ يُحِبُّ المُحسِنين ﴾ [البقرة: ١٩٥]', en:'﴿ Indeed Allah loves the doers of good ﴾'}, c:false },
           ] },
         { q:{ar:'لَمّا استَغنى المُهاجِرون، ماذا طَلَبوا مِن النَّبيِّ ﷺ؟', en:'When the Migrants became self-sufficient, what did they ask the Prophet ﷺ?'},
           opts:[

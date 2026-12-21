@@ -419,7 +419,7 @@ window.HOUSES.sleep = {
           scene: 'mosque',
           character: '🧔',
           text: {
-            ar: 'وَهَكَذا عَرَفَ المُسلِمونَ مِن هذِهِ القِصَّةِ العَجيبَة أنَّ آيَةَ الكُرسيِّ سِلاحٌ لا يُقهَر ضِدَّ الشَّيطان — حَتَّى الشَّيطانُ نَفسُهُ اعتَرَفَ بِقوَّتِها! فَاحرِص يا صَديقي عَلى قِراءَتِها كُلَّ لَيلَة قَبلَ نَومِك: ﴿ اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ﴾ حَتَّى تَختِمَها — فَيَبقَى مَعَكَ حافِظٌ مِنَ اللهِ طَوالَ اللَّيل. وَكانَ الصَّحابَةُ رضي الله عنهم أَحرَصَ النَّاسِ عَلى هذا الخَير كَما أَشارَ إلى ذلِكَ البُخاريُّ رحمه الله.',
+            ar: 'وَهَكَذا عَرَفَ المُسلِمونَ مِن هذِهِ القِصَّةِ العَجيبَة أنَّ آيَةَ الكُرسيِّ سِلاحٌ لا يُقهَر ضِدَّ الشَّيطان — حَتَّى الشَّيطانُ نَفسُهُ اعتَرَفَ بِقوَّتِها! فَاحرِص يا صَديقي عَلى قِراءَتِها كُلَّ لَيلَة قَبلَ نَومِك: ﴿ اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ﴾ [البقرة: ٢٥٥] حَتَّى تَختِمَها — فَيَبقَى مَعَكَ حافِظٌ مِنَ اللهِ طَوالَ اللَّيل. وَكانَ الصَّحابَةُ رضي الله عنهم أَحرَصَ النَّاسِ عَلى هذا الخَير كَما أَشارَ إلى ذلِكَ البُخاريُّ رحمه الله.',
             en: 'And so Muslims learned from this remarkable story that Ayat al-Kursi is an invincible weapon against Shaytan — even Shaytan himself admitted its power! So be keen, my friend, to read it every night before sleep: "Allah — there is no deity except Him, the Ever-Living, the Sustainer of existence" to the end — and a guardian from Allah will remain with you throughout the night. And the Companions رضي الله عنهم were the most eager of people for this good, as al-Bukhari رحمه الله indicated.',
           },
         },

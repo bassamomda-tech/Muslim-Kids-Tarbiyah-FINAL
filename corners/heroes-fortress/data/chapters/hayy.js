@@ -14,7 +14,7 @@ HISN.chapters.hayy = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'الإنسانُ الذي يعيشُ ستّين سنةً يقضي منها نحوَ <b>عشرين سنةً نائماً</b>! والنائمُ لا يشعرُ بشيء… فهل تعتمدُ على نائم؟ أمّا اللهُ <b>«الحيُّ»</b> فلا ينامُ ولا ينعَس، موجودٌ دائماً وقتَ ما تحتاجُه. وفي <b>آيةِ الكرسيّ</b> — أعظمِ آيةٍ في القرآن (رواه مسلم): <b>﴿اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ﴾</b>.',
+      ar: 'الإنسانُ الذي يعيشُ ستّين سنةً يقضي منها نحوَ <b>عشرين سنةً نائماً</b>! والنائمُ لا يشعرُ بشيء… فهل تعتمدُ على نائم؟ أمّا اللهُ <b>«الحيُّ»</b> فلا ينامُ ولا ينعَس، موجودٌ دائماً وقتَ ما تحتاجُه. وفي <b>آيةِ الكرسيّ</b> — أعظمِ آيةٍ في القرآن (رواه مسلم): <b>﴿اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ﴾</b> [البقرة: ٢٥٥].',
       en: 'A person who lives sixty years spends about <b>twenty of them asleep</b>! And a sleeper feels nothing… so can you rely on someone asleep? But Allah <b>"Al-Hayy"</b> neither sleeps nor dozes — He is always there whenever you need Him. In <b>Ayat al-Kursi</b>, the greatest verse in the Qur’an (Muslim): <b>"Allah — there is no god but Him, the Ever-Living, the Sustainer of all."</b>',
     },
     who: {

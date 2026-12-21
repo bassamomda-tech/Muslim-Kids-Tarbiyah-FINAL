@@ -234,7 +234,7 @@ HISN_STORIES.zubayda = [
     "scene": "camel",
     "character": "🐪",
     "text": {
-     "ar": "فأنفقتْ من مالِها في هذا الطريق: حفرتِ <b>الآبار</b>، وبنتِ <b>البِرَكَ</b> الكبيرةَ التي تجمعُ ماءَ المطر، وأقامتِ <b>المنازلَ</b> التي يستريحُ فيها المسافرون، ووضعتِ العلاماتِ التي تدلُّ على الطريق. فصارَ الحاجُّ يمشي من محطّةٍ إلى محطّة، يشربُ ويستريحُ ويدعو لمن صنعَ له هذا الخير. فسُمّيَ الطريقُ <b>«دربَ زبيدة»</b>. وقال المؤرّخونَ عنها: <b>لها آثارٌ حسنةٌ في طريقِ الحجّ</b>. وقد قال اللهُ تعالى: ﴿ وَمَا تُقَدِّمُوا لِأَنْفُسِكُمْ مِنْ خَيْرٍ تَجِدُوهُ عِنْدَ اللَّهِ ﴾.",
+     "ar": "فأنفقتْ من مالِها في هذا الطريق: حفرتِ <b>الآبار</b>، وبنتِ <b>البِرَكَ</b> الكبيرةَ التي تجمعُ ماءَ المطر، وأقامتِ <b>المنازلَ</b> التي يستريحُ فيها المسافرون، ووضعتِ العلاماتِ التي تدلُّ على الطريق. فصارَ الحاجُّ يمشي من محطّةٍ إلى محطّة، يشربُ ويستريحُ ويدعو لمن صنعَ له هذا الخير. فسُمّيَ الطريقُ <b>«دربَ زبيدة»</b>. وقال المؤرّخونَ عنها: <b>لها آثارٌ حسنةٌ في طريقِ الحجّ</b>. وقد قال اللهُ تعالى: ﴿ وَمَا تُقَدِّمُوا لِأَنْفُسِكُمْ مِنْ خَيْرٍ تَجِدُوهُ عِنْدَ اللَّهِ ﴾ [البقرة: ١١٠].",
      "en": "So she spent from her wealth on this road: she dug <b>wells</b>, built great <b>pools</b> that gathered rainwater, set up <b>rest stations</b> where travelers could rest, and placed markers to show the way. The pilgrim now went from station to station, drinking, resting, and praying for whoever had made this good for him. The road was called <b>\"Darb Zubayda.\"</b> Historians said of her: <b>she left fine works on the Hajj road</b>. Allah says: <b>\"And whatever good you put forward for yourselves, you will find it with Allah.\"</b>"
     },
     "choice": {

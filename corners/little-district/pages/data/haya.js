@@ -278,7 +278,7 @@ window.HOUSES.haya = {
         { q:{ar:'ما الآيَةُ التي شَهِدَت اللهُ لِلنَّبيِّ ﷺ بِعَظيمِ خُلُقِه؟', en:'What verse did Allah give testifying to the Prophet\'s ﷺ great character?'},
           opts:[
             { t:{ar:'﴿ وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ ﴾ [القلم: ٤]', en:'﴿ And indeed you are of great moral character ﴾'}, c:true },
-            { t:{ar:'﴿ إِنَّكَ لَمِنَ الْمُرْسَلِينَ ﴾', en:'﴿ Indeed you are of the messengers ﴾'}, c:false },
+            { t:{ar:'﴿ إِنَّكَ لَمِنَ الْمُرْسَلِينَ ﴾ [يس: ٣]', en:'﴿ Indeed you are of the messengers ﴾'}, c:false },
             { t:{ar:'﴿ وَاللَّهُ يَعْلَمُ مَا تَصْنَعُونَ ﴾ [العنكبوت: ٤٥]', en:'﴿ And Allah knows what you do ﴾'}, c:false },
           ] },
       ],

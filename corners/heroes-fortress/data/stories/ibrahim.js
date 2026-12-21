@@ -479,7 +479,7 @@ HISN_STORIES.ibrahim = [
       { scene:'garden', character:'💡',
         text:{ ar:'وفي هذهِ القِصَّةِ كُنوزٌ لا تَنتَهي:<br><br>' +
                '<b>أَوَّلاً:</b> الاستِسلامُ لِأَمرِ اللهِ هو قِمَّةُ العُبودِيَّة — حتى لو لَم نَفهَمِ الحِكمَة.<br><b>ثانياً:</b> المُشاوَرَةُ والصِّدقُ مَعَ الأَبناءِ مِن أَنبَلِ أَنواعِ التَّربيَة.<br><b>ثالثاً:</b> «إن شاءَ الله» لَيسَت عِبارَةً فارِغَة — بل اعتِرافٌ بِأنَّ التَّوفيقَ مِن اللهِ وَحدَه.<br><b>رابِعاً:</b> اللهُ لا يُكَلِّفُ عَبدَهُ فَوقَ طاقَتِه — بل يَبتَليهِ ثُمَّ يُفَرِّجُ عنه!<br><br>' +
-               '<b>﴿ إِنَّا كَذَٰلِكَ نَجْزِي الْمُحْسِنِينَ ﴾</b> — هكذا يُجازي اللهُ مَن أَحسَنَ الطّاعَة!',
+               '<b>﴿ إِنَّا كَذَٰلِكَ نَجْزِي الْمُحْسِنِينَ ﴾</b> [الصافات: ١٠٥] — هكذا يُجازي اللهُ مَن أَحسَنَ الطّاعَة!',
                en:'In this story are endless treasures:<br><br>' +
                '<b>First:</b> Surrendering to Allah\'s command is the peak of worship — even when we don\'t understand the wisdom.<br><b>Second:</b> Consultation and honesty with children is the noblest parenting.<br><b>Third:</b> "If Allah wills" is not an empty phrase — it is acknowledgment that success comes from Allah alone.<br><b>Fourth:</b> Allah never burdens His servant beyond capacity — He tests then relieves!<br><br>' +
                '<b>﴿ "Indeed, this is how We reward the doers of good" ﴾</b> — this is how Allah rewards those who perfect their obedience!' } },

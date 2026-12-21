@@ -556,7 +556,7 @@ window.HOUSES.generosity = {
                 opts:[
                   { t:{ar:'﴿ لَن تَنالوا البِرَّ ﴾', en:'﴿ "You will never attain righteousness" ﴾'}, c:false },
                   { t:{ar:'﴿ وَيُؤثِرونَ على أَنفُسِهِم ﴾ [الحشر: ٩]', en:'﴿ "And they prefer others over themselves" ﴾'}, c:true },
-                  { t:{ar:'﴿ مَثَلُ الَّذينَ يُنفِقون ﴾', en:'﴿ "The example of those who spend" ﴾'}, c:false }
+                  { t:{ar:'﴿ مَثَلُ الَّذينَ يُنفِقون ﴾ [البقرة: ٢٦١]', en:'﴿ "The example of those who spend" ﴾'}, c:false }
                 ] },
             ]
           },
