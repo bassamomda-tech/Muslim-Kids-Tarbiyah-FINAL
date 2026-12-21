@@ -279,7 +279,7 @@ window.HOUSES.haya = {
           opts:[
             { t:{ar:'﴿ وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ ﴾', en:'﴿ And indeed you are of great moral character ﴾'}, c:true },
             { t:{ar:'﴿ إِنَّكَ لَمِنَ الْمُرْسَلِينَ ﴾', en:'﴿ Indeed you are of the messengers ﴾'}, c:false },
-            { t:{ar:'﴿ وَاللَّهُ يَعلَمُ مَا تَفعَلُون ﴾', en:'﴿ And Allah knows what you do ﴾'}, c:false },
+            { t:{ar:'﴿ وَاللَّهُ يَعْلَمُ مَا تَصْنَعُونَ ﴾', en:'﴿ And Allah knows what you do ﴾'}, c:false },
           ] },
       ],
       moral:      { ar:'الحَياءُ والشَّجاعَةُ يَجتَمِعانِ في قَلبِ المُؤمِن الكَبير — فَمَن ظَنَّ الحَياءَ ضَعفاً فَقَد أَخطَأَ.', en:'Haya and courage meet in the heart of the great believer — whoever thinks haya is weakness has made an error.' },

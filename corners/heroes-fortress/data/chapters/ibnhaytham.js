@@ -30,7 +30,7 @@ HISN.chapters.ibnhaytham = {
       { when:{ar:'المناظر',en:'Al-Manazir'}, what:{ar:'ألّفَ كتابَ «المناظر» العظيم.',en:'He authored the great "Kitab al-Manazir."'} },
       { when:{ar:'الإرث',en:'Legacy'}, what:{ar:'أسّسَ المنهجَ التجريبيَّ أساسَ العلمِ الحديث.',en:'He founded the experimental method, the basis of modern science.'} },
     ],
-    ayah:{ ar:'﴿ أَفَلَا يَنظُرُونَ ۛ ﴾ ﴿ وَفِي أَنفُسِكُمْ ۚ أَفَلَا تُبْصِرُونَ ﴾', ref:{ ar:'الذاريات ٢١', en:'Adh-Dhariyat 21' } },
+    ayah:{ ar:'﴿ أَفَلَا يَنظُرُونَ إِلَى الْإِبِلِ كَيْفَ خُلِقَتْ ﴾ ﴿ وَفِي أَنفُسِكُمْ ۚ أَفَلَا تُبْصِرُونَ ﴾', ref:{ ar:'الغاشية ١٧ · الذاريات ٢١', en:'Al-Ghashiyah 17 · Adh-Dhariyat 21' } },
   },
 
   story:[
