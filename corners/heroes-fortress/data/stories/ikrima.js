@@ -196,7 +196,7 @@ HISN_STORIES.ikrima = [
   ],
   "didYouKnow": [
    {
-    "ar": "خبرُ عكرمةَ في البحرِ وقولُه «لئن لم يُنجِني من البحرِ إلا الإخلاص...» — المصدر: سنن النسائي وسنن أبي داود (عن سعدِ بنِ أبي وقّاص)",
+    "ar": "خبرُ عكرمةَ في البحرِ وقولُه «لئن لم يُنجِني من البحرِ إلا الإخلاص...» — المصدر: سنن النسائي (٤٠٦٧) عن سعدِ بنِ أبي وقّاص",
     "en": "Ikrimah's story at sea and his words \"If nothing saves me from the sea except sincere devotion...\" — Source: Sunan an-Nasa'i and Sunan Abi Dawud (from Sa'd ibn Abi Waqqas)"
    },
    {

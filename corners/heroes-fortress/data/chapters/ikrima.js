@@ -29,7 +29,7 @@ HISN.chapters.ikrima = {
  },
  "knowledge": {
   "didYouKnow": {
-   "ar": "حين اشتدّت العاصفةُ على السفينةِ التي هربَ فيها عكرمة، قال: «لئن لم يُنجِني في البحرِ إلا الإخلاص، لا يُنجيني في البرِّ غيرُه» — رواه النسائي وأبو داود.",
+   "ar": "حين اشتدّت العاصفةُ على السفينةِ التي هربَ فيها عكرمة، قال: «لئن لم يُنجِني في البحرِ إلا الإخلاص، لا يُنجيني في البرِّ غيرُه» — رواه النسائي.",
    "en": "When the storm struck the ship Ikrimah fled on, he said: \"If nothing saves me at sea except sincere devotion to Allah, then nothing else will save me on land\" — narrated by an-Nasa'i and Abu Dawud."
   },
   "who": {
