@@ -200,7 +200,7 @@ HISN_STORIES.abumusa = [
     "en": "The Prophet's ﷺ words \"You have been given one of the flutes of the family of Dawud\" — Source: Sahih al-Bukhari; the addition \"If only you had seen me listening to your recitation last night\" is in Sahih Muslim"
    },
    {
-    "ar": "قولُ أبي موسى «لحبّرتُه لك تحبيراً» زيادةٌ رواها البيهقيُّ وأبو يعلى، وذكرها ابنُ كثيرٍ في فضائلِ القرآن — المصدر: تفسير ابن كثير",
+    "ar": "قولُ أبي موسى «لحبّرتُه لك تحبيراً» زيادةٌ رواها البيهقيُّ وأبو يعلى، وذكرها ابنُ كثيرٍ في فضائلِ القرآن؛ وأصلُ الحديثِ في البخاري (٥٠٤٨) ومسلم (٧٩٣) — المصدر: تفسير ابن كثير",
     "en": "Abu Musa's words \"I would have beautified it for you\" are an addition narrated by al-Bayhaqi and Abu Ya'la, cited by Ibn Kathir in the virtues of the Qur'an — Source: Tafsir Ibn Kathir"
    }
   ]

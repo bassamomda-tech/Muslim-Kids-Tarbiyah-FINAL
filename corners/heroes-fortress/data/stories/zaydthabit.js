@@ -468,7 +468,7 @@ HISN_STORIES.zaydthabit = [
     ],
     "didYouKnow": [
       {
-        "ar": "خبرُ أخذِ ابنِ عبّاسٍ بركابِ زيدٍ وقولِه: «إنّا هكذا نفعلُ بعلمائنا وكُبرائنا» رواه أبو سلمة، وذكره الذهبيُّ في «سير أعلام النبلاء»؛ وزيادةُ تقبيلِ زيدٍ يدَه تُروى في كتبِ التاريخِ كـ«تاريخ دمشق»",
+        "ar": "خبرُ أخذِ ابنِ عبّاسٍ بركابِ زيدٍ وقولِه: «إنّا هكذا نفعلُ بعلمائنا وكُبرائنا» رواه ابنُ سعدٍ والحاكمُ عن الشَّعبيّ، وذكره الذهبيُّ في «سير أعلام النبلاء»؛ وزيادةُ تقبيلِ زيدٍ يدَه تُروى في كتبِ التاريخِ كـ«تاريخ دمشق»",
         "en": "The report of Ibn 'Abbas holding Zayd's stirrup and saying \"This is how we treat our scholars and elders\" is narrated by Abu Salama and cited in Siyar A'lam an-Nubala'; the addition of Zayd kissing his hand is narrated in history books such as Tarikh Dimashq"
       },
       {
