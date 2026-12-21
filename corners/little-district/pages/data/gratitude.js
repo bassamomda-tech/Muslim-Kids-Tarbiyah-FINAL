@@ -14,7 +14,7 @@ window.HOUSES.gratitude = {
   knowledge: {
     didYouKnow: {
       title: { ar:'هل تَعلَمُ أنَّ الشُّكرَ يَزيدُ النِّعمَة؟', en:'Did you know gratitude multiplies blessings?' },
-      sub:   { ar:'﴿ لَئِن شَكَرتُم لَأَزيدَنَّكُم ﴾ — وَعَدَ اللهُ تَعالى بِزِيادَةِ النِّعمَةِ لِكُلِّ شاكِر!', en:'"If you are grateful, I will surely increase you" — Allah promised to increase blessings for every grateful soul!' },
+      sub:   { ar:'﴿ لَئِن شَكَرتُم لَأَزيدَنَّكُم ﴾ [إبراهيم: ٧] — وَعَدَ اللهُ تَعالى بِزِيادَةِ النِّعمَةِ لِكُلِّ شاكِر!', en:'"If you are grateful, I will surely increase you" — Allah promised to increase blessings for every grateful soul!' },
     },
     definition: {
       linguistic: {

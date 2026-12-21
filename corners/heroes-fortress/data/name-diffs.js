@@ -49,7 +49,7 @@ HISN.nameDiffs = {
      "en": "Al-Ahad"
     },
     "m": {
-     "ar": "الذي <b>لا مثيلَ له ولا شبيهَ</b> في ذاتِه وأسمائِه وصفاتِه: ﴿وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ﴾. ولا يُوصَفُ أحدٌ بـ«الأحد» في الإثباتِ غيرُ الله.",
+     "ar": "الذي <b>لا مثيلَ له ولا شبيهَ</b> في ذاتِه وأسمائِه وصفاتِه: ﴿وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ﴾ [الإخلاص: ٤]. ولا يُوصَفُ أحدٌ بـ«الأحد» في الإثباتِ غيرُ الله.",
      "en": "The One who has <b>no equal and nothing like Him</b> in His Self, Names or Attributes: “and none is comparable to Him”. No one else is described as “Al-Ahad”."
     }
    },
@@ -97,7 +97,7 @@ HISN.nameDiffs = {
      "en": "Ar-Rahim"
     },
     "m": {
-     "ar": "الذي <b>يُوصِلُ رحمتَه</b> إلى عبادِه، وله رحمةٌ خاصّةٌ بالمؤمنين: يهديهم ويغفرُ لهم ويُدخلُهم الجنّةَ يومَ القيامة: ﴿وَكَانَ بِالْمُؤْمِنِينَ رَحِيمًا﴾.",
+     "ar": "الذي <b>يُوصِلُ رحمتَه</b> إلى عبادِه، وله رحمةٌ خاصّةٌ بالمؤمنين: يهديهم ويغفرُ لهم ويُدخلُهم الجنّةَ يومَ القيامة: ﴿وَكَانَ بِالْمُؤْمِنِينَ رَحِيمًا﴾ [الأحزاب: ٤٣].",
      "en": "The One who <b>delivers His mercy</b> to His servants, with a special mercy for the believers: He guides them, forgives them and enters them into Paradise on the Day of Judgement — “and He is ever Merciful to the believers”."
     }
    }
@@ -211,7 +211,7 @@ HISN.nameDiffs = {
      "en": "Al-Muqtadir"
     },
     "m": {
-     "ar": "<b>تامُّ القدرةِ والتمكّن</b>، يُنفِّذُ ما يريدُ ولا يمنعُه مانع: ﴿عِندَ مَلِيكٍ مُّقْتَدِرٍ﴾.",
+     "ar": "<b>تامُّ القدرةِ والتمكّن</b>، يُنفِّذُ ما يريدُ ولا يمنعُه مانع: ﴿عِندَ مَلِيكٍ مُّقْتَدِرٍ﴾ [القمر: ٥٥].",
      "en": "<b>Completely powerful and in full control</b>; He carries out what He wills and nothing can stop Him: “in the presence of a Sovereign, Perfect in Power”."
     }
    }
@@ -245,7 +245,7 @@ HISN.nameDiffs = {
    }
   ],
   "diff": {
-   "ar": "«السميعُ» لكلِّ الأصواتِ والأقوال، و«البصيرُ» لكلِّ المرئيّاتِ والأفعال — فلا يفوتُه قولٌ ولا فعل، ونُثبِتُ له السمعَ والبصرَ بلا تشبيهٍ بسمعِنا وبصرِنا: ﴿لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ﴾.",
+   "ar": "«السميعُ» لكلِّ الأصواتِ والأقوال، و«البصيرُ» لكلِّ المرئيّاتِ والأفعال — فلا يفوتُه قولٌ ولا فعل، ونُثبِتُ له السمعَ والبصرَ بلا تشبيهٍ بسمعِنا وبصرِنا: ﴿لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ﴾ [الشورى: ١١].",
    "en": "“As-Sami‘” is about every sound and word, “Al-Basir” about everything seen and every deed — so no word and no action escapes Him; we affirm His hearing and seeing without comparing them to ours: “There is nothing like Him, and He is the All-Hearing, the All-Seeing”."
   }
  },
@@ -305,7 +305,7 @@ HISN.nameDiffs = {
      "en": "Al-Ghaffar"
     },
     "m": {
-     "ar": "الذي <b>يغفرُ مرّةً بعدَ مرّة</b> كلّما رجعنا إليه، فلا يملُّ من مغفرتِه: ﴿وَإِنِّي لَغَفَّارٌ لِّمَن تَابَ﴾.",
+     "ar": "الذي <b>يغفرُ مرّةً بعدَ مرّة</b> كلّما رجعنا إليه، فلا يملُّ من مغفرتِه: ﴿وَإِنِّي لَغَفَّارٌ لِّمَن تَابَ﴾ [طه: ٨٢].",
      "en": "The One who <b>forgives again and again</b> every time we return to Him, never tiring of forgiving: “And I am Ever-Forgiving to whoever repents”."
     }
    },
@@ -427,7 +427,7 @@ HISN.nameDiffs = {
      "en": "Ash-Shakir"
     },
     "m": {
-     "ar": "الذي <b>يُثني على من أطاعَه ويُجازيه</b> ولا يُضيعُ عملَه أبدًا: ﴿وَكَانَ اللَّهُ شَاكِرًا عَلِيمًا﴾؛ حتى إماطةُ الحجرِ عن الطريقِ يشكرُها.",
+     "ar": "الذي <b>يُثني على من أطاعَه ويُجازيه</b> ولا يُضيعُ عملَه أبدًا: ﴿وَكَانَ اللَّهُ شَاكِرًا عَلِيمًا﴾ [النساء: ١٤٧]؛ حتى إماطةُ الحجرِ عن الطريقِ يشكرُها.",
      "en": "The One who <b>praises those who obey Him and rewards them</b>, never letting a deed go to waste: “and Allah is ever Appreciative, All-Knowing” — even moving a stone off the road He appreciates."
     }
    }
@@ -461,7 +461,7 @@ HISN.nameDiffs = {
    }
   ],
   "diff": {
-   "ar": "«القريبُ» يُطمئنُك أنّه يسمعُك ويعلمُ حالَك بلا واسطةٍ ولا بُعد، و«المجيبُ» يُطمئنُك أنّه يستجيبُ لك — قُربٌ ثم إجابة، كما في الآية: ﴿فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ﴾.",
+   "ar": "«القريبُ» يُطمئنُك أنّه يسمعُك ويعلمُ حالَك بلا واسطةٍ ولا بُعد، و«المجيبُ» يُطمئنُك أنّه يستجيبُ لك — قُربٌ ثم إجابة، كما في الآية: ﴿فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ﴾ [البقرة: ١٨٦].",
    "en": "“Al-Qarib” reassures you that He hears you and knows your state with no go-between and no distance, and “Al-Mujib” reassures you that He responds — nearness, then answer, as in the verse: “I am near; I answer the call of the caller”."
   }
  },
@@ -511,7 +511,7 @@ HISN.nameDiffs = {
      "en": "An-Nur"
     },
     "m": {
-     "ar": "<b>نورُ السماواتِ والأرض</b>: بنورِه تُضاءُ، وكتابُه نور، ويضعُ في قلبِ المؤمنِ نورًا يرى به الحقَّ ويطمئنّ: ﴿اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ﴾.",
+     "ar": "<b>نورُ السماواتِ والأرض</b>: بنورِه تُضاءُ، وكتابُه نور، ويضعُ في قلبِ المؤمنِ نورًا يرى به الحقَّ ويطمئنّ: ﴿اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ﴾ [النور: ٣٥].",
      "en": "<b>The Light of the heavens and the earth</b>: by His light they shine, His Book is light, and He places light in the believer’s heart to see the truth and feel at peace: “Allah is the Light of the heavens and the earth”."
     }
    }
@@ -567,7 +567,7 @@ HISN.nameDiffs = {
      "en": "Al-Maleek"
     },
     "m": {
-     "ar": "صيغةُ مبالغةٍ تدلُّ على <b>كمالِ مُلكِه وتمامِه ودوامِه</b>، يجمعُ الحكمَ والتملّك: ﴿فِي مَقْعَدِ صِدْقٍ عِندَ مَلِيكٍ مُّقْتَدِرٍ﴾.",
+     "ar": "صيغةُ مبالغةٍ تدلُّ على <b>كمالِ مُلكِه وتمامِه ودوامِه</b>، يجمعُ الحكمَ والتملّك: ﴿فِي مَقْعَدِ صِدْقٍ عِندَ مَلِيكٍ مُّقْتَدِرٍ﴾ [القمر: ٥٥].",
      "en": "An intensive form showing <b>how complete, perfect and lasting His dominion is</b>, joining rule and ownership: “in a seat of truth, in the presence of a Sovereign, Perfect in Power”."
     }
    }

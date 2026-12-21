@@ -145,7 +145,7 @@ window.HOUSES.striving = {
           scene: 'mosque',
           character: '👩',
           text: {
-            ar: 'واليَومَ، بَعدَ آلافِ السِّنين، لا يَزالُ مَلايينُ المُسلِمينَ يَسعَونَ بَينَ الصَّفا والمَروَةِ في كُلِّ حَجٍّ وعُمرَة، يَستَحضِرونَ في أَذهانِهِم خَطُواتِ تِلكَ الأُمِّ العَظيمَة. واللهُ سُبحانَهُ أَبقى ذِكرَ سَعيِها في كِتابِهِ الكَريم: ﴿ إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ ﴾. كَيفَ لا يُكافِئُ اللهُ السَّاعيَ المُجِدَّ إذا كانَ قَد كافَأَ هاجَرَ بِزَمزَمَ وبِأُمَّةٍ بِأَكمَلِها! السَّعيُ لا يَضيع عِندَ الله.',
+            ar: 'واليَومَ، بَعدَ آلافِ السِّنين، لا يَزالُ مَلايينُ المُسلِمينَ يَسعَونَ بَينَ الصَّفا والمَروَةِ في كُلِّ حَجٍّ وعُمرَة، يَستَحضِرونَ في أَذهانِهِم خَطُواتِ تِلكَ الأُمِّ العَظيمَة. واللهُ سُبحانَهُ أَبقى ذِكرَ سَعيِها في كِتابِهِ الكَريم: ﴿ إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ ﴾ [البقرة: ١٥٨]. كَيفَ لا يُكافِئُ اللهُ السَّاعيَ المُجِدَّ إذا كانَ قَد كافَأَ هاجَرَ بِزَمزَمَ وبِأُمَّةٍ بِأَكمَلِها! السَّعيُ لا يَضيع عِندَ الله.',
             en: 'And today, thousands of years later, millions of Muslims still strive between Safa and Marwa in every Hajj and Umrah, calling to mind in their hearts the footsteps of that great mother. And Allah, Glorified is He, preserved the memory of her striving in His noble Book: "Indeed, Safa and Marwa are among the symbols of Allah." How would Allah not reward the dedicated striver, when He rewarded Hajar with Zamzam and an entire nation! Striving is never wasted with Allah.'
           }
         },
@@ -178,7 +178,7 @@ window.HOUSES.striving = {
       ],
       didYouKnow: [
         {ar:'بِئرُ زَمزَمَ لا تَزالُ تَتَفَجَّرُ حتَّى اليَومَ بَعدَ آلافِ السِّنين، وقَد رَوَت مَلايينَ الحُجَّاجِ والمُعتَمِرين — هذا هو أَثَرُ السَّعيِ الصَّادِق! «المَصدَر: islamweb.net/ar/article/136439»', en:'The well of Zamzam still flows today after thousands of years, having quenched millions of pilgrims — this is the lasting impact of sincere striving! Source: islamweb.net/ar/article/136439'},
-        {ar:'اللهُ تَعالى خَلَّدَ سَعيَ هاجَرَ بِجَعلِهِ رُكناً مِن أَركانِ الحَجِّ والعُمرَة، وذَكَرَهُ في قُرآنِهِ ﴿إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ﴾ — كَرامَةٌ عَظيمَةٌ لِامرَأَةٍ سَعَت. «المَصدَر: islamweb.net/ar/article/136439»', en:'Allah immortalized Hajar\'s striving by making it a pillar of Hajj and Umrah, and mentioned it in His Quran: "Indeed Safa and Marwa are among the symbols of Allah" — a great honor for a woman who strived. Source: islamweb.net/ar/article/136439'},
+        {ar:'اللهُ تَعالى خَلَّدَ سَعيَ هاجَرَ بِجَعلِهِ رُكناً مِن أَركانِ الحَجِّ والعُمرَة، وذَكَرَهُ في قُرآنِهِ ﴿إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ﴾ [البقرة: ١٥٨] — كَرامَةٌ عَظيمَةٌ لِامرَأَةٍ سَعَت. «المَصدَر: islamweb.net/ar/article/136439»', en:'Allah immortalized Hajar\'s striving by making it a pillar of Hajj and Umrah, and mentioned it in His Quran: "Indeed Safa and Marwa are among the symbols of Allah" — a great honor for a woman who strived. Source: islamweb.net/ar/article/136439'},
       ],
     },
 

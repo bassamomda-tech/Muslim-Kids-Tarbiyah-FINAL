@@ -18,7 +18,7 @@ HISN_STORIES.cave = [
         } },
       { scene: 'night', character: '📖',
         text: {
-          ar: 'ضَمَّهُ جِبريلُ ثَلاثَ مَرّات، ثُمَّ تَلا عليه أوَّلَ آياتٍ نَزَلَتْ مِن القرآنِ الكَريم:<br><br><b>﴿اقرَأْ بِاسْمِ رَبِّكَ الَّذي خَلَق ۝ خَلَقَ الإِنسانَ مِن عَلَق ۝ اقرَأْ ورَبُّكَ الأكرَم ۝ الَّذي عَلَّمَ بِالقَلَم ۝ عَلَّمَ الإِنسانَ ما لَم يَعلَم﴾</b><br><br>كانَت هذه أوَّلَ كَلِماتِ اللهِ تَنزِلُ على نَبيِّه! ابتَدَأَتِ الرِّسالةُ بِكَلِمةِ <b>«اقرَأ»</b> — لأنَّ العِلمَ والقِراءةَ بِدايةُ كُلِّ خَير. وانظُرْ: ذَكَرَ اللهُ القَلَمَ والتَّعليمَ في أوَّلِ آيةٍ نَزَلَتْ!',
+          ar: 'ضَمَّهُ جِبريلُ ثَلاثَ مَرّات، ثُمَّ تَلا عليه أوَّلَ آياتٍ نَزَلَتْ مِن القرآنِ الكَريم:<br><br><b>﴿اقرَأْ بِاسْمِ رَبِّكَ الَّذي خَلَق ۝ خَلَقَ الإِنسانَ مِن عَلَق ۝ اقرَأْ ورَبُّكَ الأكرَم ۝ الَّذي عَلَّمَ بِالقَلَم ۝ عَلَّمَ الإِنسانَ ما لَم يَعلَم﴾</b> [العلق: ١–٥]<br><br>كانَت هذه أوَّلَ كَلِماتِ اللهِ تَنزِلُ على نَبيِّه! ابتَدَأَتِ الرِّسالةُ بِكَلِمةِ <b>«اقرَأ»</b> — لأنَّ العِلمَ والقِراءةَ بِدايةُ كُلِّ خَير. وانظُرْ: ذَكَرَ اللهُ القَلَمَ والتَّعليمَ في أوَّلِ آيةٍ نَزَلَتْ!',
           en: 'Jibril embraced him three times, then recited to him the first verses ever revealed of the Holy Quran:<br><br><b>"Read in the name of your Lord who created — created man from a clinging clot. Read, and your Lord is the Most Generous, who taught by the pen — taught man what he knew not."</b><br><br>These were the first words of Allah descending upon His Prophet! The message began with the word <b>"Read"</b> — because knowledge and reading are the beginning of all good. And notice: Allah mentioned the pen and teaching in the very first verse revealed!',
         },
         choice: {

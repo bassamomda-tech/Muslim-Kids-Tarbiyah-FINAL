@@ -14,7 +14,7 @@ HISN.chapters.fattah = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'إذا فتحَ اللهُ لك <b>بابَ رحمة</b>، فلا يستطيعُ أحدٌ في الدنيا كلِّها أن يُغلِقَه! قال تعالى: <b>﴿مَا يَفْتَحِ اللَّهُ لِلنَّاسِ مِنْ رَحْمَةٍ فَلَا مُمْسِكَ لَهَا﴾</b>.',
+      ar: 'إذا فتحَ اللهُ لك <b>بابَ رحمة</b>، فلا يستطيعُ أحدٌ في الدنيا كلِّها أن يُغلِقَه! قال تعالى: <b>﴿مَا يَفْتَحِ اللَّهُ لِلنَّاسِ مِنْ رَحْمَةٍ فَلَا مُمْسِكَ لَهَا﴾</b> [فاطر: ٢].',
       en: 'If Allah opens a <b>door of mercy</b> for you, no one in the whole world can shut it! He said: <b>"Whatever mercy Allah opens for people, none can withhold it."</b>',
     },
     who: {
@@ -22,7 +22,7 @@ HISN.chapters.fattah = {
       en: '"Al-Fattah" is the One who <b>opens for His servants the doors of mercy, provision, knowledge and guidance</b>, opens hearts to faith, and relieves worries and hardships. He is also <b>the Judge</b> who "opens" between His servants — He judges between them <b>with truth and justice</b>, and gives victory to His messengers and allies. So when a matter feels tight, knock on His door with du‘a — He is <b>the Best of openers</b>.',
     },
     facts: [
-      { ar: 'اسمُ «الفتّاح» جاءَ في القرآن: ﴿وَهُوَ الْفَتَّاحُ الْعَلِيمُ﴾.', en: 'The name "Al-Fattah" is in the Qur’an: "And He is the Opener, the All-Knowing."' },
+      { ar: 'اسمُ «الفتّاح» جاءَ في القرآن: ﴿وَهُوَ الْفَتَّاحُ الْعَلِيمُ﴾ [سبأ: ٢٦].', en: 'The name "Al-Fattah" is in the Qur’an: "And He is the Opener, the All-Knowing."' },
       { ar: 'يَفتحُ أبوابَ الرزقِ والرحمةِ والعلمِ لمن يشاء.', en: 'He opens the doors of provision, mercy and knowledge for whom He wills.' },
       { ar: 'يَحكمُ بين الناسِ بالحقّ، فلا يُظلَمُ عنده أحد.', en: 'He judges between people with truth, so no one is wronged with Him.' },
       { ar: 'ما فتحَه اللهُ لا يُغلِقُه أحد، وما أغلقَه لا يَفتحُه أحد.', en: 'What Allah opens, no one can shut; what He shuts, no one can open.' },
@@ -37,7 +37,7 @@ HISN.chapters.fattah = {
   story: [
     { scene: 'kaaba', tag: { ar: 'في السيرة النبوية', en: 'In the Seerah' },
       title: { ar: 'الفتحُ المُبين', en: 'The Clear Opening' },
-      text: { ar: 'خرجَ النبيُّ ﷺ من مكّةَ <b>مُهاجِراً</b> وقد آذاه قومُه. وبعدَ سنواتٍ من الصبرِ فتحَ اللهُ له مكّةَ، فدخلَها <b>متواضعاً</b> يَحني رأسَه شكراً لربِّه، وعفا عن الناس، وطهّرَ الكعبةَ من الأصنام. قال تعالى: <b>﴿إِنَّا فَتَحْنَا لَكَ فَتْحًا مُبِينًا﴾</b>. الفتّاحُ يَفتحُ بعد الصبر.', en: 'The Prophet ﷺ left Makkah as an <b>emigrant</b> after his people hurt him. After years of patience, Allah opened Makkah for him, and he entered it <b>humbly</b>, bowing his head in thanks to his Lord. He forgave the people and cleansed the Ka‘bah of idols. Allah said: <b>"Indeed, We have given you a clear opening."</b> Al-Fattah opens after patience.' } },
+      text: { ar: 'خرجَ النبيُّ ﷺ من مكّةَ <b>مُهاجِراً</b> وقد آذاه قومُه. وبعدَ سنواتٍ من الصبرِ فتحَ اللهُ له مكّةَ، فدخلَها <b>متواضعاً</b> يَحني رأسَه شكراً لربِّه، وعفا عن الناس، وطهّرَ الكعبةَ من الأصنام. قال تعالى: <b>﴿إِنَّا فَتَحْنَا لَكَ فَتْحًا مُبِينًا﴾</b> [الفتح: ١]. الفتّاحُ يَفتحُ بعد الصبر.', en: 'The Prophet ﷺ left Makkah as an <b>emigrant</b> after his people hurt him. After years of patience, Allah opened Makkah for him, and he entered it <b>humbly</b>, bowing his head in thanks to his Lord. He forgave the people and cleansed the Ka‘bah of idols. Allah said: <b>"Indeed, We have given you a clear opening."</b> Al-Fattah opens after patience.' } },
     { scene: 'sprout', tag: { ar: 'في الطبيعة', en: 'In nature' },
       title: { ar: 'البذرةُ التي انفتحت', en: 'The seed that opened' },
       text: { ar: 'بذرةٌ صغيرةٌ صُلبةٌ تحتَ الترابِ المُظلِم… مَن يَفتحُها؟ يُنزِلُ اللهُ المطرَ، فتَنشقُّ البذرةُ ويَخرجُ منها <b>عودٌ أخضرُ طريّ</b> يَشُقُّ الأرضَ نحو النور! وفي الصباح تَتفتّحُ الأزهارُ بأمرِه. سبحانَ <b>الفتّاحِ</b> الذي يَفتحُ ما لا نَقدرُ عليه.', en: 'A small hard seed under the dark soil… who opens it? Allah sends down rain, the seed splits, and a <b>soft green shoot</b> pushes through the earth toward the light! In the morning, flowers open by His command. Glory be to <b>Al-Fattah</b>, who opens what we cannot.' } },

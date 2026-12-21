@@ -263,7 +263,7 @@ window.SKILLS.merchant = {
         `<b>Money</b> is a tool people agree on: we exchange things with it, measure their value with it, and store our effort for later. Money is not a goal in itself — it is a tool. And <b>one shared currency</b> in a country means everyone understands the same prices, so trade becomes easy.`
       ],
       islam: [
-        `في قصّة أصحاب الكهف، لمّا استيقظوا قال أحدهم: ﴿فَابْعَثُوا أَحَدَكُم بِوَرِقِكُمْ هَٰذِهِ إِلَى الْمَدِينَةِ فَلْيَنظُرْ أَيُّهَا أَزْكَىٰ طَعَامًا فَلْيَأْتِكُم بِرِزْقٍ مِّنْهُ﴾ — و«الوَرِق» هي النقود الفضّيّة! فالنقود قديمة جدًّا، والمسلم يشتري بها الطيّب الحلال.`,
+        `في قصّة أصحاب الكهف، لمّا استيقظوا قال أحدهم: ﴿فَابْعَثُوا أَحَدَكُم بِوَرِقِكُمْ هَٰذِهِ إِلَى الْمَدِينَةِ فَلْيَنظُرْ أَيُّهَا أَزْكَىٰ طَعَامًا فَلْيَأْتِكُم بِرِزْقٍ مِّنْهُ﴾ [الكهف: ١٩] — و«الوَرِق» هي النقود الفضّيّة! فالنقود قديمة جدًّا، والمسلم يشتري بها الطيّب الحلال.`,
         `In the story of the People of the Cave, when they woke up one of them said: "So send one of you with this silver coin of yours to the city, and let him look for the purest food and bring you provision from it." Coins are very old, and a Muslim uses them to buy what is good and halal.`
       ],
       src: ['الكهف: ١٩', 'Al-Kahf 18:19'],
@@ -317,7 +317,7 @@ window.SKILLS.merchant = {
         `A <b>need</b> is necessary; a <b>want</b> can wait. A smart trader knows the words: income, expense, cost, price, profit, loss, supply and demand. We put needs before wants, and plan for wants by saving.`
       ],
       islam: [
-        `مدح الله عباده فقال: ﴿وَالَّذِينَ إِذَا أَنفَقُوا لَمْ يُسْرِفُوا وَلَمْ يَقْتُرُوا وَكَانَ بَيْنَ ذَٰلِكَ قَوَامًا﴾ — لا تبذير، ولا بُخل، بل توازنٌ جميل.`,
+        `مدح الله عباده فقال: ﴿وَالَّذِينَ إِذَا أَنفَقُوا لَمْ يُسْرِفُوا وَلَمْ يَقْتُرُوا وَكَانَ بَيْنَ ذَٰلِكَ قَوَامًا﴾ [الفرقان: ٦٧] — لا تبذير، ولا بُخل، بل توازنٌ جميل.`,
         `Allah praises His servants: "And those who, when they spend, are neither extravagant nor stingy, but keep a just balance between the two." No waste and no stinginess — a beautiful balance.`
       ],
       src: ['الفرقان: ٦٧', 'Al-Furqan 25:67'],
@@ -371,7 +371,7 @@ window.SKILLS.merchant = {
         `<b>Capital</b> is what you start a project with. We get it by saving, working, partnering, or a good loan with nothing extra added. Then we <b>divide it wisely</b>: part for materials, part for packaging and adverts, part as a reserve — and we write everything down.`
       ],
       islam: [
-        `قال الله تعالى: ﴿هُوَ الَّذِي جَعَلَ لَكُمُ الْأَرْضَ ذَلُولًا فَامْشُوا فِي مَنَاكِبِهَا وَكُلُوا مِن رِّزْقِهِ ۖ وَإِلَيْهِ النُّشُورُ﴾ — الله يسّر لنا الأرض، ويريد منّا أن نسعى ونعمل.`,
+        `قال الله تعالى: ﴿هُوَ الَّذِي جَعَلَ لَكُمُ الْأَرْضَ ذَلُولًا فَامْشُوا فِي مَنَاكِبِهَا وَكُلُوا مِن رِّزْقِهِ ۖ وَإِلَيْهِ النُّشُورُ﴾ [الملك: ١٥] — الله يسّر لنا الأرض، ويريد منّا أن نسعى ونعمل.`,
         `Allah says: "It is He who made the earth easy for you, so walk through its paths and eat of His provision — and to Him is the return." Allah made the earth easy for us, and wants us to strive and work.`
       ],
       src: ['الملك: ١٥', 'Al-Mulk 67:15'],
@@ -481,7 +481,7 @@ window.SKILLS.merchant = {
         `From the <b>fiqh of trade</b>: ① honesty and showing defects — no cheating. ② full measure and weight. ③ selling by mutual agreement, each with the choice before parting. ④ "Allah has permitted trade and forbidden riba" (al-Baqarah 2:275). ⑤ we sell only what is halal and good.`
       ],
       islam: [
-        `قال رسول الله ﷺ: «مَنْ غَشَّ فَلَيْسَ مِنِّي». وقال ﷺ: «البَيِّعَانِ بِالخِيَارِ مَا لَمْ يَتَفَرَّقَا». وقال الله تعالى: ﴿وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا﴾.`,
+        `قال رسول الله ﷺ: «مَنْ غَشَّ فَلَيْسَ مِنِّي». وقال ﷺ: «البَيِّعَانِ بِالخِيَارِ مَا لَمْ يَتَفَرَّقَا». وقال الله تعالى: ﴿وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا﴾ [البقرة: ٢٧٥].`,
         `The Messenger of Allah ﷺ said: "Whoever cheats is not of me." And he ﷺ said: "The buyer and the seller have the choice as long as they have not parted." And Allah says: "Allah has permitted trade and forbidden riba."`
       ],
       src: ['صحيح مسلم ١٠٢ · صحيح البخاري ٢٠٧٩ وصحيح مسلم ١٥٣٢ · البقرة: ٢٧٥', 'Sahih Muslim 102 · Sahih al-Bukhari 2079 and Sahih Muslim 1532 · Al-Baqarah 2:275'],
@@ -536,7 +536,7 @@ window.SKILLS.merchant = {
         `A project goes through <b>stages</b>: idea → research → goal → plan → prepare → test → launch → review. We learn about our <b>audience</b> by asking, write our <b>goal</b>, draw a <b>mind map</b>, then write the <b>business plan</b> and consult the grown-ups.`
       ],
       islam: [
-        `قال الله تعالى لنبيّه ﷺ: ﴿وَشَاوِرْهُمْ فِي الْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللَّهِ﴾ — نستشير، ونخطّط، ثم نعزم ونتوكّل على الله.`,
+        `قال الله تعالى لنبيّه ﷺ: ﴿وَشَاوِرْهُمْ فِي الْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللَّهِ﴾ [آل عمران: ١٥٩] — نستشير، ونخطّط، ثم نعزم ونتوكّل على الله.`,
         `Allah says to His Prophet ﷺ: "And consult them in the matter; then when you have decided, put your trust in Allah." We consult, we plan, then we decide and trust Allah.`
       ],
       src: ['آل عمران: ١٥٩', 'Aal Imran 3:159'],
@@ -591,7 +591,7 @@ window.SKILLS.merchant = {
         `<b>Pricing</b> = cost + a fair profit, looking at the market and the customer. An <b>offer</b> is honest with no tricks. <b>Marketing</b>: a name, a logo and a short honest slogan. Safe <b>platforms</b>: a poster, family gatherings, word of mouth, and the family group through your parents.`
       ],
       islam: [
-        `قال الله تعالى: ﴿وَيْلٌ لِّلْمُطَفِّفِينَ ۝ الَّذِينَ إِذَا اكْتَالُوا عَلَى النَّاسِ يَسْتَوْفُونَ ۝ وَإِذَا كَالُوهُمْ أَو وَّزَنُوهُمْ يُخْسِرُونَ﴾ — فالكوب الذي تعلن عنه ممتلئًا يكون ممتلئًا حقًّا، والعرض الذي تكتبه يكون صادقًا.`,
+        `قال الله تعالى: ﴿وَيْلٌ لِّلْمُطَفِّفِينَ ۝ الَّذِينَ إِذَا اكْتَالُوا عَلَى النَّاسِ يَسْتَوْفُونَ ۝ وَإِذَا كَالُوهُمْ أَو وَّزَنُوهُمْ يُخْسِرُونَ﴾ [المطففين: ١–٣] — فالكوب الذي تعلن عنه ممتلئًا يكون ممتلئًا حقًّا، والعرض الذي تكتبه يكون صادقًا.`,
         `Allah says: "Woe to those who give short measure — who, when they take a measure from people, take it in full, but when they measure or weigh for them, give less." So the cup you advertise as full must really be full, and the offer you write must be true.`
       ],
       src: ['المطفّفين: ١–٣', 'Al-Mutaffifin 83:1–3'],
@@ -646,7 +646,7 @@ window.SKILLS.merchant = {
         `<b>Launching</b>: be prepared, smile, be honest, give exact change. <b>Problem solving</b> in steps: ① stop and name the problem ② write 3 solutions ③ try the best one ④ learn and write it down. A problem is not failure — it's a lesson that makes you a stronger trader.`
       ],
       islam: [
-        `قال الله تعالى: ﴿فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا﴾ — مع كلّ مشكلة يجعل الله تيسيرًا، فلا نيأس، ونبحث عن الحلّ.`,
+        `قال الله تعالى: ﴿فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا﴾ [الشرح: ٥–٦] — مع كلّ مشكلة يجعل الله تيسيرًا، فلا نيأس، ونبحث عن الحلّ.`,
         `Allah says: "So indeed, with hardship comes ease. Indeed, with hardship comes ease." With every problem Allah brings ease, so we don't despair — we look for the solution.`
       ],
       src: ['الشرح: ٥–٦', 'Ash-Sharh 94:5–6'],
@@ -701,7 +701,7 @@ window.SKILLS.merchant = {
         `<b>Profit = sales − cost</b>. Provision comes from Allah, <b>al-Razzaq</b>. We split the profit: saving, reinvesting, sadaqah. <b>Zakat</b> is obligatory with conditions (nisab and a full year, 2.5% on money). <b>Sadaqah</b> is voluntary, any time. A <b>donation</b> is giving to a good project or cause.`
       ],
       islam: [
-        `قال الله تعالى: ﴿إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ﴾. وقال رسول الله ﷺ: «اليَدُ العُلْيَا خَيْرٌ مِنَ اليَدِ السُّفْلَى» — واليد العليا هي اليد التي تعطي.`,
+        `قال الله تعالى: ﴿إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ﴾ [الذاريات: ٥٨]. وقال رسول الله ﷺ: «اليَدُ العُلْيَا خَيْرٌ مِنَ اليَدِ السُّفْلَى» — واليد العليا هي اليد التي تعطي.`,
         `Allah says: "Indeed, it is Allah who is the Provider, the Possessor of strength, the Firm." And the Messenger of Allah ﷺ said: "The upper hand is better than the lower hand" — the upper hand is the one that gives.`
       ],
       src: ['الذاريات: ٥٨ · صحيح البخاري ١٤٢٧ وصحيح مسلم ١٠٣٣', 'Adh-Dhariyat 51:58 · Sahih al-Bukhari 1427 and Sahih Muslim 1033'],
@@ -757,7 +757,7 @@ window.SKILLS.merchant = {
         `On <b>Business Island</b> you practise everything you learned: handling money, buying a project, paying costs, paying for using someone else's project, answering money and trade questions, and giving sadaqah. Play is a fun way to become an entrepreneur.`
       ],
       islam: [
-        `قال الله تعالى: ﴿رَّبُّكُمُ الَّذِي يُزْجِي لَكُمُ الْفُلْكَ فِي الْبَحْرِ لِتَبْتَغُوا مِن فَضْلِهِ ۚ إِنَّهُ كَانَ بِكُمْ رَحِيمًا﴾ — السفن التي تحمل التجارة من نِعَم الله، والتاجر يبتغي من فضله.`,
+        `قال الله تعالى: ﴿رَّبُّكُمُ الَّذِي يُزْجِي لَكُمُ الْفُلْكَ فِي الْبَحْرِ لِتَبْتَغُوا مِن فَضْلِهِ ۚ إِنَّهُ كَانَ بِكُمْ رَحِيمًا﴾ [الإسراء: ٦٦] — السفن التي تحمل التجارة من نِعَم الله، والتاجر يبتغي من فضله.`,
         `Allah says: "Your Lord is the One who drives the ships for you through the sea so that you may seek of His bounty. Indeed, He is ever Merciful to you." Ships carrying trade are among Allah's blessings, and the trader seeks His bounty.`
       ],
       src: ['الإسراء: ٦٦', 'Al-Isra 17:66'],

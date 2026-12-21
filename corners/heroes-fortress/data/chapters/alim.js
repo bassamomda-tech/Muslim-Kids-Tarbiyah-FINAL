@@ -14,7 +14,7 @@ HISN.chapters.alim = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'اللهُ يعلمُ كلَّ <b>ورقةٍ تسقطُ</b> من شجرة، وكلَّ <b>نملةٍ تمشي في الظلام</b>، وعددَ النجوم، وما تُخفيه القلوب! قال تعالى: <b>﴿وَعِنْدَهُ مَفَاتِحُ الْغَيْبِ لَا يَعْلَمُهَا إِلَّا هُوَ﴾</b>.',
+      ar: 'اللهُ يعلمُ كلَّ <b>ورقةٍ تسقطُ</b> من شجرة، وكلَّ <b>نملةٍ تمشي في الظلام</b>، وعددَ النجوم، وما تُخفيه القلوب! قال تعالى: <b>﴿وَعِنْدَهُ مَفَاتِحُ الْغَيْبِ لَا يَعْلَمُهَا إِلَّا هُوَ﴾</b> [الأنعام: ٥٩].',
       en: 'Allah knows every <b>leaf that falls</b> from a tree, every <b>ant walking in the dark</b>, the number of stars, and what hearts conceal! He said: <b>"With Him are the keys of the unseen; none knows them but He."</b>',
     },
     who: {

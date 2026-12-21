@@ -14,7 +14,7 @@ HISN.chapters.aliy = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'أنتَ تقولُ اسمَ «الأعلى» كلَّ يومٍ مرّاتٍ كثيرة! ففي كلِّ <b>سجدة</b> تقول: «سبحانَ ربّيَ الأعلى». حين تضعُ جبهتَك على الأرض تتذكّرُ أنّ ربَّك <b>أعلى من كلِّ شيء</b>. وقال تعالى: <b>﴿عَالِمُ الْغَيْبِ وَالشَّهَادَةِ الْكَبِيرُ الْمُتَعَالِ﴾</b>.',
+      ar: 'أنتَ تقولُ اسمَ «الأعلى» كلَّ يومٍ مرّاتٍ كثيرة! ففي كلِّ <b>سجدة</b> تقول: «سبحانَ ربّيَ الأعلى». حين تضعُ جبهتَك على الأرض تتذكّرُ أنّ ربَّك <b>أعلى من كلِّ شيء</b>. وقال تعالى: <b>﴿عَالِمُ الْغَيْبِ وَالشَّهَادَةِ الْكَبِيرُ الْمُتَعَالِ﴾</b> [الرعد: ٩].',
       en: 'You say the name "Al-A‘la" many times every day! In every <b>prostration</b> you say: "Glory be to my Lord, the Most High." When you put your forehead on the ground, you remember your Lord is <b>higher than everything</b>. Allah said: <b>"Knower of the unseen and the witnessed, the Grand, the Exalted."</b>',
     },
     who: {

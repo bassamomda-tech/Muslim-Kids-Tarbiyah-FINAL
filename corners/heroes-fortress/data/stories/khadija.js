@@ -487,7 +487,7 @@ HISN_STORIES.khadija = [
     "scene": "table",
     "character": "🍲",
     "text": {
-     "ar": "في هذه القصّةِ درسانِ جميلان. الأوّل: أنّ <b>العملَ الصغيرَ</b> الذي تفعلُه بإخلاص — كأن تحملَ طعاماً لأمِّك أو تُرتّبَ غرفتَك دونَ أن يطلبَ منك أحد — يراه اللهُ ويحبُّه. وقد قال النبيُّ ﷺ: <b>«لا تحقِرَنَّ من المعروفِ شيئاً»</b>.<br><br>والثاني: أدبُ ردِّ التحيّة. قال اللهُ تعالى: <b>﴿ وَإِذَا حُيِّيتُمْ بِتَحِيَّةٍ فَحَيُّوا بِأَحْسَنَ مِنْهَا أَوْ رُدُّوهَا ﴾</b>. فخديجةُ ردّتِ السلامَ بأحسنِ جواب، وبعلمٍ صحيح. فإذا سلّمَ عليك أحد، فردَّ عليه بابتسامةٍ وكلمةٍ أجمل.",
+     "ar": "في هذه القصّةِ درسانِ جميلان. الأوّل: أنّ <b>العملَ الصغيرَ</b> الذي تفعلُه بإخلاص — كأن تحملَ طعاماً لأمِّك أو تُرتّبَ غرفتَك دونَ أن يطلبَ منك أحد — يراه اللهُ ويحبُّه. وقد قال النبيُّ ﷺ: <b>«لا تحقِرَنَّ من المعروفِ شيئاً»</b>.<br><br>والثاني: أدبُ ردِّ التحيّة. قال اللهُ تعالى: <b>﴿ وَإِذَا حُيِّيتُمْ بِتَحِيَّةٍ فَحَيُّوا بِأَحْسَنَ مِنْهَا أَوْ رُدُّوهَا ﴾</b> [النساء: ٨٦]. فخديجةُ ردّتِ السلامَ بأحسنِ جواب، وبعلمٍ صحيح. فإذا سلّمَ عليك أحد، فردَّ عليه بابتسامةٍ وكلمةٍ أجمل.",
      "en": "There are two beautiful lessons in this story. First: <b>a small deed</b> done sincerely — like carrying food to your mother or tidying your room without being asked — is seen and loved by Allah. The Prophet ﷺ said: <b>“Do not belittle any good deed.”</b><br><br>Second: the manners of returning a greeting. Allah says: <b>﴿ “When you are greeted with a greeting, greet back with something better, or return it” ﴾</b>. Khadija returned the greeting with the best reply, and with true knowledge. So when someone greets you, answer with a smile and an even nicer word."
     }
    }

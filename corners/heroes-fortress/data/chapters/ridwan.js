@@ -21,7 +21,7 @@ HISN.chapters.ridwan = {
  },
  "knowledge": {
   "didYouKnow": {
-   "ar": "سُمِّيت «بيعةَ الرِّضوان» لأنّ اللهَ قال فيها: ﴿ لقد رضيَ اللهُ عن المؤمنينَ إذ يُبايعونك تحتَ الشجرة ﴾.",
+   "ar": "سُمِّيت «بيعةَ الرِّضوان» لأنّ اللهَ قال فيها: ﴿ لقد رضيَ اللهُ عن المؤمنينَ إذ يُبايعونك تحتَ الشجرة ﴾ [الفتح: ١٨].",
    "en": "It was called the \"Pledge of Ridwan\" (Pleasure) because Allah said: \"Allah was pleased with the believers when they pledged to you beneath the tree.\""
   },
   "who": {
@@ -176,7 +176,7 @@ HISN.chapters.ridwan = {
   {
    "scene": "spring",
    "text": {
-    "ar": "أنزلَ اللهُ رضاه عن هؤلاء المؤمنينَ الصادقين: ﴿ لقد رضيَ اللهُ عن المؤمنينَ إذ يُبايعونك تحتَ الشجرة ﴾، فسُمِّيت <b>«بيعةَ الرِّضوان»</b>. ثم تبيّنَ أنّ عثمانَ <b>حيٌّ لم يُقتَل</b>. كانت هذه البيعةُ شرفاً عظيماً لأصحابِها، وعلّمتنا قيمةَ <b>الوفاءِ بالعهدِ والثباتِ</b> مع القائدِ في الشدّة.",
+    "ar": "أنزلَ اللهُ رضاه عن هؤلاء المؤمنينَ الصادقين: ﴿ لقد رضيَ اللهُ عن المؤمنينَ إذ يُبايعونك تحتَ الشجرة ﴾ [الفتح: ١٨]، فسُمِّيت <b>«بيعةَ الرِّضوان»</b>. ثم تبيّنَ أنّ عثمانَ <b>حيٌّ لم يُقتَل</b>. كانت هذه البيعةُ شرفاً عظيماً لأصحابِها، وعلّمتنا قيمةَ <b>الوفاءِ بالعهدِ والثباتِ</b> مع القائدِ في الشدّة.",
     "en": "Allah revealed His pleasure with these sincere believers: \"Allah was pleased with the believers when they pledged to you beneath the tree,\" so it was called the <b>\"Pledge of Ridwan.\"</b> Then it became clear Uthman was <b>alive, not killed</b>. This pledge was a great honor for its people, and taught us the value of <b>keeping promises and standing firm</b> with the leader in hardship."
    }
   }

@@ -540,7 +540,7 @@ window.MK_OTD = { H: [
    "The First Day of Ramadan"
   ],
   "s": [
-   "يبدأ اليوم شهر رمضان، شهر الصيام والقرآن، الذي قال الله فيه: ﴿شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ﴾.",
+   "يبدأ اليوم شهر رمضان، شهر الصيام والقرآن، الذي قال الله فيه: ﴿شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ﴾ [البقرة: ١٨٥].",
    "Today Ramadan begins, the month of fasting and Quran, about which Allah says: \"The month of Ramadan in which the Quran was revealed.\""
   ],
   "lesson": [
@@ -651,7 +651,7 @@ window.MK_OTD = { H: [
    "The First Revelation"
   ],
   "s": [
-   "في رمضان نزل جبريل عليه السلام على النبي ﷺ في غار حراء بأول آيات القرآن: ﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ﴾. واليوم مختلف فيه، ومن أشهر الأقوال الحادي والعشرون (وقيل السابع عشر).",
+   "في رمضان نزل جبريل عليه السلام على النبي ﷺ في غار حراء بأول آيات القرآن: ﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ﴾ [العلق: ١]. واليوم مختلف فيه، ومن أشهر الأقوال الحادي والعشرون (وقيل السابع عشر).",
    "In Ramadan, Jibril (peace be upon him) came to the Prophet ﷺ in the Cave of Hira with the first verses of the Quran: \"Read in the name of your Lord who created.\" The day is disputed; the 21st is among the best-known views (others say the 17th)."
   ],
   "lesson": [

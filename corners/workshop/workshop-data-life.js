@@ -127,7 +127,7 @@ window.WS.acts.push(
   ar:'قافلة الألعاب المسافرة', en:'The Traveling Toy Caravan',
   descAr:'اخترْ من ألعابِك أجملَها — لا أقدمَها — وأهدِها لطفلٍ محتاج.',
   descEn:'Pick your nicest toys — not your oldest — and gift them to a child in need.',
-  whyAr:'﴿لَن تَنَالُوا الْبِرَّ حَتَّىٰ تُنفِقُوا مِمَّا تُحِبُّونَ﴾ — العطاءُ الحقُّ ممّا نحب.',
+  whyAr:'﴿لَن تَنَالُوا الْبِرَّ حَتَّىٰ تُنفِقُوا مِمَّا تُحِبُّونَ﴾ [آل عمران: ٩٢] — العطاءُ الحقُّ ممّا نحب.',
   whyEn:'"You will not attain righteousness until you give from what you love" — true giving is from what we cherish.',
   tools:[{ic:'🧸',ar:'ألعابُك وملابسُك الفائضة',en:'Your extra toys & clothes'},{ic:'📦',ar:'صندوقُ تغليفٍ جميل',en:'A nice packing box'}],
   steps:[
@@ -138,7 +138,7 @@ window.WS.acts.push(
     {ic:'🚗',ar:'أوصلْها مع الأهلِ لجمعيةٍ أو أسرةٍ تعرفونَها — وسلِّمْها بيدِك.',en:'Deliver it with your parents to a charity or family you know — hand it over yourself.'}],
   little:{ar:'يختارُ لعبتَينِ ويساعدُ في تنظيفِهما.',en:'Little ones choose two toys and help clean them.'},
   big:{ar:'نظِّمْ «قافلةً» مع أولادِ العائلة: صندوقٌ من كلِّ بيت.',en:'Organize a "caravan" with your cousins: one box per household.'},
-  wisdom:{ar:'﴿لَن تَنَالُوا الْبِرَّ حَتَّىٰ تُنفِقُوا مِمَّا تُحِبُّونَ﴾ — آل عمران:92',en:'"You will not attain righteousness until you give from what you love" — 3:92'} },
+  wisdom:{ar:'﴿لَن تَنَالُوا الْبِرَّ حَتَّىٰ تُنفِقُوا مِمَّا تُحِبُّونَ﴾ [آل عمران: ٩٢] — آل عمران:92',en:'"You will not attain righteousness until you give from what you love" — 3:92'} },
 
 { id:'clean-street', cat:'khair', ic:'🧹', corner:'social', themes:['amal'],
   ar:'فريق نظافة الحارة', en:'The Street Cleanup Crew',

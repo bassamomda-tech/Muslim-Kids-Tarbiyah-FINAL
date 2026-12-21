@@ -22,7 +22,7 @@ window.MK_STORY = [
       { ar:"في الصباح، رأينا شيئًا صغيرًا أخضر يُطلّ من التراب! قلتُ فرحًا: «هذه أوّلُ كلمةٍ طيّبة في رحلتنا: لا إلهَ إلّا الله. هي الجذرُ الذي تقوم عليه الشجرة كلُّها».",
         en:"In the morning, we saw a tiny green shoot peeking out of the soil! I said happily: “This is the first good word of our journey: La ilaha illa Allah. It is the root that the whole tree stands on.”" }
     ],
-    quote:{ ar:"﴿أَلَمْ تَرَ كَيْفَ ضَرَبَ اللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِي السَّمَاءِ﴾",
+    quote:{ ar:"﴿أَلَمْ تَرَ كَيْفَ ضَرَبَ اللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِي السَّمَاءِ﴾ [إبراهيم: ٢٤]",
             en:"“Have you not seen how Allah gives the example of a good word? It is like a good tree: its root is firm and its branches are in the sky.”",
             src:{ ar:"[إبراهيم: ٢٤]", en:"[Ibrahim 14:24]" } },
     lesson:{ ar:"تعلّمتُ أنّ الله وحده خالقُ كلّ شيء، وأنّ «لا إله إلّا الله» هي جذرُ قلبي، وأنّ «بسم الله» بدايةُ كلّ عمل.",
@@ -49,7 +49,7 @@ window.MK_STORY = [
       { ar:"وحين خرجنا، رأينا البُرعم قد طال، وصار له ساقٌ صغيرةٌ قويّة وورقتان! قلتُ: «الإيمانُ جذرُ شجرتنا، والصلاةُ جِذعُها الذي يجعلها تقف».",
         en:"When we came out, the sprout had grown taller, with a small strong stem and two leaves! I said: “Iman is the root of our tree, and salah is the trunk that helps it stand.”" }
     ],
-    quote:{ ar:"﴿إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ﴾",
+    quote:{ ar:"﴿إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ﴾ [البقرة: ٢٢٢]",
             en:"“Indeed, Allah loves those who turn back to Him, and He loves those who keep themselves pure.”",
             src:{ ar:"[البقرة: ٢٢٢]", en:"[Al-Baqarah 2:222]" } },
     lesson:{ ar:"تعلّمتُ أنّ الوضوء يُنظّف جسمي، وأنّ الصلاة في وقتها تُنير قلبي، وأنّ الله يحبّ المتطهّرين.",
@@ -130,7 +130,7 @@ window.MK_STORY = [
       { ar:"وفي الصباح، صارت شجرتنا نخلةً صغيرةً باسقة، وظهر عليها أوّلُ عِذقٍ من التمر! قلتُ: «مساعدةُ الناس هي ثمرُ شجرتنا، وكلّما أعطينا أثمرت أكثر».",
         en:"In the morning our tree had become a small, tall palm, with its very first cluster of dates! I said: “Helping others is the fruit of our tree. The more we give, the more fruit it brings.”" }
     ],
-    quote:{ ar:"﴿لَن تَنَالُوا الْبِرَّ حَتَّىٰ تُنفِقُوا مِمَّا تُحِبُّونَ﴾",
+    quote:{ ar:"﴿لَن تَنَالُوا الْبِرَّ حَتَّىٰ تُنفِقُوا مِمَّا تُحِبُّونَ﴾ [آل عمران: ٩٢]",
             en:"“You will never reach true goodness until you give from what you love.”",
             src:{ ar:"[آل عمران: ٩٢]", en:"[Aal Imran 3:92]" } },
     lesson:{ ar:"تعلّمتُ أنّ العطاء ممّا أحبّ، ومساعدةَ المحتاج، تجعل شجرتي تُثمر وقلبي يفرح.",

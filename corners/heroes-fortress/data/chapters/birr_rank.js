@@ -21,7 +21,7 @@ HISN.chapters.birr_rank = {
       en: 'The Prophet ﷺ was asked: which deed is most beloved to Allah? He said: <b>"Prayer at its time."</b> Then which? He said: <b>"Then honoring one’s parents"</b> — before even striving in Allah’s cause! The rank of honoring parents is immense with Allah.',
     },
     who: {
-      ar: 'برُّ الوالدين معناه <b>الإحسانُ إليهما</b>: طاعتُهما في المعروف، وخدمتُهما، وخفضُ الصوتِ معهما، والدعاءُ لهما، وإدخالُ السرورِ عليهما. وقد قرنَ اللهُ <b>عبادتَه ببرِّ الوالدين</b> في القرآن: ﴿وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا﴾. ورضا اللهِ <b>في رضا الوالدين</b>، والبِرُّ بابٌ من أوسعِ أبوابِ الجنّة. وحقُّ الأمِّ أعظم — أوصى بها النبيُّ ﷺ ثلاثاً قبلَ الأب.',
+      ar: 'برُّ الوالدين معناه <b>الإحسانُ إليهما</b>: طاعتُهما في المعروف، وخدمتُهما، وخفضُ الصوتِ معهما، والدعاءُ لهما، وإدخالُ السرورِ عليهما. وقد قرنَ اللهُ <b>عبادتَه ببرِّ الوالدين</b> في القرآن: ﴿وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا﴾ [الإسراء: ٢٣]. ورضا اللهِ <b>في رضا الوالدين</b>، والبِرُّ بابٌ من أوسعِ أبوابِ الجنّة. وحقُّ الأمِّ أعظم — أوصى بها النبيُّ ﷺ ثلاثاً قبلَ الأب.',
       en: 'Honoring parents means <b>being good to them</b>: obeying them in good, serving them, lowering your voice with them, praying for them, and bringing them joy. Allah paired <b>His worship with honoring parents</b> in the Qur’an: "Your Lord has decreed that you worship none but Him, and be good to parents." Allah’s pleasure is <b>in the parents’ pleasure</b>, and honoring them is one of the widest gates of Paradise. The mother’s right is greatest — the Prophet ﷺ named her three times before the father.',
     },
     facts: [

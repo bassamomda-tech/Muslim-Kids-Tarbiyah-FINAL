@@ -14,7 +14,7 @@ HISN.chapters.qahhar = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'اسمُ «القهّار» جاءَ في القرآنِ <b>ستَّ مرّات</b>، وكلَّ مرّةٍ يأتي معَ اسمِ «الواحد»: <b>﴿هُوَ اللَّهُ الْوَاحِدُ الْقَهَّارُ﴾</b>! لأنّ مَن يَقهَرُ كلَّ شيءٍ هو وحدَه المستحقُّ أن نَعبُدَه.',
+      ar: 'اسمُ «القهّار» جاءَ في القرآنِ <b>ستَّ مرّات</b>، وكلَّ مرّةٍ يأتي معَ اسمِ «الواحد»: <b>﴿هُوَ اللَّهُ الْوَاحِدُ الْقَهَّارُ﴾</b> [الزمر: ٤]! لأنّ مَن يَقهَرُ كلَّ شيءٍ هو وحدَه المستحقُّ أن نَعبُدَه.',
       en: 'The name "Al-Qahhar" comes in the Qur’an <b>six times</b>, and each time with the name "Al-Wahid" (the One): <b>"He is Allah, the One, the Ever-Prevailing"</b>! Because the One who prevails over everything alone deserves our worship.',
     },
     who: {

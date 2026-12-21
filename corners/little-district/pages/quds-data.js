@@ -48,7 +48,7 @@ window.QUDS_DATA = {
         ar:'المَسجِدُ الأقصى أُولى القِبلَتَين، وثالِثُ الحَرَمَين الشَّريفَين، وأرضُ الإسراءِ والمِعراج. حُبُّهُ والدِّفاعُ عَن قُدسِيَّتِهِ أمانَةٌ في عُنُقِ كُلِّ مُسلِم، صَغيراً كانَ أو كَبيراً. نَتَعَلَّمُ عَنهُ، ونَدعو لَهُ، ونَحمِلُ قِصَّتَهُ في قُلوبِنا.',
         en:'Al-Aqsa is the first of the two qiblas, the third of the three holiest mosques, and the land of the Night Journey and Ascension. Loving it and defending its sanctity is a trust upon every Muslim — young or old. We learn about it, we pray for it, and we carry its story in our hearts.'
       },
-      verse:{ ar:'﴿ سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ ﴾', en:'“Glory to the One who took His servant by night from the Sacred Mosque to the Farthest Mosque, whose surroundings We have blessed.”' },
+      verse:{ ar:'﴿ سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِّنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ ﴾ [الإسراء: ١]', en:'“Glory to the One who took His servant by night from the Sacred Mosque to the Farthest Mosque, whose surroundings We have blessed.”' },
       verseRef:{ ar:'الإسراء: 1', en:'Al-Isra: 1' }
     },
     /* Other causes */
@@ -71,7 +71,7 @@ window.QUDS_DATA = {
         src:{ ar:'قصة الإسلام', en:'Qissat Al-Islam' } },
       { icon:'🤝', color:'#8E44AD',
         title:{ ar:'الوَحدَةُ ونَبذُ الفُرقَة', en:'Unity, Not Division' },
-        body:{ ar:'قُوَّةُ الأُمَّةِ في اجتِماعِها. قال تَعالى: ﴿ واعتَصِموا بِحَبلِ اللَّهِ جَميعاً ولا تَفَرَّقوا ﴾. نَتَعاوَنُ ولا نَتَخاصَم، ونَحفَظُ مَحَبَّةَ بَعضِنا.', en:'The strength of the Ummah is in coming together. Allah says: “Hold firmly to the rope of Allah, all together, and do not be divided.” We cooperate, never quarrel, and guard our love for one another.' },
+        body:{ ar:'قُوَّةُ الأُمَّةِ في اجتِماعِها. قال تَعالى: ﴿ واعتَصِموا بِحَبلِ اللَّهِ جَميعاً ولا تَفَرَّقوا ﴾ [آل عمران: ١٠٣]. نَتَعاوَنُ ولا نَتَخاصَم، ونَحفَظُ مَحَبَّةَ بَعضِنا.', en:'The strength of the Ummah is in coming together. Allah says: “Hold firmly to the rope of Allah, all together, and do not be divided.” We cooperate, never quarrel, and guard our love for one another.' },
         src:{ ar:'إسلام ويب', en:'IslamWeb' } },
       { icon:'🌙', color:'#117A65',
         title:{ ar:'إخوانُنا حَولَ العالَم', en:'Our Family Worldwide' },
@@ -148,7 +148,7 @@ window.QUDS_DATA = {
         pages:[
           { ar:'لَستَ صَغيراً عَلى أن تَكونَ جُزءاً مِن أُمَّتِك! الوَحدَةُ لا تَحتاجُ جَيشاً، بَل تَحتاجُ قَلباً يُحِبُّ إخوانَهُ في كُلِّ مَكان.', en:'You are not too young to be part of your Ummah! Unity needs no army — it needs a heart that loves its brothers and sisters everywhere.' },
           { ar:'<b>تَدعو</b> لإخوانِكَ في صَلاتِك، <b>وتَتَصَدَّقُ</b> ولَو بِالقَليل، <b>وتَتَعَلَّمُ</b> عَن قَضايا أُمَّتِك، <b>وتَحفَظُ</b> أخاكَ بِكَلِمَةٍ طَيِّبَةٍ ولا تَخاصِمُه.', en:'You <b>pray</b> for your brothers in your prayer, you <b>give</b> even a little, you <b>learn</b> about your Ummah’s causes, and you <b>protect</b> your brother with a kind word and never quarrel with him.' },
-          { ar:'كُلُّ طِفلٍ يَفعَلُ هذا هو لَبِنَةٌ في جِدارِ الأُمَّةِ المَرصوص. ﴿ كَأَنَّهُم بُنيانٌ مَرصوص ﴾.', en:'Every child who does this is a brick in the solid wall of the Ummah. “…as though they are a single structure firmly cemented.”' },
+          { ar:'كُلُّ طِفلٍ يَفعَلُ هذا هو لَبِنَةٌ في جِدارِ الأُمَّةِ المَرصوص. ﴿ كَأَنَّهُم بُنيانٌ مَرصوص ﴾ [الصف: ٤].', en:'Every child who does this is a brick in the solid wall of the Ummah. “…as though they are a single structure firmly cemented.”' },
         ],
         moral:{ ar:'وَحدَةُ الأُمَّةِ تَبدَأُ بِدُعاءٍ صادِقٍ وقَلبٍ مُحِبٍّ وكَلِمَةٍ طَيِّبَة.', en:'The unity of the Ummah begins with a sincere prayer, a loving heart, and a kind word.' },
         src:{ ar:'الأزهر الشريف', en:'Al-Azhar' } },

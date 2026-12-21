@@ -49,7 +49,7 @@ HISN.chapters.ata = {
       body:{ar:'لم يكنْ لعطاءٍ مالٌ ولا نسبٌ ولا جمال، فرفعَه اللهُ بالعلمِ فوقَ الملوك. الكرامةُ بالتقوى والعلم لا باللونِ والمال.',en:'Ata’ had no wealth, lineage or looks, yet Allah raised him by knowledge above kings. Honor comes through piety and knowledge, not color or money.'},
       apply:{ar:'أجتهدُ في التعلّمِ لأنّه يرفعُني عند الله.',en:'I work hard at learning, for it raises me with Allah.'} },
     { icon:'🎨', color:'#8A7A5A', title:{ar:'لا تحكُمْ على الناسِ بأشكالِهم',en:'Don’t judge people by looks'},
-      body:{ar:'كان عطاءُ أسودَ أعرجَ أعور، لكنّه كان أعلمَ الناس. ﴿إِنَّ أَكْرَمَكُمْ عِنْدَ اللَّهِ أَتْقَاكُمْ﴾.',en:'Ata’ was dark-skinned, lame and one-eyed, yet the most learned of people. "The most noble of you with Allah is the most God-fearing."'},
+      body:{ar:'كان عطاءُ أسودَ أعرجَ أعور، لكنّه كان أعلمَ الناس. ﴿إِنَّ أَكْرَمَكُمْ عِنْدَ اللَّهِ أَتْقَاكُمْ﴾ [الحجرات: ١٣].',en:'Ata’ was dark-skinned, lame and one-eyed, yet the most learned of people. "The most noble of you with Allah is the most God-fearing."'},
       apply:{ar:'أحترمُ كلَّ الناسِ مهما كانت ألوانُهم وأشكالُهم.',en:'I respect all people whatever their color or appearance.'} },
     { icon:'🤐', color:'#5A4A2A', title:{ar:'قُلْ «لا أدري»',en:'Say "I don’t know"'},
       body:{ar:'كان عطاءُ العالِمُ الكبيرُ يقولُ «لا أدري» إذا لم يعلم، ويستحيي من اللهِ أن يقولَ برأيِه بلا علم.',en:'Ata’, the great scholar, would say "I don’t know" when he didn’t know, ashamed before Allah to speak by opinion without knowledge.'},

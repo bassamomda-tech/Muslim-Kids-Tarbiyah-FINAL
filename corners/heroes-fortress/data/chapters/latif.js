@@ -14,7 +14,7 @@ HISN.chapters.latif = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'لطفُ اللهِ <b>خفيٌّ لطيف</b>! أحياناً يَمنعُك شيئاً تُحبُّه لأنّ فيه ضرراً لا تعرفُه، أو يَسوقُ إليك الخيرَ في ثوبِ أمرٍ تَكرهُه! قال تعالى: <b>﴿اللَّهُ لَطِيفٌ بِعِبَادِهِ﴾</b>.',
+      ar: 'لطفُ اللهِ <b>خفيٌّ لطيف</b>! أحياناً يَمنعُك شيئاً تُحبُّه لأنّ فيه ضرراً لا تعرفُه، أو يَسوقُ إليك الخيرَ في ثوبِ أمرٍ تَكرهُه! قال تعالى: <b>﴿اللَّهُ لَطِيفٌ بِعِبَادِهِ﴾</b> [الشورى: ١٩].',
       en: 'Allah’s kindness is <b>subtle and gentle</b>! Sometimes He withholds something you love because it holds harm you don’t know, or He brings you good in the form of something you dislike! He said: <b>"Allah is Subtly Kind to His servants."</b>',
     },
     who: {

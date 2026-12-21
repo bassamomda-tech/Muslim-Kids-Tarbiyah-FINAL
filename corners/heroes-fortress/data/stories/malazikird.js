@@ -80,7 +80,7 @@ HISN_STORIES.malazikird = [
     "scene": "call",
     "character": "🕊️",
     "text": {
-     "ar": "ومع ذلك لم يتعجّلِ السلطانُ الحرب، بل أرسلَ إلى الإمبراطورِ يطلبُ <b>الصلحَ والهدنة</b>، عملاً بقولِ اللهِ تعالى: <b>﴿ وَإِنْ جَنَحُوا لِلسَّلْمِ فَاجْنَحْ لَهَا وَتَوَكَّلْ عَلَى اللَّهِ ﴾</b>. لكنّ الإمبراطورَ اغترَّ بكثرةِ جيشِه، فرفضَ وأجابَ بتكبّر، كما يروي ابنُ الأثير.<br><br>هنا يظهرُ الفرق: رجلٌ يعتمدُ على كثرةِ جنودِه، ورجلٌ يعتمدُ على ربِّه. وأنتَ إذا واجهتَ أمراً صعباً، فخذْ بالأسبابِ واطلبِ الخير، ثم <b>توكّلْ على الله</b>، ولا تغترَّ بقوّتِك ولا تيأسْ من ضعفِك.",
+     "ar": "ومع ذلك لم يتعجّلِ السلطانُ الحرب، بل أرسلَ إلى الإمبراطورِ يطلبُ <b>الصلحَ والهدنة</b>، عملاً بقولِ اللهِ تعالى: <b>﴿ وَإِنْ جَنَحُوا لِلسَّلْمِ فَاجْنَحْ لَهَا وَتَوَكَّلْ عَلَى اللَّهِ ﴾</b> [الأنفال: ٦١]. لكنّ الإمبراطورَ اغترَّ بكثرةِ جيشِه، فرفضَ وأجابَ بتكبّر، كما يروي ابنُ الأثير.<br><br>هنا يظهرُ الفرق: رجلٌ يعتمدُ على كثرةِ جنودِه، ورجلٌ يعتمدُ على ربِّه. وأنتَ إذا واجهتَ أمراً صعباً، فخذْ بالأسبابِ واطلبِ الخير، ثم <b>توكّلْ على الله</b>، ولا تغترَّ بقوّتِك ولا تيأسْ من ضعفِك.",
      "en": "Even so, the Sultan did not rush into war. He sent to the emperor asking for <b>peace and a truce</b>, acting on Allah’s words: <b>﴿ “If they incline to peace, incline to it as well, and put your trust in Allah” ﴾</b>. But the emperor was deluded by the size of his army: he refused and answered arrogantly, as Ibn al-Athir reports.<br><br>Here the difference shows: one man relies on the number of his soldiers, and another relies on his Lord. When you face something hard, take the right steps and seek what is good, then <b>put your trust in Allah</b> — never be deluded by your strength, nor despair because of your weakness."
     }
    }
@@ -423,7 +423,7 @@ HISN_STORIES.malazikird = [
     "scene": "kaaba",
     "character": "🕌",
     "text": {
-     "ar": "جاءَ يومُ <b>الجمعة</b>. في تلك الساعةِ كان الخطباءُ في مساجدِ المسلمينَ يدعونَ على المنابر، والسلطانُ في ساحةِ المعركةِ بثوبِه الأبيض، وأمامَه جيشٌ عظيمٌ يملأُ السهل.<br><br>وكان جنودُ المسلمينَ قليلين، لكنّ قلوبَهم كانت ممتلئةً بالإيمان، يتذكّرونَ قولَ اللهِ تعالى: <b>﴿ كَمْ مِنْ فِئَةٍ قَلِيلَةٍ غَلَبَتْ فِئَةً كَثِيرَةً بِإِذْنِ اللَّهِ ۗ وَاللَّهُ مَعَ الصَّابِرِينَ ﴾</b>. ثم وقفَ السلطانُ يُخاطبُهم.",
+     "ar": "جاءَ يومُ <b>الجمعة</b>. في تلك الساعةِ كان الخطباءُ في مساجدِ المسلمينَ يدعونَ على المنابر، والسلطانُ في ساحةِ المعركةِ بثوبِه الأبيض، وأمامَه جيشٌ عظيمٌ يملأُ السهل.<br><br>وكان جنودُ المسلمينَ قليلين، لكنّ قلوبَهم كانت ممتلئةً بالإيمان، يتذكّرونَ قولَ اللهِ تعالى: <b>﴿ كَمْ مِنْ فِئَةٍ قَلِيلَةٍ غَلَبَتْ فِئَةً كَثِيرَةً بِإِذْنِ اللَّهِ ۗ وَاللَّهُ مَعَ الصَّابِرِينَ ﴾</b> [البقرة: ٢٤٩]. ثم وقفَ السلطانُ يُخاطبُهم.",
      "en": "Friday came. At that hour the preachers in the Muslims’ mosques were praying from their pulpits, while the Sultan stood on the battlefield in his white garment, facing a vast army that filled the plain.<br><br>The Muslim soldiers were few, but their hearts were full of faith, remembering Allah’s words: <b>﴿ “How many a small group has overcome a large group by Allah’s permission! And Allah is with the patient.” ﴾</b> Then the Sultan stood up to address them."
     }
    },

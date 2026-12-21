@@ -222,7 +222,7 @@ window.HOUSES.generosity = {
         },
         { scene:'mosque', character:'🌙',
           text:{
-            ar: 'وفي وَقتٍ لاحِق، أَنزَلَ اللهُ آيَةَ الكَريم: ﴿ وَسَيُجَنَّبُهَا الْأَتْقَى ﴾ قالَ كَثيرٌ مِن المُفَسِّرينَ إنَّها نَزَلَت في أَبي بَكرٍ الصِّدِّيق. فَكانَ أَبو بَكرٍ بِكَرَمِهِ قَد اشتَرى نَفسَهُ مِن النَّار، وأَعتَقَ المُؤمِنينَ مِن العَجزِ — وبَقِيَ اسمُهُ قُدوَةً في الكَرَمِ لِكُلِّ جيل. قالَ اللهُ فيه: ﴿ وَمَا لِأَحَدٍ عِندَهُ مِن نِّعمَةٍ تُجزَى ﴾.',
+            ar: 'وفي وَقتٍ لاحِق، أَنزَلَ اللهُ آيَةَ الكَريم: ﴿ وَسَيُجَنَّبُهَا الْأَتْقَى ﴾ قالَ كَثيرٌ مِن المُفَسِّرينَ إنَّها نَزَلَت في أَبي بَكرٍ الصِّدِّيق. فَكانَ أَبو بَكرٍ بِكَرَمِهِ قَد اشتَرى نَفسَهُ مِن النَّار، وأَعتَقَ المُؤمِنينَ مِن العَجزِ — وبَقِيَ اسمُهُ قُدوَةً في الكَرَمِ لِكُلِّ جيل. قالَ اللهُ فيه: ﴿ وَمَا لِأَحَدٍ عِندَهُ مِن نِّعمَةٍ تُجزَى ﴾ [الليل: ١٩].',
             en: 'Later, Allah revealed the verse: ﴿ "And the most righteous one will be spared from it" ﴾ — and many interpreters said it was revealed about Abu Bakr as-Siddiq. Through his generosity, Abu Bakr had ransomed himself from the Fire, freed the believers from helplessness, and left his name as a role model of generosity for every generation. Allah said of him: ﴿ "And he has no favor from anyone to be recompensed." ﴾'
           }
         },
@@ -302,7 +302,7 @@ window.HOUSES.generosity = {
         },
         { scene:'mosque', character:'📖',
           text:{
-            ar: 'نَزَلَت الآيَةُ الخالِدَة: ﴿ وَيُؤْثِرُونَ عَلَى أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ﴾ — فَأَصبَحَ هذا البَيتُ الصَّغيرُ خالِداً في القُرآنِ الكَريم! أَكلَ الضَّيفُ وشَبِع، وناشَ الأَطفالُ بِبُطونٍ خاوِيَة، لَكِنَّ اللهَ مَلَأَ قُلوبَهُم بِنورٍ لا يُقدَّر. قالَ العُلَماءُ: هذا أَعظَمُ كَرَمٍ في القُرآن — أن تُؤثِرَ غَيرَكَ وأنتَ بِأَمَسِّ الحاجَة!',
+            ar: 'نَزَلَت الآيَةُ الخالِدَة: ﴿ وَيُؤْثِرُونَ عَلَى أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ﴾ [الحشر: ٩] — فَأَصبَحَ هذا البَيتُ الصَّغيرُ خالِداً في القُرآنِ الكَريم! أَكلَ الضَّيفُ وشَبِع، وناشَ الأَطفالُ بِبُطونٍ خاوِيَة، لَكِنَّ اللهَ مَلَأَ قُلوبَهُم بِنورٍ لا يُقدَّر. قالَ العُلَماءُ: هذا أَعظَمُ كَرَمٍ في القُرآن — أن تُؤثِرَ غَيرَكَ وأنتَ بِأَمَسِّ الحاجَة!',
             en: 'The eternal verse was revealed: ﴿ "And they prefer others over themselves even though they are in need themselves" ﴾ — and that small house became immortalized in the Noble Quran! The guest ate and was satisfied, the children slept on empty stomachs, but Allah filled their hearts with priceless light. Scholars said: this is the greatest generosity in the Quran — to prefer others while you yourself are in desperate need!'
           }
         },
@@ -323,8 +323,8 @@ window.HOUSES.generosity = {
         { q:{ar:'ما الآيَةُ الَّتي نَزَلَت مَدحاً لِهذهِ الأُسرَة؟', en:'What verse was revealed to praise this family?'},
           opts:[
             { t:{ar:'﴿ وَأَوفوا بِالعَهد ﴾', en:'﴿ "And fulfill the covenant" ﴾'}, c:false },
-            { t:{ar:'﴿ وَيُؤثِرونَ على أَنفُسِهِم وَلَو كانَ بِهِم خَصاصَة ﴾', en:'﴿ "And they prefer others even though they themselves are in need" ﴾'}, c:true },
-            { t:{ar:'﴿ لَن تَنالوا البِرَّ حَتّى تُنفِقوا ﴾', en:'﴿ "You will never attain righteousness until you spend" ﴾'}, c:false },
+            { t:{ar:'﴿ وَيُؤثِرونَ على أَنفُسِهِم وَلَو كانَ بِهِم خَصاصَة ﴾ [الحشر: ٩]', en:'﴿ "And they prefer others even though they themselves are in need" ﴾'}, c:true },
+            { t:{ar:'﴿ لَن تَنالوا البِرَّ حَتّى تُنفِقوا ﴾ [آل عمران: ٩٢]', en:'﴿ "You will never attain righteousness until you spend" ﴾'}, c:false },
           ] },
         { q:{ar:'ماذا قالَ النَّبيُّ ﷺ حينَ عَلِمَ بِما فَعَلوا؟', en:'What did the Prophet ﷺ say when he learned what they did?'},
           opts:[
@@ -555,7 +555,7 @@ window.HOUSES.generosity = {
               { q:{ar:'أَيُّ آيَةٍ نَزَلَت مَدحاً لِلأَنصاريِّ وأَهلِه؟', en:'Which verse was revealed to praise the Ansari and his family?'},
                 opts:[
                   { t:{ar:'﴿ لَن تَنالوا البِرَّ ﴾', en:'﴿ "You will never attain righteousness" ﴾'}, c:false },
-                  { t:{ar:'﴿ وَيُؤثِرونَ على أَنفُسِهِم ﴾', en:'﴿ "And they prefer others over themselves" ﴾'}, c:true },
+                  { t:{ar:'﴿ وَيُؤثِرونَ على أَنفُسِهِم ﴾ [الحشر: ٩]', en:'﴿ "And they prefer others over themselves" ﴾'}, c:true },
                   { t:{ar:'﴿ مَثَلُ الَّذينَ يُنفِقون ﴾', en:'﴿ "The example of those who spend" ﴾'}, c:false }
                 ] },
             ]

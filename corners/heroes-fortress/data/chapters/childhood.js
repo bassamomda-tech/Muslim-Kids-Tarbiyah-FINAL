@@ -176,7 +176,7 @@ HISN.chapters.childhood = {
   {
    "scene": "leaf",
    "text": {
-    "ar": "في يُتمِه وفقرِه ووحدتِه، كان <b>اللهُ</b> هو راعيَه وحافظَه. قال تعالى يُذكِّرُه بنعمتِه: ﴿ أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ • وَوَجَدَكَ ضَالًّا فَهَدَىٰ • وَوَجَدَكَ عَائِلًا فَأَغْنَىٰ ﴾. فمَن كان اللهُ معه، فلن يضيعَ أبداً.",
+    "ar": "في يُتمِه وفقرِه ووحدتِه، كان <b>اللهُ</b> هو راعيَه وحافظَه. قال تعالى يُذكِّرُه بنعمتِه: ﴿ أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ • وَوَجَدَكَ ضَالًّا فَهَدَىٰ • وَوَجَدَكَ عَائِلًا فَأَغْنَىٰ ﴾ [الضحى: ٦–٨]. فمَن كان اللهُ معه، فلن يضيعَ أبداً.",
     "en": "In his orphanhood, poverty, and loneliness, <b>Allah</b> was his Carer and Protector. Allah reminded him of His favor: \"Did He not find you an orphan and give shelter? And find you lost and guide you? And find you in need and enrich you?\" Whoever has Allah with them will never be lost."
    }
   }

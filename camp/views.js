@@ -229,7 +229,7 @@
       return '<div class="mi"><span style="font-size:1.4rem">' + esc(who.avatar || '🙂') + '</span><span class="tx">' + esc(p.text) + '<small>' + esc(who.name || '') + '</small></span><span class="pill ' + lab[0] + '">' + lab[1] + '</span>' +
         (open ? '<button class="btn sm ghost" data-act="propSt" data-id="' + p.id + '" data-s="d">' + T('discussed') + '</button><button class="btn sm" data-act="propSt" data-id="' + p.id + '" data-s="a">' + T('accepted') + '</button><button class="btn sm ghost" data-act="propDel" data-id="' + p.id + '">✕</button>' : '') + '</div>';
     }).join('') || '<p class="muted">' + T('empty') + '</p>';
-    return '<h1>🏛️ ' + T('shura') + '</h1><p class="ay" style="color:var(--pine)">﴿وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ﴾</p>' +
+    return '<h1>🏛️ ' + T('shura') + '</h1><p class="ay" style="color:var(--pine)">﴿وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ﴾ [الشورى: ٣٨]</p>' +
       '<h2>📬 ' + T('proposals') + '</h2><div class="row"><input type="text" data-k="prop" maxlength="140" placeholder="' + T('proposePh') + '" style="flex:1;min-width:12rem"><button class="btn" data-act="propAdd">' + T('propose') + '</button></div><div style="margin-top:.7rem">' + pl + '</div>' +
       '<div class="grid g2"><div><h2>🕌 ' + T('agenda') + '</h2><div class="card"><table>' + C.AGENDA.map(function (a, i) { return '<tr><td>' + N(i + 1) + '</td><td>' + L(a[0]) + '</td><td>' + N(a[1]) + ' ' + T('minutes') + '</td></tr>'; }).join('') + '</table></div></div>' +
       '<div><h2>🏛️ ' + T('parliament') + '</h2><div class="card">' + C.PARLIAMENT.map(function (p) { return '<p>' + p[0] + ' ' + esc(nm(L(p[1]))) + '</p>'; }).join('') + '</div></div></div>';

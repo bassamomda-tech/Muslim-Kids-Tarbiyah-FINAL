@@ -173,7 +173,7 @@ window.PARENTS_DATA = {
             '<b>كُن أنت القدوةَ الأولى:</b> الطفلُ الذي يسمعُ والديه يحترمانِ جدَّه ويخفِضانِ الصوتَ للكبير يتشرّبُ الأدبَ تلقائيّاً. وقال ﷺ «ليس منّا مَن لم يرحَم صغيرَنا ويوقِّر كبيرَنا».',
             '<b>علِّم الأدبَ بالموقفِ لا بالمحاضرة:</b> درِّبه على السلام، والاستئذان، وعدمِ المقاطعة، وتقبيلِ رأسِ الكبير. مرِّن المهارةَ في مواقفَ حقيقيّةٍ صغيرةٍ متكرّرة.',
             '<b>صحِّح بهدوءٍ وعلى انفراد:</b> التوبيخُ أمامَ الناسِ يكسِرُ الطفلَ ويزيدُ تمرُّدَه. اسحَبه جانباً وذكِّره بلطف: «هذه الكلمةُ تُحزِنُ جدَّك، ماذا نقولُ بدلها؟».',
-            '<b>اغرِس برَّ الوالدين مبكِّراً:</b> اربِط الأدبَ برضا الله: ﴿وَقُل لَّهُمَا قَوْلًا كَرِيمًا﴾. احكِ قصصَ بِرِّ السلفِ بآبائهم، وامدَح كلَّ كلمةٍ مهذّبةٍ يقولها — فالأدبُ يُثبَّتُ بالثناءِ والقدوةِ والدعاء.']
+            '<b>اغرِس برَّ الوالدين مبكِّراً:</b> اربِط الأدبَ برضا الله: ﴿وَقُل لَّهُمَا قَوْلًا كَرِيمًا﴾ [الإسراء: ٢٣]. احكِ قصصَ بِرِّ السلفِ بآبائهم، وامدَح كلَّ كلمةٍ مهذّبةٍ يقولها — فالأدبُ يُثبَّتُ بالثناءِ والقدوةِ والدعاء.']
       ,
         en:['Good manners are the crown of the young Muslim, and their absence is not evil in the child but a <b>gap in teaching and example</b>. A child learns respect when he is respected, and imitates what he sees more than what he hears.',
             '<b>Be the first role model:</b> a child who hears his parents honor his grandfather and lower their voices for elders absorbs adab naturally. The Prophet ﷺ said, "He is not one of us who does not show mercy to our young and respect to our elders."',

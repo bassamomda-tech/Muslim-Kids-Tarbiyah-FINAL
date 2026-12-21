@@ -49,7 +49,7 @@ HISN.chapters.abdulqadir = {
       body:{ar:'حفظَ عبدُ القادرِ القرآنَ وتعلّمَ الفقهَ قبلَ أن يصيرَ أميراً. العلمُ يُنيرُ طريقَ القائدِ ويُعلّمُه الحقَّ والعدل.',en:'Abdelkader memorized the Quran and learned fiqh before becoming Emir. Knowledge lights a leader’s path and teaches him truth and justice.'},
       apply:{ar:'أجتهدُ في حفظِ القرآنِ وطلبِ العلم.',en:'I work hard at memorizing the Quran and seeking knowledge.'} },
     { icon:'🍞', color:'#4A6A8A', title:{ar:'الرحمةُ حتى بالأسير',en:'Mercy even to a prisoner'},
-      body:{ar:'كان الأميرُ يُطعمُ أسراه ويكسوهم، عملاً بقولِ اللهِ في الأبرار: ﴿وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا﴾.',en:'The Emir fed and clothed his prisoners, acting on Allah’s words about the righteous: "And they give food, despite loving it, to the poor, the orphan and the captive."'},
+      body:{ar:'كان الأميرُ يُطعمُ أسراه ويكسوهم، عملاً بقولِ اللهِ في الأبرار: ﴿وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا﴾ [الإنسان: ٨].',en:'The Emir fed and clothed his prisoners, acting on Allah’s words about the righteous: "And they give food, despite loving it, to the poor, the orphan and the captive."'},
       apply:{ar:'أرحمُ حتى من أساءَ إليّ ولا أنتقم.',en:'I show mercy even to someone who wronged me and I do not take revenge.'} },
     { icon:'🛡️', color:'#1A3A5A', title:{ar:'احمِ الخائف',en:'Protect the frightened'},
       body:{ar:'حين هاجمَ الظالمونَ الأبرياءَ في دمشق، وقفَ الأميرُ أمامَ بيتِه يحميهم. المسلمُ الحقُّ ينصرُ المظلومَ أيّاً كان.',en:'When wrongdoers attacked innocents in Damascus, the Emir stood before his home to protect them. A true Muslim supports the wronged, whoever they are.'},

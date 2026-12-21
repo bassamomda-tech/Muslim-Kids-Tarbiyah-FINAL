@@ -338,16 +338,16 @@ window.HOUSES.justice = {
           scene: 'garden',
           character: '👑',
           text: {
-            ar: 'فَسَّرَ يوسُفُ الرُّؤيا: سَبعُ سِنينَ خِصبٍ ثُمَّ سَبعُ سِنينَ قَحط. وقَدَّمَ خَطَّةً كامِلَةً لِإنقاذِ مِصر. أُعجِبَ بِهِ المَلِكُ وقالَ: «إنَّكَ اليَومَ لَدَينا مَكينٌ أَمين.» فَقالَ يوسُفُ بِثِقَةٍ هادِئَة: ﴿ اجْعَلْنِي عَلَىٰ خَزَائِنِ الْأَرْضِ ۖ إِنِّي حَفِيظٌ عَلِيمٌ ﴾. لَم يَطلُب يوسُفُ السُّلطانَ لِيَنتَقِمَ، بَل طَلَبَهُ لِيَعدِل، وعَلِمَ أَنَّهُ قادِرٌ على ذلك.',
-            en: 'Yusuf interpreted the dream: seven years of abundance followed by seven years of drought. He presented a complete plan to save Egypt. The King was amazed and said, "You are today in our presence established and trusted." Yusuf said with calm confidence: ﴿ اجْعَلْنِي عَلَىٰ خَزَائِنِ الْأَرْضِ ۖ إِنِّي حَفِيظٌ عَلِيمٌ ﴾ — "Place me over the storehouses of the land — I am a knowing guardian." Yusuf did not seek power to take revenge, but to be just — and he knew he was capable of it.'
+            ar: 'فَسَّرَ يوسُفُ الرُّؤيا: سَبعُ سِنينَ خِصبٍ ثُمَّ سَبعُ سِنينَ قَحط. وقَدَّمَ خَطَّةً كامِلَةً لِإنقاذِ مِصر. أُعجِبَ بِهِ المَلِكُ وقالَ: «إنَّكَ اليَومَ لَدَينا مَكينٌ أَمين.» فَقالَ يوسُفُ بِثِقَةٍ هادِئَة: ﴿ اجْعَلْنِي عَلَىٰ خَزَائِنِ الْأَرْضِ ۖ إِنِّي حَفِيظٌ عَلِيمٌ ﴾ [يوسف: ٥٥]. لَم يَطلُب يوسُفُ السُّلطانَ لِيَنتَقِمَ، بَل طَلَبَهُ لِيَعدِل، وعَلِمَ أَنَّهُ قادِرٌ على ذلك.',
+            en: 'Yusuf interpreted the dream: seven years of abundance followed by seven years of drought. He presented a complete plan to save Egypt. The King was amazed and said, "You are today in our presence established and trusted." Yusuf said with calm confidence: ﴿ اجْعَلْنِي عَلَىٰ خَزَائِنِ الْأَرْضِ ۖ إِنِّي حَفِيظٌ عَلِيمٌ ﴾ [يوسف: ٥٥] — "Place me over the storehouses of the land — I am a knowing guardian." Yusuf did not seek power to take revenge, but to be just — and he knew he was capable of it.'
           }
         },
         {
           scene: 'madinah',
           character: '🤗',
           text: {
-            ar: 'جاءَ إِخوَتُهُ يَطلُبونَ الغَذاء في سَنينِ الجَفاف، ولَم يَعرِفوه. يوسُفُ أَمامَهُم الآن — الوَزيرُ القَوِيّ! ما الَّذي سيَفعَل؟ أَيُعَذِّبُهُم بِالجوع؟ أَيَحبِسُهُم كما حُبِسَ؟ لا! قالَ يوسُفُ بِدُموعٍ مَليئَةٍ بِالعَدلِ والرَّحمَة: «أَنا يوسُف! وهذا أَخي!» ثُمَّ قالَ الكَلِمَةَ الَّتي خَلَّدَها اللهُ في القُرآن: ﴿ لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ ﴾ — «لا لَومَ عَلَيكُم اليَوم.»',
-            en: 'His brothers came seeking food in the years of drought, not recognising him. Yusuf stood before them now — the powerful minister! What would he do? Would he punish them with hunger? Imprison them as he was imprisoned? No! Yusuf said, with tears filled with justice and mercy: "I am Yusuf! And this is my brother!" Then he spoke the words Allah immortalised in the Quran: ﴿ لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ ﴾ — "No blame upon you today."'
+            ar: 'جاءَ إِخوَتُهُ يَطلُبونَ الغَذاء في سَنينِ الجَفاف، ولَم يَعرِفوه. يوسُفُ أَمامَهُم الآن — الوَزيرُ القَوِيّ! ما الَّذي سيَفعَل؟ أَيُعَذِّبُهُم بِالجوع؟ أَيَحبِسُهُم كما حُبِسَ؟ لا! قالَ يوسُفُ بِدُموعٍ مَليئَةٍ بِالعَدلِ والرَّحمَة: «أَنا يوسُف! وهذا أَخي!» ثُمَّ قالَ الكَلِمَةَ الَّتي خَلَّدَها اللهُ في القُرآن: ﴿ لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ ﴾ [يوسف: ٩٢] — «لا لَومَ عَلَيكُم اليَوم.»',
+            en: 'His brothers came seeking food in the years of drought, not recognising him. Yusuf stood before them now — the powerful minister! What would he do? Would he punish them with hunger? Imprison them as he was imprisoned? No! Yusuf said, with tears filled with justice and mercy: "I am Yusuf! And this is my brother!" Then he spoke the words Allah immortalised in the Quran: ﴿ لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ ﴾ [يوسف: ٩٢] — "No blame upon you today."'
           }
         },
         {

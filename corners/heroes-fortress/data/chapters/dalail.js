@@ -28,11 +28,11 @@ HISN.chapters.dalail = {
       { when:{ar:'تكثيرُ الطعام',en:'Food Multiplied'}, what:{ar:'أطعمَ القليلُ الجموعَ الكثيرة.',en:'A little food fed large crowds.'} },
       { when:{ar:'حنينُ الجِذع',en:'Weeping Trunk'}, what:{ar:'بكى جِذعُ النخلةِ شوقاً إليه ﷺ.',en:'The palm-trunk wept in longing for him ﷺ.'} },
     ],
-    ayah: { ar: '﴿ اقْتَرَبَتِ السَّاعَةُ وَانشَقَّ الْقَمَرُ ﴾', ref:{ ar:'القمر ١', en:"Al-Qamar 1" } },
+    ayah: { ar: '﴿ اقْتَرَبَتِ السَّاعَةُ وَانشَقَّ الْقَمَرُ ﴾ [القمر: ١]', ref:{ ar:'القمر ١', en:"Al-Qamar 1" } },
   },
 
   story: [
-    { scene:'cosmos', text:{ ar:'طلبَ كفّارُ قريشٍ من النبيِّ ﷺ آيةً تدلُّ على صدقِه. فأشارَ ﷺ إلى القمر، فانشقَّ <b>نِصفينِ</b> بإذنِ الله، حتى رأى الناسُ الجبلَ بينَ فِلقتَي القمر، ثم التأمَ. رآها الصحابةُ وقالوا: اشهَدوا! لكنّ المُكذِّبينَ قالوا: سحرٌ مستمر. قال تعالى: ﴿ اقْتَرَبَتِ السَّاعَةُ وَانشَقَّ الْقَمَرُ ﴾.',
+    { scene:'cosmos', text:{ ar:'طلبَ كفّارُ قريشٍ من النبيِّ ﷺ آيةً تدلُّ على صدقِه. فأشارَ ﷺ إلى القمر، فانشقَّ <b>نِصفينِ</b> بإذنِ الله، حتى رأى الناسُ الجبلَ بينَ فِلقتَي القمر، ثم التأمَ. رآها الصحابةُ وقالوا: اشهَدوا! لكنّ المُكذِّبينَ قالوا: سحرٌ مستمر. قال تعالى: ﴿ اقْتَرَبَتِ السَّاعَةُ وَانشَقَّ الْقَمَرُ ﴾ [القمر: ١].',
       en:'The disbelievers of Quraysh asked the Prophet ﷺ for a sign proving his truthfulness. He ﷺ pointed at the moon, and it split into <b>two halves</b> by Allah\'s leave, until people saw the mountain between the two pieces, then it rejoined. The Companions saw it and said: Bear witness! But the deniers said: ongoing magic. Allah said: "The Hour has drawn near, and the moon has split."' } },
     { scene:'spring', text:{ ar:'وفي سفرٍ نفِدَ الماءُ وعطِشَ الجيش. فوضعَ النبيُّ ﷺ يدَه في إناءٍ فيه قليلُ ماء، فجعلَ الماءُ <b>يَنبعُ من بينِ أصابعِه الشريفة</b> كالعيون! فشربَ الناسُ وتوضّؤوا، وكانوا نحوَ ألفٍ وخمسمئة. سُبحانَ مَن أيّدَ نبيَّه بهذه الآيات.',
       en:'On a journey, water ran out and the army grew thirsty. The Prophet ﷺ placed his hand in a vessel with little water, and water began to <b>flow from between his noble fingers</b> like springs! The people — about fifteen hundred — drank and made wudu. Glory to the One who supported His Prophet with such signs.' },
@@ -70,7 +70,7 @@ HISN.chapters.dalail = {
   ],
 
   memorize: {
-    ayah:{ ar:'﴿ اقْتَرَبَتِ السَّاعَةُ وَانشَقَّ الْقَمَرُ ﴾', ref:{ ar:'القمر ١', en:"Al-Qamar 1" } },
+    ayah:{ ar:'﴿ اقْتَرَبَتِ السَّاعَةُ وَانشَقَّ الْقَمَرُ ﴾ [القمر: ١]', ref:{ ar:'القمر ١', en:"Al-Qamar 1" } },
     hadith:{ ar:"«انشقَّ القمرُ على عهدِ رسولِ اللهِ ﷺ فِرقتين»", ref:{ ar:"[رواه البخاري ٣٦٣٦ ومسلم ٢٨٠٠ · صحيح]", en:"[Bukhari 3636 & Muslim 2800 · sahih]" } },
     dua: { ar:'اللّهُمَّ ثَبِّتْ قَلْبي على دينِك', ref:{ ar:'من دعائه ﷺ', en:"From his du'a ﷺ" } },
     pledge:{

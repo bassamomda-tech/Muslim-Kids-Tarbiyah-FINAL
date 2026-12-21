@@ -30,7 +30,7 @@ HISN_STORIES.saidzayd = [
     "scene": "madinah",
     "character": "📜",
     "text": {
-     "ar": "فذهبَ إليهما وهما يقرآنِ صحيفةً فيها <b>سورةُ طه</b>. فلمّا دخلَ أخفياها، فلمّا عرفَ غضِبَ وضربَ، فلمّا رأى الدمَ على أختِه ندِمَ ولانَ قلبُه وقال: <b>أرُوني الكتابَ الذي تقرؤون</b>. فلمّا قرأ: <b>﴿ إِنَّنِي أَنَا اللَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدْنِي ﴾</b> اهتزَّ قلبُه وقال: دُلّوني على محمّد! فأسلمَ عمر، وكان بيتُ سعيدٍ سببَ هدايتِه.",
+     "ar": "فذهبَ إليهما وهما يقرآنِ صحيفةً فيها <b>سورةُ طه</b>. فلمّا دخلَ أخفياها، فلمّا عرفَ غضِبَ وضربَ، فلمّا رأى الدمَ على أختِه ندِمَ ولانَ قلبُه وقال: <b>أرُوني الكتابَ الذي تقرؤون</b>. فلمّا قرأ: <b>﴿ إِنَّنِي أَنَا اللَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدْنِي ﴾</b> [طه: ١٤] اهتزَّ قلبُه وقال: دُلّوني على محمّد! فأسلمَ عمر، وكان بيتُ سعيدٍ سببَ هدايتِه.",
      "en": "He went to them as they were reading a page containing <b>Surat Ta-Ha</b>. They hid it when he entered; when he learned the truth he struck out in anger, but when he saw blood on his sister he regretted it and his heart softened. He said: <b>show me the writing you are reading</b>. When he read: <b>\"Indeed, I am Allah. There is no god but Me, so worship Me\"</b> his heart trembled and he said: take me to Muhammad! Umar embraced Islam — and Sa’id's home was a cause of his guidance."
     },
     "choice": {

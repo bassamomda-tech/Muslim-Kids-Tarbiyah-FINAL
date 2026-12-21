@@ -14,7 +14,7 @@ HISN.chapters.mujib = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'اللهُ <b>قريبٌ منك</b> جدّاً، أقربُ إليك ممّن حولك! لا تحتاجُ أن تَرفعَ صوتَك، فهو يَسمعُ <b>همسَ قلبِك</b>. قال تعالى: <b>﴿وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ﴾</b>.',
+      ar: 'اللهُ <b>قريبٌ منك</b> جدّاً، أقربُ إليك ممّن حولك! لا تحتاجُ أن تَرفعَ صوتَك، فهو يَسمعُ <b>همسَ قلبِك</b>. قال تعالى: <b>﴿وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ﴾</b> [البقرة: ١٨٦].',
       en: 'Allah is <b>very near</b> to you, nearer than those around you! You don’t need to raise your voice — He hears the <b>whisper of your heart</b>. He said: <b>"And when My servants ask you about Me — indeed I am near; I respond to the call of the caller."</b>',
     },
     who: {

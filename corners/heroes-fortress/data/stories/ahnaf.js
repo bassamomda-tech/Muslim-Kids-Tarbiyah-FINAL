@@ -276,7 +276,7 @@ HISN_STORIES.ahnaf = [
     "scene": "desert",
     "character": "😊",
     "text": {
-     "ar": "وجاءه رجلٌ آخرُ يُهدِّدُه قائلاً: <b>لئن قلتَ لي كلمةً واحدةً لتسمعنَّ منّي عشراً!</b> فابتسمَ الأحنفُ وقال: <b>«لكنّك إن قلتَ عشراً لم تسمعْ منّي واحدة»</b>. هكذا كان يُطفئُ نارَ الغضبِ بماءِ الحِلم، كما قال تعالى: ﴿وَإِذَا خَاطَبَهُمُ الْجَاهِلُونَ قَالُوا سَلَامًا﴾.",
+     "ar": "وجاءه رجلٌ آخرُ يُهدِّدُه قائلاً: <b>لئن قلتَ لي كلمةً واحدةً لتسمعنَّ منّي عشراً!</b> فابتسمَ الأحنفُ وقال: <b>«لكنّك إن قلتَ عشراً لم تسمعْ منّي واحدة»</b>. هكذا كان يُطفئُ نارَ الغضبِ بماءِ الحِلم، كما قال تعالى: ﴿وَإِذَا خَاطَبَهُمُ الْجَاهِلُونَ قَالُوا سَلَامًا﴾ [الفرقان: ٦٣].",
      "en": "Another man threatened him: <b>Say one word to me and you’ll hear ten from me!</b> Al-Ahnaf smiled and said: <b>\"But if you say ten, you won’t hear one from me.\"</b> Thus he put out the fire of anger with the water of forbearance, as Allah says: <b>\"And when the ignorant address them, they say: Peace.\"</b>"
     }
    },
@@ -284,7 +284,7 @@ HISN_STORIES.ahnaf = [
     "scene": "spring",
     "character": "💧",
     "text": {
-     "ar": "وقد مدحَ اللهُ أهلَ هذا الخُلُقِ فقال: <b>﴿وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ ۗ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ﴾</b>. وقال أيضاً: <b>﴿ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ فَإِذَا الَّذِي بَيْنَكَ وَبَيْنَهُ عَدَاوَةٌ كَأَنَّهُ وَلِيٌّ حَمِيمٌ﴾</b>.<br><br>فإذا سخرَ منك أحدٌ في المدرسةِ أو على الإنترنت، فلا تجعلْ كلامَه يقودُك. يمكنك أن تسكت، أو تقولَ كلمةً طيّبة، أو تبتعد، ثمّ تُخبرَ والديك أو معلّمَك إن لزم الأمر. <b>الردُّ الهادئُ قوّة</b>، وكثيرٌ من الأعداءِ صاروا أصدقاءَ بسببِ كلمةٍ حليمة.",
+     "ar": "وقد مدحَ اللهُ أهلَ هذا الخُلُقِ فقال: <b>﴿وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ ۗ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ﴾</b> [آل عمران: ١٣٤]. وقال أيضاً: <b>﴿ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ فَإِذَا الَّذِي بَيْنَكَ وَبَيْنَهُ عَدَاوَةٌ كَأَنَّهُ وَلِيٌّ حَمِيمٌ﴾</b> [فصلت: ٣٤].<br><br>فإذا سخرَ منك أحدٌ في المدرسةِ أو على الإنترنت، فلا تجعلْ كلامَه يقودُك. يمكنك أن تسكت، أو تقولَ كلمةً طيّبة، أو تبتعد، ثمّ تُخبرَ والديك أو معلّمَك إن لزم الأمر. <b>الردُّ الهادئُ قوّة</b>، وكثيرٌ من الأعداءِ صاروا أصدقاءَ بسببِ كلمةٍ حليمة.",
      "en": "Allah praised the people of this character, saying: <b>\"…who restrain anger and pardon people — and Allah loves the doers of good.\"</b> And He also said: <b>\"Repel evil with that which is better, and then the one between you and whom there was enmity will become as though he were a devoted friend.\"</b><br><br>So if someone mocks you at school or online, do not let their words lead you. You can stay silent, say a kind word, or walk away — and then tell your parents or your teacher if needed. <b>A calm reply is strength</b>, and many enemies have become friends because of one forbearing word."
     }
    }

@@ -79,7 +79,7 @@ HISN_STORIES.khawlani = [
     "scene": "sprout",
     "character": "☀️",
     "text": {
-     "ar": "وأمّا الكذّابُ <b>الأسودُ العنسي</b>، فلم يدمْ أمرُه طويلاً؛ فقد قتلَه المسلمونَ في اليمن، وانتهتْ فتنتُه كما ينتهي الدخانُ في الريح. وقد قال اللهُ تعالى: <b>﴿ وَقُلْ جَاءَ الْحَقُّ وَزَهَقَ الْبَاطِلُ ۚ إِنَّ الْبَاطِلَ كَانَ زَهُوقًا ﴾</b>.<br><br>وأنتَ يا صديقي، قد يضغطُ عليك بعضُ الناسِ لتقولَ كلاماً تعرفُ أنّه باطل، أو لتفعلَ ما يُغضِبُ الله. تذكّرْ أبا مسلم: قلْ الحقَّ بثبات، فالباطلُ يذهب، <b>والحقُّ يبقى</b>.",
+     "ar": "وأمّا الكذّابُ <b>الأسودُ العنسي</b>، فلم يدمْ أمرُه طويلاً؛ فقد قتلَه المسلمونَ في اليمن، وانتهتْ فتنتُه كما ينتهي الدخانُ في الريح. وقد قال اللهُ تعالى: <b>﴿ وَقُلْ جَاءَ الْحَقُّ وَزَهَقَ الْبَاطِلُ ۚ إِنَّ الْبَاطِلَ كَانَ زَهُوقًا ﴾</b> [الإسراء: ٨١].<br><br>وأنتَ يا صديقي، قد يضغطُ عليك بعضُ الناسِ لتقولَ كلاماً تعرفُ أنّه باطل، أو لتفعلَ ما يُغضِبُ الله. تذكّرْ أبا مسلم: قلْ الحقَّ بثبات، فالباطلُ يذهب، <b>والحقُّ يبقى</b>.",
      "en": "As for the liar <b>al-Aswad al-Ansi</b>, his power did not last long: the Muslims in Yemen killed him, and his trial vanished like smoke in the wind. Allah says: <b>﴿ “Say: The truth has come and falsehood has vanished; falsehood is bound to vanish.” ﴾</b><br><br>And you, my friend — some people may pressure you to say something you know is false, or to do what angers Allah. Remember Abu Muslim: speak the truth firmly, for falsehood goes away, <b>and the truth remains</b>."
     }
    }
@@ -283,7 +283,7 @@ HISN_STORIES.khawlani = [
     "scene": "sprout",
     "character": "🏃",
     "text": {
-     "ar": "كان أبو مسلمٍ يرى الصحابةَ أبطالاً سبقوه، فلم يقل: فاتني الخير! بل قال: <b>سأُزاحمُهم عليه</b>. وهذا هو التنافسُ الجميلُ الذي قال اللهُ عنه: <b>﴿ وَفِي ذَٰلِكَ فَلْيَتَنَافَسِ الْمُتَنَافِسُونَ ﴾</b>.<br><br>فنافسْ أصدقاءَك في حفظِ القرآن، وفي برِّ الوالدين، وفي مساعدةِ الآخرين، لا في الألعابِ والمظاهرِ فقط. واجعلْ لك دفتراً صغيراً تكتبُ فيه كلَّ ليلةٍ عملاً صالحاً فعلتَه، وعملاً تريدُ أن تُحسّنَه. هكذا تبدأُ <b>رحلةَ العُلا</b> مثلَ أبي مسلم.",
+     "ar": "كان أبو مسلمٍ يرى الصحابةَ أبطالاً سبقوه، فلم يقل: فاتني الخير! بل قال: <b>سأُزاحمُهم عليه</b>. وهذا هو التنافسُ الجميلُ الذي قال اللهُ عنه: <b>﴿ وَفِي ذَٰلِكَ فَلْيَتَنَافَسِ الْمُتَنَافِسُونَ ﴾</b> [المطففين: ٢٦].<br><br>فنافسْ أصدقاءَك في حفظِ القرآن، وفي برِّ الوالدين، وفي مساعدةِ الآخرين، لا في الألعابِ والمظاهرِ فقط. واجعلْ لك دفتراً صغيراً تكتبُ فيه كلَّ ليلةٍ عملاً صالحاً فعلتَه، وعملاً تريدُ أن تُحسّنَه. هكذا تبدأُ <b>رحلةَ العُلا</b> مثلَ أبي مسلم.",
      "en": "Abu Muslim saw the Companions as heroes who had gone before him, yet he did not say: I have missed out on the good! Instead he said: <b>I will compete with them for it</b>. This is the beautiful competition Allah speaks of: <b>﴿ “So let those who compete, compete for this” ﴾</b>.<br><br>Compete with your friends in memorising the Quran, in kindness to parents and in helping others — not only in games and looks. Keep a small notebook in which you write each night one good deed you did and one thing you want to improve. That is how you begin <b>the climb to the heights</b>, like Abu Muslim."
     }
    }

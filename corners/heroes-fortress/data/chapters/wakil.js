@@ -14,7 +14,7 @@ HISN.chapters.wakil = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'قال ابنُ عبّاسٍ رضي الله عنهما: <b>«حسبُنا اللهُ ونِعمَ الوكيل»</b> قالها إبراهيمُ حين أُلقِيَ في النار، وقالها محمّدٌ ﷺ وأصحابُه حين قيل لهم: إنّ الناسَ قد جمعوا لكم (رواه البخاري). فقال تعالى: <b>﴿وَقَالُوا حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ﴾</b>.',
+      ar: 'قال ابنُ عبّاسٍ رضي الله عنهما: <b>«حسبُنا اللهُ ونِعمَ الوكيل»</b> قالها إبراهيمُ حين أُلقِيَ في النار، وقالها محمّدٌ ﷺ وأصحابُه حين قيل لهم: إنّ الناسَ قد جمعوا لكم (رواه البخاري). فقال تعالى: <b>﴿وَقَالُوا حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ﴾</b> [آل عمران: ١٧٣].',
       en: 'Ibn ‘Abbas (may Allah be pleased with them) said: <b>"Allah is sufficient for us, and He is the best Trustee"</b> was said by Ibrahim when he was thrown into the fire, and by Muhammad ﷺ and his companions when they were told: the people have gathered against you (Bukhari). Allah said: <b>"And they said: Allah is sufficient for us, and He is the best Trustee."</b>',
     },
     who: {

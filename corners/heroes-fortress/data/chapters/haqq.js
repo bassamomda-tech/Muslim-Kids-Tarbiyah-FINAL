@@ -14,7 +14,7 @@ HISN.chapters.haqq = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'كان النبيُّ ﷺ إذا قامَ يُصلّي في الليلِ يقول: <b>«أنتَ الحقُّ، ووعدُك الحقُّ، ولقاؤُك حقٌّ، والجنّةُ حقٌّ، والنارُ حقٌّ»</b> (رواه البخاري (١١٢٠) ومسلم (٧٦٩)). وجاء الاسمانِ معاً في قولِه تعالى: <b>﴿وَيَعْلَمُونَ أَنَّ اللَّهَ هُوَ الْحَقُّ الْمُبِينُ﴾</b>.',
+      ar: 'كان النبيُّ ﷺ إذا قامَ يُصلّي في الليلِ يقول: <b>«أنتَ الحقُّ، ووعدُك الحقُّ، ولقاؤُك حقٌّ، والجنّةُ حقٌّ، والنارُ حقٌّ»</b> (رواه البخاري (١١٢٠) ومسلم (٧٦٩)). وجاء الاسمانِ معاً في قولِه تعالى: <b>﴿وَيَعْلَمُونَ أَنَّ اللَّهَ هُوَ الْحَقُّ الْمُبِينُ﴾</b> [النور: ٢٥].',
       en: 'When the Prophet ﷺ stood to pray at night he would say: <b>"You are the Truth, Your promise is true, meeting You is true, Paradise is true, and the Fire is true"</b> (Bukhari and Muslim). Both names come together in His words: <b>"And they will know that Allah is the Clear Truth."</b>',
     },
     who: {

@@ -120,7 +120,7 @@ window.WS.acts.push(
     {ic:'💌',ar:'اجعلوها بريدَ مهماتِ الخير: رسائلُ سريةٌ فيها مهمةُ اليوم.',en:'Make it your kindness-mission mail: secret notes with the day\'s good deed.'}],
   little:{ar:'يرسمُ شكلاً سرياً بدلَ الكلمات.',en:'Little ones draw a secret shape instead of words.'},
   big:{ar:'جرِّبْ حليباً وخلاً وعصيرَ بصل — أيُّ حبرٍ سريٍّ أوضح؟',en:'Try milk, vinegar and onion juice — which secret ink shows best?'},
-  wisdom:{ar:'﴿وَإِن تَجْهَرْ بِالْقَوْلِ فَإِنَّهُ يَعْلَمُ السِّرَّ وَأَخْفَى﴾ — طه:7',en:'"He knows the secret and what is more hidden" — 20:7'} },
+  wisdom:{ar:'﴿وَإِن تَجْهَرْ بِالْقَوْلِ فَإِنَّهُ يَعْلَمُ السِّرَّ وَأَخْفَى﴾ [طه: ٧] — طه:7',en:'"He knows the secret and what is more hidden" — 20:7'} },
 
 { id:'magnet-hunt', cat:'science', ic:'🧲', corner:'academy', themes:['ilm','laab'],
   ar:'صياد المغناطيس', en:'The Magnet Hunter',
@@ -195,7 +195,7 @@ window.WS.acts.push(
   ar:'قارئ الغيوم', en:'The Cloud Reader',
   descAr:'استلقِ وراقبِ الغيوم: أشكالُها وأنواعُها وما تخبرُك عن طقسِ الغد.',
   descEn:'Lie back and watch the clouds: their shapes, kinds, and what they say about tomorrow\'s weather.',
-  whyAr:'﴿أَلَمْ تَرَ أَنَّ اللَّهَ يُزْجِي سَحَابًا﴾ — ارفعْ رأسَك وشاهدِ الآيةَ تجري فوقَك.',
+  whyAr:'﴿أَلَمْ تَرَ أَنَّ اللَّهَ يُزْجِي سَحَابًا﴾ [النور: ٤٣] — ارفعْ رأسَك وشاهدِ الآيةَ تجري فوقَك.',
   whyEn:'"Do you not see that Allah drives the clouds?" — look up and watch the sign drift by.',
   tools:[{ic:'🛏️',ar:'بطانيةٌ على العشبِ أو السطح',en:'A blanket on grass or roof'},{ic:'📓',ar:'دفترُ الغيوم',en:'A cloud journal'}],
   steps:[
@@ -271,7 +271,7 @@ window.WS.acts.push(
     {ic:'🤫',ar:'التزموا الصمتَ ٥ دقائقَ كاملة — التحدي الأصعب!',en:'Hold complete silence for 5 minutes — the hardest challenge!'},
     {ic:'👂',ar:'اعدُّوا الأصوات: صرصور؟ بومة؟ ريح؟ كلبٌ بعيد؟',en:'Count the sounds: a cricket? An owl? Wind? A distant dog?'},
     {ic:'📓',ar:'سجِّلوا كلَّ صوتٍ وخمِّنوا صاحبَه.',en:'Log each sound and guess its maker.'},
-    {ic:'🌌',ar:'اختموا بآية: ﴿وَمِنْ آيَاتِهِ مَنَامُكُم بِاللَّيْلِ﴾.',en:'Close with the ayah: "Among His signs is your sleep by night".'}],
+    {ic:'🌌',ar:'اختموا بآية: ﴿وَمِنْ آيَاتِهِ مَنَامُكُم بِاللَّيْلِ﴾ [الروم: ٢٣].',en:'Close with the ayah: "Among His signs is your sleep by night".'}],
   little:{ar:'٣ دقائقَ صمتٍ ويقلِّدُ أجملَ صوتٍ سمعَه.',en:'3 minutes of quiet, then they imitate the best sound heard.'},
   big:{ar:'قارنْ أوركسترا الصيفِ بالشتاء — أيُّ المواسمِ أصخب؟ ولماذا؟',en:'Compare summer\'s orchestra to winter\'s — which season is louder? Why?'},
   wisdom:{ar:'﴿وَإِن مِّن شَيْءٍ إِلَّا يُسَبِّحُ بِحَمْدِهِ﴾ — الإسراء:44',en:'"There is nothing that does not glorify Him with praise" — 17:44'} },

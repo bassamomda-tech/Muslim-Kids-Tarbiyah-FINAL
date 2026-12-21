@@ -80,7 +80,7 @@ HISN_STORIES.yarmouk = [
     "scene": "sprout",
     "character": "🤝",
     "text": {
-     "ar": "كانت اليرموكُ معركةً فاصلة: لو انهزمَ المسلمونَ فيها لخرجوا من الشامِ كلِّها، ولو انتصروا لانفتحَ لهم الطريقُ إلى <b>دمشقَ</b> و<b>بيتِ المقدس</b>. لذلك كانوا يدعونَ اللهَ ويُكثِرونَ من الذِّكرِ في معسكرِهم.<br><br>وتعلّمْ يا صغيري من هذه القصّة: إنّ اللهَ يُحبُّ أن يجتمعَ المؤمنونَ ولا يتفرّقوا، فقد قال تعالى: ﴿وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا﴾. فإذا عملتَ مع إخوتِك أو زملائِك في عملٍ، فتشاوروا، واسمعوا لبعضِكم، وكونوا <b>يداً واحدة</b>.",
+     "ar": "كانت اليرموكُ معركةً فاصلة: لو انهزمَ المسلمونَ فيها لخرجوا من الشامِ كلِّها، ولو انتصروا لانفتحَ لهم الطريقُ إلى <b>دمشقَ</b> و<b>بيتِ المقدس</b>. لذلك كانوا يدعونَ اللهَ ويُكثِرونَ من الذِّكرِ في معسكرِهم.<br><br>وتعلّمْ يا صغيري من هذه القصّة: إنّ اللهَ يُحبُّ أن يجتمعَ المؤمنونَ ولا يتفرّقوا، فقد قال تعالى: ﴿وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا﴾ [آل عمران: ١٠٣]. فإذا عملتَ مع إخوتِك أو زملائِك في عملٍ، فتشاوروا، واسمعوا لبعضِكم، وكونوا <b>يداً واحدة</b>.",
      "en": "Yarmouk was a deciding battle: had the Muslims lost it, they would have left all of Sham; had they won, the road would open to <b>Damascus</b> and <b>Jerusalem</b>. So they prayed to Allah and remembered Him often in their camp.<br><br>Learn this from the story, little one: Allah loves the believers to stand together and not split apart. He says: ﴿Hold firmly to the rope of Allah, all together, and do not be divided﴾. So when you work on something with your brothers, sisters or classmates, consult one another, listen to each other, and be <b>one hand</b>."
     }
    }

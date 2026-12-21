@@ -14,7 +14,7 @@ HISN.chapters.jawad = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'قال النبيُّ ﷺ: <b>«إنّ اللهَ جوادٌ يحبُّ الجود، ويحبُّ معاليَ الأخلاق، ويكرهُ سَفسافَها»</b> (رواه البيهقي وصحّحه الألباني)، وقال: <b>«واللهُ المُعطي وأنا القاسم»</b> (رواه البخاري (٣١١٦)). وعطاءُ اللهِ يصلُ إلى المؤمنِ وغيرِه، والطيرِ والنملِ والسمك: <b>﴿وَمَا كَانَ عَطَاءُ رَبِّكَ مَحْظُورًا﴾</b>.',
+      ar: 'قال النبيُّ ﷺ: <b>«إنّ اللهَ جوادٌ يحبُّ الجود، ويحبُّ معاليَ الأخلاق، ويكرهُ سَفسافَها»</b> (رواه البيهقي وصحّحه الألباني)، وقال: <b>«واللهُ المُعطي وأنا القاسم»</b> (رواه البخاري (٣١١٦)). وعطاءُ اللهِ يصلُ إلى المؤمنِ وغيرِه، والطيرِ والنملِ والسمك: <b>﴿وَمَا كَانَ عَطَاءُ رَبِّكَ مَحْظُورًا﴾</b> [الإسراء: ٢٠].',
       en: 'The Prophet ﷺ said: <b>"Allah is Generous and loves generosity, and loves noble manners and dislikes petty ones"</b> (al-Bayhaqi, graded sahih by al-Albani), and: <b>"Allah is the Giver and I am the distributor"</b> (Bukhari). Allah’s giving reaches believers and others, birds, ants and fish: <b>"And the gift of your Lord is never withheld."</b>',
     },
     who: {

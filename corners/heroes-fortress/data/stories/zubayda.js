@@ -479,7 +479,7 @@ HISN_STORIES.zubayda = [
     "scene": "mihrab",
     "character": "📖",
     "text": {
-     "ar": "لماذا اهتمّتْ زبيدةُ بالقرآنِ هذا الاهتمام؟ لأنّها عرفتْ قدرَه. فقد قال النبيُّ ﷺ: <b>«خيرُكم مَن تعلّمَ القرآنَ وعلّمَه»</b> — رواه البخاريّ (٥٠٢٧). وقال ﷺ: <b>«لا تجعلوا بيوتَكم مقابر، إنّ الشيطانَ ينفرُ من البيتِ الذي تُقرأُ فيه سورةُ البقرة»</b> — رواه مسلم (٧٨٠).<br><br>فالبيتُ الذي يسكتُ فيه القرآنُ يصيرُ كالمكانِ المهجور، أمّا البيتُ الذي يُتلى فيه كتابُ اللهِ فتنزلُ عليه السكينة، ويبتعدُ عنه الشيطان، وتطمئنُّ فيه القلوب. وقد قال اللهُ تعالى: ﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾.",
+     "ar": "لماذا اهتمّتْ زبيدةُ بالقرآنِ هذا الاهتمام؟ لأنّها عرفتْ قدرَه. فقد قال النبيُّ ﷺ: <b>«خيرُكم مَن تعلّمَ القرآنَ وعلّمَه»</b> — رواه البخاريّ (٥٠٢٧). وقال ﷺ: <b>«لا تجعلوا بيوتَكم مقابر، إنّ الشيطانَ ينفرُ من البيتِ الذي تُقرأُ فيه سورةُ البقرة»</b> — رواه مسلم (٧٨٠).<br><br>فالبيتُ الذي يسكتُ فيه القرآنُ يصيرُ كالمكانِ المهجور، أمّا البيتُ الذي يُتلى فيه كتابُ اللهِ فتنزلُ عليه السكينة، ويبتعدُ عنه الشيطان، وتطمئنُّ فيه القلوب. وقد قال اللهُ تعالى: ﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾ [الرعد: ٢٨].",
      "en": "Why did Zubayda care so much about the Quran? Because she knew its worth. The Prophet ﷺ said: <b>“The best of you are those who learn the Quran and teach it.”</b> — al-Bukhari. And he ﷺ said: <b>“Do not make your houses graveyards; Satan flees from the house in which Surat al-Baqarah is recited.”</b> — Muslim.<br><br>A house where the Quran falls silent becomes like a deserted place, but a house where Allah’s Book is recited is covered in tranquility, Satan keeps away from it, and hearts there find peace. Allah says: “Verily, in the remembrance of Allah do hearts find rest.” (Ar-Ra‘d 28)"
     }
    },

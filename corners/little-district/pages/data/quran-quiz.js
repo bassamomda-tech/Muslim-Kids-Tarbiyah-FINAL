@@ -22,7 +22,7 @@ window.QURAN_QUIZ = {
       key:{ ar:'الفلقُ نستعيذُ بها من شرِّ المخلوقاتِ والحسد', en:'In Al-Falaq we seek refuge from evil and envy' },
       flip:{ claim:{ ar:'«المعوّذتانِ للكبارِ فقط»', en:'"The two refuge-surahs are for adults only."' },
              bust:{ ar:'بل يُستحبُّ للجميعِ قراءتُها، وكان ﷺ يُعوِّذُ بها نفسَه كلَّ ليلةٍ ويُعلّمُها أصحابه', en:'They are for everyone; the Prophet ﷺ recited them nightly.' } },
-      evidence:{ kind:'ayah', text:'﴿قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ﴾', ref:{ ar:'سورة الفلق', en:'Al-Falaq' } } },
+      evidence:{ kind:'ayah', text:'﴿قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ﴾ [الفلق: ١]', ref:{ ar:'سورة الفلق', en:'Al-Falaq' } } },
     { id:'s-nas', title:{ ar:'الناس', en:'An-Nas' },
       key:{ ar:'الناسُ نستعيذُ بها من شرِّ الوسواسِ الخنّاس', en:'In An-Nas we seek refuge from the whispering of Satan' },
       flip:{ claim:{ ar:'«لا فائدةَ من قراءةِ القرآنِ للحماية»', en:'"Reciting the Qur’an gives no protection."' },
@@ -37,7 +37,7 @@ window.QURAN_QUIZ = {
       key:{ ar:'حمى اللهُ بيتَه الحرامَ من أصحابِ الفيل', en:'Allah protected His Sacred House from the army of the elephant' },
       flip:{ claim:{ ar:'«جيشُ الفيلِ هدمَ الكعبة»', en:'"The elephant army destroyed the Kaaba."' },
              bust:{ ar:'بل <b>حماها الله</b> وأرسلَ طيراً أبابيلَ ترميهم بحجارةٍ فأهلكتهم قبل أن يصلوا', en:'Allah protected it and destroyed the army with birds.' } },
-      evidence:{ kind:'ayah', text:'﴿أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ﴾', ref:{ ar:'سورة الفيل', en:'Al-Fil' } } },
+      evidence:{ kind:'ayah', text:'﴿أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ﴾ [الفيل: ١]', ref:{ ar:'سورة الفيل', en:'Al-Fil' } } },
     { id:'s-asr', title:{ ar:'العصر', en:'Al-Asr' },
       key:{ ar:'النجاةُ من الخسرانِ بالإيمانِ والعملِ والتواصي بالحقِّ والصبر', en:'Salvation: faith, good deeds, and mutual counsel of truth & patience' },
       flip:{ claim:{ ar:'«يكفي الإيمانُ بالقلبِ دون عمل»', en:'"Faith in the heart alone is enough."' },
@@ -47,7 +47,7 @@ window.QURAN_QUIZ = {
       key:{ ar:'ذمُّ من يُكذّبُ بالدينِ ويسهو عن صلاتِه ويمنعُ المعروف', en:'Censure of those heedless of prayer who withhold kindness' },
       flip:{ claim:{ ar:'«الصلاةُ بلا خشوعٍ ولا اهتمامٍ لا بأسَ بها»', en:'"Careless prayer is fine."' },
              bust:{ ar:'حذّرتِ السورةُ من <b>الساهينَ عن صلاتِهم</b> المُرائينَ الذين يمنعونَ الماعون', en:'The surah warns against heedless, showing-off worshippers.' } },
-      evidence:{ kind:'ayah', text:'﴿فَوَيْلٌ لِّلْمُصَلِّينَ * الَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ﴾', ref:{ ar:'سورة الماعون', en:'Al-Maun' } } },
+      evidence:{ kind:'ayah', text:'﴿فَوَيْلٌ لِّلْمُصَلِّينَ * الَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ﴾ [الماعون: ٤–٥]', ref:{ ar:'سورة الماعون', en:'Al-Maun' } } },
   ] },
 
   /* ───────────── بوّابة قصص القرآن ───────────── */

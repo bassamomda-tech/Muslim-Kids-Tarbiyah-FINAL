@@ -13,7 +13,7 @@ window.HOUSES.sincerity = {
   knowledge: {
     didYouKnow: {
       title: { ar:'هل تَعلَمُ أنَّ الإخلاصَ شرطُ قَبولِ العمل؟', en:'Did you know sincerity is the condition for accepting deeds?' },
-      sub:   { ar:'﴿ وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ ﴾', en:'"They were commanded only to worship Allah with sincere devotion" — Quran 98:5' },
+      sub:   { ar:'﴿ وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ ﴾ [البينة: ٥]', en:'"They were commanded only to worship Allah with sincere devotion" — Quran 98:5' },
     },
     definition: {
       linguistic: {
@@ -91,7 +91,7 @@ window.HOUSES.sincerity = {
         en:'🤝 Protection from showing off — being safe from minor polytheism' },
       { ar:'🛡️ البَرَكةُ في العُمُرِ وَالرِّزق — فَاللهُ يُبارِكُ في عَمَلِ المُخلِص',         
         en:'🛡️ Blessings in lifespan and provision — Allah blesses the sincere one’s work' },
-      { ar:'🌟 رِفعةُ الدَّرَجاتِ في الجَنَّة — كَما قالَ تعالى: ﴿ وَمَن أَرَادَ الآخِرَةَ وَسَعَى لَهَا سَعيَها ﴾', 
+      { ar:'🌟 رِفعةُ الدَّرَجاتِ في الجَنَّة — كَما قالَ تعالى: ﴿ وَمَن أَرَادَ الآخِرَةَ وَسَعَى لَهَا سَعيَها ﴾ [الإسراء: ١٩]', 
         en:'🌟 Elevation of ranks in Paradise — as Allah said: "Whoever desires the Hereafter and strives for it"' },
       { ar:'✨ محبَّةُ اللهِ وَالنَّاس — فَالمُخلِصُ يُحِبُّهُ اللهُ وَيَجعَلُ لَهُ قَبولاً في الأَرض',
         en:'✨ Love of Allah and people — Allah loves the sincere and grants them acceptance on earth' },
@@ -115,7 +115,7 @@ window.HOUSES.sincerity = {
         en:'Bring intention to mind before every deed — ask yourself: why am I doing this?' },
       { ar:'أَكثِر من الأَعمالِ الخَفيَّة — اجعَل بَعضَ عِبادَتِكَ سِرّاً بَينَكَ وَبَينَ الله',                  
         en:'Increase hidden deeds — make some worship secret between you and Allah' },
-      { ar:'تَذَكَّر أنَّ اللهَ يَرى ما في قَلبِك — ﴿ يَعْلَمُ خَائِنَةَ الأَعْيُنِ وَمَا تُخْفِي الصُّدُورُ ﴾', 
+      { ar:'تَذَكَّر أنَّ اللهَ يَرى ما في قَلبِك — ﴿ يَعْلَمُ خَائِنَةَ الأَعْيُنِ وَمَا تُخْفِي الصُّدُورُ ﴾ [غافر: ١٩]', 
         en:'Remember Allah sees what’s in your heart — "He knows the treachery of eyes and what hearts conceal"' },
       { ar:'اسأَلِ اللهَ الإخلاصَ في كُلِّ دُعاء — قُل: اللَّهُمَّ إنِّي أَسأَلُكَ الإخلاص', 
         en:'Ask Allah for sincerity in every supplication — say: O Allah, I ask You for sincerity' },
@@ -156,7 +156,7 @@ window.HOUSES.sincerity = {
           text:{ ar:'ثُمَّ قالَ النَّبيُّ ﷺ وَهو يَضرِبُ على رُكبَةِ أبي هُريرة: <b>«يا أبا هُريرة! أُولَئِكَ الثَّلاثةُ أَوَّلُ خَلقِ اللهِ تُسَعَّرُ بِهِمُ النَّارُ يومَ القِيامة!»</b><br><br>فَبَكى أبو هُريرةَ وَبَكى الصَّحابة. إن كانَ هؤلاءِ — العالِمُ وَالمُجاهِدُ وَالمُتَصَدِّق — في النار، فَماذا عن غَيرِهِم؟!',
                  en:'Then the Prophet ﷺ struck Abu Hurairah’s knee: <b>"O Abu Hurairah! These three are the first of Allah’s creation the Fire will be kindled with on Resurrection Day!"</b><br><br>Abu Hurairah wept, and the Companions wept. If these three — the scholar, warrior, and giver — are in the Fire, what about others?!' } },
         { scene:'madinah', character:'💡',
-          text:{ ar:'<b>الدَّرسُ المُفزِع:</b> لَيسَ العَمَلُ وَحدَهُ — بل النِّيَّةُ هي الأَساس! هؤلاءِ الثَّلاثةُ عَمِلوا أَعمالاً عَظيمة، لَكِنَّهُم أَفسَدوها بالرِّياءِ وَطَلَبِ الشُّهرة.<br><br>قالَ اللهُ تعالى: ﴿ فَمَن كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا ﴾',
+          text:{ ar:'<b>الدَّرسُ المُفزِع:</b> لَيسَ العَمَلُ وَحدَهُ — بل النِّيَّةُ هي الأَساس! هؤلاءِ الثَّلاثةُ عَمِلوا أَعمالاً عَظيمة، لَكِنَّهُم أَفسَدوها بالرِّياءِ وَطَلَبِ الشُّهرة.<br><br>قالَ اللهُ تعالى: ﴿ فَمَن كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا ﴾ [الكهف: ١١٠]',
                  en:'<b>The terrifying lesson:</b> It’s not the deed alone — intention is the foundation! These three did great deeds, but ruined them with showing off and seeking fame.<br><br>Allah said: "Whoever hopes to meet his Lord, let him do righteous deeds and not associate in the worship of his Lord anyone."' } },
       ],
       quiz: [
@@ -174,8 +174,8 @@ window.HOUSES.sincerity = {
           ] },
         { q:{ar:'ما الآيةُ التي تَدُلُّ على شَرطِ الإخلاص؟', en:'Which verse shows the condition of sincerity?'},
           opts:[
-            { t:{ar:'﴿ وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ ﴾', en:'"Commanded only to worship Allah sincerely"'}, c:true },
-            { t:{ar:'﴿ إِنَّ اللَّهَ لَا يُحِبُّ الْمُفْسِدِينَ ﴾', en:'"Allah does not love corrupters"'}, c:false },
+            { t:{ar:'﴿ وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ ﴾ [البينة: ٥]', en:'"Commanded only to worship Allah sincerely"'}, c:true },
+            { t:{ar:'﴿ إِنَّ اللَّهَ لَا يُحِبُّ الْمُفْسِدِينَ ﴾ [القصص: ٧٧]', en:'"Allah does not love corrupters"'}, c:false },
             { t:{ar:'﴿ وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ ﴾', en:'"Establish prayer and give zakat"'}, c:false }
           ] },
         { q:{ar:'ماذا قالَ النَّبيُّ ﷺ عن الثَّلاثة؟', en:'What did the Prophet ﷺ say about the three?'},
@@ -298,7 +298,7 @@ window.HOUSES.sincerity = {
           text:{ ar:'في الصَّباح، لَقِيَ الجارُ الرَّجُلَ الصَّالِحَ وَقالَ له: <b>«يا أَخي، سَمِعتُكَ البارِحة! أَنتَ تَقومُ اللَّيلَ كُلَّه!»</b><br><br>فَتَغَيَّرَ وَجهُ الرَّجُل، وَدَمَعَت عَيناه، وَقال: <em>«اللَّهُمَّ إنِّي أَستَغفِرُكَ من الرِّياء، وَأَسأَلُكَ القَبول!»</em>',
                  en:'In the morning, the neighbor met the man and said: <b>"Brother, I heard you last night! You pray all night!"</b><br><br>The man’s face changed, tears filled his eyes, and he said: <em>"O Allah, I seek Your forgiveness from showing off, and ask You for acceptance!"</em>' } },
         { scene:'garden', character:'🌟',
-          text:{ ar:'قالَ ابنُ القَيِّم: «هذا هو الإخلاصُ الحَقيقيّ — أن يَعبُدَ الإنسانُ رَبَّهُ في الخَفاء، وَيَخافَ أن يَعلَمَ الناسُ بِعِبادَتِه، فَيَدخُلَ الرِّياءُ في قَلبِه!»<br><br>﴿ وَمَا يَعْلَمُ جُنُودَ رَبِّكَ إِلَّا هُوَ ﴾ — اللهُ يَعلَمُ عِبادَهُ المُخلِصين، وَلَو كانوا مُختَفين عن أَعيُنِ النَّاس!',
+          text:{ ar:'قالَ ابنُ القَيِّم: «هذا هو الإخلاصُ الحَقيقيّ — أن يَعبُدَ الإنسانُ رَبَّهُ في الخَفاء، وَيَخافَ أن يَعلَمَ الناسُ بِعِبادَتِه، فَيَدخُلَ الرِّياءُ في قَلبِه!»<br><br>﴿ وَمَا يَعْلَمُ جُنُودَ رَبِّكَ إِلَّا هُوَ ﴾ [المدثر: ٣١] — اللهُ يَعلَمُ عِبادَهُ المُخلِصين، وَلَو كانوا مُختَفين عن أَعيُنِ النَّاس!',
                  en:'Ibn al-Qayyim said: "This is true sincerity — a person worships his Lord in secret and fears people learning of his worship lest showing off enter his heart!"<br><br>"And none knows the soldiers of your Lord except Him" — Allah knows His sincere servants even if hidden from people’s eyes!' } },
       ],
       quiz: [
@@ -415,7 +415,7 @@ window.HOUSES.sincerity = {
   memorize: {
     verses:  [
       { text:{ar:'﴿ وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ حُنَفَاءَ ﴾', en:'"They were commanded only to worship Allah with sincere devotion to Him in pure faith."'}, ref:{ar:'[البَيِّنَة: ٥]',en:'[Al-Bayyinah: 5]'} },
-      { text:{ar:'﴿ فَمَن كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا ﴾', en:'"Whoever hopes to meet his Lord, let him do righteous deeds and not associate in the worship of his Lord anyone."'}, ref:{ar:'[الكَهف: ١١٠]',en:'[Al-Kahf: 110]'} },
+      { text:{ar:'﴿ فَمَن كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا ﴾ [الكهف: ١١٠]', en:'"Whoever hopes to meet his Lord, let him do righteous deeds and not associate in the worship of his Lord anyone."'}, ref:{ar:'[الكَهف: ١١٠]',en:'[Al-Kahf: 110]'} },
     ],
     hadiths: [
       { text:{ar:'«إنَّما الأَعمالُ بالنِّيَّاتِ، وَإنَّما لِكُلِّ امرِئٍ ما نَوى»', en:'"Actions are by intentions, and every person will have what they intended."'}, ref:{ar:'[البُخاري ومُسلم]',en:'[Bukhari & Muslim]'} },
@@ -723,7 +723,7 @@ window.HOUSES.sincerity = {
       body:{ar:'اجعَل بَعضَ أَعمالِكَ سِرّاً بَينَكَ وَبَينَ الله — صَدَقة، صِيام، قِيام — لا يَعلَمُ بِها أَحَدٌ إلّا الله. هذا هو الإخلاصُ الحَقيقيّ!',
             en:'Make some deeds secret between you and Allah — charity, fasting, night prayer — known only to Allah. This is true sincerity!'} },
     { icon:'👁️', title:{ar:'تَذَكَّر أنَّ اللهَ يَرى ما في قَلبِك',en:'Remember Allah sees what’s in your heart'},
-      body:{ar:'قالَ تَعالى: ﴿ يَعْلَمُ خَائِنَةَ الْأَعْيُنِ وَمَا تُخْفِي الصُّدُورُ ﴾ — اللهُ يَعلَمُ نِيَّتَكَ حتَّى لو أَخفَيتَها عن النَّاس!',
+      body:{ar:'قالَ تَعالى: ﴿ يَعْلَمُ خَائِنَةَ الْأَعْيُنِ وَمَا تُخْفِي الصُّدُورُ ﴾ [غافر: ١٩] — اللهُ يَعلَمُ نِيَّتَكَ حتَّى لو أَخفَيتَها عن النَّاس!',
             en:'Allah said: "He knows the treachery of the eyes and what hearts conceal" — Allah knows your intention even if you hide it from people!'} },
     { icon:'🚫', title:{ar:'ابتَعِد عن حُبِّ الشُّهرةِ وَالظُّهور',en:'Avoid love of fame and publicity'},
       body:{ar:'لا تَطلُبِ المَدحَ وَلا تَفرَح إذا مَدَحَكَ النَّاس على عَمَلِك الصَّالِح. قُل: «الحَمدُ لله» وَامضِ — لا تَقِف عِندَ مَدحِهِم!',

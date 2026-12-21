@@ -44,7 +44,7 @@ window.HOUSES.tongue = {
       { color:'#BB8FCE', title:{ar:'الذِّكرُ وَالدُّعاء',  en:'Remembrance and supplication'},      body:{ar:'إشغالُ اللِّسانِ بِطاعَةِ الله', en:'Occupying the tongue with obedience to Allah'} },
     ],
     verses: [
-      { text: { ar:'﴿ مَا يَلفِظُ مِن قَولٍ إلَّا لَدَيهِ رَقِيبٌ عَتِيدٌ ﴾',
+      { text: { ar:'﴿ مَا يَلفِظُ مِن قَولٍ إلَّا لَدَيهِ رَقِيبٌ عَتِيدٌ ﴾ [ق: ١٨]',
                 en:'"Not a word does he utter but there is a watcher by him, ready."' },
         ref: { ar:'[سورة ق: ١٨]', en:'[Surah Qaf: 18]' } },
       { text: { ar:'﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَقُولُوا قَولاً سَدِيداً ﴾',
@@ -340,7 +340,7 @@ window.HOUSES.tongue = {
   /* ───── ROOM 3: Memorize ───── */
   memorize: {
     verses: [
-      { text:{ar:'﴿ مَا يَلفِظُ مِن قَولٍ إلَّا لَدَيهِ رَقِيبٌ عَتِيدٌ ﴾', en:'"Not a word does he utter but there is a watcher by him, ready."'},
+      { text:{ar:'﴿ مَا يَلفِظُ مِن قَولٍ إلَّا لَدَيهِ رَقِيبٌ عَتِيدٌ ﴾ [ق: ١٨]', en:'"Not a word does he utter but there is a watcher by him, ready."'},
         ref:{ar:'[سورة ق: ١٨]', en:'[Surah Qaf: 18]'} },
       { text:{ar:'﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَقُولُوا قَولاً سَدِيداً ﴾', en:'"O you who believe — fear Allah and speak words that are upright."'},
         ref:{ar:'[سورة الأحزاب: ٧٠]', en:'[Surah Al-Ahzab: 70]'} },

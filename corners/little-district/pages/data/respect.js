@@ -47,7 +47,7 @@ window.HOUSES.respect = {
     },
     forms: [
       { icon:'🤲', color:'#117A65', title:{ar:'احتِرامُ الوالِدَين', en:'Respecting parents'},
-        body:{ar:'أَعلى مَراتِبِ الاحتِرامِ بَعدَ حَقِّ الله؛ الخُضوعُ لَهُما بِالقَولِ اللَّيِّنِ وعَدَمُ التَّأَفُّف. قالَ تَعالى: ﴿ وَقَضَى رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا ﴾.',
+        body:{ar:'أَعلى مَراتِبِ الاحتِرامِ بَعدَ حَقِّ الله؛ الخُضوعُ لَهُما بِالقَولِ اللَّيِّنِ وعَدَمُ التَّأَفُّف. قالَ تَعالى: ﴿ وَقَضَى رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا ﴾ [الإسراء: ٢٣].',
          en:'The highest rank after Allah\'s right — humbling yourself to them with gentle speech and never sighing at them. Allah said: "Your Lord has decreed that you worship none but Him, and to parents, good treatment."'} },
       { icon:'👴', color:'#1ABC9C', title:{ar:'احتِرامُ الكِبار', en:'Respecting elders'},
         body:{ar:'تَعظيمُ مَن كَبِرَت سِنُّهُم مِن المُسلِمين؛ بِإِفساحِ المَجلِسِ وبَدءِ السَّلامِ وإِنصاتِ حَديثِهِم. فَفي إِجلالِ الشَّيخِ تَعظيمٌ لِلهِ تَعالى.',
@@ -70,7 +70,7 @@ window.HOUSES.respect = {
         body:{ar:'أَعلى دَرَجاتِ الاحتِرام: تَعظيمُ اللهِ وتَوقيرُ شَعائِرِهِ وحُرُماتِهِ. ومَن عَظَّمَ اللهَ عَظَّمَ كُلَّ شَيءٍ بِحَقِّه.',
          en:'The highest rank of respect: venerating Allah and revering His rites and sacred boundaries. Whoever venerates Allah will venerate everything rightly.'} },
       { color:'#1ABC9C', title:{ar:'احتِرامُ النَّبيِّ ﷺ والأَنبياء', en:'Respecting the Prophet ﷺ'},
-        body:{ar:'تَعظيمُ النَّبيِّ ﷺ وتَوقيرُهُ وإِتِّباعُ سُنَّتِهِ. قالَ تَعالى: ﴿ لِتُؤْمِنُوا بِاللَّهِ وَرَسُولِهِ وَتُعَزِّرُوهُ وَتُوَقِّرُوهُ ﴾.',
+        body:{ar:'تَعظيمُ النَّبيِّ ﷺ وتَوقيرُهُ وإِتِّباعُ سُنَّتِهِ. قالَ تَعالى: ﴿ لِتُؤْمِنُوا بِاللَّهِ وَرَسُولِهِ وَتُعَزِّرُوهُ وَتُوَقِّرُوهُ ﴾ [الفتح: ٩].',
          en:'Venerating the Prophet ﷺ and following his Sunnah. Allah said: "That you may believe in Allah and His Messenger and support him and honour him."'} },
       { color:'#2980B9', title:{ar:'احتِرامُ الوالِدَين والعُلَماء', en:'Respecting parents and scholars'},
         body:{ar:'طاعَةُ الوالِدَين والأَدَبُ معَهُما، وتَوقيرُ أَهلِ العِلمِ الرَّبّاني. هذانِ مَن أَوجَبَ اللهُ تَعظيمَهُما في كِتابِه.',

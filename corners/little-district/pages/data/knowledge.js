@@ -125,7 +125,7 @@ window.HOUSES.knowledge = {
             q: { ar: 'لَماذا نَسِيَ يُوشَعُ أن يُخبِرَ موسى عن الحوت؟', en: 'Why did Yusha forget to tell Musa about the fish?' },
             opts: [
               { t: { ar: 'لأنَّهُ كانَ نائِماً', en: 'Because he was asleep' }, c: false, exp: { ar: 'لا — ذَكَرَ القُرآنُ أنَّ الشَّيطانَ أَنساهُ. وهذا لا يُقَلِّلُ مِن قَدرِه!', en: 'No — the Quran says the Shaytan caused him to forget. This does not diminish his worth!' } },
-              { t: { ar: 'لأنَّ الشَّيطانَ أَنساهُ', en: 'Because Shaytan caused him to forget' }, c: true, exp: { ar: 'نَعَم! قالَ تعالى: ﴿وَمَا أَنسَانِيهُ إِلَّا الشَّيْطَانُ أَن أَذْكُرَهُ﴾', en: 'Yes! Allah says: "And none caused me to forget it except Shaytan"' } },
+              { t: { ar: 'لأنَّ الشَّيطانَ أَنساهُ', en: 'Because Shaytan caused him to forget' }, c: true, exp: { ar: 'نَعَم! قالَ تعالى: ﴿وَمَا أَنسَانِيهُ إِلَّا الشَّيْطَانُ أَن أَذْكُرَهُ﴾ [الكهف: ٦٣]', en: 'Yes! Allah says: "And none caused me to forget it except Shaytan"' } },
               { t: { ar: 'لأنَّهُ لم يَرَ الحوتَ يَقفِز', en: 'Because he did not see the fish jump' }, c: false, exp: { ar: 'لا — بَل رَآه، لَكنَّهُ نَسِيَ أن يُخبِرَ موسى.', en: 'No — he did see it, but forgot to tell Musa.' } },
             ]
           }
@@ -133,7 +133,7 @@ window.HOUSES.knowledge = {
         {
           scene: 'madinah', character: '😇',
           text: {
-            ar: 'رَجَعا إلى الصَّخرَة، فَوَجَدا هُناكَ رَجُلاً مُتَلَفِّفاً بِثَوبٍ أَبيَض، تَرتاحُ عليه السَّكينَة — <b>الخِضرُ عليه السلام!</b> قالَ موسى بِأَدَبٍ جَميل: «هَل أَتَّبِعُكَ على أن تُعَلِّمَني مِمّا عُلِّمتَ رُشداً؟»<br><br>نَظَرَ الخِضرُ إليهِ بِنَظرَةٍ حَكيمَة وقالَ: «إنَّكَ لَن تَستَطيعَ مَعِيَ صَبراً يا موسى!» فَأَجابَ موسى بِعَزمٍ راسِخ: <b>﴿ سَتَجِدُنِي إِن شَاءَ اللَّهُ صَابِرًا وَلَا أَعْصِي لَكَ أَمْرًا ﴾</b>',
+            ar: 'رَجَعا إلى الصَّخرَة، فَوَجَدا هُناكَ رَجُلاً مُتَلَفِّفاً بِثَوبٍ أَبيَض، تَرتاحُ عليه السَّكينَة — <b>الخِضرُ عليه السلام!</b> قالَ موسى بِأَدَبٍ جَميل: «هَل أَتَّبِعُكَ على أن تُعَلِّمَني مِمّا عُلِّمتَ رُشداً؟»<br><br>نَظَرَ الخِضرُ إليهِ بِنَظرَةٍ حَكيمَة وقالَ: «إنَّكَ لَن تَستَطيعَ مَعِيَ صَبراً يا موسى!» فَأَجابَ موسى بِعَزمٍ راسِخ: <b>﴿ سَتَجِدُنِي إِن شَاءَ اللَّهُ صَابِرًا وَلَا أَعْصِي لَكَ أَمْرًا ﴾</b> [الكهف: ٦٩]',
             en: 'They returned to the rock and found a man wrapped in white clothing, upon whom tranquility rested — <b>Al-Khidr, peace be upon him!</b> Musa spoke politely: "May I follow you so that you teach me from what you have been taught of sound guidance?"<br><br>Al-Khidr looked at him with a wise gaze and said: "Indeed, you will not be able to have patience with me, O Musa!" Musa answered with firm resolve: <b>﴿ "You will find me, if Allah wills, patient, and I will not disobey you in any matter." ﴾</b>'
           }
         },

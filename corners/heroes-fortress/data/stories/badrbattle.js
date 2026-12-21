@@ -23,7 +23,7 @@ HISN_STORIES.badrbattle = [
     "scene": "madinah",
     "character": "🕌",
     "text": {
-     "ar": "وصلَ المسلمونَ إلى <b>المدينة</b>، فبنَوا المسجد، وآخى النبيُّ ﷺ بين المهاجرينَ والأنصار، وبدأتْ حياةٌ جديدةٌ آمنة. لكنّ قريشاً لم تتركْهم؛ فقد بقيتْ تُهدّدُهم، وتُحرّضُ القبائلَ عليهم، وتتاجرُ بأموالِهم التي أخذتْها.<br><br>وكان المسلمونَ في مكّةَ مأمورينَ بالصبرِ والعفو، فلمّا صارتْ لهم دارٌ يحمونَها، أذِنَ اللهُ لهم أن يدفعوا الظلمَ عن أنفسِهم، فقال تعالى: <b>﴿ أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُمْ ظُلِمُوا ﴾</b>. فالقتالُ في الإسلامِ ليس للعدوانِ ولا لحبِّ الدماء، بل <b>لرفعِ الظلمِ وحمايةِ الحقّ</b>.",
+     "ar": "وصلَ المسلمونَ إلى <b>المدينة</b>، فبنَوا المسجد، وآخى النبيُّ ﷺ بين المهاجرينَ والأنصار، وبدأتْ حياةٌ جديدةٌ آمنة. لكنّ قريشاً لم تتركْهم؛ فقد بقيتْ تُهدّدُهم، وتُحرّضُ القبائلَ عليهم، وتتاجرُ بأموالِهم التي أخذتْها.<br><br>وكان المسلمونَ في مكّةَ مأمورينَ بالصبرِ والعفو، فلمّا صارتْ لهم دارٌ يحمونَها، أذِنَ اللهُ لهم أن يدفعوا الظلمَ عن أنفسِهم، فقال تعالى: <b>﴿ أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُمْ ظُلِمُوا ﴾</b> [الحج: ٣٩]. فالقتالُ في الإسلامِ ليس للعدوانِ ولا لحبِّ الدماء، بل <b>لرفعِ الظلمِ وحمايةِ الحقّ</b>.",
      "en": "The Muslims reached <b>Madinah</b>. They built the mosque, the Prophet ﷺ joined the Muhajirun and the Ansar in brotherhood, and a new, safe life began. But Quraysh did not leave them alone: they kept threatening them, stirring up the tribes against them, and trading with the wealth they had taken from them.<br><br>In Makkah the Muslims had been commanded to be patient and to forgive. Once they had a home to protect, Allah permitted them to defend themselves against injustice, saying: <b>﴿ Permission is given to those who are fought against, because they have been wronged ﴾</b>. Fighting in Islam is not for aggression or love of bloodshed, but <b>to lift injustice and protect the truth</b>."
     }
    },
@@ -235,7 +235,7 @@ HISN_STORIES.badrbattle = [
     "scene": "rain",
     "character": "🌧️",
     "text": {
-     "ar": "وفي الليلةِ التي سبقتِ المعركة، أنزلَ اللهُ على المسلمينَ <b>مطراً</b> خفيفاً ثبّتَ الرملَ تحت أقدامِهم، وألقى عليهم <b>النُّعاسَ</b> فناموا مطمئنّين، قال تعالى: <b>﴿ إِذْ يُغَشِّيكُمُ النُّعَاسَ أَمَنَةً مِّنْهُ ﴾</b>.<br><br>قال عليُّ بنُ أبي طالب: لقد رأيتُنا وما فينا إلّا نائمٌ، إلّا رسولَ اللهِ ﷺ تحتَ شجرةٍ يُصلّي ويبكي حتى أصبح. وفي الصباح، يومَ <b>السابعَ عشرَ من رمضان</b>، اصطفَّ المسلمونَ وهم صائمون، والشمسُ تُشرقُ على صحراءِ بدر.",
+     "ar": "وفي الليلةِ التي سبقتِ المعركة، أنزلَ اللهُ على المسلمينَ <b>مطراً</b> خفيفاً ثبّتَ الرملَ تحت أقدامِهم، وألقى عليهم <b>النُّعاسَ</b> فناموا مطمئنّين، قال تعالى: <b>﴿ إِذْ يُغَشِّيكُمُ النُّعَاسَ أَمَنَةً مِّنْهُ ﴾</b> [الأنفال: ١١].<br><br>قال عليُّ بنُ أبي طالب: لقد رأيتُنا وما فينا إلّا نائمٌ، إلّا رسولَ اللهِ ﷺ تحتَ شجرةٍ يُصلّي ويبكي حتى أصبح. وفي الصباح، يومَ <b>السابعَ عشرَ من رمضان</b>، اصطفَّ المسلمونَ وهم صائمون، والشمسُ تُشرقُ على صحراءِ بدر.",
      "en": "On the night before the battle, Allah sent the Muslims a light <b>rain</b> that firmed the sand beneath their feet, and He cast <b>drowsiness</b> upon them so that they slept in peace. Allah says: <b>﴿ When He covered you with drowsiness, as security from Him ﴾</b>.<br><br>Ali ibn Abi Talib said: I saw us all asleep, except the Messenger of Allah ﷺ, under a tree, praying and weeping until morning. In the morning, on <b>the seventeenth of Ramadan</b>, the Muslims lined up in rows while fasting, as the sun rose over the desert of Badr."
     }
    },
@@ -292,7 +292,7 @@ HISN_STORIES.badrbattle = [
     "scene": "desert",
     "character": "🤲",
     "text": {
-     "ar": "انتهتِ المعركةُ بنصرٍ عظيم، وسمّى اللهُ ذلك اليومَ <b>﴿ يَوْمَ الْفُرْقَانِ يَوْمَ الْتَقَى الْجَمْعَانِ ﴾</b>، لأنّه فرّقَ بين الحقِّ والباطل. وأُسِرَ من قريشٍ عددٌ كبير، فأوصى النبيُّ ﷺ بهم خيراً، ويُروى في السيرةِ أنّ بعضَ الأسرى كان فداؤُه أن <b>يُعلّمَ عشرةً من صبيانِ المدينةِ الكتابة</b>!<br><br>تأمّلْ: حتى مع الأعداءِ رحمةٌ وعلم. فالمؤمنُ قويٌّ في الحقّ، رحيمٌ بعدَ النصر. وإذا غلبتَ في مباراةٍ أو مسابقة، فلا تسخرْ ممّن خسر، بل كنْ كريماً معه.",
+     "ar": "انتهتِ المعركةُ بنصرٍ عظيم، وسمّى اللهُ ذلك اليومَ <b>﴿ يَوْمَ الْفُرْقَانِ يَوْمَ الْتَقَى الْجَمْعَانِ ﴾</b> [الأنفال: ٤١]، لأنّه فرّقَ بين الحقِّ والباطل. وأُسِرَ من قريشٍ عددٌ كبير، فأوصى النبيُّ ﷺ بهم خيراً، ويُروى في السيرةِ أنّ بعضَ الأسرى كان فداؤُه أن <b>يُعلّمَ عشرةً من صبيانِ المدينةِ الكتابة</b>!<br><br>تأمّلْ: حتى مع الأعداءِ رحمةٌ وعلم. فالمؤمنُ قويٌّ في الحقّ، رحيمٌ بعدَ النصر. وإذا غلبتَ في مباراةٍ أو مسابقة، فلا تسخرْ ممّن خسر، بل كنْ كريماً معه.",
      "en": "The battle ended in a great victory, and Allah named that day <b>﴿ the Day of Distinction, the day the two armies met ﴾</b>, because it separated truth from falsehood. Many of Quraysh were taken captive, and the Prophet ﷺ urged that they be treated well. It is reported in the Sira that some captives were set free in return for <b>teaching ten children of Madinah to write</b>!<br><br>Think about it: even with enemies there was mercy and learning. A believer is strong for the truth and merciful after victory. So when you win a match or a competition, do not mock the one who lost — be generous to him."
     }
    }
@@ -447,7 +447,7 @@ HISN_STORIES.badrbattle = [
     "scene": "cosmos",
     "character": "✨",
     "text": {
-     "ar": "فاستجابَ اللهُ ووفّى بوعدِه، وأنزلَ <b>الملائكةَ</b> مدداً: ﴿ أنّي مُمِدُّكم بألفٍ من الملائكةِ مُردِفين ﴾. ونزلَ <b>جبريلُ</b> عليه السلام، وقاتلتِ الملائكةُ مع المؤمنين. كان نصراً من السماء!",
+     "ar": "فاستجابَ اللهُ ووفّى بوعدِه، وأنزلَ <b>الملائكةَ</b> مدداً: ﴿ أنّي مُمِدُّكم بألفٍ من الملائكةِ مُردِفين ﴾ [الأنفال: ٩]. ونزلَ <b>جبريلُ</b> عليه السلام، وقاتلتِ الملائكةُ مع المؤمنين. كان نصراً من السماء!",
      "en": "Allah answered and sent <b>the angels</b> as aid: “I will reinforce you with a thousand angels, rank upon rank.” <b>Jibril</b> descended, and the angels fought alongside the believers. It was a victory from the heavens!"
     },
     "choice": {
@@ -496,7 +496,7 @@ HISN_STORIES.badrbattle = [
     "scene": "desert",
     "character": "✋",
     "text": {
-     "ar": "خرجَ النبيُّ ﷺ من العريشِ وهو يقول: <b>﴿ سَيُهْزَمُ الْجَمْعُ وَيُوَلُّونَ الدُّبُرَ ﴾</b>، ثمّ أخذَ حفنةً من الحصى فرمى بها نحوَ المشركين، فأنزلَ اللهُ: <b>﴿ وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَٰكِنَّ اللَّهَ رَمَىٰ ﴾</b>.<br><br>وقال النبيُّ ﷺ يومئذٍ: <b>«هذا جبريلُ آخذٌ برأسِ فرسِه، عليه أداةُ الحرب»</b>، كما روى البخاري. فاشتدَّ عزمُ المؤمنين، وعلموا أنّ اللهَ معهم.",
+     "ar": "خرجَ النبيُّ ﷺ من العريشِ وهو يقول: <b>﴿ سَيُهْزَمُ الْجَمْعُ وَيُوَلُّونَ الدُّبُرَ ﴾</b> [القمر: ٤٥]، ثمّ أخذَ حفنةً من الحصى فرمى بها نحوَ المشركين، فأنزلَ اللهُ: <b>﴿ وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَٰكِنَّ اللَّهَ رَمَىٰ ﴾</b> [الأنفال: ١٧].<br><br>وقال النبيُّ ﷺ يومئذٍ: <b>«هذا جبريلُ آخذٌ برأسِ فرسِه، عليه أداةُ الحرب»</b>، كما روى البخاري. فاشتدَّ عزمُ المؤمنين، وعلموا أنّ اللهَ معهم.",
      "en": "The Prophet ﷺ came out of the shelter saying: <b>﴿ The assembly will be defeated, and they will turn their backs ﴾</b>. Then he took a handful of pebbles and threw it toward the idolaters, and Allah revealed: <b>﴿ You did not throw when you threw, but it was Allah who threw ﴾</b>.<br><br>That day the Prophet ﷺ said: <b>\"This is Jibril, holding the head of his horse, equipped for war,\"</b> as al-Bukhari reports. The believers’ resolve grew stronger, and they knew that Allah was with them."
     }
    },
@@ -504,7 +504,7 @@ HISN_STORIES.badrbattle = [
     "scene": "night",
     "character": "🌟",
     "text": {
-     "ar": "في قصّةِ بدرٍ سرٌّ عظيم: النبيُّ ﷺ <b>أخذَ بالأسباب</b>، فرتّبَ الصفوفَ واختارَ مكانَ الماء، ثمّ <b>رفعَ يديه بالدعاء</b> حتى سقطَ رداؤُه. لم يتركِ العملَ اعتماداً على الدعاء، ولم يتركِ الدعاءَ اعتماداً على العمل.<br><br>وقد وعدَنا اللهُ فقال: <b>﴿ ادْعُونِي أَسْتَجِبْ لَكُمْ ﴾</b>. فإذا خفتَ من شيء، أو مرضَ أحدٌ تحبُّه، أو صعبَ عليك درس، فاعملْ ما تستطيع، ثمّ ارفعْ يديك وادعُ اللهَ بقلبٍ صادق، فاللهُ يسمعُ ويرى، وهو أقربُ إليك ممّا تظنّ.",
+     "ar": "في قصّةِ بدرٍ سرٌّ عظيم: النبيُّ ﷺ <b>أخذَ بالأسباب</b>، فرتّبَ الصفوفَ واختارَ مكانَ الماء، ثمّ <b>رفعَ يديه بالدعاء</b> حتى سقطَ رداؤُه. لم يتركِ العملَ اعتماداً على الدعاء، ولم يتركِ الدعاءَ اعتماداً على العمل.<br><br>وقد وعدَنا اللهُ فقال: <b>﴿ ادْعُونِي أَسْتَجِبْ لَكُمْ ﴾</b> [غافر: ٦٠]. فإذا خفتَ من شيء، أو مرضَ أحدٌ تحبُّه، أو صعبَ عليك درس، فاعملْ ما تستطيع، ثمّ ارفعْ يديك وادعُ اللهَ بقلبٍ صادق، فاللهُ يسمعُ ويرى، وهو أقربُ إليك ممّا تظنّ.",
      "en": "There is a great secret in the story of Badr: the Prophet ﷺ <b>took the means</b> — he arranged the rows and chose the place of the water — and then he <b>raised his hands in prayer</b> until his cloak fell from his shoulders. He did not abandon effort by relying on prayer, nor abandon prayer by relying on effort.<br><br>Allah has promised us: <b>﴿ Call upon Me; I will respond to you ﴾</b>. So if you are afraid of something, or someone you love is ill, or a lesson is hard for you, do what you can, then raise your hands and call on Allah with a sincere heart. Allah hears and sees, and He is closer to you than you think."
     }
    }

@@ -503,7 +503,7 @@ HISN_STORIES.saadmuadh = [
     "scene": "sprout",
     "character": "🤝",
     "text": {
-     "ar": "فسارَ النبيُّ ﷺ بأصحابِه وقال: <b>«سيروا وأبشِروا، فإنّ اللهَ تعالى قد وعدَني إحدى الطائفتَين»</b>. والتقى الجمعانِ عندَ ماءِ <b>بدر</b>، فنصرَ اللهُ المؤمنينَ القليلينَ على الكثيرين، وسمّى اللهُ ذلك اليومَ في القرآنِ <b>«يومَ الفُرقان»</b>، لأنّه فرّقَ فيه بين الحقِّ والباطل.<br><br>وفي كلماتِ سعدٍ درسٌ لنا: إذا وعدتَ فأوفِ، وإذا احتاجَك الحقُّ فلا تتأخّر ولا تبحثْ عن عذر. قال اللهُ تعالى: ﴿ وَأَوْفُوا بِالْعَهْدِ ۖ إِنَّ الْعَهْدَ كَانَ مَسْئُولًا ﴾.",
+     "ar": "فسارَ النبيُّ ﷺ بأصحابِه وقال: <b>«سيروا وأبشِروا، فإنّ اللهَ تعالى قد وعدَني إحدى الطائفتَين»</b>. والتقى الجمعانِ عندَ ماءِ <b>بدر</b>، فنصرَ اللهُ المؤمنينَ القليلينَ على الكثيرين، وسمّى اللهُ ذلك اليومَ في القرآنِ <b>«يومَ الفُرقان»</b>، لأنّه فرّقَ فيه بين الحقِّ والباطل.<br><br>وفي كلماتِ سعدٍ درسٌ لنا: إذا وعدتَ فأوفِ، وإذا احتاجَك الحقُّ فلا تتأخّر ولا تبحثْ عن عذر. قال اللهُ تعالى: ﴿ وَأَوْفُوا بِالْعَهْدِ ۖ إِنَّ الْعَهْدَ كَانَ مَسْئُولًا ﴾ [الإسراء: ٣٤].",
      "en": "So the Prophet ﷺ marched on with his Companions and said: <b>\"Go forward and rejoice, for Allah the Exalted has promised me one of the two groups.\"</b> The two sides met at the wells of <b>Badr</b>, and Allah gave victory to the few believers over the many. In the Qur’an Allah called that day <b>\"the Day of the Criterion,\"</b> because on it He separated truth from falsehood.<br><br>Sa’d’s words hold a lesson for us: when you promise, keep your promise; and when the truth needs you, don’t hang back or look for excuses. Allah says: <b>\"And fulfil every pledge — you will surely be asked about your pledges.\"</b>"
     }
    }
@@ -642,7 +642,7 @@ HISN_STORIES.saadmuadh = [
     "scene": "madinah",
     "character": "📜",
     "text": {
-     "ar": "لمّا وصلَ النبيُّ ﷺ إلى المدينة، كتبَ بينه وبين جيرانِه فيها <b>عهداً</b> يحفظُ الأمنَ للجميع: أن يتعاونوا على من يعتدي على المدينة، وألّا يُعينَ أحدٌ عدوّاً عليها.<br><br>فلمّا أحاطتِ الأحزابُ بالمدينة، بلغَ النبيَّ ﷺ أنّ بني قُريظةَ قد نقضوا العهد، فأرسلَ <b>سعدَ بنَ معاذ</b> و<b>سعدَ بنَ عُبادة</b> مع رجالٍ من الأنصارِ ليتأكّدوا من الخبر، فوجدوهم قد نقضوه فعلاً. كانت النساءُ والأطفالُ في حصونِ المدينة، والعدوُّ من أمامِها، والخيانةُ من خلفِها، حتى قال اللهُ تعالى يصفُ ذلك اليوم: ﴿ إِذْ جَاءُوكُمْ مِنْ فَوْقِكُمْ وَمِنْ أَسْفَلَ مِنْكُمْ ﴾.",
+     "ar": "لمّا وصلَ النبيُّ ﷺ إلى المدينة، كتبَ بينه وبين جيرانِه فيها <b>عهداً</b> يحفظُ الأمنَ للجميع: أن يتعاونوا على من يعتدي على المدينة، وألّا يُعينَ أحدٌ عدوّاً عليها.<br><br>فلمّا أحاطتِ الأحزابُ بالمدينة، بلغَ النبيَّ ﷺ أنّ بني قُريظةَ قد نقضوا العهد، فأرسلَ <b>سعدَ بنَ معاذ</b> و<b>سعدَ بنَ عُبادة</b> مع رجالٍ من الأنصارِ ليتأكّدوا من الخبر، فوجدوهم قد نقضوه فعلاً. كانت النساءُ والأطفالُ في حصونِ المدينة، والعدوُّ من أمامِها، والخيانةُ من خلفِها، حتى قال اللهُ تعالى يصفُ ذلك اليوم: ﴿ إِذْ جَاءُوكُمْ مِنْ فَوْقِكُمْ وَمِنْ أَسْفَلَ مِنْكُمْ ﴾ [الأحزاب: ١٠].",
      "en": "When the Prophet ﷺ arrived in Madinah, he made a written <b>pact</b> with his neighbours there to keep everyone safe: they would stand together against anyone who attacked the city, and no one would help an enemy against it.<br><br>When the Confederates surrounded Madinah, news reached the Prophet ﷺ that Banu Qurayza had broken the pact. He sent <b>Sa’d ibn Mu’adh</b> and <b>Sa’d ibn Ubada</b> with some men of the Ansar to check, and they found it was true. The women and children were in the city’s forts, with the enemy in front and betrayal behind — so that Allah described that day: <b>\"When they came at you from above you and from below you.\"</b>"
     }
    },
@@ -707,7 +707,7 @@ HISN_STORIES.saadmuadh = [
     "scene": "scales",
     "character": "⚖️",
     "text": {
-     "ar": "ولم يعشْ سعدٌ بعدَ هذا الحكمِ إلّا قليلاً، ثمّ انفجرَ جرحُه فماتَ شهيداً رضي الله عنه، وقد أدّى الأمانةَ كما يُحبُّ الله.<br><br>والعدلُ من أعظمِ ما أمرَ اللهُ به، حتى مع من نختلفُ معهم أو نُحبُّهم. قال تعالى: ﴿ اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ ﴾. فإذا طلبَ منك المعلّمُ أن تحكمَ بين صديقِك وزميلٍ آخرَ في لعبة، فقُلِ الحقّ، ولو كان صديقُك هو المخطئ. فالعدلُ يجعلُ الناسَ يثقونَ بك، وقد أخبرَ النبيُّ ﷺ أنّ <b>«المُقسِطينَ عندَ اللهِ على منابرَ من نور»</b>.",
+     "ar": "ولم يعشْ سعدٌ بعدَ هذا الحكمِ إلّا قليلاً، ثمّ انفجرَ جرحُه فماتَ شهيداً رضي الله عنه، وقد أدّى الأمانةَ كما يُحبُّ الله.<br><br>والعدلُ من أعظمِ ما أمرَ اللهُ به، حتى مع من نختلفُ معهم أو نُحبُّهم. قال تعالى: ﴿ اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ ﴾ [المائدة: ٨]. فإذا طلبَ منك المعلّمُ أن تحكمَ بين صديقِك وزميلٍ آخرَ في لعبة، فقُلِ الحقّ، ولو كان صديقُك هو المخطئ. فالعدلُ يجعلُ الناسَ يثقونَ بك، وقد أخبرَ النبيُّ ﷺ أنّ <b>«المُقسِطينَ عندَ اللهِ على منابرَ من نور»</b>.",
      "en": "Sa’d lived only a short while after this judgment; then his wound burst open and he died a martyr, may Allah be pleased with him, having fulfilled his trust as Allah loves.<br><br>Justice is among the greatest things Allah commands — even with people we disagree with or people we love. Allah says: <b>\"Be just; that is nearer to God-consciousness.\"</b> If your teacher asks you to settle a dispute in a game between your friend and another classmate, say what is true, even if your friend is the one in the wrong. Justice makes people trust you, and the Prophet ﷺ told us that <b>\"the just will be with Allah on pulpits of light.\"</b>"
     }
    }

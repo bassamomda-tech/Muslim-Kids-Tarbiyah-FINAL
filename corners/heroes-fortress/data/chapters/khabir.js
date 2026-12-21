@@ -14,7 +14,7 @@ HISN.chapters.khabir = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'لو كانت <b>حبّةٌ صغيرةٌ</b> من الخردل — أصغرَ من رأسِ الدبّوس — مخبّأةً داخلَ صخرة، لَعلِمَها اللهُ وأتى بها! هكذا علّمَ لقمانُ ابنَه: <b>﴿إِنَّ اللَّهَ لَطِيفٌ خَبِيرٌ﴾</b>. وقال تعالى: <b>﴿أَلَا إِنَّهُ بِكُلِّ شَيْءٍ مُحِيطٌ﴾</b>.',
+      ar: 'لو كانت <b>حبّةٌ صغيرةٌ</b> من الخردل — أصغرَ من رأسِ الدبّوس — مخبّأةً داخلَ صخرة، لَعلِمَها اللهُ وأتى بها! هكذا علّمَ لقمانُ ابنَه: <b>﴿إِنَّ اللَّهَ لَطِيفٌ خَبِيرٌ﴾</b>. وقال تعالى: <b>﴿أَلَا إِنَّهُ بِكُلِّ شَيْءٍ مُحِيطٌ﴾</b> [فصلت: ٥٤].',
       en: 'If a <b>tiny mustard seed</b> — smaller than a pinhead — were hidden inside a rock, Allah would know it and bring it out! That’s what Luqman taught his son: <b>"Indeed Allah is Subtle, All-Aware."</b> And Allah said: <b>"Indeed He encompasses all things."</b>',
     },
     who: {

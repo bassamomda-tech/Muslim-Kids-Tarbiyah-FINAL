@@ -141,7 +141,7 @@ acts: [
   ar:'بذرتي الصغيرة تنمو', en:'My Little Seed Grows',
   descAr:'ازرعْ بذرةَ فولٍ في قطنٍ وراقبْها تنبتُ يوماً بعدَ يوم.',
   descEn:'Plant a bean seed in cotton and watch it sprout day by day.',
-  whyAr:'قرأتَ في بستانِ القرآنِ ﴿أَفَرَأَيْتُم مَّا تَحْرُثُونَ﴾ — الآنَ ازرعْ بيدِك وشاهدْ مَن يُنبِت.',
+  whyAr:'قرأتَ في بستانِ القرآنِ ﴿أَفَرَأَيْتُم مَّا تَحْرُثُونَ﴾ [الواقعة: ٦٣] — الآنَ ازرعْ بيدِك وشاهدْ مَن يُنبِت.',
   whyEn:'In the Quran Garden you read "Have you seen what you sow?" — now plant with your own hand and see Who makes it grow.',
   tools:[
     {ic:'🫘', ar:'حبّاتُ فولٍ أو حمّص', en:'Bean or chickpea seeds'},

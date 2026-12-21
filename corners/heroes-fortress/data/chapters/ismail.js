@@ -30,7 +30,7 @@ HISN.chapters.ismail = {
   },
 
   story: [
-    { scene:'ascend', text:{ ar:'بَقِيَ إبراهيمُ عليه السلام زَماناً طَويلاً بِلا وَلَد، فَرَفَعَ يَدَيْهِ إلى السَّماءِ داعِياً: <b>﴿ رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ ﴾</b>. فاسْتَجابَ اللهُ دُعاءَه، ووَهَبَهُ غُلاماً حَليماً اسْمُهُ <b>إسماعيل</b>. فَفَرِحَ إبراهيمُ فَرَحاً عَظيماً وشَكَرَ رَبَّه.',
+    { scene:'ascend', text:{ ar:'بَقِيَ إبراهيمُ عليه السلام زَماناً طَويلاً بِلا وَلَد، فَرَفَعَ يَدَيْهِ إلى السَّماءِ داعِياً: <b>﴿ رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ ﴾</b> [الصافات: ١٠٠]. فاسْتَجابَ اللهُ دُعاءَه، ووَهَبَهُ غُلاماً حَليماً اسْمُهُ <b>إسماعيل</b>. فَفَرِحَ إبراهيمُ فَرَحاً عَظيماً وشَكَرَ رَبَّه.',
       en:'Ibrahim remained for a long time without a child, so he raised his hands to the sky and prayed: <b>"My Lord, grant me a righteous child."</b> Allah answered his prayer and granted him a gentle boy named <b>Ismail</b>. Ibrahim rejoiced greatly and thanked his Lord.' } },
     { scene:'dwellings', text:{ ar:'ثُمَّ أَمَرَ اللهُ إبراهيمَ أَنْ يَأْخُذَ هاجَرَ وطِفْلَها الرَّضيعَ إلى وادٍ بَعيدٍ لا زَرْعَ فيهِ ولا ماء — وهُوَ وادي مكّة — ويَتْرُكَهُما هُناك. فَفَعَلَ إبراهيمُ واثِقاً بِرَبِّهِ. سَأَلَتْهُ هاجَر: «آللهُ أَمَرَكَ بِهذا؟» قالَ: نَعَم. قالَتْ بِثِقَةٍ: <b>«إِذَنْ لَنْ يُضَيِّعَنا الله»</b>.',
       en:'Then Allah commanded Ibrahim to take Hajar and her infant to a distant valley with no crops and no water — the valley of Makkah — and leave them there. Ibrahim did so, trusting his Lord. Hajar asked him: "Did Allah command you to do this?" He said: Yes. She said with trust: <b>"Then Allah will not abandon us."</b>' },

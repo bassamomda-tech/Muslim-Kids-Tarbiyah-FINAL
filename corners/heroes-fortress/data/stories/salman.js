@@ -79,7 +79,7 @@ HISN_STORIES.salman = [
     "scene": "sprout",
     "character": "🔍",
     "text": {
-     "ar": "تأمّلْ يا صغيري: تركَ سلمانُ بيتاً دافئاً وأباً غنيّاً، ومشى بلاداً بعدَ بلاد، وسنواتٍ بعدَ سنوات، لأنّه أرادَ <b>الحقَّ</b> ولم يرضَ بغيرِه. لم يقلْ: «هكذا وجدتُ أهلي»، بل سألَ وبحثَ وتعلّمَ وصبر.<br><br>وقد وعدَ اللهُ من يجتهدُ في طلبِ الهدايةِ أن يهديَه: ﴿وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا﴾. فإذا كان عندك سؤالٌ عن دينِك فاسألْ أهلَ العلم، واقرأْ، وادعُ اللهَ أن يدلَّك على الخير، فمن صدقَ في البحثِ عن النورِ أوصلَه اللهُ إليه.",
+     "ar": "تأمّلْ يا صغيري: تركَ سلمانُ بيتاً دافئاً وأباً غنيّاً، ومشى بلاداً بعدَ بلاد، وسنواتٍ بعدَ سنوات، لأنّه أرادَ <b>الحقَّ</b> ولم يرضَ بغيرِه. لم يقلْ: «هكذا وجدتُ أهلي»، بل سألَ وبحثَ وتعلّمَ وصبر.<br><br>وقد وعدَ اللهُ من يجتهدُ في طلبِ الهدايةِ أن يهديَه: ﴿وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا﴾ [العنكبوت: ٦٩]. فإذا كان عندك سؤالٌ عن دينِك فاسألْ أهلَ العلم، واقرأْ، وادعُ اللهَ أن يدلَّك على الخير، فمن صدقَ في البحثِ عن النورِ أوصلَه اللهُ إليه.",
      "en": "Think about it, young one: Salman left a warm home and a wealthy father and walked from land to land, year after year, because he wanted <b>the truth</b> and would accept nothing else. He did not say, “This is how I found my family”; he asked, searched, learned and was patient.<br><br>Allah promised to guide whoever strives to find guidance: ﴿And those who strive for Us — We will surely guide them to Our ways﴾. So if you have a question about your religion, ask people of knowledge, read, and ask Allah to lead you to good. Whoever is truthful in searching for the light, Allah brings him to it."
     }
    }
@@ -618,7 +618,7 @@ HISN_STORIES.salman = [
     "scene": "mosque",
     "character": "📖",
     "text": {
-     "ar": "في <b>سورةِ الجمعة</b> يذكرُ اللهُ نعمتَه العظيمةَ على العرب، فقد كانوا أمّيّين لا يقرؤونَ ولا يكتبون، فقال سبحانه: ﴿هُوَ الَّذِي بَعَثَ فِي الْأُمِّيِّينَ رَسُولًا مِّنْهُمْ﴾، يتلو عليهم آياتِه ويعلّمُهم الكتابَ والحكمة.<br><br>لكنّ رسالةَ النبيِّ ﷺ لم تكنْ للعربِ وحدَهم، بل للناسِ جميعاً، في زمانِه وبعدَ زمانِه. وفي يومٍ من الأيّام، كان الصحابةُ جلوساً في المسجدِ حولَ النبيِّ ﷺ، يسمعونَ الآياتِ وهي تنزلُ غضّةً طريّة، وفي المجلسِ رجلٌ جاءَ من أقصى الشرق.",
+     "ar": "في <b>سورةِ الجمعة</b> يذكرُ اللهُ نعمتَه العظيمةَ على العرب، فقد كانوا أمّيّين لا يقرؤونَ ولا يكتبون، فقال سبحانه: ﴿هُوَ الَّذِي بَعَثَ فِي الْأُمِّيِّينَ رَسُولًا مِّنْهُمْ﴾ [الجمعة: ٢]، يتلو عليهم آياتِه ويعلّمُهم الكتابَ والحكمة.<br><br>لكنّ رسالةَ النبيِّ ﷺ لم تكنْ للعربِ وحدَهم، بل للناسِ جميعاً، في زمانِه وبعدَ زمانِه. وفي يومٍ من الأيّام، كان الصحابةُ جلوساً في المسجدِ حولَ النبيِّ ﷺ، يسمعونَ الآياتِ وهي تنزلُ غضّةً طريّة، وفي المجلسِ رجلٌ جاءَ من أقصى الشرق.",
      "en": "In <b>Surat al-Jumu'ah</b>, Allah mentions His great blessing upon the Arabs, who had been an unlettered people who did not read or write. He says: ﴿It is He who has sent among the unlettered a Messenger from themselves﴾, reciting His verses to them and teaching them the Book and wisdom.<br><br>But the Prophet's ﷺ message was not for the Arabs alone — it was for all people, in his time and after it. One day, the Companions were sitting in the mosque around the Prophet ﷺ, hearing the verses as they were freshly revealed, and in the gathering was a man who had come from the far East."
     }
    },
@@ -675,7 +675,7 @@ HISN_STORIES.salman = [
     "scene": "pen",
     "character": "🌏",
     "text": {
-     "ar": "ومن بلادِ فارسَ وما حولَها جاءَ علماءُ كثيرونَ خدموا الإسلام، مثلُ الإمامِ <b>مسلمٍ</b> صاحبِ «الصحيح» من مدينةِ نيسابور، و<b>سيبويهِ</b> إمامِ النحوِ الذي كتبَ أشهرَ كتابٍ في قواعدِ اللغةِ العربيّة، وهو فارسيُّ الأصل.<br><br>فالإسلامُ يجمعُ الناسَ من كلِّ لونٍ ولغة، وقد قالَ اللهُ تعالى: ﴿إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ﴾. فإذا جاءَ إلى صفِّك زميلٌ من بلدٍ آخرَ أو يتكلّمُ لغةً أخرى، فرحّبْ به وأكرمْه، فلعلّه يكونُ عندَ اللهِ أعظمَ منّا جميعاً. ولا تيأسْ إن رأيتَ الخيرَ بعيداً، فالصادقُ يصلُ ولو كان الخيرُ عندَ الثريّا!",
+     "ar": "ومن بلادِ فارسَ وما حولَها جاءَ علماءُ كثيرونَ خدموا الإسلام، مثلُ الإمامِ <b>مسلمٍ</b> صاحبِ «الصحيح» من مدينةِ نيسابور، و<b>سيبويهِ</b> إمامِ النحوِ الذي كتبَ أشهرَ كتابٍ في قواعدِ اللغةِ العربيّة، وهو فارسيُّ الأصل.<br><br>فالإسلامُ يجمعُ الناسَ من كلِّ لونٍ ولغة، وقد قالَ اللهُ تعالى: ﴿إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ﴾ [الحجرات: ١٣]. فإذا جاءَ إلى صفِّك زميلٌ من بلدٍ آخرَ أو يتكلّمُ لغةً أخرى، فرحّبْ به وأكرمْه، فلعلّه يكونُ عندَ اللهِ أعظمَ منّا جميعاً. ولا تيأسْ إن رأيتَ الخيرَ بعيداً، فالصادقُ يصلُ ولو كان الخيرُ عندَ الثريّا!",
      "en": "From Persia and the lands around it came many scholars who served Islam, such as Imam <b>Muslim</b>, author of the “Sahih,” from the city of Nishapur, and <b>Sibawayh</b>, the master of grammar who wrote the most famous book on the rules of Arabic — and he was of Persian origin.<br><br>Islam gathers people of every color and language, and Allah says: ﴿Indeed, the most noble of you in the sight of Allah is the most righteous of you﴾. So if a classmate comes to your class from another country or speaking another language, welcome him and honor him — perhaps he is greater with Allah than all of us. And never despair if good seems far away: the sincere one reaches it, even if it were at the Pleiades!"
     }
    }

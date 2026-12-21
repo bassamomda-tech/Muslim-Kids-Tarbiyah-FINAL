@@ -169,7 +169,7 @@ HISN.chapters.badr = {
   {
    "scene": "peaks",
    "text": {
-    "ar": "واستجابَ اللهُ دعاءَ نبيِّه، فأنزلَ <b>الملائكةَ</b> تُقاتِلُ مع المسلمين، وثبّتَ قلوبَهم. قال تعالى: ﴿ إذ تستغيثونَ ربَّكم فاستجابَ لكم أنّي مُمِدُّكم بألفٍ من الملائكةِ مُردِفين ﴾. فقاتلَ المسلمونَ بشجاعةٍ وإيمان، وانتصروا انتصاراً عظيماً على عدوِّهم الكثير.",
+    "ar": "واستجابَ اللهُ دعاءَ نبيِّه، فأنزلَ <b>الملائكةَ</b> تُقاتِلُ مع المسلمين، وثبّتَ قلوبَهم. قال تعالى: ﴿ إذ تستغيثونَ ربَّكم فاستجابَ لكم أنّي مُمِدُّكم بألفٍ من الملائكةِ مُردِفين ﴾ [الأنفال: ٩]. فقاتلَ المسلمونَ بشجاعةٍ وإيمان، وانتصروا انتصاراً عظيماً على عدوِّهم الكثير.",
     "en": "Allah answered His Prophet's prayer, sending down <b>angels</b> to fight alongside the Muslims and steadying their hearts. Allah said: \"When you sought help of your Lord and He answered you: I will reinforce you with a thousand angels in ranks.\" The Muslims fought with courage and faith, achieving a great victory over their large enemy."
    }
   },

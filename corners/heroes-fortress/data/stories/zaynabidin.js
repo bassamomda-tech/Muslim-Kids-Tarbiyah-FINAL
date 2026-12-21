@@ -25,7 +25,7 @@ HISN_STORIES.zaynabidin = [
        "scene": "night",
        "character": "🍞",
        "text": {
-        "ar": "وذكرَ المؤرّخونَ أنّه كان يُنفِقُ على <b>مئةِ بيتٍ</b> من فقراءِ المدينة، وهم لا يعرفونَ مَن يُطعمُهم. وكان يحملُ الخبزَ على ظهرِه في الليلِ المظلم، ويقول: «<b>إنّ صدقةَ السرِّ تُطفئُ غضبَ الربّ</b>».<br><br>لقد فهمَ زينُ العابدينَ قولَ اللهِ تعالى: <b>﴿وَإِنْ تُخْفُوهَا وَتُؤْتُوهَا الْفُقَرَاءَ فَهُوَ خَيْرٌ لَكُمْ﴾</b>، فكان يحبُّ أن يكونَ عملُه بينه وبين ربِّه، لا يعلمُه أحد. فلم يكن يريدُ من الفقراءِ شكراً، ولا من الناسِ مدحاً.",
+        "ar": "وذكرَ المؤرّخونَ أنّه كان يُنفِقُ على <b>مئةِ بيتٍ</b> من فقراءِ المدينة، وهم لا يعرفونَ مَن يُطعمُهم. وكان يحملُ الخبزَ على ظهرِه في الليلِ المظلم، ويقول: «<b>إنّ صدقةَ السرِّ تُطفئُ غضبَ الربّ</b>».<br><br>لقد فهمَ زينُ العابدينَ قولَ اللهِ تعالى: <b>﴿وَإِنْ تُخْفُوهَا وَتُؤْتُوهَا الْفُقَرَاءَ فَهُوَ خَيْرٌ لَكُمْ﴾</b> [البقرة: ٢٧١]، فكان يحبُّ أن يكونَ عملُه بينه وبين ربِّه، لا يعلمُه أحد. فلم يكن يريدُ من الفقراءِ شكراً، ولا من الناسِ مدحاً.",
         "en": "Historians mention that he provided for <b>a hundred households</b> among the poor of Madinah, who did not know who was feeding them. He would carry bread on his back in the dark of night, saying: «<b>Charity given in secret puts out the anger of the Lord.</b>»<br><br>Zayn al-Abidin understood Allah's words: <b>﴿But if you conceal it and give it to the poor, that is better for you﴾</b>. He loved his deeds to stay between him and his Lord, known to no one. He wanted no thanks from the poor and no praise from people."
        }
       },
@@ -75,7 +75,7 @@ HISN_STORIES.zaynabidin = [
        "scene": "mosque",
        "character": "🧥",
        "text": {
-        "ar": "ويُروى أنّه خرجَ يوماً من المسجد، فلقيَه رجلٌ فسبَّه وشتمَه. فهمَّ غِلمانُه أن يردّوا عليه، فقال لهم: «مهلاً عن الرجل». ثم أقبلَ عليه وقال: «<b>ما سُتِرَ عنك من أمرِنا أكثر، ألكَ حاجةٌ نُعينُك عليها؟</b>».<br><br>فاستحيا الرجلُ استحياءً شديداً، فألقى إليه زينُ العابدينَ ثوباً كان عليه، وأمرَ له بمالٍ. فتحوّلَ الرجلُ من شاتمٍ إلى محبٍّ يُثني عليه! هكذا يُطفئُ الحلمُ نارَ العداوة، كما قال تعالى: <b>﴿وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ﴾</b>.",
+        "ar": "ويُروى أنّه خرجَ يوماً من المسجد، فلقيَه رجلٌ فسبَّه وشتمَه. فهمَّ غِلمانُه أن يردّوا عليه، فقال لهم: «مهلاً عن الرجل». ثم أقبلَ عليه وقال: «<b>ما سُتِرَ عنك من أمرِنا أكثر، ألكَ حاجةٌ نُعينُك عليها؟</b>».<br><br>فاستحيا الرجلُ استحياءً شديداً، فألقى إليه زينُ العابدينَ ثوباً كان عليه، وأمرَ له بمالٍ. فتحوّلَ الرجلُ من شاتمٍ إلى محبٍّ يُثني عليه! هكذا يُطفئُ الحلمُ نارَ العداوة، كما قال تعالى: <b>﴿وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ﴾</b> [آل عمران: ١٣٤].",
         "en": "It is reported that one day he came out of the mosque and a man met him and insulted him. His servants were about to answer back, but he told them: “Leave the man alone.” Then he turned to him and said: «<b>What is hidden from you about us is even more. Do you have a need we can help you with?</b>»<br><br>The man was deeply ashamed, and Zayn al-Abidin gave him a garment he was wearing and ordered some money for him. The man turned from insulting him to loving and praising him! This is how forbearance puts out the fire of hostility, as Allah says: <b>﴿those who restrain anger and pardon people — and Allah loves the doers of good﴾</b>."
        }
       },
@@ -125,7 +125,7 @@ HISN_STORIES.zaynabidin = [
        "scene": "sprout",
        "character": "🌙",
        "text": {
-        "ar": "قال اللهُ تعالى: <b>﴿قَدْ أَفْلَحَ الْمُؤْمِنُونَ * الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ﴾</b>. والخشوعُ أن يحضرَ قلبُك مع جسدِك، فلا تكونُ الصلاةُ حركاتٍ سريعةً فقط.<br><br>جرّبْ يا صغيري في صلاتِك القادمة: توضّأْ بهدوء، وتذكّرْ أنّك ستقفُ أمامَ الله، وتمهّلْ في الركوعِ والسجود، وتأمّلْ معنى ما تقرأ، وادعُ اللهَ في سجودِك بما تحبّ. ستشعرُ أنّ الصلاةَ صارت أجملَ لحظاتِ يومِك.",
+        "ar": "قال اللهُ تعالى: <b>﴿قَدْ أَفْلَحَ الْمُؤْمِنُونَ * الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ﴾</b> [المؤمنون: ١–٢]. والخشوعُ أن يحضرَ قلبُك مع جسدِك، فلا تكونُ الصلاةُ حركاتٍ سريعةً فقط.<br><br>جرّبْ يا صغيري في صلاتِك القادمة: توضّأْ بهدوء، وتذكّرْ أنّك ستقفُ أمامَ الله، وتمهّلْ في الركوعِ والسجود، وتأمّلْ معنى ما تقرأ، وادعُ اللهَ في سجودِك بما تحبّ. ستشعرُ أنّ الصلاةَ صارت أجملَ لحظاتِ يومِك.",
         "en": "Allah says: <b>﴿Successful indeed are the believers — those who are humble in their prayer﴾</b>. Khushu' means your heart is present along with your body, so prayer is not just quick movements.<br><br>Try this in your next prayer, little one: make wudu calmly, remember that you are about to stand before Allah, take your time in ruku' and sujood, think about the meaning of what you recite, and ask Allah in your sujood for whatever you love. You'll feel that prayer has become the most beautiful moment of your day."
        }
       }

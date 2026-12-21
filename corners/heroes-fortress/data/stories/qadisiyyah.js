@@ -80,7 +80,7 @@ HISN_STORIES.qadisiyyah = [
     "scene": "mosque",
     "character": "💬",
     "text": {
-     "ar": "وهذا ما أمرَ اللهُ به نبيَّه ﷺ: <b>﴿ ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ ﴾</b>. فلم تكنِ القادسيّةُ طمعاً في ذهبِ كسرى، بل كانت لتبليغِ رسالةِ التوحيدِ والعدل، ورفعِ الظلمِ عن الضعفاءِ الذين لا يستطيعونَ أن يسمعوا الحقَّ.<br><br>وأنتَ حين تدعو صديقَك إلى الصلاةِ أو إلى خُلُقٍ حسن، فادعُه بلطفٍ وحكمة، وبكلمةٍ جميلةٍ وابتسامة؛ فالقلوبُ تُفتَحُ بالرفقِ قبلَ أيِّ شيء.",
+     "ar": "وهذا ما أمرَ اللهُ به نبيَّه ﷺ: <b>﴿ ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ ﴾</b> [النحل: ١٢٥]. فلم تكنِ القادسيّةُ طمعاً في ذهبِ كسرى، بل كانت لتبليغِ رسالةِ التوحيدِ والعدل، ورفعِ الظلمِ عن الضعفاءِ الذين لا يستطيعونَ أن يسمعوا الحقَّ.<br><br>وأنتَ حين تدعو صديقَك إلى الصلاةِ أو إلى خُلُقٍ حسن، فادعُه بلطفٍ وحكمة، وبكلمةٍ جميلةٍ وابتسامة؛ فالقلوبُ تُفتَحُ بالرفقِ قبلَ أيِّ شيء.",
      "en": "This is what Allah commanded His Prophet ﷺ: <b>﴿ \"Invite to the way of your Lord with wisdom and good instruction\" ﴾</b>. Al-Qadisiyyah was not about greed for Kisra’s gold; it was about carrying the message of Allah’s Oneness and justice, and lifting oppression from the weak who were kept from hearing the truth.<br><br>When you invite your friend to prayer or to good manners, invite him gently and wisely, with a kind word and a smile; hearts are opened by gentleness before anything else."
     }
    }
@@ -284,7 +284,7 @@ HISN_STORIES.qadisiyyah = [
     "scene": "mosque",
     "character": "💎",
     "text": {
-     "ar": "كان رِبعيٌّ يعرفُ أنّ <b>عزّتَه في دينِه</b>، لا في الذهبِ ولا في الحرير. ولهذا لم يشعرْ بالصِّغَرِ أمامَ القصورِ والجواهر، بل مشى مرفوعَ الرأس، يتكلّمُ بأدبٍ وثقةٍ ووضوح.<br><br>وأنتَ قد ترى زميلاً عنده ألعابٌ أغلى أو ثيابٌ أجمل، فلا تحزنْ ولا تشعرْ أنّك أقلُّ منه. فالكريمُ عند اللهِ هو التقيّ: <b>﴿ إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ ﴾</b>. اعتزَّ بصلاتِك وأخلاقِك وصدقِك، فهي كنزُك الحقيقيّ.",
+     "ar": "كان رِبعيٌّ يعرفُ أنّ <b>عزّتَه في دينِه</b>، لا في الذهبِ ولا في الحرير. ولهذا لم يشعرْ بالصِّغَرِ أمامَ القصورِ والجواهر، بل مشى مرفوعَ الرأس، يتكلّمُ بأدبٍ وثقةٍ ووضوح.<br><br>وأنتَ قد ترى زميلاً عنده ألعابٌ أغلى أو ثيابٌ أجمل، فلا تحزنْ ولا تشعرْ أنّك أقلُّ منه. فالكريمُ عند اللهِ هو التقيّ: <b>﴿ إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ ﴾</b> [الحجرات: ١٣]. اعتزَّ بصلاتِك وأخلاقِك وصدقِك، فهي كنزُك الحقيقيّ.",
      "en": "Rib’i knew that <b>his honor was in his faith</b>, not in gold or silk. That is why he did not feel small before palaces and jewels; he walked with his head held high, speaking with manners, confidence and clarity.<br><br>You may see a classmate with more expensive toys or nicer clothes. Do not be sad or feel you are less than him. The most honored before Allah is the most God-conscious: <b>﴿ \"Indeed, the most noble of you in the sight of Allah is the most righteous of you\" ﴾</b>. Take pride in your prayer, your manners and your truthfulness — they are your real treasure."
     }
    }
@@ -692,7 +692,7 @@ HISN_STORIES.qadisiyyah = [
     "scene": "desert",
     "character": "🤲",
     "text": {
-     "ar": "ويروي الطبريُّ أنّ سعداً كان يرى من فوقِ القصرِ فارساً عجيباً على فرسِه <b>البلقاء</b>، فقال متعجّباً: هذا ضربُ البلقاءِ وطعنُ أبي محجن، وأبو محجنٍ في القيد! فلمّا أخبرتْه زوجتُه بالخبرِ عفا عنه. وتابَ أبو محجنٍ من ذنبِه توبةً صادقة، وأقسمَ ألّا يعودَ إليه أبداً. فصارَ الرجلُ الذي كان مقيّداً بسببِ خطئِه مثالاً يُذكرُ في الشجاعةِ والوفاءِ والتوبة.<br><br>واللهُ يحبُّ من يرجعُ إليه: <b>﴿ إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ ﴾</b>. فإذا أخطأتَ فلا تيأس، بل تُبْ وأصلحْ، وكُنْ صادقاً في وعدِك كما صدقَ أبو محجنٍ حين رجعَ إلى قيدِه بنفسِه.",
+     "ar": "ويروي الطبريُّ أنّ سعداً كان يرى من فوقِ القصرِ فارساً عجيباً على فرسِه <b>البلقاء</b>، فقال متعجّباً: هذا ضربُ البلقاءِ وطعنُ أبي محجن، وأبو محجنٍ في القيد! فلمّا أخبرتْه زوجتُه بالخبرِ عفا عنه. وتابَ أبو محجنٍ من ذنبِه توبةً صادقة، وأقسمَ ألّا يعودَ إليه أبداً. فصارَ الرجلُ الذي كان مقيّداً بسببِ خطئِه مثالاً يُذكرُ في الشجاعةِ والوفاءِ والتوبة.<br><br>واللهُ يحبُّ من يرجعُ إليه: <b>﴿ إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ ﴾</b> [البقرة: ٢٢٢]. فإذا أخطأتَ فلا تيأس، بل تُبْ وأصلحْ، وكُنْ صادقاً في وعدِك كما صدقَ أبو محجنٍ حين رجعَ إلى قيدِه بنفسِه.",
      "en": "At-Tabari narrates that Sa’d, from the top of the palace, saw an amazing horseman on his own horse <b>al-Balqa’</b>, and said in wonder: This is the gallop of al-Balqa’ and the spear-thrust of Abu Mihjan — yet Abu Mihjan is in chains! When his wife told him what had happened, he pardoned him. Abu Mihjan repented sincerely from his sin and swore never to return to it. So the man who had been chained because of his mistake became an example remembered for courage, loyalty and repentance.<br><br>Allah loves those who turn back to Him: <b>﴿ \"Indeed, Allah loves those who repent\" ﴾</b>. If you make a mistake, do not despair; repent and put it right, and be true to your word as Abu Mihjan was when he went back to his chains himself."
     }
    }

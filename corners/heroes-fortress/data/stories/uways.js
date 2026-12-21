@@ -33,7 +33,7 @@ HISN_STORIES.uways = [
        "scene": "sprout",
        "character": "💐",
        "text": {
-        "ar": "يقولُ اللهُ تعالى: <b>﴿وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا﴾</b>. فقرنَ اللهُ برَّ الوالدينِ بعبادتِه، لأنّه من أعظمِ الأعمال.<br><br>وأنت يا صديقي تستطيعُ أن تكونَ «أويسَ» بيتِك: أن تُسرعَ إذا ناداكَ أبوك أو أمُّك، وأن تحملَ عنهما الأغراض، وأن تبتسمَ في وجهيهما، وأن تتركَ اللعبَ قليلاً لتساعدَ في البيت. فقد يكونُ هذا العملُ الصغيرُ في عينيك <b>عظيماً عند الله</b>، يرفعُك كما رفعَ أويساً.",
+        "ar": "يقولُ اللهُ تعالى: <b>﴿وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا﴾</b> [الإسراء: ٢٣]. فقرنَ اللهُ برَّ الوالدينِ بعبادتِه، لأنّه من أعظمِ الأعمال.<br><br>وأنت يا صديقي تستطيعُ أن تكونَ «أويسَ» بيتِك: أن تُسرعَ إذا ناداكَ أبوك أو أمُّك، وأن تحملَ عنهما الأغراض، وأن تبتسمَ في وجهيهما، وأن تتركَ اللعبَ قليلاً لتساعدَ في البيت. فقد يكونُ هذا العملُ الصغيرُ في عينيك <b>عظيماً عند الله</b>، يرفعُك كما رفعَ أويساً.",
         "en": "Allah the Exalted says: <b>﴿\"Your Lord has decreed that you worship none but Him, and that you be excellent to your parents\"﴾</b>. Allah joined honoring parents with worshipping Him, because it is among the greatest of deeds.<br><br>And you, my friend, can be the \"Uways\" of your home: hurry when your father or mother calls you, carry things for them, smile at them, and leave your game for a little while to help around the house. This deed that seems small in your eyes may be <b>great with Allah</b>, raising you just as it raised Uways."
        }
       }

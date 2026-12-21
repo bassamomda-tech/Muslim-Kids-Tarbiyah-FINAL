@@ -36,7 +36,7 @@ window.BOOK_FM_AKHLAQ_EN = {
   },
 
   values: {
-    ayah: { t: '﴿وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ﴾', ref: 'Surah al-Qalam · 4', ex: '“And indeed, you are of a great character.” Allah praises our Prophet Muhammad ﷺ for his great character, so he is our role model in every beautiful manner.' },
+    ayah: { t: '﴿وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ﴾ [القلم: ٤]', ref: 'Surah al-Qalam · 4', ex: '“And indeed, you are of a great character.” Allah praises our Prophet Muhammad ﷺ for his great character, so he is our role model in every beautiful manner.' },
     h: 'Values we grow in this book',
     center: 'Good character',
     list: [['Mindfulness of Allah', 'Allah always sees me'], ['Honesty', 'I tell the truth, even when I’m scared'], ['Trustworthiness', 'I look after what isn’t mine'], ['Kindness to parents', 'I am good to my mum and dad'],
@@ -65,7 +65,7 @@ window.BOOK_FM_AKHLAQ_EN = {
           'Because children learn more from situations than from words, we have turned each good manner into a story that our heroes live, so that the child can see themselves in it.'] },
       { h: 'The best of you in character', ev: { t: '“The most complete of the believers in faith are those with the best character.”', ref: 'Narrated by at-Tirmidhi (1162) and Abu Dawud (4682); at-Tirmidhi said: hasan sahih' },
         p: ['Good character is not something extra on top of the religion; it is part of the perfection of faith. That is why this book begins with a question: where do we take our manners from? We take them from the Qur’an and the Sunnah, not from celebrities and influencers.'] },
-      { h: 'Our role model ﷺ', ev: { t: '﴿لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ﴾', ref: 'Surah al-Ahzab · 21', ayah: 1 },
+      { h: 'Our role model ﷺ', ev: { t: '﴿لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ﴾ [الأحزاب: ٢١]', ref: 'Surah al-Ahzab · 21', ayah: 1 },
         p: ['“There has certainly been for you in the Messenger of Allah an excellent example.” In every story our heroes learn from the guidance of the Prophet ﷺ: how he gave salam and smiled, how he taught a young boy the manners of eating, and how he urged us to care for the neighbour, the guest and the sick. So the child comes to love their Prophet and follow his example.'] },
       { h: 'Allah sees me', ev: { t: '“Ihsan is that you worship Allah as though you see Him, and if you do not see Him, then indeed He sees you.”', ref: 'Narrated by al-Bukhari (50) and Muslim (8)' },
         p: ['The greatest thing we plant in a child is to have good manners for Allah’s sake, whether people are watching or not; not so that someone praises them, nor to win a medal. Whoever knows that Allah sees them will be honest and trustworthy even when no one else can see.'] },

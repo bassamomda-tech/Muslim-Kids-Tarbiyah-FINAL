@@ -55,7 +55,7 @@ HISN.chapters.mukhtar = {
       body:{ar:'كان الناسُ يأتونَ إلى الشيخِ عمرَ ليُصلحَ بينهم بحكمتِه. الإصلاحُ بين الناسِ من أحبِّ الأعمالِ إلى الله.',en:'People came to Sheikh Omar to reconcile them with his wisdom. Making peace among people is among the deeds most beloved to Allah.'},
       apply:{ar:'أُصلحُ بين صديقيَّ إذا تخاصما.',en:'I make peace between my two friends if they quarrel.'} },
     { icon:'🦁', color:'#6A4E2A', title:{ar:'العزّةُ بالإيمان',en:'Dignity through faith'},
-      body:{ar:'قال عمرُ المختار: «نحن لا نستسلم». المؤمنُ عزيزٌ بإيمانِه، لا يبيعُ دينَه ولا كرامتَه. قال تعالى: ﴿وَأَنْتُمُ الْأَعْلَوْنَ إِنْ كُنْتُمْ مُؤْمِنِينَ﴾.',en:'Omar al-Mukhtar said: "We do not surrender." A believer is dignified by his faith and does not sell his religion or his honor. Allah says: "And you will be superior if you are believers."'},
+      body:{ar:'قال عمرُ المختار: «نحن لا نستسلم». المؤمنُ عزيزٌ بإيمانِه، لا يبيعُ دينَه ولا كرامتَه. قال تعالى: ﴿وَأَنْتُمُ الْأَعْلَوْنَ إِنْ كُنْتُمْ مُؤْمِنِينَ﴾ [آل عمران: ١٣٩].',en:'Omar al-Mukhtar said: "We do not surrender." A believer is dignified by his faith and does not sell his religion or his honor. Allah says: "And you will be superior if you are believers."'},
       apply:{ar:'أتمسّكُ بديني وأخلاقي ولا أتنازلُ عنها.',en:'I hold to my faith and manners and do not give them up.'} },
   ],
 

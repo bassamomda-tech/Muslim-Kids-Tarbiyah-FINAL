@@ -67,7 +67,7 @@ HISN.chapters.ilyas = {
 
   memorize: {
     hadith:{ ar:'«حقُّ اللهِ على العبادِ أن يعبدوه ولا يُشركوا به شيئًا»', en:"\"The right of Allah upon His servants is that they worship Him and associate nothing with Him.\"", ref:{ ar:'[رواه البخاري ٢٨٥٦، ومسلم ٣٠]', en:'[Bukhari 2856 & Muslim 30]' } },
-    ayah: { ar: '﴿ أَتَدْعُونَ بَعْلًا وَتَذَرُونَ أَحْسَنَ الْخَالِقِينَ ﴾', ref:{ ar:'الصافات ١٢٥', en:'As-Saffat 125' } },
+    ayah: { ar: '﴿ أَتَدْعُونَ بَعْلًا وَتَذَرُونَ أَحْسَنَ الْخَالِقِينَ ﴾ [الصافات: ١٢٥]', ref:{ ar:'الصافات ١٢٥', en:'As-Saffat 125' } },
     dua:  { ar: 'اللَّهُ رَبُّنَا وَرَبُّ آبَائِنَا الْأَوَّلِينَ', ref:{ ar:'مِن قولِ إلياس', en:'From the words of Ilyas' } },
     pledge: {
       title: { ar:'عهدُ البطل', en:"The Hero's Pledge" },

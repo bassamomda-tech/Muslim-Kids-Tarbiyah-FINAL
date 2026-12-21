@@ -56,7 +56,7 @@ HS_DATA.push(
     act: [`إذا خفتَ من شيءٍ اليوم (الظلام، اختبار، موقف جديد)، قل في قلبك: «الله معي» ثم افعل ما عليك ⛰️`, `If something scares you today (the dark, a test, something new), say in your heart: "Allah is with me," then do your part ⛰️`],
     q: [`لماذا كان النبيّ ﷺ مطمئنًّا في الغار؟`, `Why was the Prophet ﷺ calm in the cave?`],
     o: [[`لأنه يعلم أنّ الله معهما يحفظهما`, `Because he knew Allah was with them, protecting them`, 1], [`لأنّ الغار كان كبيرًا جدًّا`, `Because the cave was very big`], [`لأنّ المشركين كانوا نائمين`, `Because the idolaters were asleep`]],
-    fb: [`أحسنت! ﴿لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا﴾.`, `Well done! "Do not grieve; indeed Allah is with us."`] },
+    fb: [`أحسنت! ﴿لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا﴾ [التوبة: ٤٠].`, `Well done! "Do not grieve; indeed Allah is with us."`] },
 
   { id: 'plank-dinars', tag: 'iman', icon: '🪵', real: 'told',
     t: [`الخشبة التي عبرت البحر`, `The piece of wood that crossed the sea`],
@@ -158,7 +158,7 @@ HS_DATA.push(
       ['💭', `«يعني: أجمل شيءٍ رأيتِه، أو سمعتِه، أو حتى تخيّلتِه — الجنّة أجمل منه. لا يستطيع أحدٌ أن يرسمها كاملة!»`, `"It means: the most beautiful thing you've seen, heard, or even imagined — Paradise is more beautiful still. No one can draw all of it!"`],
       ['🌷', `فكتبت حفصة تحت لوحتها: «الجنّة أجمل من هذا بكثير… وطريقها: الإيمان والعمل الصالح».`, `So Hafsah wrote under her drawing: "Paradise is far more beautiful than this… and its path is faith and good deeds."`]
     ],
-    m: [`«قال اللهُ: أعددتُ لعبادي الصالحين ما لا عينٌ رأت، ولا أذنٌ سمعت، ولا خطرَ على قلبِ بشر». قال أبو هريرة: فاقرؤوا إن شئتم: ﴿فَلَا تَعْلَمُ نَفْسٌ مَّا أُخْفِيَ لَهُم مِّن قُرَّةِ أَعْيُنٍ﴾.`, `"Allah said: I have prepared for My righteous servants what no eye has seen, no ear has heard, and has never occurred to any human heart." Abu Hurayrah said: Recite if you wish: "No soul knows what has been hidden for them of comfort for eyes."`],
+    m: [`«قال اللهُ: أعددتُ لعبادي الصالحين ما لا عينٌ رأت، ولا أذنٌ سمعت، ولا خطرَ على قلبِ بشر». قال أبو هريرة: فاقرؤوا إن شئتم: ﴿فَلَا تَعْلَمُ نَفْسٌ مَّا أُخْفِيَ لَهُم مِّن قُرَّةِ أَعْيُنٍ﴾ [السجدة: ١٧].`, `"Allah said: I have prepared for My righteous servants what no eye has seen, no ear has heard, and has never occurred to any human heart." Abu Hurayrah said: Recite if you wish: "No soul knows what has been hidden for them of comfort for eyes."`],
     src: [`رواه البخاري (٣٢٤٤) ومسلم (٢٨٢٤) عن أبي هريرة رضي الله عنه · والآية: السجدة ٣٢: ١٧`, `Al-Bukhari (3244) and Muslim (2824), from Abu Hurayrah (RA) · Ayah: As-Sajdah 32:17`],
     learn: [`نعيم الجنّة أعظمُ من كلّ ما نعرفه في الدنيا؛ ما نعرفه منها أسماء، وحقيقتها أجمل بكثير. وهي «لعبادي الصالحين»: لمن آمن وعمل الصالحات.`, `The bliss of Paradise is greater than anything we know in this world; we know some names, but the reality is far more beautiful. And it is "for My righteous servants": those who believe and do good.`],
     act: [`ارسم ما تتخيّله عن الجنّة، واكتب تحته عملًا صالحًا واحدًا ستفعله غدًا 🎨`, `Draw what you imagine of Paradise and write under it one good deed you'll do tomorrow 🎨`],

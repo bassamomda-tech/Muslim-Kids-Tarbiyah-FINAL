@@ -33,7 +33,7 @@ HISN_STORIES.harunrashid = [
        "scene": "globe",
        "character": "🌟",
        "text": {
-        "ar": "لم تبقَ تلك العلومُ في بغدادَ وحدَها، بل انتقلت كتبُ علماءِ المسلمينَ بعدَ ذلك إلى بلادٍ كثيرة، وتعلّمَ منها الناسُ في الشرقِ والغربِ قروناً طويلة.<br><br>وأنت يا بطل تستطيعُ أن تكونَ جزءاً من هذه القصّة: احترمْ معلّمَك كما احترمَ الرشيدُ أبا معاويةَ الضرير، واجعلْ لك مكتبةً صغيرةً في بيتِك، واقرأْ كلَّ يومٍ شيئاً نافعاً. فقد قال اللهُ لنبيِّه ﷺ: <b>﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾</b>.<br><br>فالأمّةُ التي تُكرِمُ العلمَ يُكرِمُها اللهُ بين الأمم.",
+        "ar": "لم تبقَ تلك العلومُ في بغدادَ وحدَها، بل انتقلت كتبُ علماءِ المسلمينَ بعدَ ذلك إلى بلادٍ كثيرة، وتعلّمَ منها الناسُ في الشرقِ والغربِ قروناً طويلة.<br><br>وأنت يا بطل تستطيعُ أن تكونَ جزءاً من هذه القصّة: احترمْ معلّمَك كما احترمَ الرشيدُ أبا معاويةَ الضرير، واجعلْ لك مكتبةً صغيرةً في بيتِك، واقرأْ كلَّ يومٍ شيئاً نافعاً. فقد قال اللهُ لنبيِّه ﷺ: <b>﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾</b> [طه: ١١٤].<br><br>فالأمّةُ التي تُكرِمُ العلمَ يُكرِمُها اللهُ بين الأمم.",
         "en": "That knowledge did not stay in Baghdad alone. The books of Muslim scholars later travelled to many lands, and people in the East and the West learned from them for long centuries.<br><br>And you, young hero, can be part of this story: respect your teacher as ar-Rashid honoured Abu Mu'awiya ad-Darir, make a small library in your home, and read something useful every day. Allah said to His Prophet ﷺ: <b>﴿ And say: My Lord, increase me in knowledge ﴾</b>.<br><br>A nation that honours knowledge, Allah honours among the nations."
        }
       },
@@ -125,7 +125,7 @@ HISN_STORIES.harunrashid = [
        "scene": "spring",
        "character": "💧",
        "text": {
-        "ar": "فكّرْ معي يا بطل: كم مرّةً شربتَ الماءَ اليومَ دونَ أن تشعرَ أنّه نعمةٌ عظيمة؟ وكم نعمةً في جسدِك تعملُ كلَّ لحظةٍ دونَ أن تنتبهَ لها: عيناك وأذناك وقلبُك الذي ينبضُ وأنت نائم!<br><br>قال اللهُ تعالى: <b>﴿ وَإِن تَعُدُّوا نِعْمَتَ اللَّهِ لَا تُحْصُوهَا ﴾</b>. وقال النبيُّ ﷺ: <b>«نِعمتانِ مغبونٌ فيهما كثيرٌ من الناس: الصحّةُ والفراغ»</b>.<br><br>فإذا شربتَ فقلْ: <b>بسمِ الله</b>، وإذا انتهيتَ فقلْ: <b>الحمدُ لله</b>، ولا تُسرِفْ في الماءِ ولو كان كثيراً.",
+        "ar": "فكّرْ معي يا بطل: كم مرّةً شربتَ الماءَ اليومَ دونَ أن تشعرَ أنّه نعمةٌ عظيمة؟ وكم نعمةً في جسدِك تعملُ كلَّ لحظةٍ دونَ أن تنتبهَ لها: عيناك وأذناك وقلبُك الذي ينبضُ وأنت نائم!<br><br>قال اللهُ تعالى: <b>﴿ وَإِن تَعُدُّوا نِعْمَتَ اللَّهِ لَا تُحْصُوهَا ﴾</b> [إبراهيم: ٣٤]. وقال النبيُّ ﷺ: <b>«نِعمتانِ مغبونٌ فيهما كثيرٌ من الناس: الصحّةُ والفراغ»</b>.<br><br>فإذا شربتَ فقلْ: <b>بسمِ الله</b>، وإذا انتهيتَ فقلْ: <b>الحمدُ لله</b>، ولا تُسرِفْ في الماءِ ولو كان كثيراً.",
         "en": "Think with me, young hero: how many times did you drink water today without feeling it was a great blessing? And how many blessings in your body work every moment without you noticing: your eyes, your ears, and your heart that keeps beating while you sleep!<br><br>Allah the Exalted said: <b>﴿ And if you should count the favours of Allah, you could not enumerate them ﴾</b>. And the Prophet ﷺ said: <b>\"Two blessings that many people are cheated of: health and free time.\"</b><br><br>So when you drink, say <b>Bismillah</b>, and when you finish, say <b>Alhamdulillah</b> — and do not waste water, even when there is plenty of it."
        }
       },

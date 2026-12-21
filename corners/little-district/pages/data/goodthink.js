@@ -34,7 +34,7 @@ window.HOUSES.goodthink = {
         body:{ar:'اليَقينُ بِأنَّ اللهَ رَحيمٌ كَريمٌ وأنَّ كُلَّ ما يُقدِّرُهُ فيه الخَيرُ لَنا. هذا أَعلى دَرَجاتِ حُسنِ الظَّنِّ وأَثمَنُها.',
               en:'Certainty that Allah is merciful and generous and that everything He decrees holds good for us. This is the highest and most precious form of thinking well.'} },
       { icon:'💚', color:'#27AE60', title:{ar:'حُسنُ الظَّنِّ بِالمُسلِمين', en:'Thinking well of Muslims'},
-        body:{ar:'حَملُ كَلامِ المُسلِمِ وأَفعالِه على أَحسَنِ مَحمَل ما أَمكَن. امتِثالاً لِقَولِ اللهِ: ﴿لَوْلَا إِذْ سَمِعْتُمُوهُ ظَنَّ الْمُؤْمِنُونَ وَالْمُؤْمِنَاتُ بِأَنْفُسِهِمْ خَيْرًا﴾.',
+        body:{ar:'حَملُ كَلامِ المُسلِمِ وأَفعالِه على أَحسَنِ مَحمَل ما أَمكَن. امتِثالاً لِقَولِ اللهِ: ﴿لَوْلَا إِذْ سَمِعْتُمُوهُ ظَنَّ الْمُؤْمِنُونَ وَالْمُؤْمِنَاتُ بِأَنْفُسِهِمْ خَيْرًا﴾ [النور: ١٢].',
               en:'Interpreting a Muslim\'s words and actions in the best possible way, in obedience to Allah\'s words: "Why, when you heard it, did not the believing men and women think good of themselves?"'} },
       { icon:'🤲', color:'#2980B9', title:{ar:'حُسنُ الظَّنِّ عِندَ الدُّعاء', en:'Thinking well when making du\'a'},
         body:{ar:'الثِّقَةُ بِأنَّ اللهَ يَسمَعُ دُعاءَكَ ويُجيبُه بما يَعلَمُ فيه الخَيرَ لَك. الدُّعاءُ بِقَلبٍ مَليءٍ بِالتَّفاؤُلِ والرَّجاء.',
@@ -179,7 +179,7 @@ window.HOUSES.goodthink = {
           scene: 'desert',
           character: '🌙',
           text: {
-            ar: 'وَصَفَ اللهُ تَعالى تِلكَ اللَّحظَةَ في كِتابِهِ الكَريم فَقالَ: ﴿ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا فَأَنزَلَ اللَّهُ سَكِينَتَهُ عَلَيْهِ وَأَيَّدَهُ بِجُنُودٍ لَّمْ تَرَوْهَا ﴾. ما أَجمَلَ هذه الجُنود! — عَنكَبوتٌ وحَمامَة! يَا لَها مِن قُدرَةٍ إلهيَّة تُذهِلُ العُقول. حُسنُ الظَّنِّ بِاللهِ يُحَرِّكُ جُنودَ السَّماء.',
+            ar: 'وَصَفَ اللهُ تَعالى تِلكَ اللَّحظَةَ في كِتابِهِ الكَريم فَقالَ: ﴿ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا فَأَنزَلَ اللَّهُ سَكِينَتَهُ عَلَيْهِ وَأَيَّدَهُ بِجُنُودٍ لَّمْ تَرَوْهَا ﴾ [التوبة: ٤٠]. ما أَجمَلَ هذه الجُنود! — عَنكَبوتٌ وحَمامَة! يَا لَها مِن قُدرَةٍ إلهيَّة تُذهِلُ العُقول. حُسنُ الظَّنِّ بِاللهِ يُحَرِّكُ جُنودَ السَّماء.',
             en: 'Allah the Most High described that moment in His noble Book saying: "When he said to his companion: Do not grieve — Allah is with us. So Allah sent down His tranquility upon him and supported him with armies you did not see." What beautiful armies! — a spider and a dove! What divine power that astounds minds. Thinking well of Allah mobilizes the armies of heaven.',
           },
         },
@@ -375,7 +375,7 @@ window.HOUSES.goodthink = {
           scene: 'desert',
           character: '🐟',
           text: {
-            ar: 'لَم يَكُن ذلِك الدُّعاءُ مُجَرَّدَ كَلِمات — كانَ إعلاناً مِن القَلبِ: «أنا أُقِرُّ بِذَنبي، وأنا أُحسِنُ الظَّنَّ بِكَ يا رَبّ، وأنا واثِقٌ بِأنَّكَ تَسمَع.» قالَ اللهُ في كِتابِه: ﴿ فَلَوْلَا أَنَّهُ كَانَ مِنَ الْمُسَبِّحِينَ لَلَبِثَ فِي بَطْنِهِ إِلَىٰ يَوْمِ يُبْعَثُونَ ﴾. ذلِك الذِّكرُ وحُسنُ الظَّنِّ كانا هُما المِفتاحَ الَّذي فَتَحَ بابَ السَّماء.',
+            ar: 'لَم يَكُن ذلِك الدُّعاءُ مُجَرَّدَ كَلِمات — كانَ إعلاناً مِن القَلبِ: «أنا أُقِرُّ بِذَنبي، وأنا أُحسِنُ الظَّنَّ بِكَ يا رَبّ، وأنا واثِقٌ بِأنَّكَ تَسمَع.» قالَ اللهُ في كِتابِه: ﴿ فَلَوْلَا أَنَّهُ كَانَ مِنَ الْمُسَبِّحِينَ لَلَبِثَ فِي بَطْنِهِ إِلَىٰ يَوْمِ يُبْعَثُونَ ﴾ [الصافات: ١٤٣–١٤٤]. ذلِك الذِّكرُ وحُسنُ الظَّنِّ كانا هُما المِفتاحَ الَّذي فَتَحَ بابَ السَّماء.',
             en: 'That prayer was not mere words — it was a declaration from the heart: "I acknowledge my wrong, and I think well of You O Lord, and I am certain You hear." Allah said in His Book: "Had he not been among those who exalt Allah, he would have remained in its belly until the Day of Resurrection." That glorification and good thinking of Allah were the key that opened the gates of heaven.',
           },
         },
@@ -657,7 +657,7 @@ window.HOUSES.goodthink = {
             items: [
               { q:{ar:'ما الآيَةُ الَّتي تَأمُرُنا بِحُسنِ الظَّنِّ بِالمُؤمِنين؟', en:'Which verse commands us to think well of believers?'},
                 opts:[
-                  { t:{ar:'﴿لَوْلَا إِذْ سَمِعْتُمُوهُ ظَنَّ الْمُؤْمِنُونَ وَالْمُؤْمِنَاتُ بِأَنفُسِهِمْ خَيْرًا﴾', en:'"Why did the believers not think well of each other?"'}, c:true },
+                  { t:{ar:'﴿لَوْلَا إِذْ سَمِعْتُمُوهُ ظَنَّ الْمُؤْمِنُونَ وَالْمُؤْمِنَاتُ بِأَنفُسِهِمْ خَيْرًا﴾ [النور: ١٢]', en:'"Why did the believers not think well of each other?"'}, c:true },
                   { t:{ar:'﴿إنَّ اللهَ مَعَ الصّابِرين﴾', en:'"Indeed Allah is with the patient"'}, c:false },
                   { t:{ar:'﴿وَاللهُ يَعلَمُ وأنتُم لا تَعلَمون﴾', en:'"Allah knows and you do not know"'}, c:false },
                 ] },
@@ -825,7 +825,7 @@ window.HOUSES.goodthink = {
     { icon:'💬', title:{ar:'حينَ تَسمَعُ شَيئاً سيِّئاً عَن أَحَد: «اِلتَمِس عُذراً»',en:'When you hear something bad about someone: "Find an excuse"'},
       body:{ar:'قَبلَ أن تَحكُمَ على أَحَدٍ اسأَل نَفسَك: «ما العُذرُ المُحتَمَلُ لِهذا؟»',en:'Before judging anyone, ask yourself: "What is the possible excuse for this?"'} },
     { icon:'🌈', title:{ar:'حينَ تَضيقُ بِمُشكِلَة قُل: «سَيَجعَلُ اللهُ لَها مَخرَجاً»',en:'When a problem overwhelms you, say: "Allah will make a way out"'},
-      body:{ar:'تَذَكَّر وَعدَ اللهِ: ﴿وَمَن يَتَّقِ اللهَ يَجعَل لَهُ مَخرَجاً﴾ — هذا حُسنُ ظَنٍّ بِالوَعدِ الإلهيّ.',en:'Remember Allah\'s promise: "Whoever fears Allah, He will make a way out for them" — this is good thinking of the divine promise.'} },
+      body:{ar:'تَذَكَّر وَعدَ اللهِ: ﴿وَمَن يَتَّقِ اللهَ يَجعَل لَهُ مَخرَجاً﴾ [الطلاق: ٢] — هذا حُسنُ ظَنٍّ بِالوَعدِ الإلهيّ.',en:'Remember Allah\'s promise: "Whoever fears Allah, He will make a way out for them" — this is good thinking of the divine promise.'} },
     { icon:'🕊️', title:{ar:'اِقرَأ كُلَّ يَومٍ قِصَّةً عَن حُسنِ ظَنِّ صَحابيّ',en:'Read every day a story of a Companion who thought well'},
       body:{ar:'قِصَصُ الصَّحابَةِ مَليئَةٌ بِأَمثِلَةِ حُسنِ الظَّنّ — اِقرَأها وتَأثَّر بِها.',en:'The Companions\' stories are full of examples of good thinking — read them and be moved.'} },
     { icon:'💎', title:{ar:'حينَ تَدعو: «ادعُ وأنتَ مُوقِنٌ بِالإِجابَة»',en:'When you make du\'a: "Pray while certain of being answered"'},

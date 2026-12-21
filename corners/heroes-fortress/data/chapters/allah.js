@@ -14,7 +14,7 @@ HISN.chapters.allah = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'اسمُ <b>«الله»</b> لا يُسمّى به أحدٌ غيرُه أبداً! وكلُّ الأسماءِ الحسنى تُضافُ إليه، فنقول: «الرحمنُ» من أسماءِ الله، ولا نقول: «اللهُ» من أسماءِ الرحمن. قال تعالى: <b>﴿إِنَّنِي أَنَا اللَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدْنِي﴾</b>.',
+      ar: 'اسمُ <b>«الله»</b> لا يُسمّى به أحدٌ غيرُه أبداً! وكلُّ الأسماءِ الحسنى تُضافُ إليه، فنقول: «الرحمنُ» من أسماءِ الله، ولا نقول: «اللهُ» من أسماءِ الرحمن. قال تعالى: <b>﴿إِنَّنِي أَنَا اللَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدْنِي﴾</b> [طه: ١٤].',
       en: 'No one else is ever named <b>"Allah"</b>! All the Beautiful Names are linked to it, so we say: "Ar-Rahman is one of Allah’s names", but never "Allah is one of Ar-Rahman’s names". He said: <b>"Indeed, I am Allah; there is no god but Me, so worship Me."</b>',
     },
     who: {

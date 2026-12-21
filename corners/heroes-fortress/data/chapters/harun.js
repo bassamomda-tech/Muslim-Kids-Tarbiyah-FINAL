@@ -30,7 +30,7 @@ HISN.chapters.harun = {
   },
 
   story: [
-    { scene:'ascend', text:{ ar:'حين كلّمَ اللهُ موسى عند الطُّورِ وأمره أن يذهبَ إلى فرعون، عرفَ موسى أنّ المهمّةَ صعبة. فدعا ربَّه دعاءً جميلاً: <b>﴿ وَاجْعَل لِّي وَزِيرًا مِّنْ أَهْلِي ۝ هَارُونَ أَخِي ﴾</b>، وقال: «هو أفصحُ مِنّي لساناً». فاستجابَ اللهُ وجعلَ هارونَ نبيّاً يُعينُ أخاه.',
+    { scene:'ascend', text:{ ar:'حين كلّمَ اللهُ موسى عند الطُّورِ وأمره أن يذهبَ إلى فرعون، عرفَ موسى أنّ المهمّةَ صعبة. فدعا ربَّه دعاءً جميلاً: <b>﴿ وَاجْعَل لِّي وَزِيرًا مِّنْ أَهْلِي ۝ هَارُونَ أَخِي ﴾</b> [طه: ٢٩–٣٠]، وقال: «هو أفصحُ مِنّي لساناً». فاستجابَ اللهُ وجعلَ هارونَ نبيّاً يُعينُ أخاه.',
       en:'When Allah spoke to Musa at Mount Tur and commanded him to go to Pharaoh, Musa knew the task was hard. So he made a beautiful prayer to his Lord: <b>"And appoint for me a helper from my family — Harun, my brother,"</b> and said: "He is more eloquent than me." Allah answered and made Harun a prophet to support his brother.' } },
     { scene:'throne', text:{ ar:'ذهبَ موسى وهارونُ معاً إلى فرعونَ المتكبِّر. وقفا أمامه بِشجاعةٍ ولُطف، يدعوانِه لِعبادةِ اللهِ وإطلاقِ بني إسرائيل. كان هارونُ يُسانِدُ أخاه ويُكمِلُ كلامَه، فكانا فريقاً قويّاً، لأنّ <b>التعاونَ يُضاعِفُ القوّة</b>.',
       en:'Musa and Harun went together to the arrogant Pharaoh. They stood before him with courage and gentleness, calling him to worship Allah and to free the Children of Israel. Harun supported his brother and completed his words — they were a strong team, because <b>working together multiplies strength</b>.' },

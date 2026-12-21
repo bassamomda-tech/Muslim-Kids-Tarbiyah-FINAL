@@ -14,7 +14,7 @@ HISN.chapters.thabit = {
   knowledge:{
     didYouKnow:{ ar:'قال أنسٌ رضي الله عنه بعدَ أن بشّرَ النبيُّ ﷺ ثابتاً بالجنّة: «فكنّا نراه يمشي بين أظهُرِنا رجلٌ من أهلِ الجنّة» — رواه مسلم (١١٩).',
       en:'After the Prophet ﷺ gave Thabit glad tidings of Paradise, Anas said: "We used to see him walking among us — a man of the people of Paradise." — reported by Muslim.' },
-    who:{ ar:'هو <b>ثابتُ بنُ قيسِ بنِ شمّاس</b> الأنصاريُّ الخزرجيُّ، من أهلِ المدينة. كان <b>خطيبَ الأنصار</b>، ويُقالُ له <b>خطيبُ رسولِ الله ﷺ</b>، لأنّه كان يتكلّمُ ويُجيبُ الوفودَ عن النبيِّ ﷺ بفصاحةٍ وقوّة. وكان <b>جَهيرَ الصوت</b> بطبعِه، فلمّا نزلَ قولُه تعالى ﴿لَا تَرْفَعُوا أَصْوَاتَكُمْ فَوْقَ صَوْتِ النَّبِيِّ﴾ خافَ خوفاً شديداً وجلسَ في بيتِه يبكي، يظنُّ أنّ عملَه قد ضاع! فبشّره النبيُّ ﷺ قائلاً: <b>«بل هو من أهلِ الجنّة»</b>. ومدحه النبيُّ ﷺ فقال: «نِعمَ الرجلُ ثابتُ بنُ قيس»، واستُشهِدَ يومَ <b>اليمامة</b> سنةَ ١٢هـ رضي الله عنه.',
+    who:{ ar:'هو <b>ثابتُ بنُ قيسِ بنِ شمّاس</b> الأنصاريُّ الخزرجيُّ، من أهلِ المدينة. كان <b>خطيبَ الأنصار</b>، ويُقالُ له <b>خطيبُ رسولِ الله ﷺ</b>، لأنّه كان يتكلّمُ ويُجيبُ الوفودَ عن النبيِّ ﷺ بفصاحةٍ وقوّة. وكان <b>جَهيرَ الصوت</b> بطبعِه، فلمّا نزلَ قولُه تعالى ﴿لَا تَرْفَعُوا أَصْوَاتَكُمْ فَوْقَ صَوْتِ النَّبِيِّ﴾ [الحجرات: ٢] خافَ خوفاً شديداً وجلسَ في بيتِه يبكي، يظنُّ أنّ عملَه قد ضاع! فبشّره النبيُّ ﷺ قائلاً: <b>«بل هو من أهلِ الجنّة»</b>. ومدحه النبيُّ ﷺ فقال: «نِعمَ الرجلُ ثابتُ بنُ قيس»، واستُشهِدَ يومَ <b>اليمامة</b> سنةَ ١٢هـ رضي الله عنه.',
       en:'He is <b>Thabit ibn Qays ibn Shammas</b> of the Ansar, from the Khazraj tribe of Madinah. He was <b>the orator of the Ansar</b>, and was called <b>the orator of the Messenger of Allah ﷺ</b>, because he spoke and answered the visiting delegations on the Prophet’s ﷺ behalf with eloquence and strength. He naturally had a <b>loud voice</b>, so when Allah revealed: "Do not raise your voices above the voice of the Prophet," he was terrified and sat in his house weeping, thinking his deeds had been lost! The Prophet ﷺ gave him glad tidings: <b>"Rather, he is of the people of Paradise."</b> The Prophet ﷺ praised him: "What an excellent man Thabit ibn Qays is!" He was martyred on the day of <b>al-Yamama</b> in 12 AH.' },
     facts:[
       { ar:'خطيبُ الأنصارِ وخطيبُ رسولِ الله ﷺ.', en:'The orator of the Ansar and of the Messenger of Allah ﷺ.' },
@@ -36,7 +36,7 @@ HISN.chapters.thabit = {
   story:[
     { title:{ ar:'بل هو من أهلِ الجنّة', en:'Rather, He Is of the People of Paradise' },
       pages:[
-        { scene:'madinah', text:{ ar:'كان <b>ثابتُ بنُ قيس</b> خطيبَ الأنصارِ وصوتُه عالٍ بطبعِه. فلمّا نزلتْ آيةُ ﴿لَا تَرْفَعُوا أَصْوَاتَكُمْ فَوْقَ صَوْتِ النَّبِيِّ﴾ جلسَ في بيتِه حزيناً يظنُّ أنّ عملَه ضاع. فافتقده النبيُّ ﷺ وسألَ عنه، ثمّ أرسلَ إليه: <b>«إنّك لستَ من أهلِ النار، ولكنْ من أهلِ الجنّة»</b>.',
+        { scene:'madinah', text:{ ar:'كان <b>ثابتُ بنُ قيس</b> خطيبَ الأنصارِ وصوتُه عالٍ بطبعِه. فلمّا نزلتْ آيةُ ﴿لَا تَرْفَعُوا أَصْوَاتَكُمْ فَوْقَ صَوْتِ النَّبِيِّ﴾ [الحجرات: ٢] جلسَ في بيتِه حزيناً يظنُّ أنّ عملَه ضاع. فافتقده النبيُّ ﷺ وسألَ عنه، ثمّ أرسلَ إليه: <b>«إنّك لستَ من أهلِ النار، ولكنْ من أهلِ الجنّة»</b>.',
           en:'<b>Thabit ibn Qays</b> was the Ansar’s orator, and his voice was naturally loud. When the verse "Do not raise your voices above the voice of the Prophet" was revealed, he sat sadly at home, thinking his deeds were lost. The Prophet ﷺ missed him, asked about him, then sent him word: <b>"You are not of the people of the Fire — rather, of the people of Paradise."</b>' } } ] }
   ],
 

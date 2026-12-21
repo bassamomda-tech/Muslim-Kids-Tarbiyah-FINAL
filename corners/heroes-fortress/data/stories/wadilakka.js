@@ -472,7 +472,7 @@ HISN_STORIES.wadilakka = [
     "scene": "pen",
     "character": "📚",
     "text": {
-     "ar": "وبقيتِ الأندلسُ قروناً منارةً للعلم، خرجَ منها علماءُ في التفسيرِ والحديثِ والطبِّ والفلك. لكنّها ضاعتْ في النهايةِ حين <b>تفرّقَ المسلمونَ</b> وتنازعوا، حتى سقطتْ غرناطةُ سنةَ ٨٩٧هـ. واللهُ يقول: <b>﴿وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ رِيحُكُمْ﴾</b>.<br><br>فالدرسُ لنا: النصرُ يأتي بالإيمانِ والعدلِ والوحدة، ويضيعُ بالتفرّقِ والظلم. فكنْ في بيتِك وفصلِك صانعَ <b>محبّةٍ واتّفاق</b>، وابنِ بعلمِك شيئاً نافعاً يبقى بعدَك.",
+     "ar": "وبقيتِ الأندلسُ قروناً منارةً للعلم، خرجَ منها علماءُ في التفسيرِ والحديثِ والطبِّ والفلك. لكنّها ضاعتْ في النهايةِ حين <b>تفرّقَ المسلمونَ</b> وتنازعوا، حتى سقطتْ غرناطةُ سنةَ ٨٩٧هـ. واللهُ يقول: <b>﴿وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ رِيحُكُمْ﴾</b> [الأنفال: ٤٦].<br><br>فالدرسُ لنا: النصرُ يأتي بالإيمانِ والعدلِ والوحدة، ويضيعُ بالتفرّقِ والظلم. فكنْ في بيتِك وفصلِك صانعَ <b>محبّةٍ واتّفاق</b>، وابنِ بعلمِك شيئاً نافعاً يبقى بعدَك.",
      "en": "Al-Andalus remained a beacon of learning for centuries, producing scholars of Qur'anic commentary, hadith, medicine and astronomy. But in the end it was lost when <b>the Muslims became divided</b> and quarreled, until Granada fell in 897 AH. Allah says: <b>﴿\"And do not dispute with one another, or you will lose heart and your strength will depart\"﴾</b>.<br><br>So the lesson for us: victory comes through faith, justice and unity, and is lost through division and injustice. Be a maker of <b>love and agreement</b> in your home and your class, and with your knowledge build something useful that lasts after you."
     }
    }

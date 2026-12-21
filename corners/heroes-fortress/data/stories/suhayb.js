@@ -210,7 +210,7 @@ HISN_STORIES.suhayb = [
     "scene": "madinah",
     "character": "🍲",
     "text": {
-     "ar": "في <b>المدينةِ المنوّرة</b> باركَ اللهُ لصهيبٍ في تجارتِه مرّةً أخرى، بعدَ أن تركَ مالَه كلَّه في مكّة. فلم يجمعْ مالَه ليُخزّنَه، بل جعلَ بيتَه مفتوحاً: يدخلُه الضيفُ فيأكل، ويأتيه الفقيرُ فيشبع، ويمرُّ به المسافرُ فيجدُ طعاماً وترحيباً.<br><br>وكان المسلمونَ يقرؤونَ في القرآنِ صفةَ الأبرار: ﴿وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا﴾، فكان صهيبٌ يحبُّ أن يكونَ منهم. لكنّ كثرةَ إطعامِه لفتت نظرَ أميرِ المؤمنين، فدارَ بينهما حوارٌ لطيف.",
+     "ar": "في <b>المدينةِ المنوّرة</b> باركَ اللهُ لصهيبٍ في تجارتِه مرّةً أخرى، بعدَ أن تركَ مالَه كلَّه في مكّة. فلم يجمعْ مالَه ليُخزّنَه، بل جعلَ بيتَه مفتوحاً: يدخلُه الضيفُ فيأكل، ويأتيه الفقيرُ فيشبع، ويمرُّ به المسافرُ فيجدُ طعاماً وترحيباً.<br><br>وكان المسلمونَ يقرؤونَ في القرآنِ صفةَ الأبرار: ﴿وَيُطْعِمُونَ الطَّعَامَ عَلَىٰ حُبِّهِ مِسْكِينًا وَيَتِيمًا وَأَسِيرًا﴾ [الإنسان: ٨]، فكان صهيبٌ يحبُّ أن يكونَ منهم. لكنّ كثرةَ إطعامِه لفتت نظرَ أميرِ المؤمنين، فدارَ بينهما حوارٌ لطيف.",
      "en": "In <b>Madinah</b>, Allah blessed Suhayb's trade once again, after he had left all his wealth in Makkah. He did not gather his money to store it; instead he kept his house open: a guest would enter and eat, a poor person would come and be filled, and a traveller would pass by and find food and a warm welcome.<br><br>The Muslims read in the Quran the description of the righteous: ﴿And they give food, despite their love for it, to the poor, the orphan and the captive﴾, and Suhayb loved to be among them. But his abundant feeding caught the attention of the Commander of the Believers, and a gentle conversation took place between them."
     }
    },
@@ -463,7 +463,7 @@ HISN_STORIES.suhayb = [
     "scene": "sprout",
     "character": "🌱",
     "text": {
-     "ar": "والشكرُ ليس كلمةً فقط، بل عملٌ أيضاً: أن تحمدَ اللهَ بلسانِك، وأن تستعملَ نعمَه في طاعتِه. وقد وعدَ اللهُ الشاكرينَ بالزيادة فقال: ﴿لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ﴾. والصبرُ أيضاً ليس سكوتاً فقط، بل أن تحبسَ لسانَك عن الشكوى ويدَك عن الغضب، وأن تظنَّ بربِّك خيراً.<br><br>جرّبْ اليوم يا بطل: اكتبْ في ورقةٍ ثلاثَ نعمٍ تشكرُ اللهَ عليها، وشيئاً واحداً صعباً تصبرُ عليه. ستجدُ أنّ قلبَك صارَ مثلَ قلبِ صهيب: راضياً في كلِّ حال، لأنّ أمرَ المؤمنِ كلَّه خير.",
+     "ar": "والشكرُ ليس كلمةً فقط، بل عملٌ أيضاً: أن تحمدَ اللهَ بلسانِك، وأن تستعملَ نعمَه في طاعتِه. وقد وعدَ اللهُ الشاكرينَ بالزيادة فقال: ﴿لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ﴾ [إبراهيم: ٧]. والصبرُ أيضاً ليس سكوتاً فقط، بل أن تحبسَ لسانَك عن الشكوى ويدَك عن الغضب، وأن تظنَّ بربِّك خيراً.<br><br>جرّبْ اليوم يا بطل: اكتبْ في ورقةٍ ثلاثَ نعمٍ تشكرُ اللهَ عليها، وشيئاً واحداً صعباً تصبرُ عليه. ستجدُ أنّ قلبَك صارَ مثلَ قلبِ صهيب: راضياً في كلِّ حال، لأنّ أمرَ المؤمنِ كلَّه خير.",
      "en": "Gratitude is not only a word but also an action: to praise Allah with your tongue and to use His blessings in obeying Him. Allah promised the grateful an increase: ﴿If you are grateful, I will surely increase you﴾. And patience is not just being silent; it means holding your tongue from complaining and your hand from anger, and thinking well of your Lord.<br><br>Try it today, hero: write on a piece of paper three blessings you thank Allah for, and one hard thing you are being patient with. You will find your heart becoming like Suhayb's — content in every situation, because the believer's whole affair is good."
     }
    }

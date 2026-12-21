@@ -8,7 +8,7 @@ HISN_STORIES.hudhayfa = [
        "scene": "madinah",
        "character": "⛏️",
        "text": {
-        "ar": "في السنةِ الخامسةِ للهجرة، اجتمعت قبائلُ كثيرةٌ من العربِ مع قريش، وجاؤوا بجيشٍ ضخمٍ يريدونَ القضاءَ على المسلمينَ في المدينة. فحفرَ المسلمونَ <b>خندقاً</b> عميقاً حولَ الجهةِ المكشوفةِ من المدينة، يعملونَ بأيديهم في البردِ والجوع، والنبيُّ ﷺ يحفرُ معهم ويحملُ الترابَ بنفسِه.<br><br>ووصلَ الأحزابُ فوجدوا الخندقَ أمامَهم، فنزلوا حولَه وحاصروا المدينةَ أيّاماً طويلة. قال اللهُ يصفُ تلك الأيّام: <b>﴿ وَإِذْ زَاغَتِ الْأَبْصَارُ وَبَلَغَتِ الْقُلُوبُ الْحَنَاجِرَ ﴾</b>.",
+        "ar": "في السنةِ الخامسةِ للهجرة، اجتمعت قبائلُ كثيرةٌ من العربِ مع قريش، وجاؤوا بجيشٍ ضخمٍ يريدونَ القضاءَ على المسلمينَ في المدينة. فحفرَ المسلمونَ <b>خندقاً</b> عميقاً حولَ الجهةِ المكشوفةِ من المدينة، يعملونَ بأيديهم في البردِ والجوع، والنبيُّ ﷺ يحفرُ معهم ويحملُ الترابَ بنفسِه.<br><br>ووصلَ الأحزابُ فوجدوا الخندقَ أمامَهم، فنزلوا حولَه وحاصروا المدينةَ أيّاماً طويلة. قال اللهُ يصفُ تلك الأيّام: <b>﴿ وَإِذْ زَاغَتِ الْأَبْصَارُ وَبَلَغَتِ الْقُلُوبُ الْحَنَاجِرَ ﴾</b> [الأحزاب: ١٠].",
         "en": "In the fifth year after the Hijra, many Arab tribes gathered with Quraysh and came with a huge army intending to finish off the Muslims in Madinah. The Muslims dug a deep <b>trench</b> along the exposed side of the city, working with their hands in cold and hunger, while the Prophet ﷺ dug alongside them and carried earth himself.<br><br>The Confederates arrived and found the trench in front of them, so they camped around it and besieged Madinah for many days. Allah describes those days: <b>﴿ And when eyes shifted in fear, and hearts reached the throats ﴾</b>."
        }
       },
@@ -71,7 +71,7 @@ HISN_STORIES.hudhayfa = [
        "scene": "sprout",
        "character": "💚",
        "text": {
-        "ar": "ويروي <b>البخاريُّ</b> هذه القصّة، ويقولُ عروةُ بنُ الزبيرِ بعدَها: فواللهِ ما زالت في حذيفةَ <b>بقيّةُ خيرٍ</b> حتى لقيَ الله. أي إنّ أثرَ ذلك العفوِ بقيَ في قلبِه طوالَ حياتِه، فصار قلبُه أنقى وأرحم.<br><br>قال اللهُ تعالى: <b>﴿ وَلْيَعْفُوا وَلْيَصْفَحُوا ۗ أَلَا تُحِبُّونَ أَنْ يَغْفِرَ اللَّهُ لَكُمْ ﴾</b>. فمَن عفا عن الناسِ عفا اللهُ عنه.<br><br>فإذا كسرَ أخوك لعبتَك دونَ قصد، أو أخطأَ صديقُك في حقِّك وهو لا يريد، فتذكّرْ حذيفة: قلْ له «سامحتُك»، فالعفوُ عند الخطأِ <b>قوّةٌ لا ضعف</b>.",
+        "ar": "ويروي <b>البخاريُّ</b> هذه القصّة، ويقولُ عروةُ بنُ الزبيرِ بعدَها: فواللهِ ما زالت في حذيفةَ <b>بقيّةُ خيرٍ</b> حتى لقيَ الله. أي إنّ أثرَ ذلك العفوِ بقيَ في قلبِه طوالَ حياتِه، فصار قلبُه أنقى وأرحم.<br><br>قال اللهُ تعالى: <b>﴿ وَلْيَعْفُوا وَلْيَصْفَحُوا ۗ أَلَا تُحِبُّونَ أَنْ يَغْفِرَ اللَّهُ لَكُمْ ﴾</b> [النور: ٢٢]. فمَن عفا عن الناسِ عفا اللهُ عنه.<br><br>فإذا كسرَ أخوك لعبتَك دونَ قصد، أو أخطأَ صديقُك في حقِّك وهو لا يريد، فتذكّرْ حذيفة: قلْ له «سامحتُك»، فالعفوُ عند الخطأِ <b>قوّةٌ لا ضعف</b>.",
         "en": "<b>Al-Bukhari</b> narrates this story, and Urwa ibn az-Zubayr says after it: By Allah, there remained in Hudhayfa <b>a lasting goodness</b> until he met Allah. That is, the effect of that pardon stayed in his heart all his life, making it purer and more merciful.<br><br>Allah the Exalted said: <b>﴿ And let them pardon and overlook. Would you not like that Allah should forgive you? ﴾</b> Whoever pardons people, Allah pardons him.<br><br>So if your brother breaks your toy by accident, or your friend wrongs you without meaning to, remember Hudhayfa: tell him \"I forgive you\" — pardon in the face of a mistake is <b>strength, not weakness</b>."
        }
       },

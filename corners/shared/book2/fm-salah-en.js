@@ -32,7 +32,7 @@ window.BOOK_FM_EN = {
   },
 
   values: {
-    ayah: { t: '﴿وَأَقِمِ الصَّلَاةَ لِذِكْرِي﴾', ref: 'Surah Ta-Ha · 14', ex: 'Allah commands us to pray so we remember Him and stay connected to Him. Prayer is the path to remembering Allah and to a restful heart.' },
+    ayah: { t: '﴿وَأَقِمِ الصَّلَاةَ لِذِكْرِي﴾ [طه: ١٤]', ref: 'Surah Ta-Ha · 14', ex: 'Allah commands us to pray so we remember Him and stay connected to Him. Prayer is the path to remembering Allah and to a restful heart.' },
     h: 'Values we grow in this book',
     center: 'Prayer',
     list: [['Sincerity', 'I pray for Allah alone'], ['Love', 'I pray out of love, not only fear'], ['Purity', 'A clean body and heart'], ['Khushū‘', 'My heart is present with Allah'],
@@ -63,9 +63,9 @@ window.BOOK_FM_EN = {
         p: ['Because prayer is the pillar of the religion, teaching it with care and love is one of the greatest gifts parents can give their children. The Prophet ﷺ guided us to instruct our children to pray when they are seven years old (Abu Dawud, graded good by al-Albani). These are the years of teaching, of building love and of forming the habit.'] },
       { h: 'The pillar of the religion', ev: { t: '“The head of the matter is Islam, its pillar is prayer, and the peak of its summit is striving in Allah’s path.”', ref: 'Narrated by at-Tirmidhi (authentic)' },
         p: ['Just as a tent cannot stand without its pole, the religion cannot stand without prayer. So in this book we build in the child a calm certainty: prayer is not a heavy duty, but the home that protects them and brings them close to their Lord.'] },
-      { h: 'The soul of prayer: khushū‘', ev: { t: '﴿قَدْ أَفْلَحَ الْمُؤْمِنُونَ ۝ الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ﴾', ref: 'Surah al-Mu’minun · 1–2', ayah: 1 },
+      { h: 'The soul of prayer: khushū‘', ev: { t: '﴿قَدْ أَفْلَحَ الْمُؤْمِنُونَ ۝ الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ﴾ [المؤمنون: ١–٢]', ref: 'Surah al-Mu’minun · 1–2', ayah: 1 },
         p: ['In these verses Allah describes the successful believers as those who are humble and focused in their prayer. We don’t stop at teaching the movements, because prayer is a heart before it is a body. We teach the child the meaning of what they say in al-Fatihah, in rukū’ and in sujud, bring khushū‘ close through examples from their own life, and then through stories of righteous people who tasted the sweetness of prayer.'] },
-      { h: 'Prayer shapes character', ev: { t: '﴿إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنكَرِ﴾', ref: 'Surah al-‘Ankabut · 45', ayah: 1 },
+      { h: 'Prayer shapes character', ev: { t: '﴿إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنكَرِ﴾ [العنكبوت: ٤٥]', ref: 'Surah al-‘Ankabut · 45', ayah: 1 },
         p: ['Allah tells us that prayer keeps a person away from shameful and wrong deeds. True prayer shows at home, at school and in the street: in honesty, trustworthiness and kindness. So in our stories the child sees how prayer changes our heroes from the inside, so that they put right their mistakes and treat the people around them well.'] },
       { h: 'Role models we love', p: ['The book ends with stories of the Prophet ﷺ standing in prayer at night until his feet swelled, out of thankfulness to Allah, and with moments from ‘Umar al-Faruq and ‘Abbad ibn Bishr, may Allah be pleased with them, and from righteous people of later generations such as ‘Urwah ibn az-Zubayr, Sa‘id ibn al-Musayyab and Hatim al-Asamm, may Allah have mercy on them.',
           'They are told to our young heroes by their parents and grandparents, so the example reaches the child’s heart in a language they understand. We ask Allah to make our children among those who establish the prayer, and to make it the coolness of their eyes.'] }

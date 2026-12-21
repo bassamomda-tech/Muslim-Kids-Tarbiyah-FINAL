@@ -30,7 +30,7 @@ HISN_STORIES.ibrahim = [
       { scene:'night', character:'🌙',
         text:{ ar:'ثُمَّ طَلَعَ <b>القَمَرُ</b> — بازِغاً كَوَجهِ عَروسٍ مِن خَلفِ حِجاب. نورُهُ فِضِّيٌّ ناعِمٌ يَسكُبُ على الرِّمالِ هُدوءاً عَجيباً. كانَ أَجمَلَ مِن الكَوكَبِ وأَكبَرَ وأَعظَم!<br><br>' +
                'قالَ إبراهيم: <b>﴿ هَذَا رَبِّي ﴾</b> — هذا أَكبَرُ وأَبقى! لَكِنَّ السّاعاتِ مَرَّت... والقَمَرُ الَّذي مَلَأَ السَّماءَ بَدَأَ يَتَراجَعُ — شَيئاً فَشَيئاً — حتى ابتَلَعَهُ الأُفُقُ الشَّرقيُّ كَأنَّ يَداً خَفيَّةً سَحَبَتهُ!<br><br>' +
-               'قالَ إبراهيمُ وقَد ازدادَ يَقيناً: <b>﴿ لَئِنْ لَمْ يَهْدِنِي رَبِّي لَأَكُونَنَّ مِنَ الْقَوْمِ الضَّالِّينَ ﴾</b> — يا رَبِّ اهدِني إليكَ أَنت! أَنا أَبحَثُ عَنكَ بِصِدق — فَدُلَّني عليك!',
+               'قالَ إبراهيمُ وقَد ازدادَ يَقيناً: <b>﴿ لَئِنْ لَمْ يَهْدِنِي رَبِّي لَأَكُونَنَّ مِنَ الْقَوْمِ الضَّالِّينَ ﴾</b> [الأنعام: ٧٧] — يا رَبِّ اهدِني إليكَ أَنت! أَنا أَبحَثُ عَنكَ بِصِدق — فَدُلَّني عليك!',
                en:'Then the <b>moon</b> rose — emerging like a bride\'s face from behind a veil. Its silver light poured a wondrous calm over the sands. It was more beautiful, larger, and more magnificent than the planet!<br><br>' +
                'Ibrahim said: <b>﴿ "This is my Lord" ﴾</b> — this is greater and more lasting! But the hours passed... and the moon that had filled the sky began to retreat — little by little — until the eastern horizon swallowed it as if an invisible hand pulled it away!<br><br>' +
                'Ibrahim said with growing certainty: <b>﴿ "If my Lord does not guide me, I will surely be among the lost people" ﴾</b> — O my Lord, guide me to You! I search for You sincerely — so lead me to You!' } },
@@ -47,7 +47,7 @@ HISN_STORIES.ibrahim = [
           ] } },
       { scene:'desert', character:'✨',
         text:{ ar:'وَقَفَ إبراهيمُ أَمامَ قَومِهِ كَالجَبَلِ الرّاسِخ، والسَّماءُ فَوقَهُ شاهِدَةٌ على رِحلَتِهِ العَظيمَةِ في البَحثِ عن الحَقّ. ثُمَّ أَطلَقَ كَلِماتٍ هَزَّت الأَرضَ تَحتَ أَقدامِهِم:<br><br>' +
-               '<b>﴿ إِنِّي وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ ﴾</b><br><br>' +
+               '<b>﴿ إِنِّي وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ ﴾</b> [الأنعام: ٧٩]<br><br>' +
                'يا لَهُ مِن إِعلانٍ شُجاع! في مُجتَمَعٍ كامِلٍ يَعبُدُ الأَصنامَ والكَواكِبَ والمُلوك — يَقِفُ شابٌّ وَحيدٌ ويَقول: كُلُّكُم على باطِل! إلَهي لَيسَ حَجَراً ولا كَوكَباً ولا شَمساً — إلَهي هو الَّذي <b>خَلَقَ</b> هذا كُلَّهُ!',
                en:'Ibrahim stood before his people like an anchored mountain, the sky above him a witness to his great journey in seeking truth. Then he released words that shook the earth beneath their feet:<br><br>' +
                '<b>﴿ "I have turned my face toward the One who created the heavens and earth, inclining toward truth, and I am not of those who associate others with Him" ﴾</b><br><br>' +
@@ -116,9 +116,9 @@ HISN_STORIES.ibrahim = [
                'Then he raised the axe high — and brought it crashing down on the idols blow after blow! Stone heads flew like dust, hands and legs shattered, debris scattered everywhere. He struck the large and the small — until only the <b>largest idol</b> remained standing alone amid the ruins!<br><br>' +
                'Ibrahim hung the axe around the neck of the largest idol — and left. A clever plan awaiting the people\'s return!' } },
       { scene:'desert', character:'😡',
-        text:{ ar:'عادَ القَومُ مِن عيدِهِم ووَجَدوا آلِهَتَهُم حُطاماً مُتَناثِراً على الأَرض! صَرَخوا بِغَضَبٍ شَديد: <b>﴿ مَن فَعَلَ هَذَا بِآلِهَتِنَا إِنَّهُ لَمِنَ الظَّالِمِينَ ﴾</b><br><br>' +
+        text:{ ar:'عادَ القَومُ مِن عيدِهِم ووَجَدوا آلِهَتَهُم حُطاماً مُتَناثِراً على الأَرض! صَرَخوا بِغَضَبٍ شَديد: <b>﴿ مَن فَعَلَ هَذَا بِآلِهَتِنَا إِنَّهُ لَمِنَ الظَّالِمِينَ ﴾</b> [الأنبياء: ٥٩]<br><br>' +
                'جاؤوا بِإبراهيمَ وسَأَلوه: <b>«أَأَنتَ فَعَلتَ هذا بِآلِهَتِنا يا إبراهيم؟»</b> فَنَظَرَ إليهِم بِهُدوءٍ وأَشارَ إلى الصَّنَمِ الأَكبَرِ الَّذي في عُنُقِهِ الفَأس: <b>﴿ بَلْ فَعَلَهُ كَبِيرُهُمْ هَذَا فَاسْأَلُوهُمْ إِن كَانُوا يَنطِقُونَ ﴾</b><br><br>' +
-               'صَمَتوا! رَجَعوا إلى أَنفُسِهِم لَحظَةً — <b>﴿ إِنَّكُمْ أَنتُمُ الظَّالِمُونَ ﴾</b> — أَدرَكوا أنَّ أَصنامَهُم عاجِزَةٌ حتى عن حِمايَةِ نَفسِها! لَكِنَّ الكِبرَ أَعماهُم.',
+               'صَمَتوا! رَجَعوا إلى أَنفُسِهِم لَحظَةً — <b>﴿ إِنَّكُمْ أَنتُمُ الظَّالِمُونَ ﴾</b> [الأنبياء: ٦٤] — أَدرَكوا أنَّ أَصنامَهُم عاجِزَةٌ حتى عن حِمايَةِ نَفسِها! لَكِنَّ الكِبرَ أَعماهُم.',
                en:'The people returned from their festival and found their gods in scattered ruins on the ground! They screamed in fierce rage: <b>﴿ "Who did this to our gods? He is truly among the wrongdoers!" ﴾</b><br><br>' +
                'They brought Ibrahim and asked: <b>"Did you do this to our gods, O Ibrahim?"</b> He looked at them calmly and pointed to the largest idol with the axe around its neck: <b>﴿ "Rather, this largest one did it — so ask them, if they can speak!" ﴾</b><br><br>' +
                'They fell silent! They turned to themselves for a moment — <b>﴿ "You yourselves are the wrongdoers" ﴾</b> — they realized their idols were powerless to even protect themselves! But arrogance blinded them.' },
@@ -129,7 +129,7 @@ HISN_STORIES.ibrahim = [
             { t:{ar:'لأنَّهُ تَعِبَ مِن الضَّرب.',en:'Because he got tired of striking.'},c:false,exp:{ar:'لا — كانَت خُطَّةً ذَكيَّةً مَدروسَةً لِإِقامَةِ الدَّليلِ على بُطلانِ عِبادَةِ الأَصنام!',en:'No — it was a carefully planned strategy to prove the falsehood of idol worship!'} },
           ] } },
       { scene:'desert', character:'🔥',
-        text:{ ar:'غَلَبَهُم إبراهيمُ بِالحُجَّة — فَلَجَؤوا إلى القُوَّةِ الغاشِمَة: <b>﴿ قَالُوا حَرِّقُوهُ وَانصُرُوا آلِهَتَكُمْ إِن كُنتُمْ فَاعِلِينَ ﴾</b><br><br>' +
+        text:{ ar:'غَلَبَهُم إبراهيمُ بِالحُجَّة — فَلَجَؤوا إلى القُوَّةِ الغاشِمَة: <b>﴿ قَالُوا حَرِّقُوهُ وَانصُرُوا آلِهَتَكُمْ إِن كُنتُمْ فَاعِلِينَ ﴾</b> [الأنبياء: ٦٨]<br><br>' +
                'جَمَعوا الحَطَبَ مِن كُلِّ مَكانٍ أَيّاماً وأَسابيع — حتى كانَت المَرأَةُ تَنذِرُ إن عُوفِيَت لَتَحمِلَنَّ حَطَباً لِنارِ إبراهيم! أَشعَلوا ناراً لَم تَرَ الأَرضُ مِثلَها — يُروى أنَّ الطَّيرَ كانَ يَمُرُّ مِن فَوقِها فَيَحتَرِقُ مِن شِدَّةِ لَهيبِها!<br><br>' +
                'لَم يَستَطيعوا الاقتِرابَ مِنها — فَصَنَعوا مِنجَنيقاً عَظيماً وقَيَّدوا إبراهيمَ ووَضَعوهُ فيه. اللَّحظَةُ الحاسِمَة: إنسانٌ وَحيدٌ مُقَيَّدٌ أَمامَ أَعظَمِ نارٍ صَنَعَها البَشَر!',
                en:'Ibrahim defeated them with proof — so they resorted to brute force: <b>﴿ "Burn him and support your gods, if you will act!" ﴾</b><br><br>' +
@@ -139,7 +139,7 @@ HISN_STORIES.ibrahim = [
         text:{ ar:'وفي تِلكَ اللَّحظَةِ الَّتي يَقِفُ فيها المَوتُ أَمامَ العَينَين — حينَ تَنقَطِعُ كُلُّ الأَسبابِ وتَتَلاشى كُلُّ الحِيَل — ماذا قالَ إبراهيم؟<br><br>' +
                'جاءَهُ جِبريلُ عليهِ السَّلامُ وقالَ: «أَلَكَ حاجَة؟» فَقالَ إبراهيمُ كَلِمَةً خالِدَة: <b>«أَمّا إليكَ فَلا. أَمّا إلى اللهِ فَحَسبيَ اللهُ ونِعمَ الوَكيل!»</b><br><br>' +
                'حتى في لَحظَةِ المَوت — لَم يَطلُب مِن مَخلوقٍ شَيئاً! لَم يَتَوَسَّل لِمَلَك! بل فَوَّضَ أَمرَهُ لِلَّهِ وَحدَه! هذا هو التَّوَكُّلُ الحَقيقيُّ: أن تَكونَ واثِقاً أنَّ اللهَ كافيكَ حتى لو كانَ حَولَكَ نارُ الدُّنيا كُلِّها!<br><br>' +
-               'فَأَصدَرَ اللهُ أَمراً لا مَثيلَ لَهُ في التّاريخ: <b>﴿ قُلْنَا يَا نَارُ كُونِي بَرْدًا وَسَلَامًا عَلَىٰ إِبْرَاهِيمَ ﴾</b>',
+               'فَأَصدَرَ اللهُ أَمراً لا مَثيلَ لَهُ في التّاريخ: <b>﴿ قُلْنَا يَا نَارُ كُونِي بَرْدًا وَسَلَامًا عَلَىٰ إِبْرَاهِيمَ ﴾</b> [الأنبياء: ٦٩]',
                en:'In that moment when death stands before the eyes — when all means are cut off and all devices vanish — what did Ibrahim say?<br><br>' +
                'Jibril ﷺ came and said: "Do you have a need?" Ibrahim spoke an immortal word: <b>"As for you — no. As for Allah — Allah is sufficient for me, the best Disposer of affairs!"</b><br><br>' +
                'Even at the moment of death — he asked nothing of any creature! He did not plead to an angel! He entrusted his affair to Allah alone! This is true reliance: being certain Allah is enough for you even if all the world\'s fire surrounds you!<br><br>' +
@@ -199,7 +199,7 @@ HISN_STORIES.ibrahim = [
                en:'In Nimrod\'s sprawling palace — where golden pillars gleamed and guards stood in rows like trees — the king sat on his high throne believing himself a god! Nimrod was the first king to rule the entire earth — power had intoxicated him until he claimed lordship.<br><br>' +
                'Ibrahim came to his palace without fear or hesitation — an unarmed man before the mightiest king of his era! But Ibrahim carried an undefeatable weapon: proof and evidence. He entered the palace with a light in his eyes brighter than the gold of the walls.' } },
       { scene:'madinah', character:'🧔',
-        text:{ ar:'بَدَأَت المُناظَرَةُ التّاريخيَّة. قالَ إبراهيمُ بِصَوتٍ هادِئٍ واثِق: <b>﴿ رَبِّيَ الَّذِي يُحْيِي وَيُمِيتُ ﴾</b> — إلَهي هو الَّذي يَخلُقُ الحَياةَ ويَأخُذُها!<br><br>' +
+        text:{ ar:'بَدَأَت المُناظَرَةُ التّاريخيَّة. قالَ إبراهيمُ بِصَوتٍ هادِئٍ واثِق: <b>﴿ رَبِّيَ الَّذِي يُحْيِي وَيُمِيتُ ﴾</b> [البقرة: ٢٥٨] — إلَهي هو الَّذي يَخلُقُ الحَياةَ ويَأخُذُها!<br><br>' +
                'فَتَكَبَّرَ النُّمرودُ وقالَ: <b>﴿ أَنَا أُحْيِي وَأُمِيتُ ﴾</b> — ثُمَّ أَمَرَ بِسَجينَين: أَطلَقَ واحِداً وقَتَلَ الآخَر! وقال: أَرَأَيت؟ أَنا أَحيَيتُ هذا وأَمَتُّ ذاك!<br><br>' +
                'كانَت حُجَّةً واهِيَةً سَخيفَة — الإِطلاقُ لَيسَ إِحياءً والقَتلُ ظُلمٌ لا قُدرَة. لَكِنَّ إبراهيمَ لَم يُضِع وَقتَهُ في تَفنيدِها — بل انتَقَلَ إلى حُجَّةٍ ساحِقَةٍ لا مَفَرَّ مِنها!',
                en:'The historic debate began. Ibrahim said in a calm, confident voice: <b>﴿ "My Lord is the One who gives life and causes death" ﴾</b> — my God creates life and takes it!<br><br>' +
@@ -213,7 +213,7 @@ HISN_STORIES.ibrahim = [
           ] } },
       { scene:'desert', character:'☀️',
         text:{ ar:'نَظَرَ إبراهيمُ إلى النُّمرودِ بِعَينَينِ هادِئَتَينِ كالبَحرِ وقالَ كَلِمَةً واحِدَةً أَسقَطَت كُلَّ ادِّعاءاتِه:<br><br>' +
-               '<b>﴿ فَإِنَّ اللَّهَ يَأْتِي بِالشَّمْسِ مِنَ الْمَشْرِقِ فَأْتِ بِهَا مِنَ الْمَغْرِبِ ﴾</b><br><br>' +
+               '<b>﴿ فَإِنَّ اللَّهَ يَأْتِي بِالشَّمْسِ مِنَ الْمَشْرِقِ فَأْتِ بِهَا مِنَ الْمَغْرِبِ ﴾</b> [البقرة: ٢٥٨]<br><br>' +
                'إن كُنتَ إلَهاً حَقّاً — فَغَيِّر مَسارَ الشَّمسِ الآن! اجعَلها تَطلُعُ مِن الغَرب! أَوقِفها في مَكانِها! حَرِّكها كَيفَ تَشاء!<br><br>' +
                'سَقَطَ القِناع! النُّمرودُ بِكُلِّ جُيوشِهِ وذَهَبِهِ وقُصورِهِ لا يَستَطيعُ تَحريكَ ذَرَّةٍ في الكَون! <b>﴿ فَبُهِتَ الَّذِي كَفَرَ ﴾</b> — صُعِقَ! تَجَمَّدَ! لَم يَجِد كَلِمَةً واحِدَةً يَرُدُّ بِها!',
                en:'Ibrahim looked at Nimrod with eyes calm as the sea and spoke one sentence that toppled all his claims:<br><br>' +
@@ -232,7 +232,7 @@ HISN_STORIES.ibrahim = [
       { q:{ar:'ماذا قالَ إبراهيمُ لِلنُّمرود؟', en:'What did Ibrahim say to Nimrod?'},
         opts:[
           { t:{ar:'«أَنا أَقوى مِنك»', en:'"I am stronger than you"'}, c:false },
-          { t:{ar:'﴿ رَبِّيَ الَّذِي يُحيي ويُميت ﴾', en:'﴿ "My Lord is the One who gives life and causes death" ﴾'}, c:true },
+          { t:{ar:'﴿ رَبِّيَ الَّذِي يُحيي ويُميت ﴾ [البقرة: ٢٥٨]', en:'﴿ "My Lord is the One who gives life and causes death" ﴾'}, c:true },
           { t:{ar:'«اترُكني وشَأني»', en:'"Leave me alone"'}, c:false },
         ] },
       { q:{ar:'ما الحُجَّةُ الَّتي أَسكَتَت النُّمرود؟', en:'What proof silenced Nimrod?'},
@@ -271,12 +271,12 @@ HISN_STORIES.ibrahim = [
     pages:[
       { scene:'garden', character:'🧔',
         text:{ ar:'إبراهيمُ عليهِ السَّلامُ كانَ مُؤمِناً بِيَقين — لَم يَشُكَّ في اللهِ لَحظَةً واحِدَة. لَكِنَّ قَلبَهُ الكَبيرَ كانَ يَتوقُ إلى شَيءٍ أَعمَق: أن يَرى بِعَينَيهِ كَيفَ يُعيدُ اللهُ الحَياةَ إلى المَيِّت! لَيسَ شَكّاً — بل شَوقاً لِلمَعرِفَة!<br><br>' +
-               'فَتَوَجَّهَ إلى رَبِّهِ بِدُعاءٍ فيهِ أَدَبٌ بالِغٌ وشَوقٌ عَميق: <b>﴿ رَبِّ أَرِنِي كَيْفَ تُحْيِي الْمَوْتَىٰ ﴾</b> — يا رَبِّ أُريدُ أن أَرى! ليسَ لأنّي أَشُكُّ فيكَ — بل لأنَّني أُحِبُّ أن أَعرِفَكَ أَكثَر!',
+               'فَتَوَجَّهَ إلى رَبِّهِ بِدُعاءٍ فيهِ أَدَبٌ بالِغٌ وشَوقٌ عَميق: <b>﴿ رَبِّ أَرِنِي كَيْفَ تُحْيِي الْمَوْتَىٰ ﴾</b> [البقرة: ٢٦٠] — يا رَبِّ أُريدُ أن أَرى! ليسَ لأنّي أَشُكُّ فيكَ — بل لأنَّني أُحِبُّ أن أَعرِفَكَ أَكثَر!',
                en:'Ibrahim ﷺ was a believer with absolute certainty — he never doubted Allah for a single moment. But his great heart yearned for something deeper: to see with his own eyes how Allah restores life to the dead! Not out of doubt — but out of longing for knowledge!<br><br>' +
                'He turned to his Lord with a du\'a of profound etiquette and deep yearning: <b>﴿ "My Lord, show me how You give life to the dead" ﴾</b> — O my Lord, I want to see! Not because I doubt You — but because I love to know You more!' } },
       { scene:'garden', character:'💛',
         text:{ ar:'سَأَلَهُ اللهُ سُؤالاً يَكشِفُ ما في قَلبِه: <b>﴿ أَوَلَمْ تُؤْمِن ﴾</b> — أَلَم تُؤمِن يا إبراهيم؟<br><br>' +
-               'فَأَجابَ بِكَلِمَةٍ جَمَعَت بَينَ الإيمانِ والشَّوق: <b>﴿ بَلَىٰ وَلَٰكِن لِّيَطْمَئِنَّ قَلْبِي ﴾</b> — نَعَم أُؤمِنُ بِكُلِّ ذَرَّةٍ فيّ! لَكِنَّني أُريدُ أن يَطمَئِنَّ قَلبي بِالمُشاهَدَة — كَما يَطمَئِنُّ العاشِقُ حينَ يَرى مَن يُحِبّ!<br><br>' +
+               'فَأَجابَ بِكَلِمَةٍ جَمَعَت بَينَ الإيمانِ والشَّوق: <b>﴿ بَلَىٰ وَلَٰكِن لِّيَطْمَئِنَّ قَلْبِي ﴾</b> [البقرة: ٢٦٠] — نَعَم أُؤمِنُ بِكُلِّ ذَرَّةٍ فيّ! لَكِنَّني أُريدُ أن يَطمَئِنَّ قَلبي بِالمُشاهَدَة — كَما يَطمَئِنُّ العاشِقُ حينَ يَرى مَن يُحِبّ!<br><br>' +
                'قالَ العُلَماء: إيمانُ إبراهيمَ لَم يَكُن فيهِ نَقص — لَكِنَّهُ أَرادَ أن يَنتَقِلَ مِن عِلمِ اليَقينِ إلى عَينِ اليَقين. الفَرقُ كالفَرقِ بَينَ أن تَسمَعَ عن البَحرِ وأن تَراهُ بِعَينِك!',
                en:'Allah asked a question revealing what was in his heart: <b>﴿ "Have you not believed?" ﴾</b> — Have you not believed, O Ibrahim?<br><br>' +
                'He answered with a word that united faith and longing: <b>﴿ "Yes, but so that my heart may be reassured" ﴾</b> — Yes, I believe with every atom in me! But I want my heart to be reassured through witnessing — as a lover is reassured when seeing the beloved!<br><br>' +
@@ -288,17 +288,17 @@ HISN_STORIES.ibrahim = [
             { t:{ar:'لأنَّ شَخصاً طَلَبَ مِنهُ ذلِك.',en:'Because someone asked him to.'},c:false,exp:{ar:'لا — كانَ سُؤالاً شَخصيّاً بَينَهُ وبَينَ رَبِّه نابِعاً مِن شَوقِ قَلبِه!',en:'No — it was a personal question between him and his Lord, born from his heart\'s longing!'} },
           ] } },
       { scene:'garden', character:'🐦',
-        text:{ ar:'أَمَرَهُ اللهُ بِخُطُواتٍ دَقيقَة: <b>﴿ فَخُذْ أَرْبَعَةً مِّنَ الطَّيْرِ فَصُرْهُنَّ إِلَيْكَ ﴾</b> — خُذ أَربَعَةَ طُيورٍ مُختَلِفَةِ الأَلوانِ والأَشكال. اذبَحها واخلِط لُحومَها وريشَها وعِظامَها حتى لا يُمكِنَ التَّمييزُ بَينَها!<br><br>' +
-               '<b>﴿ ثُمَّ اجْعَلْ عَلَىٰ كُلِّ جَبَلٍ مِّنْهُنَّ جُزْءًا ﴾</b> — وَزِّع أَجزاءَها المَخلوطَةَ على جِبالٍ مُتَفَرِّقَة!<br><br>' +
+        text:{ ar:'أَمَرَهُ اللهُ بِخُطُواتٍ دَقيقَة: <b>﴿ فَخُذْ أَرْبَعَةً مِّنَ الطَّيْرِ فَصُرْهُنَّ إِلَيْكَ ﴾</b> [البقرة: ٢٦٠] — خُذ أَربَعَةَ طُيورٍ مُختَلِفَةِ الأَلوانِ والأَشكال. اذبَحها واخلِط لُحومَها وريشَها وعِظامَها حتى لا يُمكِنَ التَّمييزُ بَينَها!<br><br>' +
+               '<b>﴿ ثُمَّ اجْعَلْ عَلَىٰ كُلِّ جَبَلٍ مِّنْهُنَّ جُزْءًا ﴾</b> [البقرة: ٢٦٠] — وَزِّع أَجزاءَها المَخلوطَةَ على جِبالٍ مُتَفَرِّقَة!<br><br>' +
                'فَفَعَلَ إبراهيمُ ما أُمِرَ — ذَبَحَ الطُّيورَ وقَطَّعَها وخَلَطَ كُلَّ شَيءٍ ووَضَعَ على كُلِّ جَبَلٍ جُزءاً. ثُمَّ وَقَفَ يَنتَظِرُ بِقَلبٍ يَدُقُّ كالطَّبلِ — ما الَّذي سَيَحدُثُ الآن؟',
                en:'Allah commanded precise steps: <b>﴿ "Take four birds and draw them to you" ﴾</b> — take four birds of different colors and shapes. Slaughter them and mix their flesh, feathers, and bones until they are indistinguishable!<br><br>' +
                '<b>﴿ "Then place on each mountain a portion of them" ﴾</b> — distribute their mixed parts on separate mountains!<br><br>' +
                'Ibrahim did as commanded — he slaughtered the birds, cut them up, mixed everything, and placed a portion on each mountain. Then he stood waiting with a heart drumming like thunder — what would happen now?' } },
       { scene:'garden', character:'✨',
-        text:{ ar:'<b>﴿ ثُمَّ ادْعُهُنَّ يَأْتِينَكَ سَعْيًا ﴾</b> — نادِهِنَّ يا إبراهيم!<br><br>' +
+        text:{ ar:'<b>﴿ ثُمَّ ادْعُهُنَّ يَأْتِينَكَ سَعْيًا ﴾</b> [البقرة: ٢٦٠] — نادِهِنَّ يا إبراهيم!<br><br>' +
                'فَنادى إبراهيم — وإذا بِالمُعجِزَةِ تَتَجَلّى أَمامَ عَينَيه! بَدَأَت الأَجزاءُ المُبَعثَرَةُ على الجِبالِ تَتَحَرَّك — اللَّحمُ يَطيرُ نَحوَ عِظامِهِ والرّيشُ يَعودُ إلى مَكانِهِ والرّوحُ تَدُبُّ في الأَجساد! كُلُّ طائِرٍ تَجَمَّعَ مِن جَديد — مِن أَجزاءٍ مُتَفَرِّقَةٍ على جِبالٍ شَتّى — وعادَ حَيّاً كَما كان!<br><br>' +
                'جاءَت الطُّيورُ الأَربَعَةُ تَسعى إلى إبراهيمَ — لا تَطيرُ بل تَمشي بِخُطُواتٍ ثابِتَة — كَأنَّها تَقول: <b>نَحنُ هُنا! حَيَّةٌ بِإِذنِ اللهِ الَّذي يُحيي ويُميت!</b><br><br>' +
-               'خَتَمَ اللهُ الآيَةَ: <b>﴿ وَاعْلَمْ أَنَّ اللَّهَ عَزِيزٌ حَكِيمٌ ﴾</b>',
+               'خَتَمَ اللهُ الآيَةَ: <b>﴿ وَاعْلَمْ أَنَّ اللَّهَ عَزِيزٌ حَكِيمٌ ﴾</b> [البقرة: ٢٦٠]',
                en:'<b>﴿ "Then call them — they will come to you in haste" ﴾</b> — Call them, O Ibrahim!<br><br>' +
                'Ibrahim called — and the miracle unfolded before his eyes! The scattered parts on the mountains began to move — flesh flying toward its bones, feathers returning to their place, life flowing into the bodies! Each bird reassembled — from parts scattered across distant mountains — and came back alive as before!<br><br>' +
                'The four birds came hastening to Ibrahim — not flying but walking with firm steps — as if saying: <b>We are here! Alive by the permission of Allah who gives life and causes death!</b><br><br>' +
@@ -372,7 +372,7 @@ HISN_STORIES.ibrahim = [
           ] } },
       { scene:'desert', character:'🏃‍♀️',
         text:{ ar:'ولَمّا أَخفاهُ جَبَلٌ عَنهُما، وَقَفَ إبراهيمُ واستَقبَلَ البَيتَ ورَفَعَ يَدَيهِ إلى السَّماءِ بِدُعاءٍ مِن أَعظَمِ أَدعيَةِ القُرآن — والدُّموعُ تَسيلُ على خَدَّيه:<br><br>' +
-               '<b>﴿ رَّبَّنَا إِنِّي أَسْكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ عِندَ بَيْتِكَ الْمُحَرَّمِ رَبَّنَا لِيُقِيمُوا الصَّلَاةَ فَاجْعَلْ أَفْئِدَةً مِّنَ النَّاسِ تَهْوِي إِلَيْهِمْ وَارْزُقْهُم مِّنَ الثَّمَرَاتِ لَعَلَّهُمْ يَشْكُرُونَ ﴾</b><br><br>' +
+               '<b>﴿ رَّبَّنَا إِنِّي أَسْكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ عِندَ بَيْتِكَ الْمُحَرَّمِ رَبَّنَا لِيُقِيمُوا الصَّلَاةَ فَاجْعَلْ أَفْئِدَةً مِّنَ النَّاسِ تَهْوِي إِلَيْهِمْ وَارْزُقْهُم مِّنَ الثَّمَرَاتِ لَعَلَّهُمْ يَشْكُرُونَ ﴾</b> [إبراهيم: ٣٧]<br><br>' +
                'تَأَمَّل أَدَبَ الدُّعاء: لَم يَقُل «أَسكَنتُهُم في صَحراءَ مُخيفَة» — بل قالَ «عِندَ بَيتِكَ المُحَرَّم» — رَبَطَ المَكانَ بِاللهِ لا بِالخَوف! وسَبَبُ الإسكانِ: لِيُقيموا الصَّلاة — غايَةٌ شَريفَة!',
                en:'When a mountain hid him from them, Ibrahim stood facing the Sacred House, raised his hands to the sky with one of the Quran\'s greatest du\'as — tears streaming down his cheeks:<br><br>' +
                '<b>﴿ "Our Lord, I have settled some of my offspring in a valley without cultivation, near Your Sacred House — our Lord, so they may establish prayer. So make the hearts of people incline toward them and provide them with fruits that they may be grateful" ﴾</b><br><br>' +
@@ -442,14 +442,14 @@ HISN_STORIES.ibrahim = [
                'Ibrahim woke drenched in sweat. The greatest trial in human history: to slaughter the piece of your heart with your own hand — by Allah\'s command!' } },
       { scene:'desert', character:'🏡',
         text:{ ar:'لَم يَتَرَدَّد إبراهيمُ لَحظَةً واحِدَة. لَكِنَّهُ فَعَلَ شَيئاً يُعَلِّمُنا أَرقى أَنواعِ التَّربيَة: لَم يَأخُذِ ابنَهُ غَدراً ولَم يُخفِ عنهُ الحَقيقَة — بل جَلَسَ أَمامَهُ وأَخبَرَهُ بِكُلِّ صِدقٍ وشَفافيَّة:<br><br>' +
-               '<b>﴿ يَا بُنَيَّ إِنِّي أَرَىٰ فِي الْمَنَامِ أَنِّي أَذْبَحُكَ فَانظُرْ مَاذَا تَرَىٰ ﴾</b><br><br>' +
+               '<b>﴿ يَا بُنَيَّ إِنِّي أَرَىٰ فِي الْمَنَامِ أَنِّي أَذْبَحُكَ فَانظُرْ مَاذَا تَرَىٰ ﴾</b> [الصافات: ١٠٢]<br><br>' +
                '«يا بُنَيّ» — كَلِمَةُ حَنانٍ وتَصغيرٍ تَذوبُ لَها القُلوب! «فَانظُر ماذا تَرى» — يَستَشيرُهُ ولا يُجبِرُه! ليسَ لأنَّ لَهُ خِياراً في أَمرِ اللهِ — بل لِيَكونَ إسماعيلُ شَريكاً في الطّاعَةِ لا ضَحيَّةً مُكرَهَة!',
                en:'Ibrahim did not hesitate for a single moment. But he did something that teaches us the noblest kind of parenting: he did not take his son by deception nor hide the truth — he sat before him and told him with complete honesty and transparency:<br><br>' +
                '<b>﴿ "O my son, I see in a dream that I am sacrificing you — so look, what do you think?" ﴾</b><br><br>' +
                '"O my son" — a word of tenderness and endearment that melts hearts! "So look, what do you think" — he consults him, does not force him! Not because there was a choice in Allah\'s command — but so Ismail would be a partner in obedience, not a coerced victim!' } },
       { scene:'desert', character:'🌟',
         text:{ ar:'ورَدَّ إسماعيلُ بِكَلامٍ يَجعَلُ الجِبالَ تَبكي مِن عَظَمَتِه — طِفلٌ يَافِعٌ يَنظُرُ إلى أَبيهِ بِعَينَينِ مُضيئَتَينِ ويَقول:<br><br>' +
-               '<b>﴿ يَا أَبَتِ افْعَلْ مَا تُؤْمَرُ سَتَجِدُنِي إِن شَاءَ اللَّهُ مِنَ الصَّابِرِينَ ﴾</b><br><br>' +
+               '<b>﴿ يَا أَبَتِ افْعَلْ مَا تُؤْمَرُ سَتَجِدُنِي إِن شَاءَ اللَّهُ مِنَ الصَّابِرِينَ ﴾</b> [الصافات: ١٠٢]<br><br>' +
                '«يا أَبَتِ» — حَنانٌ يُقابِلُ حَناناً! «افعَل ما تُؤمَر» — لَم يَقُل «ما تُريد» بل «ما تُؤمَر» — يَعلَمُ أنَّهُ أَمرُ الله! «سَتَجِدُني إن شاءَ اللهُ مِن الصّابِرين» — واثِقٌ لَكِنَّهُ يَستَعينُ بِالله — لأنَّ الصَّبرَ لا يَكونُ إلّا بِتَوفيقِ الله!<br><br>' +
                'أَيُّ أَبٍ وأَيُّ ابن! أَبٌ يُطيعُ اللهَ بِقَلبٍ كَسير وابنٌ يُسَلِّمُ نَفسَهُ لِلَّهِ بِقَلبٍ ثابِت!',
                en:'And Ismail responded with words that make mountains weep from their grandeur — a young boy looks at his father with luminous eyes and says:<br><br>' +
@@ -463,15 +463,15 @@ HISN_STORIES.ibrahim = [
             { t:{ar:'لأنَّهُ كانَ خائِفاً.',en:'Because he was afraid.'},c:false,exp:{ar:'لا — كانَ شُجاعاً لَكِنَّهُ يَعلَمُ أنَّ كُلَّ شَيءٍ بِمَشيئَةِ الله!',en:'No — he was courageous but knew everything is by Allah\'s will!'} },
           ] } },
       { scene:'desert', character:'🔪',
-        text:{ ar:'<b>﴿ فَلَمَّا أَسْلَمَا وَتَلَّهُ لِلْجَبِينِ ﴾</b> — استَسلَما لِلَّهِ مَعاً! وَضَعَ إبراهيمُ ابنَهُ على جَبينِهِ — وَجهُهُ نَحوَ الأَرضِ لِئَلّا يَرى عَينَيهِ فَيَضعُف. أَمسَكَ السِّكّينَ بِيَدٍ تَرتَجِف مِن الأَلَمِ لا مِن الشَّكّ — ومَرَّرَها...<br><br>' +
+        text:{ ar:'<b>﴿ فَلَمَّا أَسْلَمَا وَتَلَّهُ لِلْجَبِينِ ﴾</b> [الصافات: ١٠٣] — استَسلَما لِلَّهِ مَعاً! وَضَعَ إبراهيمُ ابنَهُ على جَبينِهِ — وَجهُهُ نَحوَ الأَرضِ لِئَلّا يَرى عَينَيهِ فَيَضعُف. أَمسَكَ السِّكّينَ بِيَدٍ تَرتَجِف مِن الأَلَمِ لا مِن الشَّكّ — ومَرَّرَها...<br><br>' +
                'لَكِنَّ السِّكّينَ <b>لَم تَقطَع!</b> كَما لَم تُحرِقِ النّارُ — لَم تَقطَعِ السِّكّين! لأنَّ الأَشياءَ لا تَعمَلُ بِذاتِها بل بِأَمرِ الله!<br><br>' +
-               '<b>﴿ وَنَادَيْنَاهُ أَن يَا إِبْرَاهِيمُ * قَدْ صَدَّقْتَ الرُّؤْيَا ﴾</b> — كَفى يا إبراهيم! لَقَد نَجَحتَ في الامتِحان! ما أَرادَ اللهُ ذَبحَ إسماعيل — بل أَرادَ أن يَرى صِدقَ الاستِسلامِ الكامِلِ مِن الأَبِ والابن!',
+               '<b>﴿ وَنَادَيْنَاهُ أَن يَا إِبْرَاهِيمُ * قَدْ صَدَّقْتَ الرُّؤْيَا ﴾</b> [الصافات: ١٠٤–١٠٥] — كَفى يا إبراهيم! لَقَد نَجَحتَ في الامتِحان! ما أَرادَ اللهُ ذَبحَ إسماعيل — بل أَرادَ أن يَرى صِدقَ الاستِسلامِ الكامِلِ مِن الأَبِ والابن!',
                en:'<b>﴿ "When they had both submitted and he laid him on his forehead" ﴾</b> — they both surrendered to Allah together! Ibrahim placed his son on his forehead — face toward the ground so he wouldn\'t see his eyes and weaken. He held the knife with a hand trembling from pain not doubt — and drew it...<br><br>' +
                'But the knife <b>did not cut!</b> Just as fire did not burn — the knife did not cut! Because things do not work by themselves but by Allah\'s command!<br><br>' +
                '<b>﴿ "And We called out to him: O Ibrahim! You have fulfilled the vision" ﴾</b> — Enough, O Ibrahim! You have passed the test! Allah did not want Ismail slaughtered — He wanted to see the sincerity of complete surrender from father and son!' } },
       { scene:'garden', character:'🐑',
-        text:{ ar:'<b>﴿ وَفَدَيْنَاهُ بِذِبْحٍ عَظِيمٍ ﴾</b> — أَنزَلَ اللهُ كَبشاً عَظيماً مِن السَّماءِ فِداءً لِإسماعيل! وهذا هو أَصلُ الأُضحِيَةِ الَّتي يَذبَحُها المُسلِمونَ في عيدِ الأَضحى كُلَّ عام — تَخليداً لِتَضحيَةِ إبراهيمَ وإسماعيل.<br><br>' +
-               'ثُمَّ خَتَمَ اللهُ بِثَناءٍ عَظيم: <b>﴿ إِنَّ هَذَا لَهُوَ الْبَلَاءُ الْمُبِينُ ﴾</b> — هذا هو الامتِحانُ الحَقيقيّ! لَيسَ امتِحاناً في المالِ ولا الجاهِ — بل في أَغلى ما يَملِكُ الإنسان: فِلذَةِ كَبِدِه!<br><br>' +
+        text:{ ar:'<b>﴿ وَفَدَيْنَاهُ بِذِبْحٍ عَظِيمٍ ﴾</b> [الصافات: ١٠٧] — أَنزَلَ اللهُ كَبشاً عَظيماً مِن السَّماءِ فِداءً لِإسماعيل! وهذا هو أَصلُ الأُضحِيَةِ الَّتي يَذبَحُها المُسلِمونَ في عيدِ الأَضحى كُلَّ عام — تَخليداً لِتَضحيَةِ إبراهيمَ وإسماعيل.<br><br>' +
+               'ثُمَّ خَتَمَ اللهُ بِثَناءٍ عَظيم: <b>﴿ إِنَّ هَذَا لَهُوَ الْبَلَاءُ الْمُبِينُ ﴾</b> [الصافات: ١٠٦] — هذا هو الامتِحانُ الحَقيقيّ! لَيسَ امتِحاناً في المالِ ولا الجاهِ — بل في أَغلى ما يَملِكُ الإنسان: فِلذَةِ كَبِدِه!<br><br>' +
                '<b>«فَلَمّا أَسلَما»</b> — كَلِمَةُ «أَسلَما» هي جَوهَرُ الإسلام: الاستِسلامُ الكامِلُ لِلَّهِ بِلا تَرَدُّدٍ ولا شَرط!',
                en:'<b>﴿ "And We ransomed him with a great sacrifice" ﴾</b> — Allah sent down a magnificent ram from the sky as ransom for Ismail! This is the origin of the sacrifice Muslims offer every Eid al-Adha — immortalizing Ibrahim and Ismail\'s sacrifice.<br><br>' +
                'Then Allah concluded with magnificent praise: <b>﴿ "Indeed, this was the clear trial" ﴾</b> — this was the real test! Not a test of wealth or status — but of the dearest thing a person possesses: the piece of his heart!<br><br>' +
@@ -542,7 +542,7 @@ HISN_STORIES.ibrahim = [
                'And more beautiful than the building itself — the du\'a that accompanied every stone!' } },
       { scene:'mosque', character:'🤲',
         text:{ ar:'في كُلِّ حَجَرٍ يَرفَعانِهِ كانَ إبراهيمُ وإسماعيلُ يَدعُوانِ دُعاءً خالِداً:<br><br>' +
-               '<b>﴿ رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ ﴾</b><br><br>' +
+               '<b>﴿ رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ ﴾</b> [البقرة: ١٢٧]<br><br>' +
                'تَأَمَّل! هُما يَبنِيانِ بَيتَ اللهِ — أَعظَمَ عَمَلٍ في تاريخِ الأَرض — ومَعَ ذلكَ لا يَقولان: «يا رَبِّ انظُر ماذا فَعَلنا لَك!» بل يَقولان: <b>«تَقَبَّل مِنّا!»</b> — خائِفينَ أن لا يُقبَلَ عَمَلُهُم!<br><br>' +
                'قالَ بَعضُ السَّلَف: «مَن كانَ أَشَدَّ خَوفاً مِن عَدَمِ القَبولِ كانَ أَقرَبَ إلى القَبول.» لأنَّ الخَوفَ مِن الرَّدِّ دَليلُ الإِخلاصِ — فالمُرائي لا يُبالي هل قُبِلَ عِندَ اللهِ أم لا!',
                en:'With every stone they raised, Ibrahim and Ismail were making an immortal du\'a:<br><br>' +
@@ -557,9 +557,9 @@ HISN_STORIES.ibrahim = [
           ] } },
       { scene:'mosque', character:'🌍',
         text:{ ar:'ثُمَّ أَكمَلَ إبراهيمُ وإسماعيلُ دُعاءَهُما بِما هو أَعظَمُ مِن البِناء:<br><br>' +
-               '<b>﴿ رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ ﴾</b><br><br>' +
+               '<b>﴿ رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ ﴾</b> [البقرة: ١٢٨]<br><br>' +
                'دَعَوا لِأَنفُسِهِما ولِذُرِّيَّتِهِما بِالإسلامِ لِلَّه — وطَلَبا أن يُعَلِّمَهُما مَناسِكَ الحَجّ. وخَتَما بِطَلَبِ التَّوبَة — لأنَّ العَبدَ مَهما اجتَهَدَ لا يَنفَكُّ عن التَّقصير!<br><br>' +
-               'ثُمَّ جاءَ الدُّعاءُ الَّذي استَجابَهُ اللهُ بَعدَ آلافِ السِّنين: <b>﴿ رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِّنْهُمْ ﴾</b> — وكانَ ذلكَ الرَّسولُ <b>مُحَمَّداً ﷺ!</b>',
+               'ثُمَّ جاءَ الدُّعاءُ الَّذي استَجابَهُ اللهُ بَعدَ آلافِ السِّنين: <b>﴿ رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِّنْهُمْ ﴾</b> [البقرة: ١٢٩] — وكانَ ذلكَ الرَّسولُ <b>مُحَمَّداً ﷺ!</b>',
                en:'Then Ibrahim and Ismail completed their du\'a with something greater than the building:<br><br>' +
                '<b>﴿ "Our Lord, make us both submissive to You and from our offspring a nation submissive to You. Show us our rites and accept our repentance. Indeed, You are the Accepting of Repentance, the Merciful" ﴾</b><br><br>' +
                'They prayed for themselves and their offspring for submission to Allah — and asked to be taught the Hajj rites. They ended by seeking repentance — because no servant, however he strives, is free from shortcoming!<br><br>' +
@@ -600,7 +600,7 @@ HISN_STORIES.ibrahim = [
     ],
     didYouKnow:[
       {ar:'ذَكَرَ الطَّبَريُّ في تَفسيرِهِ أنَّهُما كانا يَدعُوانِ في كُلِّ حَجَرٍ يَضَعانِه: «رَبَّنا تَقَبَّل مِنّا» — المَصدَر: islamweb.net/ar/library/content/50/406', en:'Al-Tabari mentioned in his tafsir they prayed with every stone they placed: "Our Lord, accept from us" — Source: islamweb.net/ar/library/content/50/406'},
-      {ar:'قالَ النَّبيُّ ﷺ: «أنا دَعوَةُ أَبي إبراهيم» — إشارَةً إلى دُعاءِ إبراهيم: ﴿ رَبَّنا وابعَث فيهِم رَسولاً مِنهُم ﴾ — المَصدَر: islamweb.net/ar/article/176401', en:'The Prophet ﷺ said: "I am the du\'a of my father Ibrahim" — referring to Ibrahim\'s du\'a: ﴿ "Our Lord, send among them a messenger from themselves" ﴾ — Source: islamweb.net/ar/article/176401'},
+      {ar:'قالَ النَّبيُّ ﷺ: «أنا دَعوَةُ أَبي إبراهيم» — إشارَةً إلى دُعاءِ إبراهيم: ﴿ رَبَّنا وابعَث فيهِم رَسولاً مِنهُم ﴾ [البقرة: ١٢٩] — المَصدَر: islamweb.net/ar/article/176401', en:'The Prophet ﷺ said: "I am the du\'a of my father Ibrahim" — referring to Ibrahim\'s du\'a: ﴿ "Our Lord, send among them a messenger from themselves" ﴾ — Source: islamweb.net/ar/article/176401'},
     ],
   },
 
@@ -621,7 +621,7 @@ HISN_STORIES.ibrahim = [
       { scene:'garden', character:'🍖',
         text:{ ar:'لَم يَسأَلهُم: مَن أَنتُم؟ مِن أَينَ جِئتُم؟ ماذا تُريدون؟ بل <b>﴿ فَجَاءَ بِعِجْلٍ سَمِينٍ ﴾</b> — عِجلٌ كامِلٌ مَشوِيٌّ لِثَلاثَةِ ضُيوف! هذا الكَرَمُ الَّذي لا يَحسِبُ ولا يُقَتِّر!<br><br>' +
                '<b>﴿ فَقَرَّبَهُ إِلَيْهِمْ قَالَ أَلَا تَأْكُلُونَ ﴾</b> — قَدَّمَ الطَّعامَ بِنَفسِهِ ولَم يُرسِل خادِماً! لاحِظ أَدَبَهُ: لَم يَقُل «كُلوا!» بل <b>«أَلا تَأكُلون؟»</b> — عَرضٌ لَطيفٌ لا أَمر!<br><br>' +
-               'لَكِنَّ الضُّيوفَ لَم يَمُدّوا أَيدِيَهُم إلى الطَّعام! جَلَسوا والعِجلُ أَمامَهُم — لا يَأكُلون! <b>﴿ فَأَوْجَسَ مِنْهُمْ خِيفَةً ﴾</b> — أَحَسَّ إبراهيمُ بِخَوفٍ خَفيّ. لأنَّ النّاسَ في ذلك الزَّمانِ كانوا يَعرِفون: مَن لَم يَأكُل طَعامَكَ فَلَيسَ بِضَيفٍ آمِن!',
+               'لَكِنَّ الضُّيوفَ لَم يَمُدّوا أَيدِيَهُم إلى الطَّعام! جَلَسوا والعِجلُ أَمامَهُم — لا يَأكُلون! <b>﴿ فَأَوْجَسَ مِنْهُمْ خِيفَةً ﴾</b> [الذاريات: ٢٨] — أَحَسَّ إبراهيمُ بِخَوفٍ خَفيّ. لأنَّ النّاسَ في ذلك الزَّمانِ كانوا يَعرِفون: مَن لَم يَأكُل طَعامَكَ فَلَيسَ بِضَيفٍ آمِن!',
                en:'He did not ask: who are you? Where are you from? What do you want? Rather <b>﴿ "He brought a roasted fattened calf" ﴾</b> — an entire roasted calf for three guests! This is generosity that neither counts nor withholds!<br><br>' +
                '<b>﴿ "He placed it before them and said: Will you not eat?" ﴾</b> — he served the food himself, sending no servant! Notice his etiquette: he did not say "Eat!" but <b>"Will you not eat?"</b> — a gentle offer, not a command!<br><br>' +
                'But the guests did not extend their hands to the food! They sat with the calf before them — not eating! <b>﴿ "He felt apprehension toward them" ﴾</b> — Ibrahim sensed a hidden unease. Because people of that time knew: one who does not eat your food is not a safe guest!' },
@@ -633,15 +633,15 @@ HISN_STORIES.ibrahim = [
           ] } },
       { scene:'garden', character:'✨',
         text:{ ar:'<b>﴿ قَالُوا لَا تَخَفْ ﴾</b> — لا تَخَف يا إبراهيم! نَحنُ مَلائِكَةُ اللهِ! أُرسِلنا بِمُهِمَّتَين:<br><br>' +
-               'المُهِمَّةُ الأولى — <b>بِشارَة!</b> التَفَتوا إلى زَوجَتِهِ سارَة — وكانَت واقِفَةً خَلفَ السِّتار — وقالوا: <b>﴿ فَبَشَّرْنَاهَا بِإِسْحَاقَ وَمِن وَرَاءِ إِسْحَاقَ يَعْقُوبَ ﴾</b> — ستَلِدينَ ابناً اسمُهُ إسحاق! ومِن بَعدِهِ حَفيداً اسمُهُ يَعقوب!<br><br>' +
+               'المُهِمَّةُ الأولى — <b>بِشارَة!</b> التَفَتوا إلى زَوجَتِهِ سارَة — وكانَت واقِفَةً خَلفَ السِّتار — وقالوا: <b>﴿ فَبَشَّرْنَاهَا بِإِسْحَاقَ وَمِن وَرَاءِ إِسْحَاقَ يَعْقُوبَ ﴾</b> [هود: ٧١] — ستَلِدينَ ابناً اسمُهُ إسحاق! ومِن بَعدِهِ حَفيداً اسمُهُ يَعقوب!<br><br>' +
                'دَهِشَت سارَةُ وضَرَبَت وَجهَها مِن التَّعَجُّب: <b>﴿ قَالَتْ يَا وَيْلَتَىٰ أَأَلِدُ وَأَنَا عَجُوزٌ وَهَٰذَا بَعْلِي شَيْخًا ﴾</b> — أَنا عَجوزٌ عاقِرٌ وزَوجي شَيخٌ كَبير! فَأَجابوها: <b>﴿ أَتَعْجَبِينَ مِنْ أَمْرِ اللَّهِ ﴾</b> — أَتَستَعجِبينَ مِن قُدرَةِ الَّذي خَلَقَ كُلَّ شَيء؟!',
                en:'<b>﴿ "They said: Do not fear" ﴾</b> — Do not fear, O Ibrahim! We are Allah\'s angels! We are sent with two missions:<br><br>' +
                'First mission — <b>glad tidings!</b> They turned to his wife Sarah — standing behind the curtain — and said: <b>﴿ "We gave her glad tidings of Ishaq, and after Ishaq, Yaqub" ﴾</b> — you will bear a son named Ishaq! And after him a grandson named Yaqub!<br><br>' +
                'Sarah was astonished and struck her face in wonder: <b>﴿ "She said: Woe to me! Shall I give birth while I am an old woman and my husband is an old man?" ﴾</b> — I am an elderly barren woman and my husband is an aged man! They answered: <b>﴿ "Are you amazed at Allah\'s decree?" ﴾</b> — are you astonished by the power of the One who created everything?!' } },
       { scene:'desert', character:'⚡',
         text:{ ar:'ثُمَّ جاءَت المُهِمَّةُ الثّانيَة — وكانَت مُؤلِمَة: أَخبَروهُ أنَّهُم ذاهِبونَ إلى قَريَةِ قَومِ لوط — لِإِنزالِ العَذاب!<br><br>' +
-               'فَبَدَأَ إبراهيمُ يُجادِلُهُم — لَيسَ دِفاعاً عن المَعصيَة بل رَحمَةً ورَجاءً في التَّوبَة! <b>﴿ إِنَّ إِبْرَاهِيمَ لَحَلِيمٌ أَوَّاهٌ مُّنِيبٌ ﴾</b> — حَليمٌ لا يَتَعَجَّلُ العُقوبَة، أَوّاهٌ كَثيرُ التَّأَوُّهِ والدُّعاء، مُنيبٌ دائِمُ الرُّجوعِ إلى الله.<br><br>' +
-               'قالوا: <b>﴿ يَا إِبْرَاهِيمُ أَعْرِضْ عَنْ هَٰذَا إِنَّهُ قَدْ جَاءَ أَمْرُ رَبِّكَ ﴾</b> — دَعْ هذا يا إبراهيم! قَد صَدَرَ أَمرُ رَبِّكَ ولَن يُرَدّ. فَسَكَتَ إبراهيمُ مُستَسلِماً لِقَدَرِ الله — لأنَّهُ يَعلَمُ أنَّ اللهَ لا يَظلِمُ أَحَداً.',
+               'فَبَدَأَ إبراهيمُ يُجادِلُهُم — لَيسَ دِفاعاً عن المَعصيَة بل رَحمَةً ورَجاءً في التَّوبَة! <b>﴿ إِنَّ إِبْرَاهِيمَ لَحَلِيمٌ أَوَّاهٌ مُّنِيبٌ ﴾</b> [هود: ٧٥] — حَليمٌ لا يَتَعَجَّلُ العُقوبَة، أَوّاهٌ كَثيرُ التَّأَوُّهِ والدُّعاء، مُنيبٌ دائِمُ الرُّجوعِ إلى الله.<br><br>' +
+               'قالوا: <b>﴿ يَا إِبْرَاهِيمُ أَعْرِضْ عَنْ هَٰذَا إِنَّهُ قَدْ جَاءَ أَمْرُ رَبِّكَ ﴾</b> [هود: ٧٦] — دَعْ هذا يا إبراهيم! قَد صَدَرَ أَمرُ رَبِّكَ ولَن يُرَدّ. فَسَكَتَ إبراهيمُ مُستَسلِماً لِقَدَرِ الله — لأنَّهُ يَعلَمُ أنَّ اللهَ لا يَظلِمُ أَحَداً.',
                en:'Then came the second mission — a painful one: they told him they were going to the town of Lut\'s people — to bring down the punishment!<br><br>' +
                'Ibrahim began to argue with them — not in defense of sin but out of mercy and hope for repentance! <b>﴿ "Indeed, Ibrahim was forbearing, tender-hearted, and ever-returning to Allah" ﴾</b> — forbearing, never rushing punishment; tender-hearted, constantly sighing and praying; ever-returning, always turning back to Allah.<br><br>' +
                'They said: <b>﴿ "O Ibrahim, turn away from this. Indeed, the command of your Lord has come" ﴾</b> — leave this, O Ibrahim! Your Lord\'s command has been issued and will not be reversed. Ibrahim fell silent, surrendering to Allah\'s decree — because he knows Allah wrongs no one.' } },

@@ -14,7 +14,7 @@ HISN_STORIES.sulayman = [
     "scene": "scales",
     "character": "👶",
     "text": {
-     "ar": "مُنذُ صِغَرِه ظَهَرَت حِكمَةُ <b>سُلَيمان</b>! حَدَّثَنا النَّبِيُّ ﷺ — كما في صَحيحِ البُخاريِّ ومُسلِم — أنَّ امرَأَتَينِ كانَ مَعَهُما ابناهُما، فَجاءَ الذِّئبُ فَذَهَبَ بِابنِ إحداهُما. فَقالَت كُلُّ واحِدَةٍ: إنَّما ذَهَبَ بِابنِكِ أَنتِ! فَتَحاكَمَتا إلى <b>داوُد</b> فَقَضى بِالوَلَدِ لِلكُبرى.<br><br>فَخَرَجَتا على سُلَيمانَ فَأَخبَرَتاه، فَقال: <b>«ائتوني بِالسِّكّينِ أَشُقُّهُ بَينَهُما»</b>! فَقالَتِ الصُّغرى: <b>«لا تَفعَل يَرحَمُكَ الله، هو ابنُها!»</b> فَعَرَفَ سُلَيمانُ أنَّ الأُمَّ الحَقيقِيَّةَ هي التي رَحِمَت وَلَدَها — فَقَضى بِهِ لِلصُّغرى! لَم يُرِد أن يُؤذِيَ الطِّفل، بل أَرادَ أن يَكشِفَ قَلبَ الأُمّ. وقالَ اللهُ تَعالى: <b>﴿ فَفَهَّمْنَاهَا سُلَيْمَانَ ۚ وَكُلًّا آتَيْنَا حُكْمًا وَعِلْمًا ﴾</b>.",
+     "ar": "مُنذُ صِغَرِه ظَهَرَت حِكمَةُ <b>سُلَيمان</b>! حَدَّثَنا النَّبِيُّ ﷺ — كما في صَحيحِ البُخاريِّ ومُسلِم — أنَّ امرَأَتَينِ كانَ مَعَهُما ابناهُما، فَجاءَ الذِّئبُ فَذَهَبَ بِابنِ إحداهُما. فَقالَت كُلُّ واحِدَةٍ: إنَّما ذَهَبَ بِابنِكِ أَنتِ! فَتَحاكَمَتا إلى <b>داوُد</b> فَقَضى بِالوَلَدِ لِلكُبرى.<br><br>فَخَرَجَتا على سُلَيمانَ فَأَخبَرَتاه، فَقال: <b>«ائتوني بِالسِّكّينِ أَشُقُّهُ بَينَهُما»</b>! فَقالَتِ الصُّغرى: <b>«لا تَفعَل يَرحَمُكَ الله، هو ابنُها!»</b> فَعَرَفَ سُلَيمانُ أنَّ الأُمَّ الحَقيقِيَّةَ هي التي رَحِمَت وَلَدَها — فَقَضى بِهِ لِلصُّغرى! لَم يُرِد أن يُؤذِيَ الطِّفل، بل أَرادَ أن يَكشِفَ قَلبَ الأُمّ. وقالَ اللهُ تَعالى: <b>﴿ فَفَهَّمْنَاهَا سُلَيْمَانَ ۚ وَكُلًّا آتَيْنَا حُكْمًا وَعِلْمًا ﴾</b> [الأنبياء: ٧٩].",
      "en": "From a young age the wisdom of <b>Sulaiman</b> shone! The Prophet ﷺ told us — as in Sahih al-Bukhari and Muslim — that two women each had a son with them, and a wolf came and took the son of one of them. Each one said: It took your son, not mine! They brought the case to <b>Dawud</b>, and he ruled the child for the older woman.<br><br>Then they went to Sulaiman and told him. He said: <b>“Bring me a knife, and I will cut him in two between them!”</b> The younger woman cried: <b>“Don't do it, may Allah have mercy on you — he is her son!”</b> Sulaiman knew the real mother was the one whose heart was full of mercy for her child, so he ruled the child for the younger woman! He never meant to hurt the child; he wanted to reveal the mother's heart. Allah says: <b>﴿So We gave Sulaiman understanding of it, and to each We gave judgment and knowledge﴾</b>."
     }
    },
@@ -22,7 +22,7 @@ HISN_STORIES.sulayman = [
     "scene": "madinah",
     "character": "👑",
     "text": {
-     "ar": "كانَ داوُدُ عليهِ السَّلامُ مَلِكاً نَبيّاً عَظيماً — أَعطاهُ اللهُ المُلكَ والحِكمَةَ والزَّبور. وحينَ تَوَفّاهُ اللهُ وَرِثَهُ ابنُهُ <b>سُلَيمان</b> — لَكِنَّهُ لَم يَرِث المالَ فَقَط بل وَرِثَ النُّبُوَّةَ والمُلكَ والعِلمَ الخاصّ!<br><br><b>﴿ وَوَرِثَ سُلَيْمَانُ دَاوُودَ وَقَالَ يَا أَيُّهَا النَّاسُ عُلِّمْنَا مَنطِقَ الطَّيْرِ وَأُوتِينَا مِن كُلِّ شَيْءٍ ﴾</b><br><br>أَعطاهُ اللهُ ما لَم يُعطِ أَحَداً مِن العالَمين: فَهمَ لُغَةَ الطُّيورِ والحَيَوانات! وسَخَّرَ لَهُ الرِّيحَ والجِنَّ والشَّياطين! مُلكٌ لا يَنبَغي لِأَحَدٍ مِن بَعدِه!",
+     "ar": "كانَ داوُدُ عليهِ السَّلامُ مَلِكاً نَبيّاً عَظيماً — أَعطاهُ اللهُ المُلكَ والحِكمَةَ والزَّبور. وحينَ تَوَفّاهُ اللهُ وَرِثَهُ ابنُهُ <b>سُلَيمان</b> — لَكِنَّهُ لَم يَرِث المالَ فَقَط بل وَرِثَ النُّبُوَّةَ والمُلكَ والعِلمَ الخاصّ!<br><br><b>﴿ وَوَرِثَ سُلَيْمَانُ دَاوُودَ وَقَالَ يَا أَيُّهَا النَّاسُ عُلِّمْنَا مَنطِقَ الطَّيْرِ وَأُوتِينَا مِن كُلِّ شَيْءٍ ﴾</b> [النمل: ١٦]<br><br>أَعطاهُ اللهُ ما لَم يُعطِ أَحَداً مِن العالَمين: فَهمَ لُغَةَ الطُّيورِ والحَيَوانات! وسَخَّرَ لَهُ الرِّيحَ والجِنَّ والشَّياطين! مُلكٌ لا يَنبَغي لِأَحَدٍ مِن بَعدِه!",
      "en": "Dawud ﷺ was a great prophet-king — Allah gave him kingdom, wisdom, and the Zabur. When Allah took him, his son <b>Sulaiman</b> inherited — not just wealth but prophethood, kingdom, and special knowledge!<br><br><b>﴿ \"Sulaiman inherited Dawud and said: O people, we were taught the language of birds and given of everything\" ﴾</b><br><br>Allah gave him what He gave no one else: understanding the language of birds and animals! He subjected the wind, jinn, and devils to him! A kingdom that would belong to no one after him!"
     }
    },
@@ -30,7 +30,7 @@ HISN_STORIES.sulayman = [
     "scene": "garden",
     "character": "💡",
     "text": {
-     "ar": "لَكِنَّ سُلَيمانَ — رَغمَ كُلِّ هذا المُلك — كانَ عَبداً شاكِراً مُتَواضِعاً لِلَّه. لَم يَتَكَبَّر ولَم يَظلِم — بل استَخدَمَ كُلَّ نِعمَةٍ في طاعَةِ الله.<br><br><b>﴿ إِنَّ هَٰذَا لَهُوَ الْفَضْلُ الْمُبِينُ ﴾</b> — هذا فَضلُ اللهِ الواضِح! وقَبلَ ذلكَ دَعا: <b>﴿ رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ ﴾</b> — يا رَبِّ أَعِنّي على شُكرِ نِعمَتِك!<br><br><b>الدَّرس:</b> القُوَّةُ والمُلكُ أَمانَة — والعَظَمَةُ الحَقيقيَّةُ في الشُّكرِ لا في التَّكَبُّر!",
+     "ar": "لَكِنَّ سُلَيمانَ — رَغمَ كُلِّ هذا المُلك — كانَ عَبداً شاكِراً مُتَواضِعاً لِلَّه. لَم يَتَكَبَّر ولَم يَظلِم — بل استَخدَمَ كُلَّ نِعمَةٍ في طاعَةِ الله.<br><br><b>﴿ إِنَّ هَٰذَا لَهُوَ الْفَضْلُ الْمُبِينُ ﴾</b> [النمل: ١٦] — هذا فَضلُ اللهِ الواضِح! وقَبلَ ذلكَ دَعا: <b>﴿ رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ ﴾</b> — يا رَبِّ أَعِنّي على شُكرِ نِعمَتِك!<br><br><b>الدَّرس:</b> القُوَّةُ والمُلكُ أَمانَة — والعَظَمَةُ الحَقيقيَّةُ في الشُّكرِ لا في التَّكَبُّر!",
      "en": "But Sulaiman — despite all this kingdom — was a grateful, humble servant of Allah. He never became arrogant or oppressive — using every blessing in obedience to Allah.<br><br><b>﴿ \"Indeed, this is the clear bounty\" ﴾</b> — this is Allah's evident favor! And before that he prayed: <b>﴿ \"My Lord, enable me to be grateful for Your favor\" ﴾</b> — O Lord, help me to be grateful for Your blessings!<br><br><b>The lesson:</b> Power and kingdom are a trust — true greatness is in gratitude not arrogance!"
     },
     "choice": {
@@ -79,7 +79,7 @@ HISN_STORIES.sulayman = [
     "scene": "wind",
     "character": "🌬️",
     "text": {
-     "ar": "ودَعا سُلَيمانُ رَبَّهُ دُعاءً عَجيباً: <b>﴿ رَبِّ اغْفِرْ لِي وَهَبْ لِي مُلْكًا لَا يَنْبَغِي لِأَحَدٍ مِنْ بَعْدِي ﴾</b> — فَبَدَأَ بِطَلَبِ المَغفِرَةِ قَبلَ المُلك! فَاستَجابَ اللهُ لَه: <b>﴿ فَسَخَّرْنَا لَهُ الرِّيحَ تَجْرِي بِأَمْرِهِ رُخَاءً حَيْثُ أَصَابَ ﴾</b> — ريحٌ لَيِّنَةٌ تَحمِلُهُ حَيثُ أَراد!<br><br>وفي صَحيحِ البُخاريِّ أنَّ النَّبِيَّ ﷺ أَمسَكَ عِفريتاً مِن الجِنِّ جاءَ يُفسِدُ عَلَيهِ صَلاتَه، فَأَرادَ أن يَربِطَهُ إلى سارِيَةٍ في المَسجِد — ثُمَّ تَذَكَّرَ دَعوَةَ <b>«أَخيهِ سُلَيمان»</b> فَتَرَكَه! ما أَجمَلَ أَدَبَ الأَنبِياءِ مَعَ بَعضِهِم! <b>الدَّرس:</b> اطلُبْ مِن اللهِ الخَيرَ الكَبير — وابدَأْ بِالاستِغفار!",
+     "ar": "ودَعا سُلَيمانُ رَبَّهُ دُعاءً عَجيباً: <b>﴿ رَبِّ اغْفِرْ لِي وَهَبْ لِي مُلْكًا لَا يَنْبَغِي لِأَحَدٍ مِنْ بَعْدِي ﴾</b> [ص: ٣٥] — فَبَدَأَ بِطَلَبِ المَغفِرَةِ قَبلَ المُلك! فَاستَجابَ اللهُ لَه: <b>﴿ فَسَخَّرْنَا لَهُ الرِّيحَ تَجْرِي بِأَمْرِهِ رُخَاءً حَيْثُ أَصَابَ ﴾</b> [ص: ٣٦] — ريحٌ لَيِّنَةٌ تَحمِلُهُ حَيثُ أَراد!<br><br>وفي صَحيحِ البُخاريِّ أنَّ النَّبِيَّ ﷺ أَمسَكَ عِفريتاً مِن الجِنِّ جاءَ يُفسِدُ عَلَيهِ صَلاتَه، فَأَرادَ أن يَربِطَهُ إلى سارِيَةٍ في المَسجِد — ثُمَّ تَذَكَّرَ دَعوَةَ <b>«أَخيهِ سُلَيمان»</b> فَتَرَكَه! ما أَجمَلَ أَدَبَ الأَنبِياءِ مَعَ بَعضِهِم! <b>الدَّرس:</b> اطلُبْ مِن اللهِ الخَيرَ الكَبير — وابدَأْ بِالاستِغفار!",
      "en": "Sulaiman made an amazing supplication to his Lord: <b>﴿My Lord, forgive me and grant me a kingdom such as will not belong to anyone after me﴾</b> — he began by asking for forgiveness before asking for a kingdom! Allah answered him: <b>﴿So We subjected to him the wind, blowing gently by his command wherever he directed﴾</b> — a soft wind carrying him wherever he wished!<br><br>In Sahih al-Bukhari, the Prophet ﷺ caught a powerful jinn that came to spoil his prayer, and he wanted to tie it to a pillar of the mosque — then he remembered the supplication of <b>“my brother Sulaiman”</b> and let it go! How beautiful are the manners of the prophets with one another! <b>The lesson:</b> ask Allah for great good — and begin by seeking His forgiveness!"
     }
    }
@@ -226,7 +226,7 @@ HISN_STORIES.sulayman = [
     "scene": "desert",
     "character": "🐜",
     "text": {
-     "ar": "سارَ سُلَيمانُ بِجُنودِهِ العِظام — مِن الإنسِ والجِنِّ والطَّير — في مَوكِبٍ مَهيبٍ يَملَأُ الأُفُق. وحينَ وَصَلوا إلى <b>وادي النَّمل</b> — سَمِعَ سُلَيمانُ ما لا يَسمَعُهُ غَيرُه!<br><br>نَملَةٌ صَغيرَةٌ رَأَت الجَيشَ القادِمَ فَنادَت قَومَها: <b>﴿ يَا أَيُّهَا النَّمْلُ ادْخُلُوا مَسَاكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَانُ وَجُنُودُهُ وَهُمْ لَا يَشْعُرُونَ ﴾</b><br><br>تَأَمَّل حِكمَةَ هذهِ النَّملَة! عَرَفَت سُلَيمانَ بِالاسم! وقالَت «وهُم لا يَشعُرون» — بَرَّأَتهُم مِن القَصد! فَتَبَسَّمَ سُلَيمانُ ضاحِكاً مِن قَولِها!",
+     "ar": "سارَ سُلَيمانُ بِجُنودِهِ العِظام — مِن الإنسِ والجِنِّ والطَّير — في مَوكِبٍ مَهيبٍ يَملَأُ الأُفُق. وحينَ وَصَلوا إلى <b>وادي النَّمل</b> — سَمِعَ سُلَيمانُ ما لا يَسمَعُهُ غَيرُه!<br><br>نَملَةٌ صَغيرَةٌ رَأَت الجَيشَ القادِمَ فَنادَت قَومَها: <b>﴿ يَا أَيُّهَا النَّمْلُ ادْخُلُوا مَسَاكِنَكُمْ لَا يَحْطِمَنَّكُمْ سُلَيْمَانُ وَجُنُودُهُ وَهُمْ لَا يَشْعُرُونَ ﴾</b> [النمل: ١٨]<br><br>تَأَمَّل حِكمَةَ هذهِ النَّملَة! عَرَفَت سُلَيمانَ بِالاسم! وقالَت «وهُم لا يَشعُرون» — بَرَّأَتهُم مِن القَصد! فَتَبَسَّمَ سُلَيمانُ ضاحِكاً مِن قَولِها!",
      "en": "Sulaiman marched with his mighty armies — of humans, jinn, and birds — in a majestic procession filling the horizon. When they reached the <b>Valley of Ants</b> — Sulaiman heard what no one else could hear!<br><br>A tiny ant saw the approaching army and called her people: <b>﴿ \"O ants, enter your dwellings lest Sulaiman and his soldiers crush you while they do not perceive\" ﴾</b><br><br>Notice this ant's wisdom! She knew Sulaiman by name! And said \"while they do not perceive\" — she excused them from intent! Sulaiman smiled, laughing at her words!"
     },
     "choice": {
@@ -297,7 +297,7 @@ HISN_STORIES.sulayman = [
     "opts": [
      {
       "t": {
-       "ar": "﴿ ادخُلوا مَساكِنَكُم لا يَحطِمَنَّكُم سُلَيمان ﴾",
+       "ar": "﴿ ادخُلوا مَساكِنَكُم لا يَحطِمَنَّكُم سُلَيمان ﴾ [النمل: ١٨]",
        "en": "﴿ \"Enter your dwellings lest Sulaiman crush you\" ﴾"
       },
       "c": true
@@ -422,7 +422,7 @@ HISN_STORIES.sulayman = [
     "scene": "birds",
     "character": "👑",
     "text": {
-     "ar": "كانَ سُلَيمانُ قائِداً يَتَفَقَّدُ جُنودَهُ بِنَفسِه — حتّى الطُّيور! قالَ تَعالى: <b>﴿ وَتَفَقَّدَ الطَّيْرَ فَقَالَ مَا لِيَ لَا أَرَى الْهُدْهُدَ أَمْ كَانَ مِنَ الْغَائِبِينَ ﴾</b> — طائِرٌ صَغيرٌ واحِدٌ بَينَ آلافِ الجُنود، لَكِنَّ سُلَيمانَ انتَبَهَ لِغِيابِه!<br><br>وكانَت هُناكَ في الجَنوب — في أَرضِ <b>اليَمَن</b> — مَملَكَةٌ غَنِيَّةٌ اسمُها <b>سَبَأ</b>، فيها البَساتينُ والزُّروعُ والقُصور. وكانَ الهُدهُدُ قد طارَ إلَيها. قالَ تَعالى: <b>﴿ فَمَكَثَ غَيْرَ بَعِيدٍ ﴾</b> — لَم يَغِبْ طَويلاً!",
+     "ar": "كانَ سُلَيمانُ قائِداً يَتَفَقَّدُ جُنودَهُ بِنَفسِه — حتّى الطُّيور! قالَ تَعالى: <b>﴿ وَتَفَقَّدَ الطَّيْرَ فَقَالَ مَا لِيَ لَا أَرَى الْهُدْهُدَ أَمْ كَانَ مِنَ الْغَائِبِينَ ﴾</b> [النمل: ٢٠] — طائِرٌ صَغيرٌ واحِدٌ بَينَ آلافِ الجُنود، لَكِنَّ سُلَيمانَ انتَبَهَ لِغِيابِه!<br><br>وكانَت هُناكَ في الجَنوب — في أَرضِ <b>اليَمَن</b> — مَملَكَةٌ غَنِيَّةٌ اسمُها <b>سَبَأ</b>، فيها البَساتينُ والزُّروعُ والقُصور. وكانَ الهُدهُدُ قد طارَ إلَيها. قالَ تَعالى: <b>﴿ فَمَكَثَ غَيْرَ بَعِيدٍ ﴾</b> — لَم يَغِبْ طَويلاً!",
      "en": "Sulaiman was a leader who checked on his soldiers himself — even the birds! Allah says: <b>﴿And he inspected the birds and said: Why do I not see the hoopoe — or is he among the absent?﴾</b> One small bird among thousands of soldiers, yet Sulaiman noticed it was missing!<br><br>Far to the south — in the land of <b>Yemen</b> — there was a rich kingdom called <b>Saba' (Sheba)</b>, with orchards, crops and palaces. The hoopoe had flown there. Allah says: <b>﴿But he stayed not long﴾</b> — he was not away for long!"
     }
    },
@@ -430,7 +430,7 @@ HISN_STORIES.sulayman = [
     "scene": "desert",
     "character": "🐦",
     "text": {
-     "ar": "تَفَقَّدَ سُلَيمانُ جَيشَهُ مِن الطَّيرِ فَلَم يَجِدِ <b>الهُدهُد!</b> غَضِبَ: <b>﴿ لَأُعَذِّبَنَّهُ عَذَابًا شَدِيدًا أَوْ لَأَذْبَحَنَّهُ أَوْ لَيَأْتِيَنِّي بِسُلْطَانٍ مُّبِينٍ ﴾</b><br><br>لَكِنَّ الهُدهُدَ عادَ بِخَبَرٍ عَظيم: <b>﴿ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِ وَجِئْتُكَ مِن سَبَإٍ بِنَبَإٍ يَقِينٍ ﴾</b> — عَلِمتُ ما لا تَعلَم! وَجَدتُ في سَبَأٍ <b>﴿ امْرَأَةً تَمْلِكُهُمْ وَأُوتِيَتْ مِن كُلِّ شَيْءٍ وَلَهَا عَرْشٌ عَظِيمٌ ﴾</b> — لَكِنَّهُم يَسجُدونَ لِلشَّمسِ لا لِلَّه!<br><br>فَكَتَبَ سُلَيمانُ رِسالَةً وأَرسَلَها مَعَ الهُدهُد: <b>﴿ إِنَّهُ مِن سُلَيْمَانَ وَإِنَّهُ بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ * أَلَّا تَعْلُوا عَلَيَّ وَأْتُونِي مُسْلِمِينَ ﴾</b>",
+     "ar": "تَفَقَّدَ سُلَيمانُ جَيشَهُ مِن الطَّيرِ فَلَم يَجِدِ <b>الهُدهُد!</b> غَضِبَ: <b>﴿ لَأُعَذِّبَنَّهُ عَذَابًا شَدِيدًا أَوْ لَأَذْبَحَنَّهُ أَوْ لَيَأْتِيَنِّي بِسُلْطَانٍ مُّبِينٍ ﴾</b> [النمل: ٢١]<br><br>لَكِنَّ الهُدهُدَ عادَ بِخَبَرٍ عَظيم: <b>﴿ أَحَطتُ بِمَا لَمْ تُحِطْ بِهِ وَجِئْتُكَ مِن سَبَإٍ بِنَبَإٍ يَقِينٍ ﴾</b> [النمل: ٢٢] — عَلِمتُ ما لا تَعلَم! وَجَدتُ في سَبَأٍ <b>﴿ امْرَأَةً تَمْلِكُهُمْ وَأُوتِيَتْ مِن كُلِّ شَيْءٍ وَلَهَا عَرْشٌ عَظِيمٌ ﴾</b> [النمل: ٢٣] — لَكِنَّهُم يَسجُدونَ لِلشَّمسِ لا لِلَّه!<br><br>فَكَتَبَ سُلَيمانُ رِسالَةً وأَرسَلَها مَعَ الهُدهُد: <b>﴿ إِنَّهُ مِن سُلَيْمَانَ وَإِنَّهُ بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ * أَلَّا تَعْلُوا عَلَيَّ وَأْتُونِي مُسْلِمِينَ ﴾</b> [النمل: ٣٠–٣١]",
      "en": "Sulaiman inspected his bird army and couldn't find <b>the hoopoe!</b> He was angry: <b>﴿ \"I will punish him severely or slaughter him unless he brings me a clear reason\" ﴾</b><br><br>But the hoopoe returned with momentous news: <b>﴿ \"I have learned what you have not and come from Sheba with certain news\" ﴾</b> — I learned what you don't know! I found in Sheba <b>﴿ \"a woman ruling them, given everything, with a magnificent throne\" ﴾</b> — but they prostrate to the sun, not Allah!<br><br>Sulaiman wrote a letter and sent it with the hoopoe: <b>﴿ \"It is from Sulaiman, and it is: In the name of Allah, the Most Merciful * Be not arrogant toward me and come to me in submission\" ﴾</b>"
     },
     "choice": {
@@ -487,7 +487,7 @@ HISN_STORIES.sulayman = [
     "scene": "pen",
     "character": "✉️",
     "text": {
-     "ar": "<b>دَرسانِ عَظيمان!</b> الأَوَّل: <b>تَثَبَّتْ مِن الخَبَرِ قَبلَ أن تُصَدِّقَه</b>! هكذا فَعَلَ سُلَيمان، وهكذا أَمَرَنا الله: <b>﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا ﴾</b> — فَإذا وَصَلَتكَ رِسالَةٌ على الهاتِف أو سَمِعتَ كَلاماً عن صَديقِك، فَلا تَنشُرْهُ حتّى تَتَأَكَّد!<br><br>والثّاني: لا تَحتَقِرْ نَفسَك! طائِرٌ صَغيرٌ عَرَفَ ما لَم يَعرِفهُ المَلِكُ العَظيم — وكانَ سَبَباً في هِدايَةِ مَملَكَةٍ كامِلَة! وأَنتَ أيضاً — مَهما كُنتَ صَغيراً — قد تَكونُ سَبَباً في خَيرٍ عَظيم!",
+     "ar": "<b>دَرسانِ عَظيمان!</b> الأَوَّل: <b>تَثَبَّتْ مِن الخَبَرِ قَبلَ أن تُصَدِّقَه</b>! هكذا فَعَلَ سُلَيمان، وهكذا أَمَرَنا الله: <b>﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا ﴾</b> [الحجرات: ٦] — فَإذا وَصَلَتكَ رِسالَةٌ على الهاتِف أو سَمِعتَ كَلاماً عن صَديقِك، فَلا تَنشُرْهُ حتّى تَتَأَكَّد!<br><br>والثّاني: لا تَحتَقِرْ نَفسَك! طائِرٌ صَغيرٌ عَرَفَ ما لَم يَعرِفهُ المَلِكُ العَظيم — وكانَ سَبَباً في هِدايَةِ مَملَكَةٍ كامِلَة! وأَنتَ أيضاً — مَهما كُنتَ صَغيراً — قد تَكونُ سَبَباً في خَيرٍ عَظيم!",
      "en": "<b>Two great lessons!</b> First: <b>verify news before you believe it</b>! That is what Sulaiman did, and that is what Allah commanded us: <b>﴿O you who believe, if a wicked person brings you news, verify it﴾</b> — so if a message reaches you on the phone, or you hear something said about your friend, don't spread it until you are sure!<br><br>Second: never look down on yourself! A small bird knew what the great king did not know — and became the reason a whole kingdom was guided! You too — however small you are — may become the reason for great good!"
     }
    }
@@ -634,7 +634,7 @@ HISN_STORIES.sulayman = [
     "scene": "madinah",
     "character": "👑",
     "text": {
-     "ar": "أَرسَلَت بِلقيسُ هَدِيَّةً لِسُلَيمان — لَكِنَّهُ رَفَضَها: <b>﴿ أَتُمِدُّونَنِ بِمَالٍ ﴾!</b> ثُمَّ طَلَبَ مِن جُنودِهِ إحضارَ عَرشِها قَبلَ وُصولِها!<br><br>قالَ عِفريتٌ مِن الجِنّ: <b>﴿ أَنَا آتِيكَ بِهِ قَبْلَ أَن تَقُومَ مِن مَّقَامِكَ ﴾!</b> لَكِنَّ الَّذي عِندَهُ عِلمٌ مِن الكِتابِ قالَ: <b>﴿ أَنَا آتِيكَ بِهِ قَبْلَ أَن يَرْتَدَّ إِلَيْكَ طَرْفُكَ ﴾!</b> — قَبلَ أن تَطرِفَ عَينُك! فَاستَقَرَّ العَرشُ أَمامَ سُلَيمانَ في لَحظَة!<br><br>ولَمّا جاءَت بِلقيس سَأَلَها: <b>﴿ أَهَكَذَا عَرْشُكِ ﴾</b> — فَعَرَفَته وأَسلَمَت! <b>﴿ قَالَتْ رَبِّ إِنِّي ظَلَمْتُ نَفْسِي وَأَسْلَمْتُ مَعَ سُلَيْمَانَ لِلَّهِ رَبِّ الْعَالَمِينَ ﴾</b>",
+     "ar": "أَرسَلَت بِلقيسُ هَدِيَّةً لِسُلَيمان — لَكِنَّهُ رَفَضَها: <b>﴿ أَتُمِدُّونَنِ بِمَالٍ ﴾!</b> ثُمَّ طَلَبَ مِن جُنودِهِ إحضارَ عَرشِها قَبلَ وُصولِها!<br><br>قالَ عِفريتٌ مِن الجِنّ: <b>﴿ أَنَا آتِيكَ بِهِ قَبْلَ أَن تَقُومَ مِن مَّقَامِكَ ﴾ [النمل: ٣٩]!</b> لَكِنَّ الَّذي عِندَهُ عِلمٌ مِن الكِتابِ قالَ: <b>﴿ أَنَا آتِيكَ بِهِ قَبْلَ أَن يَرْتَدَّ إِلَيْكَ طَرْفُكَ ﴾ [النمل: ٤٠]!</b> — قَبلَ أن تَطرِفَ عَينُك! فَاستَقَرَّ العَرشُ أَمامَ سُلَيمانَ في لَحظَة!<br><br>ولَمّا جاءَت بِلقيس سَأَلَها: <b>﴿ أَهَكَذَا عَرْشُكِ ﴾</b> — فَعَرَفَته وأَسلَمَت! <b>﴿ قَالَتْ رَبِّ إِنِّي ظَلَمْتُ نَفْسِي وَأَسْلَمْتُ مَعَ سُلَيْمَانَ لِلَّهِ رَبِّ الْعَالَمِينَ ﴾</b> [النمل: ٤٤]",
      "en": "Bilqis sent a gift to Sulaiman — but he refused: <b>﴿ \"Do you provide me with wealth?!\" ﴾</b> Then he asked his soldiers to bring her throne before her arrival!<br><br>A powerful jinn said: <b>﴿ \"I will bring it before you rise from your seat!\" ﴾</b> But one who had knowledge from the Scripture said: <b>﴿ \"I will bring it before your glance returns to you!\" ﴾</b> — before you blink! The throne appeared before Sulaiman in an instant!<br><br>When Bilqis came he asked: <b>﴿ \"Is your throne like this?\" ﴾</b> — she recognized it and submitted! <b>﴿ \"She said: My Lord, I have wronged myself, and I submit with Sulaiman to Allah, Lord of all worlds\" ﴾</b>"
     },
     "choice": {
@@ -683,7 +683,7 @@ HISN_STORIES.sulayman = [
     "scene": "throne",
     "character": "💎",
     "text": {
-     "ar": "رَدَّ سُلَيمانُ الهَدِيَّةَ قائِلاً: <b>﴿ فَمَا آتَانِيَ اللَّهُ خَيْرٌ مِمَّا آتَاكُمْ ﴾</b>! ولَمّا رَأى العَرشَ مُستَقِرّاً عِندَه، لَم يَقُلْ «أنا القَوِيّ»، بل قال: <b>﴿ هَٰذَا مِنْ فَضْلِ رَبِّي لِيَبْلُوَنِي أَأَشْكُرُ أَمْ أَكْفُرُ ﴾</b>!<br><br>ولَمّا وَصَلَت بِلقيس، <b>﴿ قِيلَ لَهَا ادْخُلِي الصَّرْحَ ﴾</b> — قَصرٌ أَرضُهُ مِن زُجاجٍ صافٍ يَجري تَحتَهُ الماء، فَظَنَّتهُ ماءً عَميقاً! فَقالَ سُلَيمان: <b>﴿ إِنَّهُ صَرْحٌ مُمَرَّدٌ مِنْ قَوَارِيرَ ﴾</b> — أي قَصرٌ أَملَسُ مِن زُجاج! فَرَأَت عِلماً وقُوَّةً لا تَأتي إلّا مِن الله.",
+     "ar": "رَدَّ سُلَيمانُ الهَدِيَّةَ قائِلاً: <b>﴿ فَمَا آتَانِيَ اللَّهُ خَيْرٌ مِمَّا آتَاكُمْ ﴾</b> [النمل: ٣٦]! ولَمّا رَأى العَرشَ مُستَقِرّاً عِندَه، لَم يَقُلْ «أنا القَوِيّ»، بل قال: <b>﴿ هَٰذَا مِنْ فَضْلِ رَبِّي لِيَبْلُوَنِي أَأَشْكُرُ أَمْ أَكْفُرُ ﴾</b> [النمل: ٤٠]!<br><br>ولَمّا وَصَلَت بِلقيس، <b>﴿ قِيلَ لَهَا ادْخُلِي الصَّرْحَ ﴾</b> [النمل: ٤٤] — قَصرٌ أَرضُهُ مِن زُجاجٍ صافٍ يَجري تَحتَهُ الماء، فَظَنَّتهُ ماءً عَميقاً! فَقالَ سُلَيمان: <b>﴿ إِنَّهُ صَرْحٌ مُمَرَّدٌ مِنْ قَوَارِيرَ ﴾</b> [النمل: ٤٤] — أي قَصرٌ أَملَسُ مِن زُجاج! فَرَأَت عِلماً وقُوَّةً لا تَأتي إلّا مِن الله.",
      "en": "Sulaiman returned the gift, saying: <b>﴿What Allah has given me is better than what He has given you﴾</b>! And when he saw the throne settled before him, he didn't say “I am the mighty one” — he said: <b>﴿This is from the favor of my Lord, to test me whether I will be grateful or ungrateful﴾</b>!<br><br>When Bilqis arrived, <b>﴿it was said to her: Enter the palace﴾</b> — a palace with a floor of clear glass with water flowing beneath it, and she thought it was deep water! Sulaiman said: <b>﴿Indeed, it is a palace made smooth with glass﴾</b> — a smooth palace of glass! She saw knowledge and power that could only come from Allah."
     }
    },
@@ -734,7 +734,7 @@ HISN_STORIES.sulayman = [
     "opts": [
      {
       "t": {
-       "ar": "﴿ أَسلَمتُ مَعَ سُلَيمانَ لِلَّهِ رَبِّ العالَمين ﴾",
+       "ar": "﴿ أَسلَمتُ مَعَ سُلَيمانَ لِلَّهِ رَبِّ العالَمين ﴾ [النمل: ٤٤]",
        "en": "﴿ \"I submit with Sulaiman to Allah, Lord of all worlds\" ﴾"
       },
       "c": true
@@ -830,7 +830,7 @@ HISN_STORIES.sulayman = [
     "scene": "mihrab",
     "character": "🏗️",
     "text": {
-     "ar": "عاشَ سُلَيمانُ حَياةً مَليئَةً بِالعَمَلِ لِلَّه. سَخَّرَ اللهُ لَهُ الجِنَّ يَعمَلونَ بَينَ يَدَيه: <b>﴿ يَعْمَلُونَ لَهُ مَا يَشَاءُ مِنْ مَحَارِيبَ وَتَمَاثِيلَ وَجِفَانٍ كَالْجَوَابِ وَقُدُورٍ رَاسِيَاتٍ ﴾</b> — مَحاريبَ لِلعِبادَة، وأَوانٍ عَظيمَةٍ كَالأَحواض، وقُدورٍ ثابِتَةٍ لا تَتَحَرَّك! وأَمَرَهُمُ الله: <b>﴿ اعْمَلُوا آلَ دَاوُودَ شُكْرًا ﴾</b>.<br><br>وأَخبَرَ النَّبِيُّ ﷺ أنَّ سُلَيمانَ لَمّا بَنى <b>بَيتَ المَقدِس</b> سَأَلَ اللهَ ثَلاثاً، مِنها: أنَّ مَن جاءَهُ لا يُريدُ إلّا الصَّلاةَ فيه، خَرَجَ مِن ذُنوبِهِ كَيَومِ وَلَدَتهُ أُمُّه (رَواهُ النَّسائيّ). فَما زالَ يَعمَلُ ويَعبُدُ حتّى جاءَهُ أَجَلُه!",
+     "ar": "عاشَ سُلَيمانُ حَياةً مَليئَةً بِالعَمَلِ لِلَّه. سَخَّرَ اللهُ لَهُ الجِنَّ يَعمَلونَ بَينَ يَدَيه: <b>﴿ يَعْمَلُونَ لَهُ مَا يَشَاءُ مِنْ مَحَارِيبَ وَتَمَاثِيلَ وَجِفَانٍ كَالْجَوَابِ وَقُدُورٍ رَاسِيَاتٍ ﴾</b> [سبأ: ١٣] — مَحاريبَ لِلعِبادَة، وأَوانٍ عَظيمَةٍ كَالأَحواض، وقُدورٍ ثابِتَةٍ لا تَتَحَرَّك! وأَمَرَهُمُ الله: <b>﴿ اعْمَلُوا آلَ دَاوُودَ شُكْرًا ﴾</b> [سبأ: ١٣].<br><br>وأَخبَرَ النَّبِيُّ ﷺ أنَّ سُلَيمانَ لَمّا بَنى <b>بَيتَ المَقدِس</b> سَأَلَ اللهَ ثَلاثاً، مِنها: أنَّ مَن جاءَهُ لا يُريدُ إلّا الصَّلاةَ فيه، خَرَجَ مِن ذُنوبِهِ كَيَومِ وَلَدَتهُ أُمُّه (رَواهُ النَّسائيّ). فَما زالَ يَعمَلُ ويَعبُدُ حتّى جاءَهُ أَجَلُه!",
      "en": "Sulaiman lived a life full of work for Allah. Allah subjected the jinn to work before him: <b>﴿They made for him whatever he willed of prayer niches, statues, bowls like reservoirs and fixed cauldrons﴾</b> — niches for worship, huge vessels like pools, and cooking pots so heavy they never moved! And Allah commanded them: <b>﴿Work, O family of Dawud, in gratitude﴾</b>.<br><br>The Prophet ﷺ told us that when Sulaiman built <b>Bayt al-Maqdis</b>, he asked Allah for three things, among them: that whoever comes to it wanting nothing but to pray there would leave free of his sins like the day his mother bore him (an-Nasa'i). He kept working and worshipping until his appointed time came!"
     }
    },
@@ -838,7 +838,7 @@ HISN_STORIES.sulayman = [
     "scene": "mosque",
     "character": "🧔",
     "text": {
-     "ar": "تَوَفّى اللهُ سُلَيمانَ وهو واقِفٌ مُتَّكِئٌ على عَصاه — فَبَقِيَ واقِفاً بَعدَ مَوتِه! والجِنُّ تَظُنُّهُ حَيّاً فَتَستَمِرُّ في العَمَلِ الشّاقِّ خائِفَةً مِنه!<br><br><b>﴿ فَلَمَّا قَضَيْنَا عَلَيْهِ الْمَوْتَ مَا دَلَّهُمْ عَلَىٰ مَوْتِهِ إِلَّا دَابَّةُ الْأَرْضِ تَأْكُلُ مِنسَأَتَهُ ﴾</b> — <b>أَرَضَةٌ</b> صَغيرَةٌ (دودَةُ خَشَب) أَكَلَت العَصا مِن الدّاخِلِ شَيئاً فَشَيئاً — حتى انكَسَرَت فَسَقَطَ سُلَيمان! عِندَها فَقَط عَلِمَتِ الجِنُّ أنَّهُ قد ماتَ مُنذُ زَمَن!<br><br><b>﴿ فَلَمَّا خَرَّ تَبَيَّنَتِ الْجِنُّ أَن لَّوْ كَانُوا يَعْلَمُونَ الْغَيْبَ مَا لَبِثُوا فِي الْعَذَابِ الْمُهِينِ ﴾</b> — لو كانَ الجِنُّ يَعلَمونَ الغَيبَ لَعَلِموا أنَّهُ ماتَ ولَما بَقَوا يَعمَلون!",
+     "ar": "تَوَفّى اللهُ سُلَيمانَ وهو واقِفٌ مُتَّكِئٌ على عَصاه — فَبَقِيَ واقِفاً بَعدَ مَوتِه! والجِنُّ تَظُنُّهُ حَيّاً فَتَستَمِرُّ في العَمَلِ الشّاقِّ خائِفَةً مِنه!<br><br><b>﴿ فَلَمَّا قَضَيْنَا عَلَيْهِ الْمَوْتَ مَا دَلَّهُمْ عَلَىٰ مَوْتِهِ إِلَّا دَابَّةُ الْأَرْضِ تَأْكُلُ مِنسَأَتَهُ ﴾</b> [سبأ: ١٤] — <b>أَرَضَةٌ</b> صَغيرَةٌ (دودَةُ خَشَب) أَكَلَت العَصا مِن الدّاخِلِ شَيئاً فَشَيئاً — حتى انكَسَرَت فَسَقَطَ سُلَيمان! عِندَها فَقَط عَلِمَتِ الجِنُّ أنَّهُ قد ماتَ مُنذُ زَمَن!<br><br><b>﴿ فَلَمَّا خَرَّ تَبَيَّنَتِ الْجِنُّ أَن لَّوْ كَانُوا يَعْلَمُونَ الْغَيْبَ مَا لَبِثُوا فِي الْعَذَابِ الْمُهِينِ ﴾</b> [سبأ: ١٤] — لو كانَ الجِنُّ يَعلَمونَ الغَيبَ لَعَلِموا أنَّهُ ماتَ ولَما بَقَوا يَعمَلون!",
      "en": "Allah took Sulaiman's soul while he stood leaning on his staff — he remained standing after death! The jinn thought he was alive and continued their hard labor in fear!<br><br><b>﴿ \"When We decreed his death, nothing indicated his death to them except a termite eating his staff\" ﴾</b> — a tiny <b>termite</b> ate the staff from inside bit by bit — until it broke and Sulaiman fell! Only then did the jinn realize he had died long ago!<br><br><b>﴿ \"When he fell, it became clear to the jinn that had they known the unseen, they would not have remained in humiliating labor\" ﴾</b> — if jinn knew the unseen they would have known he died and stopped working!"
     },
     "choice": {
@@ -887,7 +887,7 @@ HISN_STORIES.sulayman = [
     "scene": "night",
     "character": "🌙",
     "text": {
-     "ar": "<b>الدُّروس!</b> كُلُّ مَخلوقٍ يَموت — حتّى المَلِكُ النَّبِيُّ العَظيم: <b>﴿ كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ﴾</b>. ولا يَعلَمُ الغَيبَ إلّا الله: <b>﴿ قُلْ لَا يَعْلَمُ مَنْ فِي السَّمَاوَاتِ وَالْأَرْضِ الْغَيْبَ إِلَّا اللَّهُ ﴾</b> — لا الجِنُّ ولا السَّحَرَةُ ولا الذينَ يَدَّعونَ مَعرِفَةَ المُستَقبَل!<br><br>ولِهذا قالَ النَّبِيُّ ﷺ: <b>«مَن أَتى عَرّافاً فَسَأَلَهُ عن شَيءٍ لَم تُقبَلْ لَهُ صَلاةٌ أَربَعينَ لَيلَة»</b> (رَواهُ مُسلِم). فَلا تُصَدِّقْ مَن يَقرَأُ الحَظَّ أو الأَبراج — وتَوَكَّلْ على اللهِ وَحدَه، واعمَلْ صالِحاً كُلَّ يَوم، كما عاشَ سُلَيمانُ حتّى آخِرِ لَحظَة!",
+     "ar": "<b>الدُّروس!</b> كُلُّ مَخلوقٍ يَموت — حتّى المَلِكُ النَّبِيُّ العَظيم: <b>﴿ كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ﴾</b>. ولا يَعلَمُ الغَيبَ إلّا الله: <b>﴿ قُلْ لَا يَعْلَمُ مَنْ فِي السَّمَاوَاتِ وَالْأَرْضِ الْغَيْبَ إِلَّا اللَّهُ ﴾</b> [النمل: ٦٥] — لا الجِنُّ ولا السَّحَرَةُ ولا الذينَ يَدَّعونَ مَعرِفَةَ المُستَقبَل!<br><br>ولِهذا قالَ النَّبِيُّ ﷺ: <b>«مَن أَتى عَرّافاً فَسَأَلَهُ عن شَيءٍ لَم تُقبَلْ لَهُ صَلاةٌ أَربَعينَ لَيلَة»</b> (رَواهُ مُسلِم). فَلا تُصَدِّقْ مَن يَقرَأُ الحَظَّ أو الأَبراج — وتَوَكَّلْ على اللهِ وَحدَه، واعمَلْ صالِحاً كُلَّ يَوم، كما عاشَ سُلَيمانُ حتّى آخِرِ لَحظَة!",
      "en": "<b>The lessons!</b> Every creature dies — even the great prophet-king: <b>﴿Every soul will taste death﴾</b>. And no one knows the unseen except Allah: <b>﴿Say: None in the heavens and the earth knows the unseen except Allah﴾</b> — not the jinn, nor magicians, nor those who claim to know the future!<br><br>That is why the Prophet ﷺ said: <b>“Whoever goes to a fortune-teller and asks him about anything, his prayer will not be accepted for forty nights”</b> (Muslim). So don't believe those who read fortunes or horoscopes — rely on Allah alone and do good deeds every day, just as Sulaiman lived until his very last moment!"
     }
    }

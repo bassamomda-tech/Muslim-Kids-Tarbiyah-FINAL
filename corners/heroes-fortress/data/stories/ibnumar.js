@@ -283,7 +283,7 @@ HISN_STORIES.ibnumar = [
     "scene": "tree",
     "character": "👣",
     "text": {
-     "ar": "وأنتَ أيضاً تستطيعُ أن تسيرَ على <b>خُطى الحبيبِ ﷺ</b> في يومِك: حين تقولُ «بسمِ الله» وتأكلُ بيمينِك، وحين تبدأُ بلبسِ نعلِك اليمنى، وحين تُسلِّمُ على من عرفتَ ومن لم تعرف، وحين تبتسمُ في وجهِ أخيك.<br><br>كلُّ سُنّةٍ صغيرةٍ تفعلُها حبّاً له ﷺ هي خطوةٌ على طريقِه. واللهُ تعالى يقول: <b>﴿ قُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ ﴾</b>. فمن اتّبعَ نبيَّه أحبَّه الله.",
+     "ar": "وأنتَ أيضاً تستطيعُ أن تسيرَ على <b>خُطى الحبيبِ ﷺ</b> في يومِك: حين تقولُ «بسمِ الله» وتأكلُ بيمينِك، وحين تبدأُ بلبسِ نعلِك اليمنى، وحين تُسلِّمُ على من عرفتَ ومن لم تعرف، وحين تبتسمُ في وجهِ أخيك.<br><br>كلُّ سُنّةٍ صغيرةٍ تفعلُها حبّاً له ﷺ هي خطوةٌ على طريقِه. واللهُ تعالى يقول: <b>﴿ قُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ ﴾</b> [آل عمران: ٣١]. فمن اتّبعَ نبيَّه أحبَّه الله.",
      "en": "You too can walk in <b>the Beloved’s ﷺ footsteps</b> during your day: when you say “Bismillah” and eat with your right hand, when you put on your right shoe first, when you greet with salam those you know and those you do not, and when you smile in your brother’s face.<br><br>Every small Sunnah you do out of love for him ﷺ is a step on his path. Allah the Exalted says: <b>﴿ “Say: If you love Allah, then follow me — Allah will love you” ﴾</b>. Whoever follows his Prophet, Allah loves him."
     }
    }

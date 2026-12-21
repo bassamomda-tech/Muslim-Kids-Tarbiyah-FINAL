@@ -26,7 +26,7 @@ HISN.chapters.idris = {
       { when:{ar:'العبادة',en:'Worship'}, what:{ar:'كان صِدّيقاً عابداً يدعو إلى الله.',en:'He was a truthful worshipper calling to Allah.'} },
       { when:{ar:'الرَّفعة',en:'Raised High'}, what:{ar:'رفعه اللهُ مكاناً عليّاً.',en:'Allah raised him to a high place.'} },
     ],
-    ayah: { ar: '﴿ وَرَفَعْنَاهُ مَكَانًا عَلِيًّا ﴾', ref:{ ar:'مريم ٥٧', en:'Maryam 57' } },
+    ayah: { ar: '﴿ وَرَفَعْنَاهُ مَكَانًا عَلِيًّا ﴾ [مريم: ٥٧]', ref:{ ar:'مريم ٥٧', en:'Maryam 57' } },
   },
 
   story: [
@@ -52,7 +52,7 @@ HISN.chapters.idris = {
       en:'So the angel carried Idris upon his wing and rose with him higher and higher through the sky, passing one heaven after another, until they reached a lofty place. And there, in the sky, they met <b>the Angel of Death</b>, and the angel asked him about the lifespan of Idris.' } },
     { scene:'ascend', text:{ ar:'فتَعَجَّبَ مَلَكُ الموتِ وقال: «وأينَ إدريس؟ لقد أُمِرتُ أن أَقبِضَ روحَه <b>في السَّماء</b>، وكُنتُ أَعجَبُ كيفَ يكونُ ذلكَ وهو في الأرض!». فعَرَفَ إدريسُ أنَّ هذا أمرُ الله، فرَضِيَ وسَلَّمَ، وقَبَضَ اللهُ روحَه طاهرةً في ذلكَ المكانِ العالي.',
       en:'The Angel of Death was astonished and said: "But where is Idris? I was commanded to take his soul <b>in the sky</b>, and I kept wondering how that could be while he was on the earth!" So Idris knew this was Allah\'s decree; he accepted and submitted, and Allah took his pure soul in that lofty place.' } },
-    { scene:'ascend', text:{ ar:'وهكذا نالَ إدريسُ مَنزِلَةً عاليةً شَريفةً عندَ ربِّه، كما أخبرَنا اللهُ في القُرآن: <b>﴿ وَرَفَعْنَاهُ مَكَانًا عَلِيًّا ﴾</b>. وقد رَآهُ نبيُّنا محمدٌ ﷺ في السَّماءِ الرّابعةِ لَيلةَ الإسراءِ والمِعراج فسَلَّمَ علَيه. وتَعَلَّمنا منه أنّ مَن أحبَّ الطاعةَ رفعه اللهُ، وأنّ الموتَ يأتي في وقتِه بأمرِ الله.',
+    { scene:'ascend', text:{ ar:'وهكذا نالَ إدريسُ مَنزِلَةً عاليةً شَريفةً عندَ ربِّه، كما أخبرَنا اللهُ في القُرآن: <b>﴿ وَرَفَعْنَاهُ مَكَانًا عَلِيًّا ﴾</b> [مريم: ٥٧]. وقد رَآهُ نبيُّنا محمدٌ ﷺ في السَّماءِ الرّابعةِ لَيلةَ الإسراءِ والمِعراج فسَلَّمَ علَيه. وتَعَلَّمنا منه أنّ مَن أحبَّ الطاعةَ رفعه اللهُ، وأنّ الموتَ يأتي في وقتِه بأمرِ الله.',
       en:'And so Idris attained a high and noble station with his Lord, just as Allah told us in the Quran: <b>"And We raised him to a high place."</b> Our Prophet Muhammad ﷺ saw him in the fourth heaven on the Night Journey and greeted him. From him we learn that whoever loves obedience, Allah raises them — and that death comes at its appointed time by Allah\'s command.' } },
   ],
 

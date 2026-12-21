@@ -14,7 +14,7 @@ HISN.chapters.hafiy = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'هذا الاسمُ الجميلُ قالَه نبيُّ اللهِ <b>إبراهيمُ</b> عليه السلام وهو يُكلِّمُ أباه بلطف: <b>﴿سَأَسْتَغْفِرُ لَكَ رَبِّي ۖ إِنَّهُ كَانَ بِي حَفِيًّا﴾</b>. كان واثقاً أنّ ربَّه <b>يَبَرُّه ويُكرِمُه ويُجيبُ دعاءه</b>.',
+      ar: 'هذا الاسمُ الجميلُ قالَه نبيُّ اللهِ <b>إبراهيمُ</b> عليه السلام وهو يُكلِّمُ أباه بلطف: <b>﴿سَأَسْتَغْفِرُ لَكَ رَبِّي ۖ إِنَّهُ كَانَ بِي حَفِيًّا﴾</b> [مريم: ٤٧]. كان واثقاً أنّ ربَّه <b>يَبَرُّه ويُكرِمُه ويُجيبُ دعاءه</b>.',
       en: 'This beautiful name was spoken by the Prophet <b>Ibrahim</b> (peace be upon him) while speaking gently to his father: <b>"I will ask forgiveness for you from my Lord. Indeed, He is ever gracious to me."</b> He was sure his Lord <b>is kind to him, honors him and answers his du‘a</b>.',
     },
     who: {
@@ -37,7 +37,7 @@ HISN.chapters.hafiy = {
   story: [
     { scene: 'idols', tag: { ar: 'في القرآن الكريم', en: 'In the Qur’an' },
       title: { ar: 'إبراهيمُ يُكلِّمُ أباه بلطف', en: 'Ibrahim speaks gently to his father' },
-      text: { ar: 'كان أبو إبراهيمَ يَعبدُ <b>الأصنام</b>، فنصحَه إبراهيمُ بأرقِّ الكلام: <b>«يا أبتِ»</b>. فغضبَ أبوه وهدّدَه! فلم يَردَّ إبراهيمُ بقسوة، بل قال: <b>﴿سَلَامٌ عَلَيْكَ ۖ سَأَسْتَغْفِرُ لَكَ رَبِّي ۖ إِنَّهُ كَانَ بِي حَفِيًّا﴾</b>. كان قلبُه مطمئنّاً لأنّ ربَّه الحفيَّ <b>معه يَعتني به</b>.', en: 'Ibrahim’s father worshipped <b>idols</b>, so Ibrahim advised him with the softest words: <b>"O my dear father."</b> His father grew angry and threatened him! Ibrahim did not answer harshly, but said: <b>"Peace be upon you. I will ask forgiveness for you from my Lord. Indeed, He is ever gracious to me."</b> His heart was calm because his Lord, Al-Hafiyy, <b>was with him, caring for him</b>.' } },
+      text: { ar: 'كان أبو إبراهيمَ يَعبدُ <b>الأصنام</b>، فنصحَه إبراهيمُ بأرقِّ الكلام: <b>«يا أبتِ»</b>. فغضبَ أبوه وهدّدَه! فلم يَردَّ إبراهيمُ بقسوة، بل قال: <b>﴿سَلَامٌ عَلَيْكَ ۖ سَأَسْتَغْفِرُ لَكَ رَبِّي ۖ إِنَّهُ كَانَ بِي حَفِيًّا﴾</b> [مريم: ٤٧]. كان قلبُه مطمئنّاً لأنّ ربَّه الحفيَّ <b>معه يَعتني به</b>.', en: 'Ibrahim’s father worshipped <b>idols</b>, so Ibrahim advised him with the softest words: <b>"O my dear father."</b> His father grew angry and threatened him! Ibrahim did not answer harshly, but said: <b>"Peace be upon you. I will ask forgiveness for you from my Lord. Indeed, He is ever gracious to me."</b> His heart was calm because his Lord, Al-Hafiyy, <b>was with him, caring for him</b>.' } },
     { scene: 'cradle', tag: { ar: 'من السنة النبوية', en: 'From the Sunnah' },
       title: { ar: 'الأمُّ التي وجدَت طفلَها', en: 'The mother who found her baby' },
       text: { ar: 'رأى النبيُّ ﷺ وأصحابُه امرأةً تَبحثُ عن طفلِها، فلمّا وجدَته <b>ضمّتْه إلى صدرِها وأرضعَته</b>. فقال ﷺ: أتَرونَ هذه طارحةً ولدَها في النار؟ قالوا: لا. فقال: <b>«لَلّهُ أرحمُ بعبادِه من هذه بولدِها»</b> (متفق عليه (البخاري ٥٩٩٩، ومسلم ٢٧٥٤)). فحفاوةُ اللهِ بنا أعظمُ من حنانِ كلِّ الأمّهات.', en: 'The Prophet ﷺ and his companions saw a woman searching for her baby. When she found him, she <b>pressed him to her chest and nursed him</b>. He ﷺ said: do you think this woman would throw her child into fire? They said: no. He said: <b>"Allah is more merciful to His servants than this woman is to her child"</b> (Bukhari & Muslim). Allah’s care for us is greater than the tenderness of all mothers.' } },

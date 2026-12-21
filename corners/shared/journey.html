@@ -194,7 +194,7 @@
 
   function render() {
     var lv = J.level(), best = J.bestLevel(), p = prof();
-    var html = '<section class="hero"><h1>🧭 ' + T('رحلتي مع أنوس', 'My Journey with Anos') + '</h1><p>' + T('﴿كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِي السَّمَاءِ﴾ — كلُّ نجمةٍ تجمعها تُنمّي بذرتك، وكلُّ درجةٍ تفتح فصلًا جديدًا من الحكاية.', 'Like a good tree, firm at the root with branches in the sky — every star you earn helps your seed grow, and every level opens a new chapter of the story.') + '</p>' +
+    var html = '<section class="hero"><h1>🧭 ' + T('رحلتي مع أنوس', 'My Journey with Anos') + '</h1><p>' + T('﴿كَشَجَرَةٍ طَيِّبَةٍ أَصْلُهَا ثَابِتٌ وَفَرْعُهَا فِي السَّمَاءِ﴾ [إبراهيم: ٢٤] — كلُّ نجمةٍ تجمعها تُنمّي بذرتك، وكلُّ درجةٍ تفتح فصلًا جديدًا من الحكاية.', 'Like a good tree, firm at the root with branches in the sky — every star you earn helps your seed grow, and every level opens a new chapter of the story.') + '</p>' +
       '<div class="lvl"><span class="ic">' + lv.ic + '</span><div class="tx"><b>' + T('أنت الآن: ', 'You are now: ') + esc(t(lv.name)) + ' · ' + N(lv.stars) + ' ⭐</b><small>' +
       (lv.next ? T('بقي ' + N(Math.max(0, lv.next.at - lv.stars)) + ' نجمة لتصبح ' + lv.next.ar + ' ' + lv.next.ic + ' ويُفتح الفصل التالي', (lv.next.at - lv.stars) + ' more stars to become a ' + lv.next.en + ' ' + lv.next.ic + ' and open the next chapter') : T('أكملتَ الرحلة كلَّها — ما شاء الله!', 'You completed the whole journey — MashaAllah!')) +
       '</small><div class="bar"><i style="width:' + lv.pct + '%"></i></div></div></div></section>' +
@@ -264,7 +264,7 @@
     var html = '<div class="cert"><div class="top">' + T('تربية الطفل المسلم · رحلة أنوس', "Muslim Kids' Tarbiyah · Anos's Journey") + '</div><h2>' + T('شهادةُ درجة', 'Level Certificate') + '</h2><div class="lv">' + L.ic + '</div>' +
       '<p>' + T('نشهد بكلّ فرحٍ أنّ', 'We are happy to certify that') + '</p><div class="nm">' + esc(p ? p.name : T('رفيق الرحلة', 'My travel friend')) + '</div>' +
       '<p>' + T('وصلَ في رحلته إلى درجة «' + L.ar + '» ' + L.ic + '، بالتعلّم والذكر والعمل الطيّب.', 'has reached the level of "' + L.en + '" ' + L.ic + ' through learning, dhikr and good deeds.') + '</p>' +
-      '<q>﴿أَلَمْ تَرَ كَيْفَ ضَرَبَ اللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ﴾</q><div class="dt">' + esc(J.hijriText(J.hijri(d))) + ' · ' + esc(d.toLocaleDateString(lang === 'ar' ? 'ar-EG' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' })) + '</div></div>';
+      '<q>﴿أَلَمْ تَرَ كَيْفَ ضَرَبَ اللَّهُ مَثَلًا كَلِمَةً طَيِّبَةً كَشَجَرَةٍ طَيِّبَةٍ﴾ [إبراهيم: ٢٤]</q><div class="dt">' + esc(J.hijriText(J.hijri(d))) + ' · ' + esc(d.toLocaleDateString(lang === 'ar' ? 'ar-EG' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' })) + '</div></div>';
     show('<div class="book-hd"><span class="ic">📜</span><div class="tt"><b>' + T('شهادتي', 'My certificate') + '</b></div><button class="x" aria-label="' + T('إغلاق', 'Close') + '">✕</button></div>' + html +
       '<div style="display:flex;justify-content:center;margin-top:.8rem"><button class="btn gold" id="printBtn">🖨️ ' + T('اطبع الشهادة', 'Print the certificate') + '</button></div>');
     document.getElementById('printBtn').onclick = function () { document.getElementById('printArea').innerHTML = html; window.print(); };

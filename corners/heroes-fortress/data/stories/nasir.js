@@ -438,7 +438,7 @@ HISN_STORIES.nasir = [
     "scene": "throne",
     "character": "😢",
     "text": {
-     "ar": "ودخلَ القاضي <b>منذرُ بنُ سعيدٍ البلّوطي</b>، فسأله الناصرُ السؤالَ نفسَه. فـ<b>دمعتْ عينا القاضي</b> وقال بصدق: «واللهِ ما ظننتُ يا أميرَ المؤمنينَ أنّ الشيطانَ يبلغُ منك هذا المبلغ!» ثمّ قرأَ قولَه تعالى: <b>﴿لَجَعَلْنَا لِمَنْ يَكْفُرُ بِالرَّحْمَٰنِ لِبُيُوتِهِمْ سُقُفًا مِنْ فِضَّةٍ﴾</b> — أي إنّ زينةَ الذهبِ والفضّةِ في الدنيا ليستْ علامةَ رضا الله. فـ<b>نكّسَ الناصرُ رأسَه طويلاً</b>، ثمّ شكرَ القاضيَ وأمرَ <b>بنقضِ سقفِ القُبّة</b>! علّمنا الناصرُ أنّ <b>العظيمَ حقّاً يقبلُ النصيحةَ ويرجعُ إلى الحقّ</b>.",
+     "ar": "ودخلَ القاضي <b>منذرُ بنُ سعيدٍ البلّوطي</b>، فسأله الناصرُ السؤالَ نفسَه. فـ<b>دمعتْ عينا القاضي</b> وقال بصدق: «واللهِ ما ظننتُ يا أميرَ المؤمنينَ أنّ الشيطانَ يبلغُ منك هذا المبلغ!» ثمّ قرأَ قولَه تعالى: <b>﴿لَجَعَلْنَا لِمَنْ يَكْفُرُ بِالرَّحْمَٰنِ لِبُيُوتِهِمْ سُقُفًا مِنْ فِضَّةٍ﴾</b> [الزخرف: ٣٣] — أي إنّ زينةَ الذهبِ والفضّةِ في الدنيا ليستْ علامةَ رضا الله. فـ<b>نكّسَ الناصرُ رأسَه طويلاً</b>، ثمّ شكرَ القاضيَ وأمرَ <b>بنقضِ سقفِ القُبّة</b>! علّمنا الناصرُ أنّ <b>العظيمَ حقّاً يقبلُ النصيحةَ ويرجعُ إلى الحقّ</b>.",
      "en": "Then the judge <b>Mundhir ibn Sa’id al-Balluti</b> came in, and an-Nasir asked him the same question. <b>The judge’s eyes filled with tears</b> and he said sincerely, \"By Allah, O Commander of the Believers, I never thought Satan could reach this far with you!\" Then he recited Allah’s words: <b>\"We would have made for those who disbelieve in the Most Merciful, for their houses, ceilings of silver\"</b> (az-Zukhruf 33) — meaning gold and silver adornment in this world is not a sign of Allah’s pleasure. <b>An-Nasir bowed his head for a long time</b>, then thanked the judge and ordered <b>the dome’s ceiling to be taken down</b>! An-Nasir taught us that <b>the truly great accept advice and return to what is right</b>."
     },
     "choice": {
@@ -608,7 +608,7 @@ HISN_STORIES.nasir = [
     "en": "The judge Mundhir ibn Sa’id objected to an-Nasir’s dome decorated with gold and silver; he bowed his head, then ordered its ceiling removed — Source: Siyar A’lam an-Nubala’ (adh-Dhahabi) · Nafh at-Tib"
    },
    {
-    "ar": "قال تعالى: ﴿لَجَعَلْنَا لِمَنْ يَكْفُرُ بِالرَّحْمَٰنِ لِبُيُوتِهِمْ سُقُفًا مِنْ فِضَّةٍ﴾ — المصدر: الزخرف ٣٣",
+    "ar": "قال تعالى: ﴿لَجَعَلْنَا لِمَنْ يَكْفُرُ بِالرَّحْمَٰنِ لِبُيُوتِهِمْ سُقُفًا مِنْ فِضَّةٍ﴾ [الزخرف: ٣٣] — المصدر: الزخرف ٣٣",
     "en": "Allah says: \"We would have made for those who disbelieve in the Most Merciful, for their houses, ceilings of silver\" — Source: az-Zukhruf 33"
    }
   ]

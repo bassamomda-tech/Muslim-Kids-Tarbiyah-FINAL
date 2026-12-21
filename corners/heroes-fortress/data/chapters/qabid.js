@@ -23,7 +23,7 @@ HISN.chapters.qabid = {
     },
     facts: [
       { ar: 'الاسمانِ ثابتانِ في حديثٍ صحيح: «إنّ اللهَ هو المُسعِّرُ القابضُ الباسطُ الرازق».', en: 'Both names are established in an authentic hadith: "Allah is the Price-Setter, the Withholder, the Expander, the Provider."' },
-      { ar: 'الآيةُ تُوافِقُ معنى الاسمين: ﴿وَاللَّهُ يَقْبِضُ وَيَبْسُطُ﴾.', en: 'The verse matches the two names: "Allah withholds and expands."' },
+      { ar: 'الآيةُ تُوافِقُ معنى الاسمين: ﴿وَاللَّهُ يَقْبِضُ وَيَبْسُطُ﴾ [البقرة: ٢٤٥].', en: 'The verse matches the two names: "Allah withholds and expands."' },
       { ar: 'لو بسطَ اللهُ الرزقَ للجميعِ بلا حدّ لطغَوا: ﴿وَلَوْ بَسَطَ اللَّهُ الرِّزْقَ لِعِبَادِهِ لَبَغَوْا فِي الْأَرْضِ﴾ (الشورى ٢٧).', en: 'If Allah gave everyone unlimited provision, they would transgress: "If Allah had extended provision for His servants, they would have transgressed on earth" (Ash-Shura 27).' },
       { ar: 'كثرةُ الرزقِ ليست دليلاً على حبِّ الله، وقِلّتُه ليست دليلاً على بُغضِه.', en: 'Plenty of provision is not proof of Allah’s love, nor is little proof of His dislike.' },
       { ar: 'ما تُنفِقُه في الخيرِ يُخلِفُه اللهُ عليك.', en: 'Whatever you spend in good, Allah replaces it for you.' },

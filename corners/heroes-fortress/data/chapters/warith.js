@@ -14,7 +14,7 @@ HISN.chapters.warith = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'كلُّ ما نَملِكُه هو في الحقيقةِ <b>مِلكٌ لله</b>، أعطانا إيّاه مدّةً قصيرة، ثم يعودُ إليه! قال تعالى: <b>﴿إِنَّا نَحْنُ نَرِثُ الْأَرْضَ وَمَنْ عَلَيْهَا وَإِلَيْنَا يُرْجَعُونَ﴾</b>.',
+      ar: 'كلُّ ما نَملِكُه هو في الحقيقةِ <b>مِلكٌ لله</b>، أعطانا إيّاه مدّةً قصيرة، ثم يعودُ إليه! قال تعالى: <b>﴿إِنَّا نَحْنُ نَرِثُ الْأَرْضَ وَمَنْ عَلَيْهَا وَإِلَيْنَا يُرْجَعُونَ﴾</b> [مريم: ٤٠].',
       en: 'Everything we own truly <b>belongs to Allah</b>; He lent it to us for a short while, and then it returns to Him! He said: <b>"Indeed, it is We who will inherit the earth and whoever is on it, and to Us they will be returned."</b>',
     },
     who: {
@@ -26,7 +26,7 @@ HISN.chapters.warith = {
       { ar: 'كلُّ مَن على الأرضِ يَفنى، ويَبقى وجهُ ربِّنا ذي الجلالِ والإكرام.', en: 'All on earth will perish, and the Face of our Lord, Owner of Majesty and Honor, remains.' },
       { ar: 'كلُّ ما نَملِكُه أمانةٌ مؤقّتةٌ من الله.', en: 'Everything we own is a temporary trust from Allah.' },
       { ar: 'ما تَصدّقتَ به يَبقى لك، وما بخلتَ به يَذهب.', en: 'What you give in charity stays for you; what you hold back goes away.' },
-      { ar: 'دعا زكريّا ربَّه: ﴿وَأَنْتَ خَيْرُ الْوَارِثِينَ﴾ فاستجابَ له.', en: 'Zakariyya prayed: "And You are the best of inheritors" — and He answered him.' },
+      { ar: 'دعا زكريّا ربَّه: ﴿وَأَنْتَ خَيْرُ الْوَارِثِينَ﴾ [الأنبياء: ٨٩] فاستجابَ له.', en: 'Zakariyya prayed: "And You are the best of inheritors" — and He answered him.' },
     ],
     ayah: { ar: '﴿ وَإِنَّا لَنَحْنُ نُحْيِي وَنُمِيتُ وَنَحْنُ الْوَارِثُونَ ﴾', ref: { ar: 'الحجر ٢٣', en: 'Al-Hijr 23' } },
   },
@@ -37,10 +37,10 @@ HISN.chapters.warith = {
   story: [
     { scene: 'mihrab', tag: { ar: 'في القرآن الكريم', en: 'In the Qur’an' },
       title: { ar: 'دعاءُ زكريّا في المحراب', en: 'Zakariyya’s du‘a in the niche' },
-      text: { ar: 'كبِرَ زكريّا عليه السلام وضعُفَ عظمُه، ولم يكن له ولد. فوقفَ في <b>المحراب</b> يدعو بقلبٍ خاشع: <b>﴿رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنْتَ خَيْرُ الْوَارِثِينَ﴾</b>. فاستجابَ اللهُ له، ووهبَ له <b>يحيى</b> نبيّاً صالحاً! مَن دعا الوارثَ لم يَخِبْ أبداً.', en: 'Zakariyya (peace be upon him) grew old and weak, and had no child. He stood in the <b>prayer niche</b> praying with a humble heart: <b>"My Lord, do not leave me alone, and You are the best of inheritors."</b> Allah answered him and gave him <b>Yahya</b>, a righteous prophet! Whoever calls on Al-Warith is never disappointed.' } },
+      text: { ar: 'كبِرَ زكريّا عليه السلام وضعُفَ عظمُه، ولم يكن له ولد. فوقفَ في <b>المحراب</b> يدعو بقلبٍ خاشع: <b>﴿رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنْتَ خَيْرُ الْوَارِثِينَ﴾</b> [الأنبياء: ٨٩]. فاستجابَ اللهُ له، ووهبَ له <b>يحيى</b> نبيّاً صالحاً! مَن دعا الوارثَ لم يَخِبْ أبداً.', en: 'Zakariyya (peace be upon him) grew old and weak, and had no child. He stood in the <b>prayer niche</b> praying with a humble heart: <b>"My Lord, do not leave me alone, and You are the best of inheritors."</b> Allah answered him and gave him <b>Yahya</b>, a righteous prophet! Whoever calls on Al-Warith is never disappointed.' } },
     { scene: 'garden', tag: { ar: 'من الصحابة', en: 'From the companions' },
       title: { ar: 'بستانُ أبي طلحة', en: 'Abu Talha’s orchard' },
-      text: { ar: 'كان لأبي طلحةَ رضي الله عنه بستانٌ جميلٌ اسمُه <b>«بَيْرُحاء»</b>، وكان أحبَّ أموالِه إليه. فلمّا نزلَ قولُه تعالى: <b>﴿لَنْ تَنَالُوا الْبِرَّ حَتَّىٰ تُنْفِقُوا مِمَّا تُحِبُّونَ﴾</b>، جاءَ إلى النبيِّ ﷺ وجعلَه <b>صدقةً لله</b>. ففرحَ النبيُّ ﷺ وقال: «ذلك مالٌ رابح» (متفق عليه). عرفَ أنّ الدنيا يَرِثُها الله، فقدّمَ ما يَبقى.', en: 'Abu Talha (may Allah be pleased with him) had a beautiful orchard called <b>"Bayruha’"</b>, the dearest of his wealth to him. When Allah revealed: <b>"You will never attain righteousness until you spend from what you love,"</b> he came to the Prophet ﷺ and made it <b>charity for Allah</b>. The Prophet ﷺ was pleased and said: "That is profitable wealth" (Bukhari & Muslim). He knew Allah inherits the world, so he sent ahead what lasts.' } },
+      text: { ar: 'كان لأبي طلحةَ رضي الله عنه بستانٌ جميلٌ اسمُه <b>«بَيْرُحاء»</b>، وكان أحبَّ أموالِه إليه. فلمّا نزلَ قولُه تعالى: <b>﴿لَنْ تَنَالُوا الْبِرَّ حَتَّىٰ تُنْفِقُوا مِمَّا تُحِبُّونَ﴾</b> [آل عمران: ٩٢]، جاءَ إلى النبيِّ ﷺ وجعلَه <b>صدقةً لله</b>. ففرحَ النبيُّ ﷺ وقال: «ذلك مالٌ رابح» (متفق عليه). عرفَ أنّ الدنيا يَرِثُها الله، فقدّمَ ما يَبقى.', en: 'Abu Talha (may Allah be pleased with him) had a beautiful orchard called <b>"Bayruha’"</b>, the dearest of his wealth to him. When Allah revealed: <b>"You will never attain righteousness until you spend from what you love,"</b> he came to the Prophet ﷺ and made it <b>charity for Allah</b>. The Prophet ﷺ was pleased and said: "That is profitable wealth" (Bukhari & Muslim). He knew Allah inherits the world, so he sent ahead what lasts.' } },
     { scene: 'tree', tag: { ar: 'في حياتنا', en: 'In our life' },
       title: { ar: 'شجرةُ الجدّ', en: 'Grandpa’s tree' },
       text: { ar: 'جلسَ حمزةُ تحتَ شجرةِ زيتونٍ كبيرةٍ في بيتِ جدِّه. قال جدُّه: زرعَها <b>أبي</b> قبلَ سنينَ طويلة، ثم رحلَ عن الدنيا، وما زلنا نأكلُ منها ونتصدّقُ بزيتِها. كلُّنا نرحلُ ويَبقى <b>الوارثُ</b> سبحانه، فازرعْ يا بُنيّ خيراً يَبقى أجرُه لك. فزرعَ حمزةُ بذرةً في ذلك اليوم.', en: 'Hamza sat under a big olive tree at his grandfather’s house. Grandpa said: <b>my father</b> planted it many years ago, then left this world, and we still eat from it and give its oil in charity. We all depart, and <b>Al-Warith</b>, glory be to Him, remains — so plant good, my son, whose reward stays for you. That day, Hamza planted a seed.' } },

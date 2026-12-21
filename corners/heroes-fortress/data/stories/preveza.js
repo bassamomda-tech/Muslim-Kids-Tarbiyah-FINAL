@@ -284,7 +284,7 @@ HISN_STORIES.preveza = [
     "scene": "mountain",
     "character": "🎯",
     "text": {
-     "ar": "لم ينتصرْ خيرُ الدينِ بالحظّ، بل بالاستعدادِ والصبرِ والعلمِ بالبحر. وقد أمرَ اللهُ المؤمنينَ بالإعدادِ فقال: <b>﴿ وَأَعِدُّوا لَهُم مَّا اسْتَطَعْتُم مِّن قُوَّةٍ ﴾</b>. والقوّةُ ليستْ سلاحاً فقط، بل هي أيضاً علمٌ وخبرةٌ وتخطيطٌ وصبر.<br><br>وأنتَ في دراستِك ورياضتِك تستطيعُ أن تكونَ مثلَه: تستعدُّ قبلَ الامتحان، وتفهمُ قبلَ أن تحفظ، وتصبرُ على التدريب. فإذا بذلتَ جهدَك ثمّ توكّلتَ على الله، بارك اللهُ في عملِك.",
+     "ar": "لم ينتصرْ خيرُ الدينِ بالحظّ، بل بالاستعدادِ والصبرِ والعلمِ بالبحر. وقد أمرَ اللهُ المؤمنينَ بالإعدادِ فقال: <b>﴿ وَأَعِدُّوا لَهُم مَّا اسْتَطَعْتُم مِّن قُوَّةٍ ﴾</b> [الأنفال: ٦٠]. والقوّةُ ليستْ سلاحاً فقط، بل هي أيضاً علمٌ وخبرةٌ وتخطيطٌ وصبر.<br><br>وأنتَ في دراستِك ورياضتِك تستطيعُ أن تكونَ مثلَه: تستعدُّ قبلَ الامتحان، وتفهمُ قبلَ أن تحفظ، وتصبرُ على التدريب. فإذا بذلتَ جهدَك ثمّ توكّلتَ على الله، بارك اللهُ في عملِك.",
      "en": "Khayr ad-Din did not win by luck, but by preparation, patience and knowledge of the sea. Allah commanded the believers to prepare, saying: <b>﴿ \"And prepare against them whatever you are able of strength\" ﴾</b>. Strength is not only weapons; it is also knowledge, experience, planning and patience.<br><br>In your studies and sports you can be like him: prepare before the exam, understand before you memorize, and be patient in training. When you give your best and then trust in Allah, Allah blesses your work."
     }
    }

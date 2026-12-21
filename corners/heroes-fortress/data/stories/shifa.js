@@ -8,7 +8,7 @@ HISN_STORIES.shifa = [
        "scene": "pen",
        "character": "📜",
        "text": {
-        "ar": "أوّلُ ما نزلَ من القرآنِ على النبيِّ ﷺ كلمةُ <b>«اقرأ»</b>: ﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ﴾، ثمّ ذكرَ اللهُ أنّه ﴿الَّذِي عَلَّمَ بِالْقَلَمِ﴾. فكان العلمُ والكتابةُ من أوّلِ ما عظّمَه الإسلام.<br><br>وبعدَ غزوةِ <b>بدر</b> كان بعضُ الأسرى لا يملكونَ مالاً يفدونَ به أنفسَهم، فجعلَ النبيُّ ﷺ فداءَ بعضِهم أن <b>يُعلّموا أولادَ الأنصارِ الكتابة</b>. وفي هذا الزمنِ الذي كانت فيه الكتابةُ كنزاً نادراً، عاشت امرأةٌ من بني عديٍّ من قريش، اسمُها <b>ليلى</b>، لكنّ الناسَ عرفوها بلقبِها الجميل: <b>«الشِّفاء»</b>.",
+        "ar": "أوّلُ ما نزلَ من القرآنِ على النبيِّ ﷺ كلمةُ <b>«اقرأ»</b>: ﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ﴾ [العلق: ١]، ثمّ ذكرَ اللهُ أنّه ﴿الَّذِي عَلَّمَ بِالْقَلَمِ﴾. فكان العلمُ والكتابةُ من أوّلِ ما عظّمَه الإسلام.<br><br>وبعدَ غزوةِ <b>بدر</b> كان بعضُ الأسرى لا يملكونَ مالاً يفدونَ به أنفسَهم، فجعلَ النبيُّ ﷺ فداءَ بعضِهم أن <b>يُعلّموا أولادَ الأنصارِ الكتابة</b>. وفي هذا الزمنِ الذي كانت فيه الكتابةُ كنزاً نادراً، عاشت امرأةٌ من بني عديٍّ من قريش، اسمُها <b>ليلى</b>، لكنّ الناسَ عرفوها بلقبِها الجميل: <b>«الشِّفاء»</b>.",
         "en": "The first word of the Quran revealed to the Prophet ﷺ was <b>“Read!”</b>: ﴿Read in the name of your Lord who created﴾, and then Allah described Himself as the One ﴿who taught by the pen﴾. So knowledge and writing were among the first things Islam honored.<br><br>After the Battle of <b>Badr</b>, some captives had no money to ransom themselves, so the Prophet ﷺ made the ransom of some of them <b>teaching the children of the Ansar to write</b>. In this time, when writing was a rare treasure, there lived a woman of Banu Adiyy of Quraysh named <b>Layla</b> — but people knew her by her beautiful nickname: <b>“ash-Shifa” (the Healing)</b>."
        }
       },
@@ -94,7 +94,7 @@ HISN_STORIES.shifa = [
        "scene": "kaaba",
        "character": "🕋",
        "text": {
-        "ar": "في الأيّامِ الأولى للإسلامِ في <b>مكّة</b>، كان المسلمونَ قليلين، وكانت قريشٌ تؤذي من يتركُ عبادةَ الأصنام. وكان الإيمانُ في ذلك الوقتِ يحتاجُ إلى قلبٍ شجاعٍ يختارُ الحقَّ ولو كان صعباً.<br><br>وجاءت النساءُ المؤمناتُ يبايعنَ النبيَّ ﷺ كما ذكرَ اللهُ في القرآن: ﴿يُبَايِعْنَكَ عَلَىٰ أَن لَّا يُشْرِكْنَ بِاللَّهِ﴾، ويَعِدْنَه بالبعدِ عن السرقةِ والكذبِ وكلِّ سوء، وبطاعتِه في المعروف. وكانت <b>الشِّفاءُ</b> من هؤلاءِ النساءِ الصادقات، اللواتي قدّمنَ رضا اللهِ على كلِّ شيء.",
+        "ar": "في الأيّامِ الأولى للإسلامِ في <b>مكّة</b>، كان المسلمونَ قليلين، وكانت قريشٌ تؤذي من يتركُ عبادةَ الأصنام. وكان الإيمانُ في ذلك الوقتِ يحتاجُ إلى قلبٍ شجاعٍ يختارُ الحقَّ ولو كان صعباً.<br><br>وجاءت النساءُ المؤمناتُ يبايعنَ النبيَّ ﷺ كما ذكرَ اللهُ في القرآن: ﴿يُبَايِعْنَكَ عَلَىٰ أَن لَّا يُشْرِكْنَ بِاللَّهِ﴾ [الممتحنة: ١٢]، ويَعِدْنَه بالبعدِ عن السرقةِ والكذبِ وكلِّ سوء، وبطاعتِه في المعروف. وكانت <b>الشِّفاءُ</b> من هؤلاءِ النساءِ الصادقات، اللواتي قدّمنَ رضا اللهِ على كلِّ شيء.",
         "en": "In the early days of Islam in <b>Makkah</b>, the Muslims were few, and Quraysh harmed anyone who abandoned idol-worship. Faith at that time needed a brave heart that chose the truth even when it was hard.<br><br>The believing women came to pledge allegiance to the Prophet ﷺ, as Allah mentions in the Quran: ﴿they pledge to you that they will not associate anything with Allah﴾, and they promised him to stay away from stealing, lying and every evil, and to obey him in what is right. <b>Ash-Shifa</b> was one of these truthful women who put Allah's pleasure before everything."
        }
       },

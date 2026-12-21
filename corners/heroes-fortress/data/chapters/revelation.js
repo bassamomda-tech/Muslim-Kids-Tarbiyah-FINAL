@@ -21,11 +21,11 @@ HISN.chapters.revelation = {
  },
  "knowledge": {
   "didYouKnow": {
-   "ar": "أوّلُ ما نزل من القرآنِ قولُه تعالى: ﴿ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ﴾ — فأوّلُ أمرٍ في الإسلامِ هو «اقرأ».",
+   "ar": "أوّلُ ما نزل من القرآنِ قولُه تعالى: ﴿ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ﴾ [العلق: ١] — فأوّلُ أمرٍ في الإسلامِ هو «اقرأ».",
    "en": "The first of the Quran to descend was: \"Read in the name of your Lord who created\" — so the first command in Islam is \"Read.\""
   },
   "who": {
-   "ar": "في ليلةٍ من <b>رمضان</b> والنبيُّ ﷺ في غارِ حِراء، جاءه المَلَكُ <b>جبريلُ</b> عليه السلام وقال: «اقرأ»، فقال ﷺ: «ما أنا بقارئ». فغطّه ثلاثاً ثم قرأ عليه: <b>﴿ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ﴾</b>. رجعَ النبيُّ ﷺ خائفاً يرتجف إلى <b>خديجة</b>، فطمأنته وثبّتته، فكانت أوّلَ من آمنَ به. بهذا بدأت النبوّةُ والرسالة.",
+   "ar": "في ليلةٍ من <b>رمضان</b> والنبيُّ ﷺ في غارِ حِراء، جاءه المَلَكُ <b>جبريلُ</b> عليه السلام وقال: «اقرأ»، فقال ﷺ: «ما أنا بقارئ». فغطّه ثلاثاً ثم قرأ عليه: <b>﴿ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ﴾</b> [العلق: ١]. رجعَ النبيُّ ﷺ خائفاً يرتجف إلى <b>خديجة</b>، فطمأنته وثبّتته، فكانت أوّلَ من آمنَ به. بهذا بدأت النبوّةُ والرسالة.",
    "en": "On a night of <b>Ramadan</b>, with the Prophet ﷺ in the Cave of Hira, the angel <b>Jibril</b> came to him and said: \"Read.\" He ﷺ replied: \"I cannot read.\" He embraced him three times, then recited to him: <b>\"Read in the name of your Lord who created.\"</b> The Prophet ﷺ returned trembling with fear to <b>Khadijah</b>, who reassured and steadied him, becoming the first to believe in him. Thus prophethood and the message began."
   },
   "facts": [
@@ -103,7 +103,7 @@ HISN.chapters.revelation = {
    }
   ],
   "ayah": {
-   "ar": "﴿ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ﴾",
+   "ar": "﴿ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ﴾ [العلق: ١]",
    "ref": {
     "ar": "العلق ١",
     "en": "Al-Alaq 1"
@@ -121,7 +121,7 @@ HISN.chapters.revelation = {
   {
    "scene": "call",
    "text": {
-    "ar": "فضمّه جبريلُ وعصره بقوّةٍ ثم أرسله وقال: «اقرأ»، ثلاثَ مرّات. ثم تلا عليه أوّلَ آياتِ القرآن: <b>﴿ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ • خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ • اقْرَأْ وَرَبُّكَ الْأَكْرَمُ • الَّذِي عَلَّمَ بِالْقَلَمِ ﴾</b>. كانت هذه أوّلَ كلماتِ الوحيِ ومولدَ الرسالة.",
+    "ar": "فضمّه جبريلُ وعصره بقوّةٍ ثم أرسله وقال: «اقرأ»، ثلاثَ مرّات. ثم تلا عليه أوّلَ آياتِ القرآن: <b>﴿ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ • خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ • اقْرَأْ وَرَبُّكَ الْأَكْرَمُ • الَّذِي عَلَّمَ بِالْقَلَمِ ﴾</b> [العلق: ١–٤]. كانت هذه أوّلَ كلماتِ الوحيِ ومولدَ الرسالة.",
     "en": "Jibril embraced him and pressed him firmly, then released him saying: \"Read,\" three times. Then he recited the first verses of the Quran: <b>\"Read in the name of your Lord who created. Created man from a clinging clot. Read, and your Lord is the Most Generous, who taught by the pen.\"</b> These were the first words of revelation and the birth of the message."
    }
   },
@@ -269,7 +269,7 @@ HISN.chapters.revelation = {
   ],
  "memorize": {
   "ayah": {
-   "ar": "﴿ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ﴾",
+   "ar": "﴿ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ﴾ [العلق: ١]",
    "ref": {
     "ar": "العلق ١",
     "en": "Al-Alaq 1"

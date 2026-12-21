@@ -23,7 +23,7 @@
     f('aam', '🐘', 'الفيل هو الحيوان الثديي الوحيد تقريبًا الذي لا يستطيع القفز.', 'The elephant is almost the only mammal that cannot jump.'),
     /* 🕌 معلومات دينية */
     f('din', '🕋', 'الكعبة أول بيت وُضع للناس لعبادة الله: ﴿إنّ أول بيت وُضع للناس للذي ببكة مباركًا﴾ (آل عمران ٩٦).', 'The Kaaba is the first house built for people to worship Allah (Al Imran 96).'),
-    f('din', '📖', 'أول ما نزل من القرآن: ﴿اقرأ باسم ربك الذي خلق﴾.', 'The first words of the Quran revealed were: «Read in the name of your Lord who created».'),
+    f('din', '📖', 'أول ما نزل من القرآن: ﴿اقرأ باسم ربك الذي خلق﴾ [العلق: ١].', 'The first words of the Quran revealed were: «Read in the name of your Lord who created».'),
     f('din', '📚', 'في القرآن ١١٤ سورة: أطولها البقرة، وأقصرها الكوثر.', 'The Quran has 114 surahs: the longest is al-Baqarah and the shortest is al-Kawthar.'),
     f('din', '🕌', 'أول مسجد بُني في الإسلام هو مسجد قُباء قرب المدينة.', 'The first mosque built in Islam is Masjid Quba near Madinah.'),
     f('din', '🐫', 'التقويم الهجري يبدأ من هجرة النبي ﷺ من مكة إلى المدينة، وبدأ العمل به في عهد عمر رضي الله عنه.', 'The Hijri calendar starts from the Prophet\'s ﷺ migration from Makkah to Madinah; it began in the time of Umar رضي الله عنه.'),
@@ -37,7 +37,7 @@
     f('din', '💧', '«الطُّهور شطر الإيمان» — رواه مسلم (٢٢٣). الوضوء نصف الطريق!', '«Purity is half of faith» — Muslim. Wudu is half the way!'),
     f('din', '🐜', 'فهم نبي الله سليمان عليه السلام كلام النملة فتبسّم ضاحكًا (سورة النمل).', 'Prophet Sulayman عليه السلام understood the ant and smiled (Surat an-Naml).'),
     f('din', '🐋', 'دعا يونس عليه السلام في بطن الحوت: «لا إله إلا أنت سبحانك إني كنت من الظالمين» فنجّاه الله.', 'Yunus عليه السلام prayed inside the whale: «There is no god but You, glory be to You…» and Allah saved him.'),
-    f('din', '🌟', 'ليلة القدر خير من ألف شهر: ﴿ليلة القدر خير من ألف شهر﴾.', 'Laylat al-Qadr is better than a thousand months.'),
+    f('din', '🌟', 'ليلة القدر خير من ألف شهر: ﴿ليلة القدر خير من ألف شهر﴾ [القدر: ٣].', 'Laylat al-Qadr is better than a thousand months.'),
     /* ⛺ من موقعنا */
     f('site', '🍎', 'في المعسكر صفحة «مدرستي» فيها دروس إنجليزي وحساب وعلوم وقرآن على قدّ مرحلتك.', 'The camp has «My School» with English, maths, science and Quran lessons for your level.'),
     f('site', '🧪', 'في موقعنا «مختبر الاكتشاف» — تجارب علمية تعملها في البيت مع بابا وماما.', 'Our site has the «Discovery Lab» — science experiments to do at home with Mum and Dad.'),

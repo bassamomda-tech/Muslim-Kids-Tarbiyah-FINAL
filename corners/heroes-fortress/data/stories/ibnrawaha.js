@@ -275,7 +275,7 @@ HISN_STORIES.ibnrawaha = [
     "scene": "pen",
     "character": "✒️",
     "text": {
-     "ar": "والشعرُ كلامٌ، حسنُه حسن، وقبيحُه قبيح. وقد ذمَّ اللهُ في القرآنِ الشعراءَ الذين يقولونَ ما لا يفعلون، ثمّ استثنى المؤمنين فقال: <b>﴿ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَذَكَرُوا اللَّهَ كَثِيرًا ﴾</b>. وكان ابنُ رواحةَ من هؤلاء.<br><br>وقالَ النبيُّ ﷺ: <b>«إنّ من الشعرِ حكمةً»</b> (رواه البخاري (٦١٤٥)). فالكلمةُ الصادقةُ الجميلةُ قد تُقوّي قلوبَ المؤمنين، وتُبيِّنُ الحقَّ، وتهزُّ قلوبَ المعاندين أكثرَ من السيوفِ والسهام، كما قالَ النبيُّ ﷺ عن شعرِ ابنِ رواحة.",
+     "ar": "والشعرُ كلامٌ، حسنُه حسن، وقبيحُه قبيح. وقد ذمَّ اللهُ في القرآنِ الشعراءَ الذين يقولونَ ما لا يفعلون، ثمّ استثنى المؤمنين فقال: <b>﴿ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَذَكَرُوا اللَّهَ كَثِيرًا ﴾</b> [الشعراء: ٢٢٧]. وكان ابنُ رواحةَ من هؤلاء.<br><br>وقالَ النبيُّ ﷺ: <b>«إنّ من الشعرِ حكمةً»</b> (رواه البخاري (٦١٤٥)). فالكلمةُ الصادقةُ الجميلةُ قد تُقوّي قلوبَ المؤمنين، وتُبيِّنُ الحقَّ، وتهزُّ قلوبَ المعاندين أكثرَ من السيوفِ والسهام، كما قالَ النبيُّ ﷺ عن شعرِ ابنِ رواحة.",
      "en": "Poetry is speech: its good is good and its bad is bad. In the Quran, Allah criticised the poets who say what they do not do, then made an exception for the believers: <b>﴿ “Except those who believe and do righteous deeds and remember Allah often” ﴾</b>. Ibn Rawaha was one of these.<br><br>And the Prophet ﷺ said: <b>“Indeed, some poetry is wisdom”</b> (al-Bukhari). A true and beautiful word can strengthen the hearts of believers, make the truth clear, and shake the hearts of stubborn people more than swords and arrows — just as the Prophet ﷺ said about Ibn Rawaha’s poetry."
     }
    },

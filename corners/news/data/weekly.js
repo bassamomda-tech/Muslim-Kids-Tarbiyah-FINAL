@@ -100,7 +100,7 @@ window.MK_WEEKLY = {
    ],
    "icon": "✨",
    "note": [
-    "رجب أحد الأشهر الأربعة الحُرُم التي ذكرها الله في القرآن، وهي: ذو القعدة وذو الحجة والمحرّم ورجب. وقد قال الله فيها: ﴿فَلَا تَظْلِمُوا فِيهِنَّ أَنْفُسَكُمْ﴾، فالمسلم يحرص فيها أكثر على ترك الظلم والخطأ، والإكثار من الخير.",
+    "رجب أحد الأشهر الأربعة الحُرُم التي ذكرها الله في القرآن، وهي: ذو القعدة وذو الحجة والمحرّم ورجب. وقد قال الله فيها: ﴿فَلَا تَظْلِمُوا فِيهِنَّ أَنْفُسَكُمْ﴾ [التوبة: ٣٦]، فالمسلم يحرص فيها أكثر على ترك الظلم والخطأ، والإكثار من الخير.",
     "Rajab is one of the four sacred months that Allah mentions in the Quran: Dhul-Qa'dah, Dhul-Hijjah, Muharram and Rajab. Allah says about them: \"So do not wrong yourselves during them.\" A Muslim is extra careful in them to avoid wrongdoing and to do more good."
    ],
    "todo": [

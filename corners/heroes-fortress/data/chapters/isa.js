@@ -27,7 +27,7 @@ HISN.chapters.isa = {
       { when:{ar:'الرسالة',en:'The Message'}, what:{ar:'دعا إلى اللهِ بالإنجيلِ والآيات.',en:'He called to Allah with the Gospel and signs.'} },
       { when:{ar:'الرَّفع',en:'Raised Up'}, what:{ar:'رفعه اللهُ إليه ولم يُقتَل.',en:'Allah raised him up; he was not killed.'} },
     ],
-    ayah: { ar: '﴿ إِنِّي عَبْدُ اللَّهِ آتَانِيَ الْكِتَابَ وَجَعَلَنِي نَبِيًّا ﴾', ref: { ar: 'مريم ٣٠', en: 'Maryam 30' } },
+    ayah: { ar: '﴿ إِنِّي عَبْدُ اللَّهِ آتَانِيَ الْكِتَابَ وَجَعَلَنِي نَبِيًّا ﴾ [مريم: ٣٠]', ref: { ar: 'مريم ٣٠', en: 'Maryam 30' } },
   },
 
   story: [
@@ -45,7 +45,7 @@ HISN.chapters.isa = {
           { t:{ar:'دعا الناسَ لعبادتِه',en:'He called people to worship him'}, c:false, exp:{ar:'لا، حاشاه! دعا إلى عبادةِ اللهِ وحدَه، وهو عبدٌ ونبيّ.',en:'No, never! He called to worshipping Allah alone; he is a servant and prophet.'} },
           { t:{ar:'لم يعبدْ أحداً',en:'He worshipped no one'}, c:false, exp:{ar:'لا، بل كان مِن أعبدِ الناسِ لله.',en:'No — he was among the most devoted worshippers of Allah.'} },
         ] } },
-    { scene:'cradle', text:{ ar:'فتكلّمَ عيسى وهو رضيعٌ في المهدِ بمعجزةٍ مِن الله، فقال: <b>﴿ إِنِّي عَبْدُ اللَّهِ آتَانِيَ الْكِتَابَ وَجَعَلَنِي نَبِيًّا ﴾</b>. ودافعَ عن أمِّه الطاهرةِ وأعلنَ أنّه عبدٌ ونبيّ. فعرفَ الناسُ أنّ هذه آيةٌ عظيمةٌ مِن الله.',
+    { scene:'cradle', text:{ ar:'فتكلّمَ عيسى وهو رضيعٌ في المهدِ بمعجزةٍ مِن الله، فقال: <b>﴿ إِنِّي عَبْدُ اللَّهِ آتَانِيَ الْكِتَابَ وَجَعَلَنِي نَبِيًّا ﴾</b> [مريم: ٣٠]. ودافعَ عن أمِّه الطاهرةِ وأعلنَ أنّه عبدٌ ونبيّ. فعرفَ الناسُ أنّ هذه آيةٌ عظيمةٌ مِن الله.',
       en:'Then Isa spoke, a baby in the cradle, by a miracle from Allah, saying: <b>"Indeed, I am a servant of Allah. He gave me the Book and made me a prophet."</b> He defended his pure mother and declared that he was a servant and a prophet. So the people knew this was a great sign from Allah.' } },
     { scene:'table', text:{ ar:'كبِرَ عيسى نبيّاً يدعو بني إسرائيلَ إلى عبادةِ اللهِ وحدَه، وأنزلَ اللهُ عليه <b>الإنجيل</b>. وأجرى على يدِه آياتٍ <b>بإذنِ الله</b>: يُبرئ الأعمى والمريض، ويخلقُ مِن الطينِ كهيئةِ الطيرِ فينفخُ فيه فيكونُ طيراً حيّاً، ويُحيي الموتى، وأنزلَ مائدةً مِن السماء. كلُّها بإذنِ اللهِ تعالى.',
       en:'Isa grew into a prophet calling the Children of Israel to worship Allah alone, and Allah revealed to him the <b>Injil (Gospel)</b>. Allah worked signs through him <b>by His leave</b>: he healed the blind and the sick, shaped a bird from clay and breathed into it so it became a living bird, brought the dead to life, and a table was sent from heaven — all by the leave of Allah Most High.' } },

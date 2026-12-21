@@ -235,7 +235,7 @@ HISN_STORIES.khansa = [
     "scene": "madinah",
     "character": "🐪",
     "text": {
-     "ar": "وفي الإسلامِ تعلّمتِ الخنساءُ درساً جديداً لم تعرفْه من قبل: أنّ المؤمنَ إذا أصابتْه مصيبةٌ قال: <b>﴿إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ﴾</b>، وأنّ النبيَّ ﷺ قال: <b>«إنّما الصبرُ عند الصدمةِ الأولى»</b> (البخاري ومسلم). عرفتْ أنّ الدنيا دارُ سفر، وأنّ الأحبّةَ المؤمنينَ يلتقونَ في الجنّة، وأنّ <b>الصابرَ يُبشِّرُه اللهُ بالأجرِ العظيم</b>. فتغيّرَ قلبُها: من حزنٍ لا ينتهي، إلى صبرٍ ورضاً واحتساب.",
+     "ar": "وفي الإسلامِ تعلّمتِ الخنساءُ درساً جديداً لم تعرفْه من قبل: أنّ المؤمنَ إذا أصابتْه مصيبةٌ قال: <b>﴿إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ﴾</b> [البقرة: ١٥٦]، وأنّ النبيَّ ﷺ قال: <b>«إنّما الصبرُ عند الصدمةِ الأولى»</b> (البخاري ومسلم). عرفتْ أنّ الدنيا دارُ سفر، وأنّ الأحبّةَ المؤمنينَ يلتقونَ في الجنّة، وأنّ <b>الصابرَ يُبشِّرُه اللهُ بالأجرِ العظيم</b>. فتغيّرَ قلبُها: من حزنٍ لا ينتهي، إلى صبرٍ ورضاً واحتساب.",
      "en": "In Islam al-Khansa’ learned a new lesson she had not known before: that when a believer is struck by hardship he says: <b>\"Indeed to Allah we belong and to Him we return,\"</b> and that the Prophet ﷺ said: <b>\"True patience is at the first blow\"</b> (Bukhari & Muslim). She learned that this world is a journey, that believing loved ones meet again in Paradise, and that <b>Allah gives the patient glad tidings of a great reward</b>. So her heart changed: from endless sorrow to patience, contentment and seeking reward."
     },
     "choice": {

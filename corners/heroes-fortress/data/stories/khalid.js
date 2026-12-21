@@ -691,7 +691,7 @@ HISN_STORIES.khalid = [
     "scene": "spring",
     "character": "💧",
     "text": {
-     "ar": "ما أعظمَ رحمةَ الله! رجلٌ قاتلَ المسلمينَ سنوات، فلمّا جاءَ تائباً استقبلَه النبيُّ ﷺ بالابتسامةِ والدعاء. وقد قال اللهُ تعالى: <b>﴿ قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنْفُسِهِمْ لَا تَقْنَطُوا مِنْ رَحْمَةِ اللَّهِ ﴾</b>.<br><br>وتعلّمنا القصّةُ أن نُحسِنَ الظنَّ بالناس، وأنّ <b>العقلَ يقودُ إلى الحقّ</b> إذا استعملَه صاحبُه بصدق. فإذا أخطأتَ يوماً، فلا تيأس، بل ارجعْ إلى الله سريعاً، وإذا رجعَ إليك صديقٌ نادماً، فاستقبلْه بابتسامةٍ كما فعلَ النبيُّ ﷺ.",
+     "ar": "ما أعظمَ رحمةَ الله! رجلٌ قاتلَ المسلمينَ سنوات، فلمّا جاءَ تائباً استقبلَه النبيُّ ﷺ بالابتسامةِ والدعاء. وقد قال اللهُ تعالى: <b>﴿ قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنْفُسِهِمْ لَا تَقْنَطُوا مِنْ رَحْمَةِ اللَّهِ ﴾</b> [الزمر: ٥٣].<br><br>وتعلّمنا القصّةُ أن نُحسِنَ الظنَّ بالناس، وأنّ <b>العقلَ يقودُ إلى الحقّ</b> إذا استعملَه صاحبُه بصدق. فإذا أخطأتَ يوماً، فلا تيأس، بل ارجعْ إلى الله سريعاً، وإذا رجعَ إليك صديقٌ نادماً، فاستقبلْه بابتسامةٍ كما فعلَ النبيُّ ﷺ.",
      "en": "How great is Allah’s mercy! A man fought the Muslims for years, and when he came repenting, the Prophet ﷺ welcomed him with a smile and a prayer. Allah says: <b>﴿ “Say: O My servants who have wronged yourselves, do not despair of Allah’s mercy.” ﴾</b><br><br>This story teaches us to think well of people, and that <b>the mind leads to the truth</b> when used honestly. If you make a mistake one day, do not despair — turn back to Allah quickly. And if a friend comes back to you regretful, welcome him with a smile, as the Prophet ﷺ did."
     }
    }
@@ -895,7 +895,7 @@ HISN_STORIES.khalid = [
     "scene": "mountain",
     "character": "🌄",
     "text": {
-     "ar": "وقد شهدَ له النبيُّ ﷺ في حياتِه بهذا الكرم، فقال كما في صحيحِ البخاريِّ ومسلم: <b>«أمّا خالدٌ فإنّكم تظلمونَ خالداً، قد احتبسَ أدراعَه وأعتادَه في سبيلِ الله»</b> — أي أوقفَ دروعَه وعُدّتَه للجهاد.<br><br>وقال اللهُ تعالى: <b>﴿ وَمَا كَانَ لِنَفْسٍ أَنْ تَمُوتَ إِلَّا بِإِذْنِ اللَّهِ كِتَابًا مُؤَجَّلًا ﴾</b>. فلا تجعلِ الخوفَ يمنعُك من قولِ الحقِّ أو فعلِ الخير، فعمرُك بيدِ اللهِ وحدَه. وكن صادقاً في نيّتِك؛ فمن تمنّى الخيرَ بصدقٍ كتبَ اللهُ له أجرَه <b>ولو لم يبلغْه</b>.",
+     "ar": "وقد شهدَ له النبيُّ ﷺ في حياتِه بهذا الكرم، فقال كما في صحيحِ البخاريِّ ومسلم: <b>«أمّا خالدٌ فإنّكم تظلمونَ خالداً، قد احتبسَ أدراعَه وأعتادَه في سبيلِ الله»</b> — أي أوقفَ دروعَه وعُدّتَه للجهاد.<br><br>وقال اللهُ تعالى: <b>﴿ وَمَا كَانَ لِنَفْسٍ أَنْ تَمُوتَ إِلَّا بِإِذْنِ اللَّهِ كِتَابًا مُؤَجَّلًا ﴾</b> [آل عمران: ١٤٥]. فلا تجعلِ الخوفَ يمنعُك من قولِ الحقِّ أو فعلِ الخير، فعمرُك بيدِ اللهِ وحدَه. وكن صادقاً في نيّتِك؛ فمن تمنّى الخيرَ بصدقٍ كتبَ اللهُ له أجرَه <b>ولو لم يبلغْه</b>.",
      "en": "The Prophet ﷺ had testified to this generosity in his lifetime, saying, as in al-Bukhari and Muslim: <b>“As for Khalid, you are wronging Khalid: he has dedicated his armour and his equipment to the path of Allah”</b> — meaning he had set aside his armour and gear for jihad.<br><br>Allah says: <b>﴿ “No soul can die except by Allah’s permission, at a term appointed.” ﴾</b> So never let fear stop you from saying the truth or doing good, for your lifespan is in Allah’s hand alone. And be sincere in your intention: whoever truly wishes for good, Allah writes its reward for him <b>even if he never reaches it</b>."
     }
    }

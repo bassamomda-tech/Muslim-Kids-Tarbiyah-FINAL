@@ -14,7 +14,7 @@ HISN.chapters.barr = {
   },
   knowledge: {
     didYouKnow: {
-      ar: 'في امتحانِ المدرسةِ قد تتعبُ ثلاثةَ أيّامٍ ثم لا يأتي ما حفظتَه، فيضيعُ تعبُك! أمّا اللهُ <b>الرؤوفُ</b> فيُحاسبُنا على <b>المجهودِ والنيّة</b> لا على النتيجةِ وحدَها، ولا يُضيعُ عملاً صالحاً مهما صغُر: <b>﴿وَمَا كَانَ اللَّهُ لِيُضِيعَ إِيمَانَكُمْ ۚ إِنَّ اللَّهَ بِالنَّاسِ لَرَءُوفٌ رَّحِيمٌ﴾</b>. واسمُ «البَرّ» جاء مرّةً واحدةً على لسانِ أهلِ الجنّة: <b>﴿إِنَّهُ هُوَ الْبَرُّ الرَّحِيمُ﴾</b>.',
+      ar: 'في امتحانِ المدرسةِ قد تتعبُ ثلاثةَ أيّامٍ ثم لا يأتي ما حفظتَه، فيضيعُ تعبُك! أمّا اللهُ <b>الرؤوفُ</b> فيُحاسبُنا على <b>المجهودِ والنيّة</b> لا على النتيجةِ وحدَها، ولا يُضيعُ عملاً صالحاً مهما صغُر: <b>﴿وَمَا كَانَ اللَّهُ لِيُضِيعَ إِيمَانَكُمْ ۚ إِنَّ اللَّهَ بِالنَّاسِ لَرَءُوفٌ رَّحِيمٌ﴾</b> [البقرة: ١٤٣]. واسمُ «البَرّ» جاء مرّةً واحدةً على لسانِ أهلِ الجنّة: <b>﴿إِنَّهُ هُوَ الْبَرُّ الرَّحِيمُ﴾</b> [الطور: ٢٨].',
       en: 'In a school exam you may study for three days and then what you memorized doesn’t come up — your effort is lost! But Allah, <b>Ar-Ra’uf</b>, judges us on <b>effort and intention</b>, not only results, and never lets a good deed go to waste, however small: <b>"Allah would never let your faith go to waste. Indeed Allah is Most Tender and Merciful to people."</b> And the name "Al-Barr" appears once, spoken by the people of Paradise: <b>"Indeed, He is the Source of Goodness, the Merciful."</b>',
     },
     who: {

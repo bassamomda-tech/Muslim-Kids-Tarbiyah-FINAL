@@ -22,7 +22,7 @@ HISN_STORIES.adam = [
     "scene": "garden",
     "character": "🏺",
     "text": {
-     "ar": "ثُمَّ بَدَأَ الخَلقُ العَظيم! أَخَذَ اللهُ تُراباً مِن الأَرضِ — مِن أَلوانِها المُختَلِفَة: أَحمَرَ وأَبيَضَ وأَسوَدَ ومِن بَينِ ذلِك — ولِذلِكَ جاءَ بَنو آدَمَ مُختَلِفي الأَلوان!<br><br>عَجَنَ اللهُ التُّرابَ بِالماءِ فَصارَ <b>طيناً</b> — ثُمَّ تُرِكَ حتى تَغَيَّرَ فَصارَ <b>حَمَأً مَسنوناً</b> — طيناً أَسوَدَ مُنتِناً! ثُمَّ صَوَّرَهُ اللهُ بِيَدَيهِ الكَريمَتَين في أَحسَنِ صورَة — <b>﴿ لَقَدْ خَلَقْنَا الْإِنسَانَ فِي أَحْسَنِ تَقْوِيمٍ ﴾</b><br><br>تَخَيَّل: الَّذي خَلَقَ السَّماواتِ والأَرضَ — صَوَّرَ هذا المَخلوقَ بِيَدَيهِ! هذا شَرَفٌ لَم يَحظَ بِهِ حتى المَلائِكَة!",
+     "ar": "ثُمَّ بَدَأَ الخَلقُ العَظيم! أَخَذَ اللهُ تُراباً مِن الأَرضِ — مِن أَلوانِها المُختَلِفَة: أَحمَرَ وأَبيَضَ وأَسوَدَ ومِن بَينِ ذلِك — ولِذلِكَ جاءَ بَنو آدَمَ مُختَلِفي الأَلوان!<br><br>عَجَنَ اللهُ التُّرابَ بِالماءِ فَصارَ <b>طيناً</b> — ثُمَّ تُرِكَ حتى تَغَيَّرَ فَصارَ <b>حَمَأً مَسنوناً</b> — طيناً أَسوَدَ مُنتِناً! ثُمَّ صَوَّرَهُ اللهُ بِيَدَيهِ الكَريمَتَين في أَحسَنِ صورَة — <b>﴿ لَقَدْ خَلَقْنَا الْإِنسَانَ فِي أَحْسَنِ تَقْوِيمٍ ﴾</b> [التين: ٤]<br><br>تَخَيَّل: الَّذي خَلَقَ السَّماواتِ والأَرضَ — صَوَّرَ هذا المَخلوقَ بِيَدَيهِ! هذا شَرَفٌ لَم يَحظَ بِهِ حتى المَلائِكَة!",
      "en": "Then the great creation began! Allah took dust from the earth — from its different colors: red, white, black, and everything between — and that is why the children of Adam come in different colors!<br><br>Allah kneaded the dust with water making it <b>clay</b> — then left it until it changed into <b>dark, altered mud</b> — black, pungent clay! Then Allah shaped him with His noble Hands in the most beautiful form — <b>﴿ \"We have created man in the best of stature\" ﴾</b><br><br>Imagine: the One who created the heavens and earth — shaped this creature with His own Hands! An honor not even the angels received!"
     },
     "choice": {
@@ -143,7 +143,7 @@ HISN_STORIES.adam = [
     "opts": [
      {
       "t": {
-       "ar": "﴿ إنّي أَعلَمُ ما لا تَعلَمون ﴾",
+       "ar": "﴿ إنّي أَعلَمُ ما لا تَعلَمون ﴾ [البقرة: ٣٠]",
        "en": "﴿ \"I know what you do not know\" ﴾"
       },
       "c": true
@@ -275,7 +275,7 @@ HISN_STORIES.adam = [
     "scene": "mountain",
     "character": "🛡️",
     "text": {
-     "ar": "طَلَبَ إبليسُ مُهلَةً: <b>﴿ قَالَ أَنْظِرْنِي إِلَىٰ يَوْمِ يُبْعَثُونَ ﴾</b> فَقالَ اللهُ: <b>﴿ قَالَ إِنَّكَ مِنَ الْمُنْظَرِينَ ﴾</b>. لَكِنَّ اللهَ طَمأَنَ المُؤمِنينَ بِوَعدٍ عَظيم: <b>﴿ إِنَّ عِبَادِي لَيْسَ لَكَ عَلَيْهِمْ سُلْطَانٌ إِلَّا مَنِ اتَّبَعَكَ مِنَ الْغَاوِينَ ﴾</b> — لا قُدرَةَ لَهُ على عِبادِ اللهِ الصّادِقين!<br><br>وقالَ النَّبيُّ ﷺ: <b>«لا يَدخُلُ الجَنَّةَ مَن كانَ في قَلبِهِ مِثقالُ ذَرَّةٍ مِن كِبر»</b>، وبَيَّنَ أنَّ الكِبرَ: <b>«بَطَرُ الحَقِّ وغَمطُ النّاس»</b> — رَدُّ الحَقِّ واحتِقارُ الآخَرين. <b>فَإذا قيلَ لَكَ الحَقّ فَاقبَلهُ</b>، ولا تَقُل أَبَداً: «أَنا أَفضَلُ مِنه»!",
+     "ar": "طَلَبَ إبليسُ مُهلَةً: <b>﴿ قَالَ أَنْظِرْنِي إِلَىٰ يَوْمِ يُبْعَثُونَ ﴾</b> [الأعراف: ١٤] فَقالَ اللهُ: <b>﴿ قَالَ إِنَّكَ مِنَ الْمُنْظَرِينَ ﴾</b> [الأعراف: ١٥]. لَكِنَّ اللهَ طَمأَنَ المُؤمِنينَ بِوَعدٍ عَظيم: <b>﴿ إِنَّ عِبَادِي لَيْسَ لَكَ عَلَيْهِمْ سُلْطَانٌ إِلَّا مَنِ اتَّبَعَكَ مِنَ الْغَاوِينَ ﴾</b> [الحجر: ٤٢] — لا قُدرَةَ لَهُ على عِبادِ اللهِ الصّادِقين!<br><br>وقالَ النَّبيُّ ﷺ: <b>«لا يَدخُلُ الجَنَّةَ مَن كانَ في قَلبِهِ مِثقالُ ذَرَّةٍ مِن كِبر»</b>، وبَيَّنَ أنَّ الكِبرَ: <b>«بَطَرُ الحَقِّ وغَمطُ النّاس»</b> — رَدُّ الحَقِّ واحتِقارُ الآخَرين. <b>فَإذا قيلَ لَكَ الحَقّ فَاقبَلهُ</b>، ولا تَقُل أَبَداً: «أَنا أَفضَلُ مِنه»!",
      "en": "Iblis asked for a delay: <b>\"Reprieve me until the Day they are resurrected,\"</b> and Allah said: <b>\"Indeed, you are of those reprieved.\"</b> But Allah reassured the believers with a great promise: <b>\"Indeed, My servants — no authority will you have over them, except those who follow you of the deviators\"</b> — he has no power over Allah's sincere servants!<br><br>The Prophet ﷺ said: <b>\"No one will enter Paradise who has an atom's weight of arrogance in his heart,\"</b> and he explained that arrogance is <b>\"rejecting the truth and looking down on people.\"</b> <b>So when you are told the truth, accept it</b>, and never say: \"I am better than him!\""
     }
    }
@@ -422,7 +422,7 @@ HISN_STORIES.adam = [
     "scene": "garden",
     "character": "🧠",
     "text": {
-     "ar": "لَمّا تَعَجَّبَت المَلائِكَةُ مِن خَلقِ آدَم — أَرادَ اللهُ أن يُريَهُم سِرَّ هذا المَخلوقِ الجَديد. <b>﴿ وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا ﴾</b> — عَلَّمَ اللهُ آدَمَ أَسماءَ كُلِّ شَيء! أَسماءَ الأَشياءِ والحَيَواناتِ والمَفاهيم!<br><br>ثُمَّ عَرَضَها على المَلائِكَة: <b>﴿ أَنبِئُونِي بِأَسْمَاءِ هَٰؤُلَاءِ إِن كُنتُمْ صَادِقِينَ ﴾</b> — أَخبِروني بِأَسمائِها إن كُنتُم تَعلَمون!<br><br>فَاعتَرَفَت المَلائِكَةُ بِعَجزِها: <b>﴿ سُبْحَانَكَ لَا عِلْمَ لَنَا إِلَّا مَا عَلَّمْتَنَا إِنَّكَ أَنتَ الْعَلِيمُ الْحَكِيمُ ﴾</b> — لا نَعلَمُ إلّا ما عَلَّمتَنا أَنت! ثُمَّ أَمَرَ آدَمَ فَأَنبَأَهُم بِالأَسماءِ كُلِّها! <b>فَثَبَتَ تَفَوُّقُ آدَمَ بِالعِلم!</b>",
+     "ar": "لَمّا تَعَجَّبَت المَلائِكَةُ مِن خَلقِ آدَم — أَرادَ اللهُ أن يُريَهُم سِرَّ هذا المَخلوقِ الجَديد. <b>﴿ وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا ﴾</b> [البقرة: ٣١] — عَلَّمَ اللهُ آدَمَ أَسماءَ كُلِّ شَيء! أَسماءَ الأَشياءِ والحَيَواناتِ والمَفاهيم!<br><br>ثُمَّ عَرَضَها على المَلائِكَة: <b>﴿ أَنبِئُونِي بِأَسْمَاءِ هَٰؤُلَاءِ إِن كُنتُمْ صَادِقِينَ ﴾</b> [البقرة: ٣١] — أَخبِروني بِأَسمائِها إن كُنتُم تَعلَمون!<br><br>فَاعتَرَفَت المَلائِكَةُ بِعَجزِها: <b>﴿ سُبْحَانَكَ لَا عِلْمَ لَنَا إِلَّا مَا عَلَّمْتَنَا إِنَّكَ أَنتَ الْعَلِيمُ الْحَكِيمُ ﴾</b> [البقرة: ٣٢] — لا نَعلَمُ إلّا ما عَلَّمتَنا أَنت! ثُمَّ أَمَرَ آدَمَ فَأَنبَأَهُم بِالأَسماءِ كُلِّها! <b>فَثَبَتَ تَفَوُّقُ آدَمَ بِالعِلم!</b>",
      "en": "When the angels wondered about creating Adam — Allah wanted to show them the secret of this new creature. <b>﴿ \"And He taught Adam all the names\" ﴾</b> — Allah taught Adam the names of everything! Names of objects, animals, and concepts!<br><br>Then He presented them to the angels: <b>﴿ \"Inform Me of the names of these, if you are truthful\" ﴾</b> — tell Me their names if you know!<br><br>The angels acknowledged their inability: <b>﴿ \"Glory be to You — we have no knowledge except what You have taught us. Indeed, You are the All-Knowing, the All-Wise\" ﴾</b> — we know only what You taught us! Then Allah commanded Adam who informed them of all the names! <b>Adam's superiority through knowledge was proven!</b>"
     },
     "choice": {
@@ -471,7 +471,7 @@ HISN_STORIES.adam = [
     "scene": "garden",
     "character": "👑",
     "text": {
-     "ar": "قالَ اللهُ تَعالى: <b>﴿ قَالَ يَا آدَمُ أَنْبِئْهُمْ بِأَسْمَائِهِمْ فَلَمَّا أَنْبَأَهُمْ بِأَسْمَائِهِمْ قَالَ أَلَمْ أَقُلْ لَكُمْ إِنِّي أَعْلَمُ غَيْبَ السَّمَاوَاتِ وَالْأَرْضِ وَأَعْلَمُ مَا تُبْدُونَ وَمَا كُنْتُمْ تَكْتُمُونَ ﴾</b><br><br>وسَيَذكُرُ النّاسُ هذا الشَّرَفَ يَومَ القِيامَة! فَفي حَديثِ الشَّفاعَةِ في <b>صَحيحِ البُخاريّ</b> يَأتي النّاسُ إلى آدَمَ فَيَقولون: <b>«أَنتَ أَبو النّاس، خَلَقَكَ اللهُ بِيَدِه، وأَسجَدَ لَكَ مَلائِكَتَه، وعَلَّمَكَ أَسماءَ كُلِّ شَيء»</b>. العِلمُ إذاً تاجٌ وَضَعَهُ اللهُ على رَأسِ أَبينا آدَم!",
+     "ar": "قالَ اللهُ تَعالى: <b>﴿ قَالَ يَا آدَمُ أَنْبِئْهُمْ بِأَسْمَائِهِمْ فَلَمَّا أَنْبَأَهُمْ بِأَسْمَائِهِمْ قَالَ أَلَمْ أَقُلْ لَكُمْ إِنِّي أَعْلَمُ غَيْبَ السَّمَاوَاتِ وَالْأَرْضِ وَأَعْلَمُ مَا تُبْدُونَ وَمَا كُنْتُمْ تَكْتُمُونَ ﴾</b> [البقرة: ٣٣]<br><br>وسَيَذكُرُ النّاسُ هذا الشَّرَفَ يَومَ القِيامَة! فَفي حَديثِ الشَّفاعَةِ في <b>صَحيحِ البُخاريّ</b> يَأتي النّاسُ إلى آدَمَ فَيَقولون: <b>«أَنتَ أَبو النّاس، خَلَقَكَ اللهُ بِيَدِه، وأَسجَدَ لَكَ مَلائِكَتَه، وعَلَّمَكَ أَسماءَ كُلِّ شَيء»</b>. العِلمُ إذاً تاجٌ وَضَعَهُ اللهُ على رَأسِ أَبينا آدَم!",
      "en": "Allah the Exalted said: <b>\"He said: O Adam, inform them of their names. And when he had informed them of their names, He said: Did I not tell you that I know the unseen of the heavens and the earth, and I know what you reveal and what you have concealed?\"</b><br><br>And people will mention this honour on the Day of Resurrection! In the hadith of intercession in <b>Sahih al-Bukhari</b>, people come to Adam and say: <b>\"You are the father of mankind; Allah created you with His Hand, made His angels prostrate to you, and taught you the names of all things.\"</b> Knowledge, then, is a crown Allah placed on the head of our father Adam!"
     }
    },
@@ -479,7 +479,7 @@ HISN_STORIES.adam = [
     "scene": "pen",
     "character": "📚",
     "text": {
-     "ar": "<b>الدُّروس:</b> كُلُّ عِلمٍ عِندَنا هوَ هِبَةٌ مِن الله: <b>﴿ عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ ﴾</b>. ولِهذا أَمَرَ اللهُ نَبيَّهُ ﷺ أن يَدعو: <b>﴿ وَقُلْ رَبِّ زِدْنِي عِلْمًا ﴾</b> — فَادعُ بِها أَنتَ أَيضاً قَبلَ كُلِّ دَرس!<br><br>وتَعَلَّم أَدَبَ المَلائِكَة: حينَ لَم يَعرِفوا قالوا بِتَواضُع: «لا عِلمَ لَنا إلّا ما عَلَّمتَنا». فَلا تَخجَل أن تَقولَ: <b>«لا أَعرِف»</b> — ثُمَّ اسأَل وتَعَلَّم! فَالَّذي يَعتَرِفُ بِجَهلِهِ يَتَعَلَّم، والَّذي يَدَّعي العِلمَ يَبقى جاهِلاً!",
+     "ar": "<b>الدُّروس:</b> كُلُّ عِلمٍ عِندَنا هوَ هِبَةٌ مِن الله: <b>﴿ عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ ﴾</b> [العلق: ٥]. ولِهذا أَمَرَ اللهُ نَبيَّهُ ﷺ أن يَدعو: <b>﴿ وَقُلْ رَبِّ زِدْنِي عِلْمًا ﴾</b> [طه: ١١٤] — فَادعُ بِها أَنتَ أَيضاً قَبلَ كُلِّ دَرس!<br><br>وتَعَلَّم أَدَبَ المَلائِكَة: حينَ لَم يَعرِفوا قالوا بِتَواضُع: «لا عِلمَ لَنا إلّا ما عَلَّمتَنا». فَلا تَخجَل أن تَقولَ: <b>«لا أَعرِف»</b> — ثُمَّ اسأَل وتَعَلَّم! فَالَّذي يَعتَرِفُ بِجَهلِهِ يَتَعَلَّم، والَّذي يَدَّعي العِلمَ يَبقى جاهِلاً!",
      "en": "<b>The lessons:</b> every bit of knowledge we have is a gift from Allah: <b>\"He taught man that which he knew not.\"</b> That is why Allah commanded His Prophet ﷺ to pray: <b>\"And say: My Lord, increase me in knowledge\"</b> — so you too should say it before every lesson!<br><br>And learn the manners of the angels: when they did not know, they said humbly, \"We have no knowledge except what You have taught us.\" So do not be shy to say <b>\"I don't know\"</b> — then ask and learn! Whoever admits not knowing learns, and whoever pretends to know remains ignorant!"
     }
    }
@@ -522,7 +522,7 @@ HISN_STORIES.adam = [
     "opts": [
      {
       "t": {
-       "ar": "﴿ سُبحانَكَ لا عِلمَ لَنا إلّا ما عَلَّمتَنا ﴾",
+       "ar": "﴿ سُبحانَكَ لا عِلمَ لَنا إلّا ما عَلَّمتَنا ﴾ [البقرة: ٣٢]",
        "en": "﴿ \"Glory be to You — we know only what You taught us\" ﴾"
       },
       "c": true
@@ -618,7 +618,7 @@ HISN_STORIES.adam = [
     "scene": "garden",
     "character": "🌿",
     "text": {
-     "ar": "كانَ آدَمُ وَحيداً — لا أَحَدَ مِن جِنسِهِ يُكَلِّمُهُ ويَأنَسُ بِه. فَأَكرَمَهُ اللهُ بِنِعمَةٍ جَديدَة، قالَ تَعالى: <b>﴿ هُوَ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَجَعَلَ مِنْهَا زَوْجَهَا لِيَسْكُنَ إِلَيْهَا ﴾</b><br><br>مِن نَفسٍ واحِدَةٍ جاءَ البَشَرُ كُلُّهُم — فَنَحنُ جَميعاً <b>إخوَةٌ مِن أَبٍ واحِدٍ وأُمٍّ واحِدَة</b>! ولِهذا أَوصى النَّبيُّ ﷺ بِالنِّساءِ خَيراً، وجَعَلَ بَيتَ الزَّوجَينِ <b>سَكَناً ورَحمَة</b> — كَما كانَ آدَمُ وحَوّاءُ أَوَّلَ أُسرَةٍ في الوُجود.",
+     "ar": "كانَ آدَمُ وَحيداً — لا أَحَدَ مِن جِنسِهِ يُكَلِّمُهُ ويَأنَسُ بِه. فَأَكرَمَهُ اللهُ بِنِعمَةٍ جَديدَة، قالَ تَعالى: <b>﴿ هُوَ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ وَجَعَلَ مِنْهَا زَوْجَهَا لِيَسْكُنَ إِلَيْهَا ﴾</b> [الأعراف: ١٨٩]<br><br>مِن نَفسٍ واحِدَةٍ جاءَ البَشَرُ كُلُّهُم — فَنَحنُ جَميعاً <b>إخوَةٌ مِن أَبٍ واحِدٍ وأُمٍّ واحِدَة</b>! ولِهذا أَوصى النَّبيُّ ﷺ بِالنِّساءِ خَيراً، وجَعَلَ بَيتَ الزَّوجَينِ <b>سَكَناً ورَحمَة</b> — كَما كانَ آدَمُ وحَوّاءُ أَوَّلَ أُسرَةٍ في الوُجود.",
      "en": "Adam was alone — there was no one of his own kind to talk to him and keep him company. So Allah honoured him with a new blessing. The Exalted said: <b>\"It is He who created you from one soul and created from it its mate that he might dwell in tranquillity with her.\"</b><br><br>From one single soul came all of humanity — so we are all <b>brothers and sisters from one father and one mother</b>! That is why the Prophet ﷺ urged kindness to women, and made the home of a husband and wife <b>a place of tranquillity and mercy</b> — just as Adam and Hawwa were the very first family in existence."
     }
    },
@@ -626,7 +626,7 @@ HISN_STORIES.adam = [
     "scene": "garden",
     "character": "🤝",
     "text": {
-     "ar": "خَلَقَ اللهُ لِآدَمَ زَوجَتَهُ <b>حَوّاء</b> — لِيَسكُنَ إليها ويَأنَسَ بِها. ثُمَّ أَسكَنَهُما الجَنَّة — حَيثُ كُلُّ شَيءٍ مُباح: <b>﴿ وَكُلَا مِنْهَا رَغَدًا حَيْثُ شِئْتُمَا ﴾</b> — كُلا مِن كُلِّ مَكانٍ بِحُرِّيَّةٍ وسَعَة!<br><br>لَكِنَّ اللهَ وَضَعَ تَحذيراً واحِداً: <b>﴿ وَلَا تَقْرَبَا هَٰذِهِ الشَّجَرَةَ فَتَكُونَا مِنَ الظَّالِمِينَ ﴾</b> — لا تَقرَبا هذهِ الشَّجَرَة! ليسَ «لا تَأكُلا» فَقَط بل «لا تَقرَبا» — حتى لا تَقتَرِبا مِنها!<br><br>كُلُّ الجَنَّةِ مُباح — إلّا شَجَرَةً واحِدَة! امتِحانٌ بَسيطٌ في الظّاهِر — لَكِنَّهُ اختِبارٌ لِلطّاعَةِ والإرادَة!",
+     "ar": "خَلَقَ اللهُ لِآدَمَ زَوجَتَهُ <b>حَوّاء</b> — لِيَسكُنَ إليها ويَأنَسَ بِها. ثُمَّ أَسكَنَهُما الجَنَّة — حَيثُ كُلُّ شَيءٍ مُباح: <b>﴿ وَكُلَا مِنْهَا رَغَدًا حَيْثُ شِئْتُمَا ﴾</b> [البقرة: ٣٥] — كُلا مِن كُلِّ مَكانٍ بِحُرِّيَّةٍ وسَعَة!<br><br>لَكِنَّ اللهَ وَضَعَ تَحذيراً واحِداً: <b>﴿ وَلَا تَقْرَبَا هَٰذِهِ الشَّجَرَةَ فَتَكُونَا مِنَ الظَّالِمِينَ ﴾</b> — لا تَقرَبا هذهِ الشَّجَرَة! ليسَ «لا تَأكُلا» فَقَط بل «لا تَقرَبا» — حتى لا تَقتَرِبا مِنها!<br><br>كُلُّ الجَنَّةِ مُباح — إلّا شَجَرَةً واحِدَة! امتِحانٌ بَسيطٌ في الظّاهِر — لَكِنَّهُ اختِبارٌ لِلطّاعَةِ والإرادَة!",
      "en": "Allah created for Adam his wife <b>Hawwa</b> — so he would find comfort and companionship. Then He settled them in Paradise — where everything was permitted: <b>﴿ \"Eat from it freely wherever you wish\" ﴾</b> — eat from anywhere with freedom and abundance!<br><br>But Allah set one warning: <b>﴿ \"And do not approach this tree, lest you be among the wrongdoers\" ﴾</b> — don't approach this tree! Not just \"don't eat\" but \"don't approach\" — don't even go near it!<br><br>All of Paradise was permitted — except one tree! A simple test on the surface — but a test of obedience and willpower!"
     },
     "choice": {
@@ -675,7 +675,7 @@ HISN_STORIES.adam = [
     "scene": "spring",
     "character": "💧",
     "text": {
-     "ar": "وَصَفَ اللهُ لِآدَمَ نَعيمَ الجَنَّةِ فَقال: <b>﴿ إِنَّ لَكَ أَلَّا تَجُوعَ فِيهَا وَلَا تَعْرَىٰ ﴾ ﴿ وَأَنَّكَ لَا تَظْمَأُ فِيهَا وَلَا تَضْحَىٰ ﴾</b> — لا جوعَ ولا عُريَ ولا عَطَشَ ولا حَرَّ شَمس!<br><br>ولَم يَترُكهُما اللهُ بِلا تَحذيرٍ مِن العَدُوّ: <b>﴿ فَقُلْنَا يَا آدَمُ إِنَّ هَٰذَا عَدُوٌّ لَكَ وَلِزَوْجِكَ فَلَا يُخْرِجَنَّكُمَا مِنَ الْجَنَّةِ فَتَشْقَىٰ ﴾</b> — فَعَرَفا مَن هوَ عَدُوُّهُما مُنذُ البِدايَة! ولَم يُخبِرنا القُرآنُ بِنَوعِ الشَّجَرَة — لأنَّ المُهِمَّ هوَ <b>الطّاعَة</b> لا اسمُ الشَّجَرَة.",
+     "ar": "وَصَفَ اللهُ لِآدَمَ نَعيمَ الجَنَّةِ فَقال: <b>﴿ إِنَّ لَكَ أَلَّا تَجُوعَ فِيهَا وَلَا تَعْرَىٰ ﴾ [طه: ١١٨] ﴿ وَأَنَّكَ لَا تَظْمَأُ فِيهَا وَلَا تَضْحَىٰ ﴾</b> [طه: ١١٩] — لا جوعَ ولا عُريَ ولا عَطَشَ ولا حَرَّ شَمس!<br><br>ولَم يَترُكهُما اللهُ بِلا تَحذيرٍ مِن العَدُوّ: <b>﴿ فَقُلْنَا يَا آدَمُ إِنَّ هَٰذَا عَدُوٌّ لَكَ وَلِزَوْجِكَ فَلَا يُخْرِجَنَّكُمَا مِنَ الْجَنَّةِ فَتَشْقَىٰ ﴾</b> [طه: ١١٧] — فَعَرَفا مَن هوَ عَدُوُّهُما مُنذُ البِدايَة! ولَم يُخبِرنا القُرآنُ بِنَوعِ الشَّجَرَة — لأنَّ المُهِمَّ هوَ <b>الطّاعَة</b> لا اسمُ الشَّجَرَة.",
      "en": "Allah described to Adam the delights of Paradise: <b>\"Indeed, it is for you that you will not be hungry therein nor be unclothed. And indeed, you will not be thirsty therein or be hot from the sun\"</b> — no hunger, no nakedness, no thirst and no scorching sun!<br><br>And Allah did not leave them without a warning about their enemy: <b>\"So We said: O Adam, indeed this is an enemy to you and to your wife. Then let him not remove you from Paradise so you would suffer\"</b> — so they knew who their enemy was from the very beginning! The Qur'an did not tell us what kind of tree it was — because what matters is <b>obedience</b>, not the name of the tree."
     }
    },
@@ -822,7 +822,7 @@ HISN_STORIES.adam = [
     "scene": "garden",
     "character": "🐍",
     "text": {
-     "ar": "لَم يَيأَس إبليسُ بَعدَ طَردِه — بل بَدَأَ حَربَهُ الأولى ضِدَّ آدَمَ وحَوّاء. جاءَهُما بِخُدعَةٍ مَاكِرَة: <b>﴿ وَقَاسَمَهُمَا إِنِّي لَكُمَا لَمِنَ النَّاصِحِينَ ﴾</b> — أَقسَمَ لَهُما بِاللهِ أنَّهُ ناصِحٌ أَمين!<br><br>ثُمَّ وَسوَسَ: <b>﴿ مَا نَهَاكُمَا رَبُّكُمَا عَنْ هَٰذِهِ الشَّجَرَةِ إِلَّا أَن تَكُونَا مَلَكَيْنِ أَوْ تَكُونَا مِنَ الْخَالِدِينَ ﴾</b> — ما مَنَعَكُما إلّا لأنَّكُما لو أَكَلتُما مِنها لَصِرتُما مَلَكَينِ أو خالِدَين أَبَداً!<br><br>وسَقَطا في الفَخّ! <b>﴿ فَأَكَلَا مِنْهَا فَبَدَتْ لَهُمَا سَوْآتُهُمَا وَطَفِقَا يَخْصِفَانِ عَلَيْهِمَا مِن وَرَقِ الْجَنَّةِ ﴾</b> — أَكَلا فَانكَشَفَت عَوراتُهُما وبَدَآ يَخصِفانِ مِن وَرَقِ الجَنَّةِ لِيَستُرا أَنفُسَهُما!",
+     "ar": "لَم يَيأَس إبليسُ بَعدَ طَردِه — بل بَدَأَ حَربَهُ الأولى ضِدَّ آدَمَ وحَوّاء. جاءَهُما بِخُدعَةٍ مَاكِرَة: <b>﴿ وَقَاسَمَهُمَا إِنِّي لَكُمَا لَمِنَ النَّاصِحِينَ ﴾</b> [الأعراف: ٢١] — أَقسَمَ لَهُما بِاللهِ أنَّهُ ناصِحٌ أَمين!<br><br>ثُمَّ وَسوَسَ: <b>﴿ مَا نَهَاكُمَا رَبُّكُمَا عَنْ هَٰذِهِ الشَّجَرَةِ إِلَّا أَن تَكُونَا مَلَكَيْنِ أَوْ تَكُونَا مِنَ الْخَالِدِينَ ﴾</b> [الأعراف: ٢٠] — ما مَنَعَكُما إلّا لأنَّكُما لو أَكَلتُما مِنها لَصِرتُما مَلَكَينِ أو خالِدَين أَبَداً!<br><br>وسَقَطا في الفَخّ! <b>﴿ فَأَكَلَا مِنْهَا فَبَدَتْ لَهُمَا سَوْآتُهُمَا وَطَفِقَا يَخْصِفَانِ عَلَيْهِمَا مِن وَرَقِ الْجَنَّةِ ﴾</b> [طه: ١٢١] — أَكَلا فَانكَشَفَت عَوراتُهُما وبَدَآ يَخصِفانِ مِن وَرَقِ الجَنَّةِ لِيَستُرا أَنفُسَهُما!",
      "en": "Iblis did not despair after being expelled — he launched his first war against Adam and Hawwa. He came with a cunning trick: <b>﴿ \"He swore to them: I am truly an adviser to you\" ﴾</b> — he swore by Allah that he was a sincere advisor!<br><br>Then he whispered: <b>﴿ \"Your Lord only forbade you this tree lest you become angels or become of the immortal\" ﴾</b> — He only forbade you because if you ate from it you would become angels or live forever!<br><br>They fell into the trap! <b>﴿ \"They ate from it, their shame became exposed, and they began covering themselves with leaves from Paradise\" ﴾</b> — they ate and their nakedness was revealed and they frantically started covering themselves with Paradise's leaves!"
     },
     "choice": {
@@ -879,7 +879,7 @@ HISN_STORIES.adam = [
     "scene": "garden",
     "character": "💡",
     "text": {
-     "ar": "<b>﴿ وَعَصَىٰ آدَمُ رَبَّهُ فَغَوَىٰ ﴾</b> — عَصى آدَمُ! اعتَرَفَ القُرآنُ بِخَطَأِ آدَمَ بِوُضوح — لَكِنَّ الفَرقَ بَينَ آدَمَ وإبليس: <b>آدَمُ نَدِمَ فَوراً!</b><br><br><b>الدُّروس:</b> إبليسُ يَأتي بِلِباسِ النّاصِح — فَاحذَر مَن يُزَيِّنُ لَكَ المَعصيَة! والشَّهوَةُ تُعمي البَصيرَة — آدَمُ عَلِمَ الأَسماءَ كُلَّها ومَعَ ذلكَ وَقَعَ في الخَطَأ حينَ ضَعُفَ أَمامَ الإغراء!<br><br><b>لَكِنَّ القِصَّةَ لَم تَنتَهِ هُنا — بل بَدَأَت أَجمَلُ لَحَظاتِها: لَحظَةُ التَّوبَة!</b>",
+     "ar": "<b>﴿ وَعَصَىٰ آدَمُ رَبَّهُ فَغَوَىٰ ﴾</b> [طه: ١٢١] — عَصى آدَمُ! اعتَرَفَ القُرآنُ بِخَطَأِ آدَمَ بِوُضوح — لَكِنَّ الفَرقَ بَينَ آدَمَ وإبليس: <b>آدَمُ نَدِمَ فَوراً!</b><br><br><b>الدُّروس:</b> إبليسُ يَأتي بِلِباسِ النّاصِح — فَاحذَر مَن يُزَيِّنُ لَكَ المَعصيَة! والشَّهوَةُ تُعمي البَصيرَة — آدَمُ عَلِمَ الأَسماءَ كُلَّها ومَعَ ذلكَ وَقَعَ في الخَطَأ حينَ ضَعُفَ أَمامَ الإغراء!<br><br><b>لَكِنَّ القِصَّةَ لَم تَنتَهِ هُنا — بل بَدَأَت أَجمَلُ لَحَظاتِها: لَحظَةُ التَّوبَة!</b>",
      "en": "<b>﴿ \"And Adam disobeyed his Lord and erred\" ﴾</b> — Adam disobeyed! The Quran clearly acknowledged Adam's mistake — but the difference between Adam and Iblis: <b>Adam immediately regretted!</b><br><br><b>The lessons:</b> Iblis comes dressed as an advisor — beware whoever beautifies sin for you! Desire blinds insight — Adam knew all the names yet fell when weak before temptation!<br><br><b>But the story didn't end here — its most beautiful moments began: the moment of repentance!</b>"
     }
    },
@@ -1026,7 +1026,7 @@ HISN_STORIES.adam = [
     "scene": "mosque",
     "character": "😢",
     "text": {
-     "ar": "حينَ أَدرَكَ آدَمُ وحَوّاءُ ما فَعَلا — لَم يُبَرِّرا ولَم يُلقِيا اللَّومَ على غَيرِهِما! لَم يَقولا «إبليسُ أَغرانا» أو «لَم نَكُن نَعلَم» — بل وَقَفا أَمامَ اللهِ بِقَلبَينِ مُنكَسِرَينِ ودَعَوا بِأَجمَلِ دُعاءِ تَوبَةٍ في التّاريخ:<br><br><b>﴿ رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ ﴾</b><br><br>تَأَمَّل أَدَبَ هذا الدُّعاء: «ظَلَمنا أَنفُسَنا» — نَسَبا الظُّلمَ لِأَنفُسِهِما لا لِغَيرِهِما! «وإن لَم تَغفِر لَنا» — لا نَستَحِقُّ المَغفِرَةَ إلّا بِرَحمَتِك! «لَنَكونَنَّ مِن الخاسِرين» — بِدونِ رَحمَتِكَ نَحنُ هالِكون!",
+     "ar": "حينَ أَدرَكَ آدَمُ وحَوّاءُ ما فَعَلا — لَم يُبَرِّرا ولَم يُلقِيا اللَّومَ على غَيرِهِما! لَم يَقولا «إبليسُ أَغرانا» أو «لَم نَكُن نَعلَم» — بل وَقَفا أَمامَ اللهِ بِقَلبَينِ مُنكَسِرَينِ ودَعَوا بِأَجمَلِ دُعاءِ تَوبَةٍ في التّاريخ:<br><br><b>﴿ رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ ﴾</b> [الأعراف: ٢٣]<br><br>تَأَمَّل أَدَبَ هذا الدُّعاء: «ظَلَمنا أَنفُسَنا» — نَسَبا الظُّلمَ لِأَنفُسِهِما لا لِغَيرِهِما! «وإن لَم تَغفِر لَنا» — لا نَستَحِقُّ المَغفِرَةَ إلّا بِرَحمَتِك! «لَنَكونَنَّ مِن الخاسِرين» — بِدونِ رَحمَتِكَ نَحنُ هالِكون!",
      "en": "When Adam and Hawwa realized what they did — they didn't justify or blame others! They didn't say \"Iblis tempted us\" or \"we didn't know\" — they stood before Allah with broken hearts and made the most beautiful repentance prayer in history:<br><br><b>﴿ \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy on us, we will surely be among the losers\" ﴾</b><br><br>Notice the etiquette of this du'a: \"We wronged ourselves\" — they attributed the wrong to themselves, not others! \"If You don't forgive us\" — we don't deserve forgiveness except by Your mercy! \"We will be among the losers\" — without Your mercy we are doomed!"
     },
     "choice": {
@@ -1075,7 +1075,7 @@ HISN_STORIES.adam = [
     "scene": "garden",
     "character": "💡",
     "text": {
-     "ar": "وتَلَقّى آدَمُ مِن رَبِّهِ كَلِمات: <b>﴿ فَتَلَقَّىٰ آدَمُ مِن رَّبِّهِ كَلِمَاتٍ فَتَابَ عَلَيْهِ إِنَّهُ هُوَ التَّوَّابُ الرَّحِيمُ ﴾</b> — عَلَّمَهُ اللهُ كَيفَ يَتوبُ فَتابَ عليه! اللهُ لَم يَكتَفِ بِقَبولِ التَّوبَةِ بل عَلَّمَهُ كَيفَ يَتوب!<br><br><b>هذهِ رِسالَةٌ لِكُلِّ إنسان:</b> لا يوجَدُ ذَنبٌ أَكبَرُ مِن رَحمَةِ الله! آدَمُ أَبو البَشَرِ أَخطَأَ — وتابَ — فَغُفِرَ لَه. فَلا تَيأَس مِن رَحمَةِ اللهِ مَهما كانَ ذَنبُك!<br><br><b>والفَرقُ الخالِد:</b> آدَمُ قالَ «ظَلَمنا أَنفُسَنا» فَغُفِرَ لَه — إبليسُ قالَ «أَنا خَيرٌ مِنه» فَلُعِنَ. التَّواضُعُ يَفتَحُ بابَ الرَّحمَةِ والكِبرُ يُغلِقُه!",
+     "ar": "وتَلَقّى آدَمُ مِن رَبِّهِ كَلِمات: <b>﴿ فَتَلَقَّىٰ آدَمُ مِن رَّبِّهِ كَلِمَاتٍ فَتَابَ عَلَيْهِ إِنَّهُ هُوَ التَّوَّابُ الرَّحِيمُ ﴾</b> [البقرة: ٣٧] — عَلَّمَهُ اللهُ كَيفَ يَتوبُ فَتابَ عليه! اللهُ لَم يَكتَفِ بِقَبولِ التَّوبَةِ بل عَلَّمَهُ كَيفَ يَتوب!<br><br><b>هذهِ رِسالَةٌ لِكُلِّ إنسان:</b> لا يوجَدُ ذَنبٌ أَكبَرُ مِن رَحمَةِ الله! آدَمُ أَبو البَشَرِ أَخطَأَ — وتابَ — فَغُفِرَ لَه. فَلا تَيأَس مِن رَحمَةِ اللهِ مَهما كانَ ذَنبُك!<br><br><b>والفَرقُ الخالِد:</b> آدَمُ قالَ «ظَلَمنا أَنفُسَنا» فَغُفِرَ لَه — إبليسُ قالَ «أَنا خَيرٌ مِنه» فَلُعِنَ. التَّواضُعُ يَفتَحُ بابَ الرَّحمَةِ والكِبرُ يُغلِقُه!",
      "en": "Adam received words from his Lord: <b>﴿ \"Then Adam received from his Lord words, and He accepted his repentance. Indeed, He is the Accepting of Repentance, the Merciful\" ﴾</b> — Allah taught him how to repent and accepted his repentance! Allah didn't just accept but taught him how!<br><br><b>This is a message for every human:</b> No sin is greater than Allah's mercy! Adam, father of humanity, sinned — repented — and was forgiven. So never despair of Allah's mercy no matter your sin!<br><br><b>The eternal difference:</b> Adam said \"we wronged ourselves\" and was forgiven — Iblis said \"I am better than him\" and was cursed. Humility opens mercy's door and arrogance closes it!"
     }
    },
@@ -1083,7 +1083,7 @@ HISN_STORIES.adam = [
     "scene": "rain",
     "character": "🌧️",
     "text": {
-     "ar": "ولَم تَكُن التَّوبَةُ نِهايَةَ الحِكايَة، بل بِدايَةَ مَرتَبَةٍ أَعلى: <b>﴿ ثُمَّ اجْتَبَاهُ رَبُّهُ فَتَابَ عَلَيْهِ وَهَدَىٰ ﴾</b> — اختارَهُ اللهُ واصطَفاه، وجَعَلَهُ نَبيّاً يَهدي أَبناءَه!<br><br>وقالَ النَّبيُّ ﷺ في <b>صَحيحِ مُسلِم</b>: <b>«إنَّ اللهَ يَبسُطُ يَدَهُ بِاللَّيلِ لِيَتوبَ مُسيءُ النَّهار، ويَبسُطُ يَدَهُ بِالنَّهارِ لِيَتوبَ مُسيءُ اللَّيل، حتّى تَطلُعَ الشَّمسُ مِن مَغرِبِها»</b>. بابُ التَّوبَةِ مَفتوحٌ لَيلاً ونَهاراً — يَنتَظِرُ كُلَّ مَن أَخطَأَ!",
+     "ar": "ولَم تَكُن التَّوبَةُ نِهايَةَ الحِكايَة، بل بِدايَةَ مَرتَبَةٍ أَعلى: <b>﴿ ثُمَّ اجْتَبَاهُ رَبُّهُ فَتَابَ عَلَيْهِ وَهَدَىٰ ﴾</b> [طه: ١٢٢] — اختارَهُ اللهُ واصطَفاه، وجَعَلَهُ نَبيّاً يَهدي أَبناءَه!<br><br>وقالَ النَّبيُّ ﷺ في <b>صَحيحِ مُسلِم</b>: <b>«إنَّ اللهَ يَبسُطُ يَدَهُ بِاللَّيلِ لِيَتوبَ مُسيءُ النَّهار، ويَبسُطُ يَدَهُ بِالنَّهارِ لِيَتوبَ مُسيءُ اللَّيل، حتّى تَطلُعَ الشَّمسُ مِن مَغرِبِها»</b>. بابُ التَّوبَةِ مَفتوحٌ لَيلاً ونَهاراً — يَنتَظِرُ كُلَّ مَن أَخطَأَ!",
      "en": "Repentance was not the end of the tale, but the beginning of a higher rank: <b>\"Then his Lord chose him and turned to him in forgiveness and guided him\"</b> — Allah chose and selected him, and made him a prophet who guided his children!<br><br>The Prophet ﷺ said, in <b>Sahih Muslim</b>: <b>\"Allah stretches out His Hand at night so that the one who did wrong in the day may repent, and He stretches out His Hand in the day so that the one who did wrong at night may repent — until the sun rises from the west.\"</b> The door of repentance is open night and day — waiting for everyone who has made a mistake!"
     }
    },
@@ -1230,7 +1230,7 @@ HISN_STORIES.adam = [
     "scene": "desert",
     "character": "🚶",
     "text": {
-     "ar": "بَعدَ المَعصيَةِ والتَّوبَة — جاءَ أَمرُ الله: <b>﴿ قُلْنَا اهْبِطُوا مِنْهَا جَمِيعًا ﴾</b> — انزِلوا مِن الجَنَّةِ إلى الأَرض — آدَمُ وحَوّاءُ وإبليس! الأَرضُ هي دارُ الامتِحانِ والعَمَل!<br><br><b>﴿ وَلَكُمْ فِي الْأَرْضِ مُسْتَقَرٌّ وَمَتَاعٌ إِلَىٰ حِينٍ ﴾</b> — لَكُم في الأَرضِ مُستَقَرٌّ ومَتاعٌ إلى أَجَلٍ مَعلوم!<br><br>لَكِنَّ اللهَ لَم يَترُكهُم بِلا هِدايَة! أَعطاهُم وَعداً: <b>﴿ فَإِمَّا يَأْتِيَنَّكُم مِّنِّي هُدًى فَمَن تَبِعَ هُدَايَ فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ﴾</b> — سَأُرسِلُ إليكُم هِدايَة — مَن اتَّبَعَها فَلا خَوفٌ عليهِ ولا حُزن!",
+     "ar": "بَعدَ المَعصيَةِ والتَّوبَة — جاءَ أَمرُ الله: <b>﴿ قُلْنَا اهْبِطُوا مِنْهَا جَمِيعًا ﴾</b> [البقرة: ٣٨] — انزِلوا مِن الجَنَّةِ إلى الأَرض — آدَمُ وحَوّاءُ وإبليس! الأَرضُ هي دارُ الامتِحانِ والعَمَل!<br><br><b>﴿ وَلَكُمْ فِي الْأَرْضِ مُسْتَقَرٌّ وَمَتَاعٌ إِلَىٰ حِينٍ ﴾</b> — لَكُم في الأَرضِ مُستَقَرٌّ ومَتاعٌ إلى أَجَلٍ مَعلوم!<br><br>لَكِنَّ اللهَ لَم يَترُكهُم بِلا هِدايَة! أَعطاهُم وَعداً: <b>﴿ فَإِمَّا يَأْتِيَنَّكُم مِّنِّي هُدًى فَمَن تَبِعَ هُدَايَ فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ﴾</b> [البقرة: ٣٨] — سَأُرسِلُ إليكُم هِدايَة — مَن اتَّبَعَها فَلا خَوفٌ عليهِ ولا حُزن!",
      "en": "After the sin and repentance — Allah's command came: <b>﴿ \"We said: Go down from it, all of you\" ﴾</b> — descend from Paradise to earth — Adam, Hawwa, and Iblis! Earth is the abode of trial and work!<br><br><b>﴿ \"And for you on earth is a place of settlement and provision for a time\" ﴾</b> — for you on earth is a dwelling and enjoyment until an appointed term!<br><br>But Allah did not leave them without guidance! He gave them a promise: <b>﴿ \"When guidance comes to you from Me, whoever follows My guidance — there will be no fear upon them, nor will they grieve\" ﴾</b> — I will send you guidance — whoever follows it, no fear or grief upon them!"
     },
     "choice": {
@@ -1279,7 +1279,7 @@ HISN_STORIES.adam = [
     "scene": "dwellings",
     "character": "🏡",
     "text": {
-     "ar": "بَدَأَت الحَياةُ الجَديدَةُ على الأَرض — حَياةُ العَمَلِ والتَّعَبِ والزِّراعَةِ والبِناء. وأَخبَرَهُمُ اللهُ بِقانونِها: <b>﴿ قَالَ فِيهَا تَحْيَوْنَ وَفِيهَا تَمُوتُونَ وَمِنْهَا تُخْرَجُونَ ﴾</b> — هُنا الحَياة، وهُنا المَوت، ومِن هُنا البَعثُ يَومَ القِيامَة!<br><br>وقالَ النَّبيُّ ﷺ في <b>صَحيحِ مُسلِم</b>: <b>«خَيرُ يَومٍ طَلَعَت عَلَيهِ الشَّمسُ يَومُ الجُمُعَة: فيهِ خُلِقَ آدَم، وفيهِ أُدخِلَ الجَنَّة، وفيهِ أُخرِجَ مِنها»</b>. فَكُلَّما جاءَت الجُمُعَةُ تَذَكَّر قِصَّةَ أَبيكَ آدَم!",
+     "ar": "بَدَأَت الحَياةُ الجَديدَةُ على الأَرض — حَياةُ العَمَلِ والتَّعَبِ والزِّراعَةِ والبِناء. وأَخبَرَهُمُ اللهُ بِقانونِها: <b>﴿ قَالَ فِيهَا تَحْيَوْنَ وَفِيهَا تَمُوتُونَ وَمِنْهَا تُخْرَجُونَ ﴾</b> [الأعراف: ٢٥] — هُنا الحَياة، وهُنا المَوت، ومِن هُنا البَعثُ يَومَ القِيامَة!<br><br>وقالَ النَّبيُّ ﷺ في <b>صَحيحِ مُسلِم</b>: <b>«خَيرُ يَومٍ طَلَعَت عَلَيهِ الشَّمسُ يَومُ الجُمُعَة: فيهِ خُلِقَ آدَم، وفيهِ أُدخِلَ الجَنَّة، وفيهِ أُخرِجَ مِنها»</b>. فَكُلَّما جاءَت الجُمُعَةُ تَذَكَّر قِصَّةَ أَبيكَ آدَم!",
      "en": "A new life began on earth — a life of work and effort, of farming and building. And Allah told them its law: <b>\"He said: Therein you will live, and therein you will die, and from it you will be brought forth\"</b> — here is life, here is death, and from here comes the resurrection on the Day of Judgement!<br><br>The Prophet ﷺ said, in <b>Sahih Muslim</b>: <b>\"The best day on which the sun rises is Friday: on it Adam was created, on it he was admitted into Paradise, and on it he was sent out of it.\"</b> So every time Friday comes, remember the story of your father Adam!"
     }
    },
@@ -1287,7 +1287,7 @@ HISN_STORIES.adam = [
     "scene": "garden",
     "character": "💡",
     "text": {
-     "ar": "<b>الدُّروس:</b> الأَرضُ لَيسَت مَنفىً بل مَيدانَ عَمَل — جِئنا لِنُعَمِّرَها ونَعبُدَ اللهَ فيها! والهِدايَةُ الإلَهيَّةُ مَوجودَةٌ دائِماً — اللهُ لا يَترُكُ عِبادَهُ بِلا نور!<br><br><b>﴿ قُلْنَا اهْبِطُوا مِنْهَا جَمِيعًا فَإِمَّا يَأْتِيَنَّكُم مِّنِّي هُدًى ﴾</b> — مَعَ كُلِّ هُبوطٍ هُناكَ هِدايَة! ومَعَ كُلِّ ابتِلاءٍ هُناكَ نور! هذا وَعدُ اللهِ الَّذي لا يَتَخَلَّف!",
+     "ar": "<b>الدُّروس:</b> الأَرضُ لَيسَت مَنفىً بل مَيدانَ عَمَل — جِئنا لِنُعَمِّرَها ونَعبُدَ اللهَ فيها! والهِدايَةُ الإلَهيَّةُ مَوجودَةٌ دائِماً — اللهُ لا يَترُكُ عِبادَهُ بِلا نور!<br><br><b>﴿ قُلْنَا اهْبِطُوا مِنْهَا جَمِيعًا فَإِمَّا يَأْتِيَنَّكُم مِّنِّي هُدًى ﴾</b> [البقرة: ٣٨] — مَعَ كُلِّ هُبوطٍ هُناكَ هِدايَة! ومَعَ كُلِّ ابتِلاءٍ هُناكَ نور! هذا وَعدُ اللهِ الَّذي لا يَتَخَلَّف!",
      "en": "<b>The lessons:</b> Earth is not exile but a field of action — we came to build it and worship Allah in it! Divine guidance is always present — Allah never leaves His servants without light!<br><br><b>﴿ \"Go down from it all — when guidance comes to you from Me\" ﴾</b> — with every descent there is guidance! With every trial there is light! This is Allah's promise that never fails!"
     }
    },
@@ -1295,7 +1295,7 @@ HISN_STORIES.adam = [
     "scene": "globe",
     "character": "👨‍👩‍👧‍👦",
     "text": {
-     "ar": "ثُمَّ نادى اللهُ <b>أَبناءَ آدَمَ</b> جَميعاً — ونَحنُ مِنهُم: <b>﴿ يَا بَنِي آدَمَ لَا يَفْتِنَنَّكُمُ الشَّيْطَانُ كَمَا أَخْرَجَ أَبَوَيْكُمْ مِنَ الْجَنَّةِ ﴾</b> — احذَروا العَدُوَّ القَديمَ نَفسَه!<br><br>وذَكَّرَنا بِنِعمَةِ اللِّباس: <b>﴿ وَلِبَاسُ التَّقْوَىٰ ذَٰلِكَ خَيْرٌ ﴾</b> — أَجمَلُ ثَوبٍ تَلبَسُهُ هوَ <b>تَقوى الله</b>! فَعِش على الأَرضِ عامِلاً نافِعاً، واتَّبِع هُدى الله، لِتَعودَ يَوماً إلى البَيتِ الأَوَّل: <b>الجَنَّة</b>!",
+     "ar": "ثُمَّ نادى اللهُ <b>أَبناءَ آدَمَ</b> جَميعاً — ونَحنُ مِنهُم: <b>﴿ يَا بَنِي آدَمَ لَا يَفْتِنَنَّكُمُ الشَّيْطَانُ كَمَا أَخْرَجَ أَبَوَيْكُمْ مِنَ الْجَنَّةِ ﴾</b> [الأعراف: ٢٧] — احذَروا العَدُوَّ القَديمَ نَفسَه!<br><br>وذَكَّرَنا بِنِعمَةِ اللِّباس: <b>﴿ وَلِبَاسُ التَّقْوَىٰ ذَٰلِكَ خَيْرٌ ﴾</b> [الأعراف: ٢٦] — أَجمَلُ ثَوبٍ تَلبَسُهُ هوَ <b>تَقوى الله</b>! فَعِش على الأَرضِ عامِلاً نافِعاً، واتَّبِع هُدى الله، لِتَعودَ يَوماً إلى البَيتِ الأَوَّل: <b>الجَنَّة</b>!",
      "en": "Then Allah called out to <b>all the children of Adam</b> — and we are among them: <b>\"O children of Adam, let not Satan tempt you as he removed your parents from Paradise\"</b> — beware of the very same old enemy!<br><br>And He reminded us of the blessing of clothing: <b>\"But the clothing of righteousness — that is best\"</b> — the most beautiful garment you can wear is <b>the fear of Allah</b>! So live on earth as a useful worker, follow Allah's guidance, and one day you may return to the first home: <b>Paradise</b>!"
     }
    }
@@ -1434,7 +1434,7 @@ HISN_STORIES.adam = [
     "scene": "desert",
     "character": "📖",
     "text": {
-     "ar": "يَبدَأُ القُرآنُ هذهِ القِصَّةَ بِقَولِه: <b>﴿ وَاتْلُ عَلَيْهِمْ نَبَأَ ابْنَيْ آدَمَ بِالْحَقِّ ﴾</b> — أي اقرَأ عَلَيهِم الخَبَرَ الصّادِقَ كَما وَقَع. كَبِرَ أَولادُ آدَمَ على الأَرض، وبَدَأَت أَوَّلُ أُسرَةٍ تَعيشُ امتِحانَ الحَياة.<br><br>كانَ الأَخَوانِ يَعيشانِ مَعاً، يَعرِفانِ اللهَ ويَسمَعانِ مِن أَبيهِما آدَمَ عن الجَنَّةِ وعن عَدُوِّهِما إبليس. لَكِنَّ القَلبَ إذا دَخَلَهُ <b>الحَسَد</b> ولَم يُطرَد، كَبُرَ حَتّى يُعمي صاحِبَه!",
+     "ar": "يَبدَأُ القُرآنُ هذهِ القِصَّةَ بِقَولِه: <b>﴿ وَاتْلُ عَلَيْهِمْ نَبَأَ ابْنَيْ آدَمَ بِالْحَقِّ ﴾</b> [المائدة: ٢٧] — أي اقرَأ عَلَيهِم الخَبَرَ الصّادِقَ كَما وَقَع. كَبِرَ أَولادُ آدَمَ على الأَرض، وبَدَأَت أَوَّلُ أُسرَةٍ تَعيشُ امتِحانَ الحَياة.<br><br>كانَ الأَخَوانِ يَعيشانِ مَعاً، يَعرِفانِ اللهَ ويَسمَعانِ مِن أَبيهِما آدَمَ عن الجَنَّةِ وعن عَدُوِّهِما إبليس. لَكِنَّ القَلبَ إذا دَخَلَهُ <b>الحَسَد</b> ولَم يُطرَد، كَبُرَ حَتّى يُعمي صاحِبَه!",
      "en": "The Qur'an begins this story by saying: <b>\"And recite to them the story of Adam's two sons, in truth\"</b> — that is, tell them the true account just as it happened. Adam's children grew up on earth, and the first family began living the test of life.<br><br>The two brothers lived together; they knew Allah and heard from their father Adam about Paradise and about their enemy Iblis. But when <b>envy</b> enters a heart and is not driven out, it grows until it blinds its owner!"
     }
    },
@@ -1442,7 +1442,7 @@ HISN_STORIES.adam = [
     "scene": "desert",
     "character": "🧔",
     "text": {
-     "ar": "وُلِدَ لِآدَمَ ابنان: <b>هابيل</b> — الطَّيِّبُ المُتَواضِع، و<b>قابيل</b> — الغَليظُ الحَسود. قَرَّبا قُرباناً لِلَّه — فَتَقَبَّلَ اللهُ قُربانَ هابيلَ ولَم يَتَقَبَّل قُربانَ قابيل!<br><br>اشتَعَلَ الحَسَدُ في قَلبِ قابيل: <b>﴿ لَأَقْتُلَنَّكَ ﴾!</b> فَأَجابَ هابيلُ بِهُدوءٍ عَجيب: <b>﴿ إِنَّمَا يَتَقَبَّلُ اللَّهُ مِنَ الْمُتَّقِينَ ﴾</b> — اللهُ يَقبَلُ مِن المُتَّقين! أَصلِح نَفسَكَ بَدَلَ أن تَقتُلَني!<br><br>ثُمَّ قالَ كَلِمَةً تَكشِفُ عَظَمَةَ إيمانِه: <b>﴿ لَئِن بَسَطتَ إِلَيَّ يَدَكَ لِتَقْتُلَنِي مَا أَنَا بِبَاسِطٍ يَدِيَ إِلَيْكَ لِأَقْتُلَكَ إِنِّي أَخَافُ اللَّهَ رَبَّ الْعَالَمِينَ ﴾</b> — حتى لو قَتَلتَني لَن أَقتُلَكَ — لأنّي أَخافُ اللهَ رَبَّ العالَمين!",
+     "ar": "وُلِدَ لِآدَمَ ابنان: <b>هابيل</b> — الطَّيِّبُ المُتَواضِع، و<b>قابيل</b> — الغَليظُ الحَسود. قَرَّبا قُرباناً لِلَّه — فَتَقَبَّلَ اللهُ قُربانَ هابيلَ ولَم يَتَقَبَّل قُربانَ قابيل!<br><br>اشتَعَلَ الحَسَدُ في قَلبِ قابيل: <b>﴿ لَأَقْتُلَنَّكَ ﴾!</b> فَأَجابَ هابيلُ بِهُدوءٍ عَجيب: <b>﴿ إِنَّمَا يَتَقَبَّلُ اللَّهُ مِنَ الْمُتَّقِينَ ﴾</b> [المائدة: ٢٧] — اللهُ يَقبَلُ مِن المُتَّقين! أَصلِح نَفسَكَ بَدَلَ أن تَقتُلَني!<br><br>ثُمَّ قالَ كَلِمَةً تَكشِفُ عَظَمَةَ إيمانِه: <b>﴿ لَئِن بَسَطتَ إِلَيَّ يَدَكَ لِتَقْتُلَنِي مَا أَنَا بِبَاسِطٍ يَدِيَ إِلَيْكَ لِأَقْتُلَكَ إِنِّي أَخَافُ اللَّهَ رَبَّ الْعَالَمِينَ ﴾</b> [المائدة: ٢٨] — حتى لو قَتَلتَني لَن أَقتُلَكَ — لأنّي أَخافُ اللهَ رَبَّ العالَمين!",
      "en": "Two sons were born to Adam: <b>Habil</b> — kind and humble, and <b>Qabil</b> — harsh and envious. They each offered a sacrifice to Allah — Allah accepted Habil's but rejected Qabil's!<br><br>Envy blazed in Qabil's heart: <b>﴿ \"I will surely kill you!\" ﴾</b> Habil answered with remarkable calm: <b>﴿ \"Allah only accepts from the righteous\" ﴾</b> — Allah accepts from the God-conscious! Fix yourself instead of killing me!<br><br>Then he spoke words revealing his faith's greatness: <b>﴿ \"If you extend your hand to kill me, I will not extend mine to kill you — I fear Allah, Lord of all worlds\" ﴾</b> — even if you kill me, I won't kill you — because I fear Allah, Lord of all worlds!"
     },
     "choice": {
@@ -1499,7 +1499,7 @@ HISN_STORIES.adam = [
     "scene": "sprout",
     "character": "💚",
     "text": {
-     "ar": "بَعدَ هذهِ الجَريمَةِ الأولى قالَ اللهُ تَعالى: <b>﴿ مَنْ قَتَلَ نَفْسًا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِي الْأَرْضِ فَكَأَنَّمَا قَتَلَ النَّاسَ جَمِيعًا وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا ﴾</b> — حَياةُ كُلِّ إنسانٍ غالِيَةٌ عِندَ الله!<br><br>وقالَ النَّبيُّ ﷺ: <b>«لا تَحاسَدوا، ولا تَباغَضوا… وكونوا عِبادَ اللهِ إخواناً»</b>. فَإذا رَأَيتَ أَخاكَ أو صَديقَكَ نالَ شَيئاً جَميلاً، فَقُل: <b>«ما شاءَ الله، بارَكَ اللهُ لَه»</b>، واطلُب مِن اللهِ مِن فَضلِه. واطرُد الحَسَدَ مِن قَلبِكَ قَبلَ أن يَكبَر!",
+     "ar": "بَعدَ هذهِ الجَريمَةِ الأولى قالَ اللهُ تَعالى: <b>﴿ مَنْ قَتَلَ نَفْسًا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِي الْأَرْضِ فَكَأَنَّمَا قَتَلَ النَّاسَ جَمِيعًا وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا ﴾</b> [المائدة: ٣٢] — حَياةُ كُلِّ إنسانٍ غالِيَةٌ عِندَ الله!<br><br>وقالَ النَّبيُّ ﷺ: <b>«لا تَحاسَدوا، ولا تَباغَضوا… وكونوا عِبادَ اللهِ إخواناً»</b>. فَإذا رَأَيتَ أَخاكَ أو صَديقَكَ نالَ شَيئاً جَميلاً، فَقُل: <b>«ما شاءَ الله، بارَكَ اللهُ لَه»</b>، واطلُب مِن اللهِ مِن فَضلِه. واطرُد الحَسَدَ مِن قَلبِكَ قَبلَ أن يَكبَر!",
      "en": "After this first crime, Allah the Exalted said: <b>\"Whoever kills a soul unless for a soul or for corruption in the land — it is as if he had slain mankind entirely. And whoever saves one — it is as if he had saved mankind entirely\"</b> — every human life is precious to Allah!<br><br>The Prophet ﷺ said: <b>\"Do not envy one another, do not hate one another… and be, O servants of Allah, brothers.\"</b> So when you see your brother or your friend receive something lovely, say: <b>\"Ma sha' Allah, may Allah bless it for him,\"</b> and ask Allah from His bounty. Drive envy out of your heart before it grows!"
     }
    }
@@ -1578,7 +1578,7 @@ HISN_STORIES.adam = [
      },
      {
       "t": {
-       "ar": "﴿ لَئِن بَسَطتَ إليَّ يَدَكَ لِتَقتُلَني ما أَنا بِباسِطٍ يَديَ إليكَ ﴾",
+       "ar": "﴿ لَئِن بَسَطتَ إليَّ يَدَكَ لِتَقتُلَني ما أَنا بِباسِطٍ يَديَ إليكَ ﴾ [المائدة: ٢٨]",
        "en": "﴿ \"If you extend your hand to kill me, I will not extend mine to kill you\" ﴾"
       },
       "c": true

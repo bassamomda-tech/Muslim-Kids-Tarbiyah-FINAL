@@ -71,7 +71,7 @@ HISN_STORIES.nuh = [
     "scene": "idols",
     "character": "🗿",
     "text": {
-     "ar": "وَوَقَفَ كُبَراءُ القَومِ يُحَذِّرونَ النّاسَ مِن نوح: <b>﴿ وَقَالُوا لَا تَذَرُنَّ آلِهَتَكُمْ وَلَا تَذَرُنَّ وَدًّا وَلَا سُوَاعًا وَلَا يَغُوثَ وَيَعُوقَ وَنَسْرًا ﴾</b>. وسَخِروا مِنَ المُؤمِنينَ الفُقَراءِ الَّذينَ اتَّبَعوه، وقالوا: <b>﴿ وَمَا نَرَاكَ اتَّبَعَكَ إِلَّا الَّذِينَ هُمْ أَرَاذِلُنَا بَادِيَ الرَّأْيِ ﴾</b>.<br><br>ومَعَ ذلكَ لَم يَتعَبْ نوحٌ ولَم يَيأَس قُروناً طَويلَة! والدَّرسُ لَنا: إذا نَصَحتَ صَديقاً فَلَم يَسمَع، فَلا تَغضَبْ ولا تَترُكْه — بَل <b>اصبِرْ</b>، وكَرِّرِ النَّصيحَةَ بِلُطف، وادعُ اللهَ لَه. فالهِدايَةُ بِيَدِ الله، وعَلَيكَ أن تُبَلِّغَ بِالحُسنى.",
+     "ar": "وَوَقَفَ كُبَراءُ القَومِ يُحَذِّرونَ النّاسَ مِن نوح: <b>﴿ وَقَالُوا لَا تَذَرُنَّ آلِهَتَكُمْ وَلَا تَذَرُنَّ وَدًّا وَلَا سُوَاعًا وَلَا يَغُوثَ وَيَعُوقَ وَنَسْرًا ﴾</b> [نوح: ٢٣]. وسَخِروا مِنَ المُؤمِنينَ الفُقَراءِ الَّذينَ اتَّبَعوه، وقالوا: <b>﴿ وَمَا نَرَاكَ اتَّبَعَكَ إِلَّا الَّذِينَ هُمْ أَرَاذِلُنَا بَادِيَ الرَّأْيِ ﴾</b> [هود: ٢٧].<br><br>ومَعَ ذلكَ لَم يَتعَبْ نوحٌ ولَم يَيأَس قُروناً طَويلَة! والدَّرسُ لَنا: إذا نَصَحتَ صَديقاً فَلَم يَسمَع، فَلا تَغضَبْ ولا تَترُكْه — بَل <b>اصبِرْ</b>، وكَرِّرِ النَّصيحَةَ بِلُطف، وادعُ اللهَ لَه. فالهِدايَةُ بِيَدِ الله، وعَلَيكَ أن تُبَلِّغَ بِالحُسنى.",
      "en": "The chiefs of the people stood up warning everyone against Nuh: <b>﴿ \"And they said: Never leave your gods, and never leave Wadd, nor Suwa, nor Yaghuth and Ya‘uq and Nasr\" ﴾</b>. They mocked the poor believers who followed him, saying: <b>﴿ \"We do not see you followed except by those who are the lowest of us, at first suggestion\" ﴾</b>.<br><br>Yet Nuh did not tire or despair for centuries! The lesson for us: if you advise a friend and he does not listen, don’t get angry or abandon him — <b>be patient</b>, repeat your advice kindly, and pray to Allah for him. Guidance is in Allah’s hand; your job is to convey it in the best way."
     }
    }
@@ -210,7 +210,7 @@ HISN_STORIES.nuh = [
     "scene": "call",
     "character": "🧔",
     "text": {
-     "ar": "مَرَّت مِئاتُ السِّنين، ونوحٌ يَدعو ويَصبِر، والمُؤمِنونَ قَليلٌ لا يَزيدون. فَرَفَعَ نوحٌ يَدَيهِ يَشكو إلى رَبِّه: <b>﴿ قَالَ رَبِّ إِنَّ قَوْمِي كَذَّبُونِ ﴾</b> ثُمَّ جاءَهُ الخَبَرُ مِنَ السَّماء: <b>﴿ وَأُوحِيَ إِلَىٰ نُوحٍ أَنَّهُ لَن يُؤْمِنَ مِن قَوْمِكَ إِلَّا مَن قَدْ آمَنَ فَلَا تَبْتَئِسْ بِمَا كَانُوا يَفْعَلُونَ ﴾</b><br><br>انتَهى الأَمر! لَن يُؤمِنَ أَحَدٌ جَديد — فَلا تَحزَنْ يا نوح. لَقَد أَدَّيتَ الأَمانَةَ كامِلَة، وبَلَّغتَ الرِّسالَةَ لَيلاً ونَهاراً، سِرّاً وجَهراً. والآنَ جاءَ وَقتُ أَمرٍ آخَر.",
+     "ar": "مَرَّت مِئاتُ السِّنين، ونوحٌ يَدعو ويَصبِر، والمُؤمِنونَ قَليلٌ لا يَزيدون. فَرَفَعَ نوحٌ يَدَيهِ يَشكو إلى رَبِّه: <b>﴿ قَالَ رَبِّ إِنَّ قَوْمِي كَذَّبُونِ ﴾</b> [الشعراء: ١١٧] ثُمَّ جاءَهُ الخَبَرُ مِنَ السَّماء: <b>﴿ وَأُوحِيَ إِلَىٰ نُوحٍ أَنَّهُ لَن يُؤْمِنَ مِن قَوْمِكَ إِلَّا مَن قَدْ آمَنَ فَلَا تَبْتَئِسْ بِمَا كَانُوا يَفْعَلُونَ ﴾</b> [هود: ٣٦]<br><br>انتَهى الأَمر! لَن يُؤمِنَ أَحَدٌ جَديد — فَلا تَحزَنْ يا نوح. لَقَد أَدَّيتَ الأَمانَةَ كامِلَة، وبَلَّغتَ الرِّسالَةَ لَيلاً ونَهاراً، سِرّاً وجَهراً. والآنَ جاءَ وَقتُ أَمرٍ آخَر.",
      "en": "Hundreds of years passed, with Nuh calling and being patient, and the believers few and not increasing. Nuh raised his hands, complaining to his Lord: <b>﴿ \"He said: My Lord, my people have denied me\" ﴾</b> Then news came to him from the heavens: <b>﴿ \"And it was revealed to Nuh: None of your people will believe except those who have already believed, so do not be distressed by what they used to do\" ﴾</b><br><br>The matter was settled! No one new would believe — so do not grieve, O Nuh. You have fulfilled the trust completely and delivered the message night and day, in private and in public. Now the time had come for something else."
     }
    },
@@ -267,7 +267,7 @@ HISN_STORIES.nuh = [
     "scene": "axe",
     "character": "🔨",
     "text": {
-     "ar": "وكانَتِ السَّفينَةُ مَصنوعَةً مِن أَلواحٍ ومَساميرَ قَوِيَّة: <b>﴿ وَحَمَلْنَاهُ عَلَىٰ ذَاتِ أَلْوَاحٍ وَدُسُرٍ ﴾</b>. وقالَ اللهُ لِنوحٍ وهُوَ يَبني: <b>﴿ وَلَا تُخَاطِبْنِي فِي الَّذِينَ ظَلَمُوا إِنَّهُم مُّغْرَقُونَ ﴾</b><br><br>تَخَيَّلْ نوحاً يَقطَعُ الخَشَبَ ويَدُقُّ المَساميرَ يَوماً بَعدَ يَوم، والنّاسُ يَضحَكونَ مِن حَولِه، وهُوَ ماضٍ لا يَلتَفِت، يَنتَظِرُ أَمرَ رَبِّهِ بِيَقين! والدَّرسُ لَك: إذا عَمِلتَ بِأَمرِ اللهِ فَسَخِرَ مِنكَ بَعضُ النّاس — حينَ تُصَلّي أو تَصدُقُ أو تَرفُضُ الغِشّ — فاثبُتْ مِثلَ نوح، فالعاقِبَةُ لِلمُتَّقين.",
+     "ar": "وكانَتِ السَّفينَةُ مَصنوعَةً مِن أَلواحٍ ومَساميرَ قَوِيَّة: <b>﴿ وَحَمَلْنَاهُ عَلَىٰ ذَاتِ أَلْوَاحٍ وَدُسُرٍ ﴾</b> [القمر: ١٣]. وقالَ اللهُ لِنوحٍ وهُوَ يَبني: <b>﴿ وَلَا تُخَاطِبْنِي فِي الَّذِينَ ظَلَمُوا إِنَّهُم مُّغْرَقُونَ ﴾</b><br><br>تَخَيَّلْ نوحاً يَقطَعُ الخَشَبَ ويَدُقُّ المَساميرَ يَوماً بَعدَ يَوم، والنّاسُ يَضحَكونَ مِن حَولِه، وهُوَ ماضٍ لا يَلتَفِت، يَنتَظِرُ أَمرَ رَبِّهِ بِيَقين! والدَّرسُ لَك: إذا عَمِلتَ بِأَمرِ اللهِ فَسَخِرَ مِنكَ بَعضُ النّاس — حينَ تُصَلّي أو تَصدُقُ أو تَرفُضُ الغِشّ — فاثبُتْ مِثلَ نوح، فالعاقِبَةُ لِلمُتَّقين.",
      "en": "The ship was made of planks and strong nails: <b>﴿ \"And We carried him on a vessel of planks and nails\" ﴾</b>. And Allah said to Nuh as he built: <b>﴿ \"And do not address Me concerning those who have wronged; indeed, they are to be drowned\" ﴾</b><br><br>Imagine Nuh cutting wood and hammering nails day after day, people laughing all around him, while he carried on without turning, awaiting his Lord’s command with certainty! The lesson for you: if you act on Allah’s command and some people mock you — when you pray, tell the truth, or refuse to cheat — stand firm like Nuh, for the best outcome belongs to the God-fearing."
     }
    }
@@ -406,7 +406,7 @@ HISN_STORIES.nuh = [
     "scene": "night",
     "character": "🌧️",
     "text": {
-     "ar": "جاءَ أَمرُ الله! <b>﴿ حَتَّىٰ إِذَا جَاءَ أَمْرُنَا وَفَارَ التَّنُّورُ ﴾</b> — فارَ الماءُ مِن التَّنّور — العَلامَةُ الَّتي انتَظَرَها نوح! أَمَرَهُ اللهُ أن يَحمِلَ مِن كُلِّ زَوجَينِ اثنَينِ ومَن آمَنَ مَعَه.<br><br><b>﴿ وَقَالَ ارْكَبُوا فِيهَا بِسْمِ اللَّهِ مَجْرَاهَا وَمُرْسَاهَا ﴾!</b> رَكِبوا والسَّماءُ تُمطِرُ والأَرضُ تَنفَجِرُ بِالماء — <b>﴿ فَفَتَحْنَا أَبْوَابَ السَّمَاءِ بِمَاءٍ مُّنْهَمِرٍ * وَفَجَّرْنَا الْأَرْضَ عُيُونًا فَالْتَقَى الْمَاءُ عَلَىٰ أَمْرٍ قَدْ قُدِرَ ﴾</b><br><br>وبَينَ الأَمواجِ العَملاقَةِ — رَأى نوحٌ ابنَهُ واقِفاً بَعيداً يَرفُضُ الرُّكوب! فَنادى بِقَلبِ أَبٍ يَتَمَزَّق: <b>﴿ يَا بُنَيَّ ارْكَب مَّعَنَا وَلَا تَكُن مَّعَ الْكَافِرِينَ ﴾</b>",
+     "ar": "جاءَ أَمرُ الله! <b>﴿ حَتَّىٰ إِذَا جَاءَ أَمْرُنَا وَفَارَ التَّنُّورُ ﴾</b> [هود: ٤٠] — فارَ الماءُ مِن التَّنّور — العَلامَةُ الَّتي انتَظَرَها نوح! أَمَرَهُ اللهُ أن يَحمِلَ مِن كُلِّ زَوجَينِ اثنَينِ ومَن آمَنَ مَعَه.<br><br><b>﴿ وَقَالَ ارْكَبُوا فِيهَا بِسْمِ اللَّهِ مَجْرَاهَا وَمُرْسَاهَا ﴾ [هود: ٤١]!</b> رَكِبوا والسَّماءُ تُمطِرُ والأَرضُ تَنفَجِرُ بِالماء — <b>﴿ فَفَتَحْنَا أَبْوَابَ السَّمَاءِ بِمَاءٍ مُّنْهَمِرٍ * وَفَجَّرْنَا الْأَرْضَ عُيُونًا فَالْتَقَى الْمَاءُ عَلَىٰ أَمْرٍ قَدْ قُدِرَ ﴾</b> [القمر: ١١–١٢]<br><br>وبَينَ الأَمواجِ العَملاقَةِ — رَأى نوحٌ ابنَهُ واقِفاً بَعيداً يَرفُضُ الرُّكوب! فَنادى بِقَلبِ أَبٍ يَتَمَزَّق: <b>﴿ يَا بُنَيَّ ارْكَب مَّعَنَا وَلَا تَكُن مَّعَ الْكَافِرِينَ ﴾</b> [هود: ٤٢]",
      "en": "Allah's command came! <b>﴿ \"Until Our command came and the oven overflowed\" ﴾</b> — water gushed from the oven — the sign Nuh awaited! Allah commanded him to load pairs of every kind and the believers.<br><br><b>﴿ \"He said: Board it — in the name of Allah is its course and its anchorage\" ﴾!</b> They boarded as sky poured rain and earth erupted with water — <b>﴿ \"We opened the gates of heaven with pouring water * and caused the earth to burst with springs — the waters met for a matter already predestined\" ﴾</b><br><br>Amid the giant waves — Nuh saw his son standing afar refusing to board! He called with a father's tearing heart: <b>﴿ \"O my son, board with us and do not be with the disbelievers\" ﴾</b>"
     },
     "choice": {
@@ -433,7 +433,7 @@ HISN_STORIES.nuh = [
        },
        "c": true,
        "exp": {
-        "ar": "أَحسَنت! قالَ: ﴿ سَآوي إلى جَبَلٍ يَعصِمُني ﴾ فَقالَ نوح: ﴿ لا عاصِمَ اليَومَ مِن أَمرِ الله ﴾!",
+        "ar": "أَحسَنت! قالَ: ﴿ سَآوي إلى جَبَلٍ يَعصِمُني ﴾ [هود: ٤٣] فَقالَ نوح: ﴿ لا عاصِمَ اليَومَ مِن أَمرِ الله ﴾ [هود: ٤٣]!",
         "en": "Excellent! He said: \"I will take refuge on a mountain\" — Nuh said: \"There is no protector today from Allah's command!\""
        }
       },
@@ -455,7 +455,7 @@ HISN_STORIES.nuh = [
     "scene": "mountain",
     "character": "⛰️",
     "text": {
-     "ar": "كانَتِ السَّفينَةُ تَجري بَينَ أَمواجٍ عالِيَةٍ كَأَنَّها الجِبال: <b>﴿ وَهِيَ تَجْرِي بِهِمْ فِي مَوْجٍ كَالْجِبَالِ ﴾</b>. فَماذا أَجابَ الابنُ أَباه؟ <b>﴿ قَالَ سَآوِي إِلَىٰ جَبَلٍ يَعْصِمُنِي مِنَ الْمَاءِ ﴾</b> — ظَنَّ أنَّ جَبَلاً عالِياً سَيَحميهِ مِن أَمرِ الله!<br><br>فَقالَ لَهُ نوحٌ بِحُزنٍ وشَفَقَة: <b>﴿ لَا عَاصِمَ الْيَوْمَ مِنْ أَمْرِ اللَّهِ إِلَّا مَن رَّحِمَ ﴾</b> — يا بُنَيّ، لا جَبَلَ ولا حِصنَ يَحميكَ اليَوم، النَّجاةُ في رَحمَةِ اللهِ وَحدَها، والسَّفينَةُ أَمامَك!",
+     "ar": "كانَتِ السَّفينَةُ تَجري بَينَ أَمواجٍ عالِيَةٍ كَأَنَّها الجِبال: <b>﴿ وَهِيَ تَجْرِي بِهِمْ فِي مَوْجٍ كَالْجِبَالِ ﴾</b>. فَماذا أَجابَ الابنُ أَباه؟ <b>﴿ قَالَ سَآوِي إِلَىٰ جَبَلٍ يَعْصِمُنِي مِنَ الْمَاءِ ﴾</b> — ظَنَّ أنَّ جَبَلاً عالِياً سَيَحميهِ مِن أَمرِ الله!<br><br>فَقالَ لَهُ نوحٌ بِحُزنٍ وشَفَقَة: <b>﴿ لَا عَاصِمَ الْيَوْمَ مِنْ أَمْرِ اللَّهِ إِلَّا مَن رَّحِمَ ﴾</b> [هود: ٤٣] — يا بُنَيّ، لا جَبَلَ ولا حِصنَ يَحميكَ اليَوم، النَّجاةُ في رَحمَةِ اللهِ وَحدَها، والسَّفينَةُ أَمامَك!",
      "en": "The ship sailed among waves as high as mountains: <b>﴿ \"And it sailed with them through waves like mountains\" ﴾</b>. What did the son answer his father? <b>﴿ \"He said: I will take refuge on a mountain to protect me from the water\" ﴾</b> — he thought a high mountain would protect him from Allah’s command!<br><br>Nuh said to him with sorrow and compassion: <b>﴿ \"There is no protector today from the decree of Allah, except for whom He gives mercy\" ﴾</b> — my son, no mountain and no fortress can protect you today; safety is in Allah’s mercy alone, and the ship is right before you!"
     }
    },
@@ -463,7 +463,7 @@ HISN_STORIES.nuh = [
     "scene": "garden",
     "character": "💡",
     "text": {
-     "ar": "<b>﴿ وَحَالَ بَيْنَهُمَا الْمَوْجُ فَكَانَ مِنَ الْمُغْرَقِينَ ﴾</b> — جاءَت مَوجَةٌ عَملاقَةٌ فَصَلَت بَينَهُما — فَغَرِقَ الابنُ! نادى نوحٌ رَبَّهُ: <b>﴿ رَبِّ إِنَّ ابْنِي مِنْ أَهْلِي ﴾</b> — يا رَبِّ إنَّهُ ابني!<br><br>فَقالَ اللهُ: <b>﴿ يَا نُوحُ إِنَّهُ لَيْسَ مِنْ أَهْلِكَ إِنَّهُ عَمَلٌ غَيْرُ صَالِحٍ ﴾</b> — يا نوح! الأَهلُ في الإسلامِ بِالإيمانِ لا بِالنَّسَب! ابنُكَ كَفَرَ فَلَيسَ مِن أَهلِك!<br><br><b>الدَّرس الخالِد:</b> الرّابِطَةُ الحَقيقيَّةُ بَينَ النّاسِ هي رابِطَةُ الإيمان — لا النَّسَب ولا الدَّم. وحتى ابنُ النَّبيِّ لا يَنجو بِنَسَبِ أَبيهِ إذا كَفَر!",
+     "ar": "<b>﴿ وَحَالَ بَيْنَهُمَا الْمَوْجُ فَكَانَ مِنَ الْمُغْرَقِينَ ﴾</b> [هود: ٤٣] — جاءَت مَوجَةٌ عَملاقَةٌ فَصَلَت بَينَهُما — فَغَرِقَ الابنُ! نادى نوحٌ رَبَّهُ: <b>﴿ رَبِّ إِنَّ ابْنِي مِنْ أَهْلِي ﴾</b> — يا رَبِّ إنَّهُ ابني!<br><br>فَقالَ اللهُ: <b>﴿ يَا نُوحُ إِنَّهُ لَيْسَ مِنْ أَهْلِكَ إِنَّهُ عَمَلٌ غَيْرُ صَالِحٍ ﴾</b> [هود: ٤٦] — يا نوح! الأَهلُ في الإسلامِ بِالإيمانِ لا بِالنَّسَب! ابنُكَ كَفَرَ فَلَيسَ مِن أَهلِك!<br><br><b>الدَّرس الخالِد:</b> الرّابِطَةُ الحَقيقيَّةُ بَينَ النّاسِ هي رابِطَةُ الإيمان — لا النَّسَب ولا الدَّم. وحتى ابنُ النَّبيِّ لا يَنجو بِنَسَبِ أَبيهِ إذا كَفَر!",
      "en": "<b>﴿ \"A wave came between them and he was among the drowned\" ﴾</b> — a giant wave separated them — the son drowned! Nuh called his Lord: <b>﴿ \"My Lord, my son is of my family\" ﴾</b> — O Lord, he is my son!<br><br>Allah said: <b>﴿ \"O Nuh, he is not of your family — his deeds were unrighteous\" ﴾</b> — O Nuh! Family in Islam is by faith not lineage! Your son disbelieved so he is not of your family!<br><br><b>The eternal lesson:</b> The true bond between people is the bond of faith — not lineage or blood. Even a prophet's son is not saved by his father's status if he disbelieves!"
     }
    },
@@ -485,7 +485,7 @@ HISN_STORIES.nuh = [
     "opts": [
      {
       "t": {
-       "ar": "﴿ سَآوي إلى جَبَلٍ يَعصِمُني ﴾",
+       "ar": "﴿ سَآوي إلى جَبَلٍ يَعصِمُني ﴾ [هود: ٤٣]",
        "en": "﴿ \"I will take refuge on a mountain\" ﴾"
       },
       "c": true
@@ -610,7 +610,7 @@ HISN_STORIES.nuh = [
     "scene": "garden",
     "character": "🏔️",
     "text": {
-     "ar": "غَرِقَ كُلُّ مَن على الأَرضِ إلّا مَن في السَّفينَة. ثُمَّ أَمَرَ اللهُ الماءَ بِالانحِسار: <b>﴿ وَقِيلَ يَا أَرْضُ ابْلَعِي مَاءَكِ وَيَا سَمَاءُ أَقْلِعِي وَغِيضَ الْمَاءُ وَقُضِيَ الْأَمْرُ وَاسْتَوَتْ عَلَى الْجُودِيِّ ﴾</b><br><br>يا أَرضُ ابلَعي ماءَكِ! يا سَماءُ تَوَقَّفي! نَقَصَ الماءُ واستَقَرَّت السَّفينَةُ على <b>جَبَلِ الجوديّ.</b> ونَزَلَ نوحٌ ومَن مَعَهُ: <b>﴿ قِيلَ يَا نُوحُ اهْبِطْ بِسَلَامٍ مِّنَّا وَبَرَكَاتٍ عَلَيْكَ ﴾</b><br><br>بِدايَةٌ جَديدَةٌ لِلبَشَريَّة! مِن نوحٍ ومَن مَعَهُ تَفَرَّعَ البَشَرُ مِن جَديد — ولِذلِكَ لُقِّبَ نوحٌ بِـ<b>«أَبي البَشَريَّةِ الثّاني»</b>",
+     "ar": "غَرِقَ كُلُّ مَن على الأَرضِ إلّا مَن في السَّفينَة. ثُمَّ أَمَرَ اللهُ الماءَ بِالانحِسار: <b>﴿ وَقِيلَ يَا أَرْضُ ابْلَعِي مَاءَكِ وَيَا سَمَاءُ أَقْلِعِي وَغِيضَ الْمَاءُ وَقُضِيَ الْأَمْرُ وَاسْتَوَتْ عَلَى الْجُودِيِّ ﴾</b> [هود: ٤٤]<br><br>يا أَرضُ ابلَعي ماءَكِ! يا سَماءُ تَوَقَّفي! نَقَصَ الماءُ واستَقَرَّت السَّفينَةُ على <b>جَبَلِ الجوديّ.</b> ونَزَلَ نوحٌ ومَن مَعَهُ: <b>﴿ قِيلَ يَا نُوحُ اهْبِطْ بِسَلَامٍ مِّنَّا وَبَرَكَاتٍ عَلَيْكَ ﴾</b> [هود: ٤٨]<br><br>بِدايَةٌ جَديدَةٌ لِلبَشَريَّة! مِن نوحٍ ومَن مَعَهُ تَفَرَّعَ البَشَرُ مِن جَديد — ولِذلِكَ لُقِّبَ نوحٌ بِـ<b>«أَبي البَشَريَّةِ الثّاني»</b>",
      "en": "Everyone on earth drowned except those on the ship. Then Allah commanded the water to recede: <b>﴿ \"It was said: O earth, swallow your water, and O sky, cease! The water subsided, the matter was concluded, and it settled on Al-Judi\" ﴾</b><br><br>O earth, swallow your water! O sky, stop! The water decreased and the ship settled on <b>Mount Al-Judi.</b> Nuh and those with him descended: <b>﴿ \"It was said: O Nuh, descend with peace from Us and blessings upon you\" ﴾</b><br><br>A new beginning for humanity! From Nuh and those with him humanity branched anew — thus Nuh was titled <b>\"the second father of humanity\"</b>"
     },
     "choice": {
@@ -659,7 +659,7 @@ HISN_STORIES.nuh = [
     "scene": "peaks",
     "character": "🕊️",
     "text": {
-     "ar": "وأَثنى اللهُ على نوحٍ في القُرآنِ ثَناءً عَظيماً، فَقال: <b>﴿ وَجَعَلْنَا ذُرِّيَّتَهُ هُمُ الْبَاقِينَ ﴾</b>، وقال: <b>﴿ سَلَامٌ عَلَىٰ نُوحٍ فِي الْعَالَمِينَ ﴾</b>. ووَصَفَهُ بِصِفَةٍ جَميلَة: <b>﴿ إِنَّهُ كَانَ عَبْدًا شَكُورًا ﴾</b> — كانَ يَشكُرُ اللهَ على كُلِّ نِعمَة.<br><br>وفي حَديثِ الشَّفاعَةِ في الصَّحيحَين، يَأتي النّاسُ يَومَ القِيامَةِ إلى نوحٍ فَيَقولون: <b>«أَنتَ أَوَّلُ الرُّسُلِ إلى أَهلِ الأَرض، وسَمّاكَ اللهُ عَبداً شَكوراً»</b>.",
+     "ar": "وأَثنى اللهُ على نوحٍ في القُرآنِ ثَناءً عَظيماً، فَقال: <b>﴿ وَجَعَلْنَا ذُرِّيَّتَهُ هُمُ الْبَاقِينَ ﴾</b> [الصافات: ٧٧]، وقال: <b>﴿ سَلَامٌ عَلَىٰ نُوحٍ فِي الْعَالَمِينَ ﴾</b> [الصافات: ٧٩]. ووَصَفَهُ بِصِفَةٍ جَميلَة: <b>﴿ إِنَّهُ كَانَ عَبْدًا شَكُورًا ﴾</b> — كانَ يَشكُرُ اللهَ على كُلِّ نِعمَة.<br><br>وفي حَديثِ الشَّفاعَةِ في الصَّحيحَين، يَأتي النّاسُ يَومَ القِيامَةِ إلى نوحٍ فَيَقولون: <b>«أَنتَ أَوَّلُ الرُّسُلِ إلى أَهلِ الأَرض، وسَمّاكَ اللهُ عَبداً شَكوراً»</b>.",
      "en": "Allah praised Nuh greatly in the Qur’an, saying: <b>﴿ \"And We made his descendants those remaining\" ﴾</b>, and: <b>﴿ \"Peace upon Nuh among the worlds\" ﴾</b>. And He described him with a beautiful quality: <b>﴿ \"Indeed, he was a grateful servant\" ﴾</b> — he thanked Allah for every blessing.<br><br>In the hadith of intercession in al-Bukhari and Muslim, people will come to Nuh on the Day of Resurrection and say: <b>\"You are the first of the messengers to the people of the earth, and Allah called you a grateful servant.\"</b>"
     }
    },
@@ -667,7 +667,7 @@ HISN_STORIES.nuh = [
     "scene": "boat",
     "character": "🚢",
     "text": {
-     "ar": "وجَعَلَ اللهُ قِصَّةَ السَّفينَةِ عِبرَةً لِلنّاسِ إلى يَومِ القِيامَة: <b>﴿ وَلَقَد تَّرَكْنَاهَا آيَةً فَهَلْ مِن مُّدَّكِرٍ ﴾</b>. فَما الَّذي نَتَذَكَّرُه؟ أنَّ الصَّبرَ يُثمِر، وأنَّ طاعَةَ اللهِ هي سَفينَةُ النَّجاة، وأنَّ الشُّكرَ يَحفَظُ النِّعَم.<br><br>وتَعَلَّمْ مِن نوحٍ دُعاءً جَميلاً تَدعو بِهِ كُلَّ يَوم: <b>﴿ رَّبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَن دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ ﴾</b> والشُّكرُ لَيسَ كَلِمَةً فَقَط، بَل أن تَستَعمِلَ نِعَمَ اللهِ في طاعَتِه: عَينَيكَ في القِراءَةِ النّافِعَة، ويَدَيكَ في مُساعَدَةِ أُمِّك، ولِسانَكَ في الكَلامِ الطَّيِّب. وقُلْ كُلَّ صَباح: الحَمدُ للهِ على نِعَمِه، لِتَكونَ مِثلَ نوحٍ عَبداً شَكوراً.",
+     "ar": "وجَعَلَ اللهُ قِصَّةَ السَّفينَةِ عِبرَةً لِلنّاسِ إلى يَومِ القِيامَة: <b>﴿ وَلَقَد تَّرَكْنَاهَا آيَةً فَهَلْ مِن مُّدَّكِرٍ ﴾</b>. فَما الَّذي نَتَذَكَّرُه؟ أنَّ الصَّبرَ يُثمِر، وأنَّ طاعَةَ اللهِ هي سَفينَةُ النَّجاة، وأنَّ الشُّكرَ يَحفَظُ النِّعَم.<br><br>وتَعَلَّمْ مِن نوحٍ دُعاءً جَميلاً تَدعو بِهِ كُلَّ يَوم: <b>﴿ رَّبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَن دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ ﴾</b> [نوح: ٢٨] والشُّكرُ لَيسَ كَلِمَةً فَقَط، بَل أن تَستَعمِلَ نِعَمَ اللهِ في طاعَتِه: عَينَيكَ في القِراءَةِ النّافِعَة، ويَدَيكَ في مُساعَدَةِ أُمِّك، ولِسانَكَ في الكَلامِ الطَّيِّب. وقُلْ كُلَّ صَباح: الحَمدُ للهِ على نِعَمِه، لِتَكونَ مِثلَ نوحٍ عَبداً شَكوراً.",
      "en": "Allah made the story of the ship a lesson for people until the Day of Resurrection: <b>﴿ \"And We left it as a sign, so is there anyone who will remember?\" ﴾</b>. What do we remember? That patience bears fruit, that obeying Allah is the ship of salvation, and that gratitude preserves blessings.<br><br>Learn from Nuh a beautiful prayer to say every day: <b>﴿ \"My Lord, forgive me and my parents and whoever enters my house a believer, and the believing men and believing women\" ﴾</b> Gratitude is not just a word; it means using Allah’s blessings in obeying Him: your eyes in useful reading, your hands in helping your mother, and your tongue in good words. And say every morning: Praise be to Allah for His blessings, so that you may be, like Nuh, a grateful servant."
     }
    }
@@ -710,7 +710,7 @@ HISN_STORIES.nuh = [
     "opts": [
      {
       "t": {
-       "ar": "﴿ يا أَرضُ ابلَعي ماءَكِ ويا سَماءُ أَقلِعي ﴾",
+       "ar": "﴿ يا أَرضُ ابلَعي ماءَكِ ويا سَماءُ أَقلِعي ﴾ [هود: ٤٤]",
        "en": "﴿ \"O earth swallow your water, O sky cease\" ﴾"
       },
       "c": true

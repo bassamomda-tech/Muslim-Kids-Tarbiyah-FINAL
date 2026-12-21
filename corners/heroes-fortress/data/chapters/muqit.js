@@ -22,7 +22,7 @@ HISN.chapters.muqit = {
       en: '"Al-Muqit" is the One who <b>created all nourishment</b> — food, drink and all the body needs — and <b>delivers it to every creature</b> with His wisdom: people, birds, ants and whales. He also nourishes hearts with faith, knowledge and remembrance. And He is <b>the Guardian, the Witness, the All-Able</b> over everything — nothing is absent from Him. Whoever knows Him <b>thanks Him for every bite</b> and does not fear for his provision.',
     },
     facts: [
-      { ar: 'اسمُ «المُقيت» جاءَ في القرآن: ﴿وَكَانَ اللَّهُ عَلَىٰ كُلِّ شَيْءٍ مُقِيتًا﴾.', en: 'The name "Al-Muqit" is in the Qur’an: "And Allah is ever, over all things, a Keeper."' },
+      { ar: 'اسمُ «المُقيت» جاءَ في القرآن: ﴿وَكَانَ اللَّهُ عَلَىٰ كُلِّ شَيْءٍ مُقِيتًا﴾ [النساء: ٨٥].', en: 'The name "Al-Muqit" is in the Qur’an: "And Allah is ever, over all things, a Keeper."' },
       { ar: 'لا توجدُ دابّةٌ في الأرضِ إلا على اللهِ رزقُها.', en: 'There is no creature on earth whose provision is not upon Allah.' },
       { ar: 'المُقيتُ يُطعِمُ الأجسادَ، ويُقيتُ القلوبَ بالإيمانِ والعلم.', en: 'Al-Muqit feeds bodies and nourishes hearts with faith and knowledge.' },
       { ar: 'نبدأُ الطعامَ بـ«بسم الله» ونختمُه بـ«الحمد لله».', en: 'We begin food with "Bismillah" and end it with "Alhamdulillah".' },

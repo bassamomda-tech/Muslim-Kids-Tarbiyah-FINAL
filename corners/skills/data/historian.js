@@ -87,7 +87,7 @@ window.SKILLS.historian = {
                 'Make your "Explorer Box": an empty cardboard box with your name and "My Family Museum" written on it. Then ask a parent: What is the oldest thing in our home, and what is its story? Write the answer in three lines and put it in the box.'],
       q: ['لماذا قصّ الله علينا قصص الأمم السابقة؟', 'Why did Allah tell us the stories of earlier nations?'],
       o: [['لنحفظ أسماءهم فقط', 'Only so we memorise their names', 0], ['لنأخذ منها العبرة والدرس', 'So we take lessons from them', 1], ['لنقضي الوقت', 'To pass the time', 0]],
-      fb: ['أحسنت! ﴿لَقَدْ كَانَ فِي قَصَصِهِمْ عِبْرَةٌ﴾؛ المؤرّخ المسلم يبحث دائمًا عن الدرس.', 'Well done! "There is certainly a lesson in their stories." A Muslim historian always looks for the lesson.'],
+      fb: ['أحسنت! ﴿لَقَدْ كَانَ فِي قَصَصِهِمْ عِبْرَةٌ﴾ [يوسف: ١١١]؛ المؤرّخ المسلم يبحث دائمًا عن الدرس.', 'Well done! "There is certainly a lesson in their stories." A Muslim historian always looks for the lesson.'],
       podcast: {
         title: ['المؤرّخ محقّقٌ صغير', 'The historian is a detective'],
         lines: [

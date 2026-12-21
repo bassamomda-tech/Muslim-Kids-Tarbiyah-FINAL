@@ -18,7 +18,7 @@ HISN.chapters.wahid = {
       en: 'Little Surah <b>Al-Ikhlas</b> equals <b>a third of the Qur’an</b>, as the Prophet ﷺ told us (Bukhari)! Because all of it describes Ar-Rahman. And he ﷺ said: <b>"Allah is Witr (Single) and loves what is odd."</b> (Bukhari & Muslim).',
     },
     who: {
-      ar: '<b>«الواحدُ الأحد»</b>: اللهُ متفرِّدٌ وحدَه، لا شريكَ له في خلقِه ولا في عبادتِه، ولا مثيلَ له في أسمائِه وصفاتِه؛ ﴿وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ﴾. و<b>«الصمدُ»</b>: السيّدُ الكاملُ في كلِّ صفاتِه، الذي <b>تَقصِدُه الخلائقُ كلُّها</b> في حاجاتِها، وهو غنيٌّ لا يحتاجُ إلى أحد. و<b>«الوِترُ»</b>: الفردُ الذي لا ثانيَ له، اسمٌ ثابتٌ في السنّة. فهذه الأسماءُ كلُّها تقولُ لقلبِك: <b>ربُّك واحدٌ، فلا تَعبُدْ غيرَه، ولا تَقصِدْ سواه</b>.',
+      ar: '<b>«الواحدُ الأحد»</b>: اللهُ متفرِّدٌ وحدَه، لا شريكَ له في خلقِه ولا في عبادتِه، ولا مثيلَ له في أسمائِه وصفاتِه؛ ﴿وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ﴾ [الإخلاص: ٤]. و<b>«الصمدُ»</b>: السيّدُ الكاملُ في كلِّ صفاتِه، الذي <b>تَقصِدُه الخلائقُ كلُّها</b> في حاجاتِها، وهو غنيٌّ لا يحتاجُ إلى أحد. و<b>«الوِترُ»</b>: الفردُ الذي لا ثانيَ له، اسمٌ ثابتٌ في السنّة. فهذه الأسماءُ كلُّها تقولُ لقلبِك: <b>ربُّك واحدٌ، فلا تَعبُدْ غيرَه، ولا تَقصِدْ سواه</b>.',
       en: '<b>"Al-Wahid, Al-Ahad"</b>: Allah is unique and alone — no partner in His creating or His worship, and nothing like Him in His names and attributes; "and there is none comparable to Him". <b>"As-Samad"</b>: the Master perfect in all His attributes, to whom <b>all creation turns</b> in its needs, while He needs no one. <b>"Al-Witr"</b>: the Single, with no second — a name affirmed in the Sunnah. Together these names tell your heart: <b>your Lord is One, so worship none but Him, and turn to none but Him</b>.',
     },
     facts: [

@@ -208,7 +208,7 @@ window.HOUSES.hospitality = {
           text:{ ar:'دَخَلَ الضَّيفُ البَيتَ وجَلَسَ. وَضَعَ أبو طَلحَةَ الطَّعامَ أَمامَهُ بِيَدِهِ الكَريمَة. ثُمَّ قامَت أُمُّ سُلَيمٍ إلى السِّراجِ وأَطفَأَتهُ بِهُدوء! غَرِقَ البَيتُ في الظَّلام الدّافِئ، وبَدَأَ الضَّيفُ يَأكُل.<br><br>وجَلَسَ أبو طَلحَةَ وأُمُّ سُلَيمٍ في الظَّلام يُحَرِّكانِ يَدَيهِما كَمَن يَأكُل — <b>يُشعِرانِ الضَّيفَ بِأَنَّهُم يَأكُلونَ مَعَه — وبُطونُهُم فارِغَة!</b><br><br>أَكَلَ الضَّيفُ وشَبِع، وشَكَرَ اللهَ، ولَم يَدرِ ما الَّذي فَعَلَهُ هذانِ الزَّوجانِ الكَريمانِ مِن أَجلِه!',
                  en:'The guest entered the house and sat. Abu Talha placed the food before him with his generous hands. Then Umm Sulaym quietly rose to the lamp and extinguished it! The house sank into warm darkness, and the guest began to eat.<br><br>Abu Talha and Umm Sulaym sat in the dark, moving their hands as if eating — <b>making the guest feel they were eating with him — while their stomachs were empty!</b><br><br>The guest ate and was satisfied, thanked Allah, and never knew what this noble couple had done for him!' } },
         { scene:'madinah', character:'😊',
-          text:{ ar:'في الصَّباح، ذَهَبَ أبو طَلحَةَ إلى النَّبيِّ ﷺ فَأَخبَرَهُ بِما حَدَث. ابتَسَمَ النَّبيُّ ﷺ وعَيناهُ تَلمَعان، ثُمَّ قال: <b>«عَجِبَ اللهُ مِن فَعلِكُما البَارِحَة!»</b><br><br>وأَنزَلَ اللهُ في شَأنِهِما الآيَةَ الكَريمَة: ﴿ وَيُؤْثِرُونَ عَلَى أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ﴾<br><br><b>جُوعٌ لَيلَة واحِدَة، مَدحٌ مِن رَبِّ العالَمينَ إلى يَومِ القِيامَة!</b>',
+          text:{ ar:'في الصَّباح، ذَهَبَ أبو طَلحَةَ إلى النَّبيِّ ﷺ فَأَخبَرَهُ بِما حَدَث. ابتَسَمَ النَّبيُّ ﷺ وعَيناهُ تَلمَعان، ثُمَّ قال: <b>«عَجِبَ اللهُ مِن فَعلِكُما البَارِحَة!»</b><br><br>وأَنزَلَ اللهُ في شَأنِهِما الآيَةَ الكَريمَة: ﴿ وَيُؤْثِرُونَ عَلَى أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ﴾ [الحشر: ٩]<br><br><b>جُوعٌ لَيلَة واحِدَة، مَدحٌ مِن رَبِّ العالَمينَ إلى يَومِ القِيامَة!</b>',
                  en:'In the morning, Abu Talha went to the Prophet ﷺ and told him what had happened. The Prophet ﷺ smiled, his eyes gleaming, then said: <b>"Allah marvelled at what you two did last night!"</b><br><br>And Allah revealed about them the noble verse: ﴿ "They prefer others over themselves even when they are in need" ﴾<br><br><b>One night of hunger — and praise from the Lord of all worlds until the Day of Judgement!</b>' } },
         { scene:'madinah', character:'👴',
           text:{ ar:'هذهِ القِصَّةُ أَيُّها الأَحِبَّة خُلِّدَت في أَشرَفِ الكُتُب: القُرآنِ الكَريمِ وصَحيحِ البُخاري! لِأَنَّ اللهَ يُحِبُّ مَن يُؤثِرُ أَخاهُ على نَفسِه.<br><br>أبو طَلحَةَ لَم يَكُن ثَرِيّاً تِلكَ اللَّيلَة — لَكِنَّهُ كانَ غَنِيَّ القَلب. <b>والضِّيافَةُ الحَقيقيَّةُ ليسَت في كَثرَةِ الطَّعام — بل في صِدقِ العَطاءِ وكَرَمِ الرّوح!</b>',
@@ -232,7 +232,7 @@ window.HOUSES.hospitality = {
           ] },
         { q:{ar:'ما الآيَةُ الَّتي نَزَلَت في أبي طَلحَةَ وأُمِّ سُلَيم؟', en:'What verse was revealed about Abu Talha and Umm Sulaym?'},
           opts:[
-            { t:{ar:'﴿ وَيُؤْثِرُونَ عَلَى أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ﴾', en:'﴿ "They prefer others over themselves even when in need" ﴾'}, c:true },
+            { t:{ar:'﴿ وَيُؤْثِرُونَ عَلَى أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ﴾ [الحشر: ٩]', en:'﴿ "They prefer others over themselves even when in need" ﴾'}, c:true },
             { t:{ar:'﴿ إِنَّ اللَّهَ مَعَ الصَّابِرِين ﴾', en:'﴿ "Indeed Allah is with the patient" ﴾'}, c:false },
             { t:{ar:'﴿ وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ ﴾', en:'﴿ "Establish prayer and give zakat" ﴾'}, c:false },
           ] },
@@ -381,7 +381,7 @@ window.HOUSES.hospitality = {
           ] },
         { q:{ar:'ما الآيَةُ الَّتي أَنزَلَها اللهُ مَدحاً لِلأَنصار؟', en:'What verse did Allah reveal in praise of the Ansar?'},
           opts:[
-            { t:{ar:'﴿ وَيُؤْثِرُونَ عَلَى أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ﴾', en:'﴿ They prefer others over themselves even when in need ﴾'}, c:true },
+            { t:{ar:'﴿ وَيُؤْثِرُونَ عَلَى أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ﴾ [الحشر: ٩]', en:'﴿ They prefer others over themselves even when in need ﴾'}, c:true },
             { t:{ar:'﴿ قَد أَفلَحَ المُؤمِنون ﴾', en:'﴿ Successful indeed are the believers ﴾'}, c:false },
             { t:{ar:'﴿ إنَّ اللهَ يُحِبُّ المُحسِنين ﴾', en:'﴿ Indeed Allah loves the doers of good ﴾'}, c:false },
           ] },

@@ -45,7 +45,7 @@ HISN.chapters.yunus = {
       en:'Yunus boarded a <b>ship</b> at sea, and the waves grew wild and the ship nearly sank from its load. The passengers drew lots to lighten it, and the lot fell on Yunus three times. So he cast himself into the sea, submitting to Allah\'s command.' } },
     { scene:'fish', text:{ ar:'أرسلَ اللهُ <b>حوتاً عظيماً</b> فابتلعه دونَ أن يؤذيه. وجدَ يونسُ نفسَه في ظُلماتٍ ثلاث: ظُلمةِ الليل، وظُلمةِ البحر، وظُلمةِ بطنِ الحوت. فعرفَ خطأه، ولجأ إلى ربِّه بِقلبٍ خاشع.',
       en:'Allah sent a <b>great fish</b> that swallowed him without harming him. Yunus found himself in three darknesses: the dark of night, the dark of the sea, and the dark of the fish\'s belly. He realised his mistake and turned to his Lord with a humble heart.' } },
-    { scene:'fish', text:{ ar:'نادى يونسُ بِدعائِه الجميل: <b>﴿ لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ ﴾</b>. اعترفَ بخطئِه وسبّحَ ربَّه، فسمعَ اللهُ دعاءه وأمرَ الحوتَ أن يُلقيَه على الشاطئ.',
+    { scene:'fish', text:{ ar:'نادى يونسُ بِدعائِه الجميل: <b>﴿ لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ ﴾</b> [الأنبياء: ٨٧]. اعترفَ بخطئِه وسبّحَ ربَّه، فسمعَ اللهُ دعاءه وأمرَ الحوتَ أن يُلقيَه على الشاطئ.',
       en:'Yunus called with his beautiful prayer: <b>"There is no god but You; glory be to You; indeed I was among the wrongdoers."</b> He admitted his mistake and glorified his Lord, so Allah heard his prayer and commanded the fish to cast him onto the shore.' } },
     { scene:'tree', text:{ ar:'خرجَ يونسُ ضعيفاً مريضاً، فأنبتَ اللهُ عليه <b>شجرةً مِن يَقطين</b> تُظلِّلُه وتُطعِمُه حتى قَوِيَ. ثم رجعَ إلى قومِه، فوجدهم قد <b>آمنوا جميعاً</b> وتابوا إلى الله، فرفعَ اللهُ عنهم العذابَ ومتّعهم. وكانوا القريةَ الوحيدةَ التي نفعها إيمانُها كلَّها.',
       en:'Yunus came out weak and ill, so Allah grew over him a <b>gourd plant</b> to shade and feed him until he was strong. Then he returned to his people and found they had <b>all believed</b> and turned back to Allah, so Allah lifted the punishment from them and let them enjoy life. They were the only town whose faith, all together, benefited them.' } },
@@ -72,7 +72,7 @@ HISN.chapters.yunus = {
 
   memorize: {
     hadith:{ ar:'«لن يُدخِلَ أحدًا منكم عملُه الجنّة، ولا أنا، إلا أن يتغمَّدَني اللهُ برحمةٍ منه»', en:"\"None of you will be admitted to Paradise by his deeds alone — not even me — unless Allah envelops me in His mercy.\"", ref:{ ar:'[رواه البخاري ٦٤٦٣، ومسلم ٢٨١٦]', en:'[Bukhari 6463 & Muslim 2816]' } },
-    ayah: { ar: '﴿ لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ ﴾', ref:{ ar:'الأنبياء ٨٧', en:'Al-Anbiya 87' } },
+    ayah: { ar: '﴿ لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ ﴾ [الأنبياء: ٨٧]', ref:{ ar:'الأنبياء ٨٧', en:'Al-Anbiya 87' } },
     dua:  { ar: 'لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ', ref:{ ar:'دعاءُ ذي النون', en:'The prayer of Dhun-Nun' } },
     pledge: {
       title: { ar:'عهدُ البطل', en:"The Hero's Pledge" },

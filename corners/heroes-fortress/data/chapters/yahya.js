@@ -32,7 +32,7 @@ HISN.chapters.yahya = {
   story: [
     { scene:'mihrab', text:{ ar:'استجابَ اللهُ دعاءَ النبيِّ زكريّا، ووُلِدَ له ابنُه <b>يحيى</b> — وكان اسماً لم يُسمَّ به أحدٌ مِن قبل. فرِحَ زكريّا فرحاً عظيماً وشكرَ ربَّه على هذه النعمةِ المباركة بعدَ طولِ انتظار.',
       en:'Allah answered the prayer of the Prophet Zakariyya, and his son <b>Yahya</b> was born — a name no one had been given before. Zakariyya rejoiced greatly and thanked his Lord for this blessed gift after a long wait.' } },
-    { scene:'garden', text:{ ar:'وحين كبِرَ يحيى قليلاً، حدثَ أمرٌ عجيب: قال اللهُ له وهو صبيّ: <b>﴿ يَا يَحْيَىٰ خُذِ الْكِتَابَ بِقُوَّةٍ ﴾</b> — أي تعلّمْ كتابَ اللهِ واعملْ به بِجدٍّ وحِرص. و<b>آتاه اللهُ الحِكمةَ وهو صغير</b>، فكان يفهمُ ويتكلّمُ بالخيرِ كالكبار، ويُحبُّ العبادةَ مِن صِغَره.',
+    { scene:'garden', text:{ ar:'وحين كبِرَ يحيى قليلاً، حدثَ أمرٌ عجيب: قال اللهُ له وهو صبيّ: <b>﴿ يَا يَحْيَىٰ خُذِ الْكِتَابَ بِقُوَّةٍ ﴾</b> [مريم: ١٢] — أي تعلّمْ كتابَ اللهِ واعملْ به بِجدٍّ وحِرص. و<b>آتاه اللهُ الحِكمةَ وهو صغير</b>، فكان يفهمُ ويتكلّمُ بالخيرِ كالكبار، ويُحبُّ العبادةَ مِن صِغَره.',
       en:'When Yahya was still young, something amazing happened: Allah told him as a child: <b>"O Yahya, take the Scripture with strength"</b> — learn Allah\'s Book and act on it earnestly. And <b>Allah gave him wisdom while small</b>, so he understood and spoke goodness like grown-ups, and loved worship from a young age.' },
         choice:{ q:{ar:'ما الذي ميّزَ يحيى وهو صغير؟',en:'What set Yahya apart while he was young?'},
         opts:[
@@ -42,7 +42,7 @@ HISN.chapters.yahya = {
         ] } },
     { scene:'call', text:{ ar:'كان يحيى <b>طاهرَ القلب</b>، نقيّاً مِن الذنوب، رحيماً بالناسِ والحيوان. ومِن أجملِ صفاتِه أنّه كان <b>بارّاً بوالديه</b>، لطيفاً معهما، لم يكن متكبِّراً ولا عاقّاً ولا عاصياً. وصفه اللهُ في القرآنِ بأجملِ الصفات، فكان قدوةً للأطفالِ والكبار.',
       en:'Yahya was <b>pure of heart</b>, clean of sins, gentle to people and animals. Among his most beautiful traits was that he was <b>devoted to his parents</b>, kind to them — never arrogant, never undutiful, never disobedient. Allah described him in the Quran with the most beautiful qualities, making him a model for children and grown-ups alike.' } },
-    { scene:'ascend', text:{ ar:'كبِرَ يحيى نبيّاً يدعو الناسَ إلى اللهِ بِالحقّ، ويُصدِّقُ بِنبيِّ اللهِ عيسى عليه السلام. عاشَ زاهداً تقيّاً يخافُ اللهَ ويُحبُّه، فأكرمه اللهُ وسلّمَ عليه فقال: <b>﴿ وَسَلَامٌ عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّا ﴾</b>. وتعلّمنا منه أنّ القلبَ الطاهرَ والبِرَّ والحِكمةَ تُحبِّبُ صاحبَها إلى اللهِ والناس.',
+    { scene:'ascend', text:{ ar:'كبِرَ يحيى نبيّاً يدعو الناسَ إلى اللهِ بِالحقّ، ويُصدِّقُ بِنبيِّ اللهِ عيسى عليه السلام. عاشَ زاهداً تقيّاً يخافُ اللهَ ويُحبُّه، فأكرمه اللهُ وسلّمَ عليه فقال: <b>﴿ وَسَلَامٌ عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّا ﴾</b> [مريم: ١٥]. وتعلّمنا منه أنّ القلبَ الطاهرَ والبِرَّ والحِكمةَ تُحبِّبُ صاحبَها إلى اللهِ والناس.',
       en:'Yahya grew into a prophet calling people to Allah with truth, and confirming Allah\'s prophet Isa. He lived simply and devoutly, fearing and loving Allah, so Allah honoured him and sent peace upon him, saying: <b>"And peace be upon him the day he was born, the day he dies, and the day he is raised alive."</b> We learn from him that a pure heart, devotion, and wisdom endear a person to Allah and people.' } },
   ],
 
@@ -67,7 +67,7 @@ HISN.chapters.yahya = {
 
   memorize: {
     hadith:{ ar:'«سبعةٌ يُظِلُّهم اللهُ في ظلِّه... وشابٌّ نشأ في عبادةِ الله»', en:"\"Seven whom Allah will shade in His shade... among them a youth who grew up worshipping Allah.\"", ref:{ ar:'[رواه البخاري ٦٦٠، ومسلم ١٠٣١]', en:'[Bukhari 660 & Muslim 1031]' } },
-    ayah: { ar: '﴿ وَسَلَامٌ عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّا ﴾', ref:{ ar:'مريم ١٥', en:'Maryam 15' } },
+    ayah: { ar: '﴿ وَسَلَامٌ عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّا ﴾ [مريم: ١٥]', ref:{ ar:'مريم ١٥', en:'Maryam 15' } },
     dua:  { ar: 'رَبِّ هَبْ لِي حُكْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ', ref:{ ar:'الشعراء ٨٣', en:'Ash-Shu\'ara 83' } },
     pledge: {
       title: { ar:'عهدُ البطل', en:"The Hero's Pledge" },

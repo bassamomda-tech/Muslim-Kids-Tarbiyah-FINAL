@@ -176,7 +176,7 @@ HISN.chapters.uhud = {
   {
    "scene": "madinah",
    "text": {
-    "ar": "كانت أُحُدٌ <b>درساً عظيماً</b>: أنّ <b>طاعةَ القائدِ</b> والثباتَ على الأمرِ سببُ النصر، وأنّ مخالفةَ الأمرِ والطمعَ في الدنيا سببُ الخسارة. ومع الألم، صبرَ النبيُّ ﷺ والمؤمنونَ ولم ييأسوا، وعلموا أنّ الهزيمةَ المؤقّتةَ تُعلِّمُنا ونعودُ منها أقوى. قال تعالى يُثبِّتُهم: ﴿ ولا تهِنوا ولا تحزنوا وأنتم الأعلَونَ إن كنتم مؤمنين ﴾.",
+    "ar": "كانت أُحُدٌ <b>درساً عظيماً</b>: أنّ <b>طاعةَ القائدِ</b> والثباتَ على الأمرِ سببُ النصر، وأنّ مخالفةَ الأمرِ والطمعَ في الدنيا سببُ الخسارة. ومع الألم، صبرَ النبيُّ ﷺ والمؤمنونَ ولم ييأسوا، وعلموا أنّ الهزيمةَ المؤقّتةَ تُعلِّمُنا ونعودُ منها أقوى. قال تعالى يُثبِّتُهم: ﴿ ولا تهِنوا ولا تحزنوا وأنتم الأعلَونَ إن كنتم مؤمنين ﴾ [آل عمران: ١٣٩].",
     "en": "Uhud was a <b>great lesson</b>: that <b>obeying the leader</b> and holding to the command brings victory, while disobeying and craving the world causes loss. Despite the pain, the Prophet ﷺ and the believers were patient and did not despair, knowing a temporary defeat teaches us and we return stronger. Allah said to steady them: \"Do not weaken and do not grieve, for you will be superior if you are believers.\""
    }
   }

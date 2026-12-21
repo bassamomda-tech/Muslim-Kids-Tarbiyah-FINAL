@@ -170,7 +170,7 @@ window.HOUSES.forbearance = {
           text:{ ar:'قالَ أَنَس: <b>«فَالتَفَتَ إِلَيهِ رَسولُ اللهِ ﷺ ثُمَّ ضَحِكَ، ثُمَّ أَمَرَ لَهُ بِعَطاء»</b><br><br>ابتَسَمَ! لَم يَنتَقِم، لَم يَزجُر، لَم يُعاقِب. بَل ضَحِكَ وأَعطاهُ ما طَلَب!',
                  en:'Anas said: <b>"The Messenger of Allah turned to him, smiled, then ordered a gift for him"</b><br><br>He smiled! He didn’t retaliate, scold, or punish. He laughed and gave him what he asked!' } },
         { scene:'garden', character:'🌟',
-          text:{ ar:'هذا هو الحِلمُ الحَقيقيّ — <b>أن تُقابِلَ الجَفاءَ بِالابتِسامَة، والفَظاظَةَ بِالكَرَم!</b><br><br>قالَ اللهُ تعالى: ﴿وَلَو كُنتَ فَظّاً غَليظَ القَلبِ لانفَضّوا مِن حَولِك﴾ — لَكِنَّ النَّبيَّ ﷺ كانَ رَحمَةً لِلعالَمين.',
+          text:{ ar:'هذا هو الحِلمُ الحَقيقيّ — <b>أن تُقابِلَ الجَفاءَ بِالابتِسامَة، والفَظاظَةَ بِالكَرَم!</b><br><br>قالَ اللهُ تعالى: ﴿وَلَو كُنتَ فَظّاً غَليظَ القَلبِ لانفَضّوا مِن حَولِك﴾ [آل عمران: ١٥٩] — لَكِنَّ النَّبيَّ ﷺ كانَ رَحمَةً لِلعالَمين.',
                  en:'This is true forbearance — <b>meeting rudeness with a smile, harshness with generosity!</b><br><br>Allah said: "If you were harsh and hard-hearted, they would have fled from you" — but the Prophet was a mercy to all worlds.' } },
       ],
       quiz: [
@@ -476,9 +476,9 @@ window.HOUSES.forbearance = {
               { q:{ar:'أَيُّ الآياتِ تَتَحَدَّثُ عَن كَظمِ الغَيظ؟', 
                    en:'Which verse speaks of restraining anger?'},
                 opts:[
-                  { t:{ar:'﴿وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ﴾', 
+                  { t:{ar:'﴿وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ﴾ [آل عمران: ١٣٤]', 
                        en:'"Those who restrain anger and pardon people"'}, c:true },
-                  { t:{ar:'﴿إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ﴾', 
+                  { t:{ar:'﴿إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ﴾ [النحل: ٩٠]', 
                        en:'"Allah commands justice and goodness"'}, c:false },
                   { t:{ar:'﴿وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ﴾', 
                        en:'"Establish prayer and give zakat"'}, c:false }

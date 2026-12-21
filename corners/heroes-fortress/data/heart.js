@@ -125,7 +125,7 @@ HISN.eras.heart = {
        والقلبُ الصافي (الخالي من الحسدِ وأمراضِ القلوبِ — قصصُ من دخلَ الجنّةَ بصفاءِ قلبه). */
     { id:'salamat_qalb', icon:'gem',
       title:{ ar:'سلامةُ القلب', en:'A Sound Heart' },
-      sub:{ ar:'﴿إلّا مَن أتى اللهَ بقلبٍ سليم﴾ — قلبٌ مطمئنٌّ صافٍ', en:'"…except one who comes to Allah with a sound heart" — tranquil & pure' },
+      sub:{ ar:'﴿إلّا مَن أتى اللهَ بقلبٍ سليم﴾ [الشعراء: ٨٩] — قلبٌ مطمئنٌّ صافٍ', en:'"…except one who comes to Allah with a sound heart" — tranquil & pure' },
       heroes:[
         { id:'qalb_mutmainn', icon:'dove', name:{ar:'القلبُ المطمئنّ',en:'The Tranquil Heart'}, hook:{ar:'يَرضى بالقضاءِ ويَصبِرُ على البلاء',en:'Content with the decree, patient in trials'} },
         { id:'qalb_safi',     icon:'gem',  name:{ar:'القلبُ الصافي',en:'The Pure Heart'}, hook:{ar:'لا يَحسُدُ ولا يَحقِدُ — فدخلَ الجنّة',en:'No envy, no grudge — so it entered Paradise'} },

@@ -171,7 +171,7 @@ HISN_STORIES.usama = [
        "scene": "scales",
        "character": "⚖️",
        "text": {
-        "ar": "ما أجملَ موقفَ أسامة! حين صحّحَ له النبيُّ ﷺ خطأَه لم يغضبْ ولم يحزنْ على نفسِه، بل قال فوراً: <b>استغفرْ لي يا رسولَ الله</b>. فالمؤمنُ يقبلُ النصيحةَ ولو كان من أحبِّ الناسِ إلى معلّمِه.<br><br>واللهُ تعالى يقول: <b>﴿إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ﴾</b>. فكنْ عادلاً في بيتِك ومدرستِك: لا تُحابِ صديقَك في اللعب، ولا تظلمْ من لا تعرفُه. وإذا كنتَ حَكَماً بين إخوتِك فاحكمْ بالحقِّ ولو على من تحب.",
+        "ar": "ما أجملَ موقفَ أسامة! حين صحّحَ له النبيُّ ﷺ خطأَه لم يغضبْ ولم يحزنْ على نفسِه، بل قال فوراً: <b>استغفرْ لي يا رسولَ الله</b>. فالمؤمنُ يقبلُ النصيحةَ ولو كان من أحبِّ الناسِ إلى معلّمِه.<br><br>واللهُ تعالى يقول: <b>﴿إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ﴾</b> [النحل: ٩٠]. فكنْ عادلاً في بيتِك ومدرستِك: لا تُحابِ صديقَك في اللعب، ولا تظلمْ من لا تعرفُه. وإذا كنتَ حَكَماً بين إخوتِك فاحكمْ بالحقِّ ولو على من تحب.",
         "en": "How beautiful Usama's response was! When the Prophet ﷺ corrected his mistake, he did not get angry or sulk; he said at once: <b>Ask forgiveness for me, O Messenger of Allah.</b> A believer accepts advice even if he is one of his teacher's most beloved people.<br><br>Allah the Exalted says: <b>﴿\"Indeed, Allah commands justice and excellence\"﴾</b>. So be fair at home and at school: don't favor your friend in games, and don't wrong someone you don't know. And if you are the judge between your brothers and sisters, judge with what is right — even against someone you love."
        }
       }

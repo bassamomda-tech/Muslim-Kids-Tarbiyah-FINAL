@@ -9,7 +9,7 @@ window.PARENTS_PROGRAMS = [
     blurb:{ar:'العِنادُ رغبةٌ في الاستقلالِ وإثباتِ الذات، لا عداوة. حوِّلها إلى قوّةِ شخصيّةٍ وتعاون.',en:'Stubbornness is a desire for independence and self-assertion, not hostility. Turn it into strength of character and cooperation.'},
     understand:{ar:'الطفلُ العنيدُ غالباً ذكيٌّ قويُّ الإرادة. العِنادُ مرحلةٌ طبيعيّةٌ في النموِّ يختبرُ فيها حدودَه. المواجهةُ بالقوّةِ تزيدُه عناداً؛ والحلُّ احتواءٌ حازمٌ بحبٍّ وخيارات.',en:'A stubborn child is often intelligent and strong-willed. Stubbornness is a natural developmental stage where he tests his limits. Force increases it; the solution is firm, loving containment with choices.'},
     rooted:[
-      {icon:'📖',ar:'القرآن: ﴿وَقُل لَّهُمَا قَوْلًا كَرِيمًا﴾ — اللِّينُ في الخطابِ يفتحُ القلوب.',en:'Qur\'an: "Speak to them a noble word" — gentle speech opens hearts.'},
+      {icon:'📖',ar:'القرآن: ﴿وَقُل لَّهُمَا قَوْلًا كَرِيمًا﴾ [الإسراء: ٢٣] — اللِّينُ في الخطابِ يفتحُ القلوب.',en:'Qur\'an: "Speak to them a noble word" — gentle speech opens hearts.'},
       {icon:'🕌',ar:'السنّة: «إنّ الرِّفقَ لا يكونُ في شيءٍ إلا زانَه» — الرفقُ أقوى من الشِّدّة.',en:'Sunnah: "Gentleness is not in anything except that it beautifies it" — gentleness is stronger than harshness.'},
       {icon:'🔬',ar:'علمُ النفس: منحُ الطفلِ خيارَين محدودَين يُشبِعُ حاجتَه للاستقلالِ ويُنهي الصِّراع.',en:'Psychology: giving the child two limited choices satisfies his need for independence and ends the power struggle.'},
     ],
@@ -51,7 +51,7 @@ window.PARENTS_PROGRAMS = [
     blurb:{ar:'الخوفُ شعورٌ طبيعيٌّ يحمي الطفل. هدفُنا ليس إلغاؤه بل تعليمُه كيف يَشعرُ بالأمانِ ويواجهُ بثقة.',en:'Fear is a natural feeling that protects the child. Our goal is not to erase it but to teach him to feel safe and face it with confidence.'},
     understand:{ar:'مخاوفُ الأطفالِ (الظلام، الوحدة، الأصوات) طبيعيّةٌ في مراحلِ النموّ. السخريةُ أو الإجبارُ يزيدانِها. الحلُّ: تقبُّلُ الشعور، وغرسُ الأمانِ بالله، والتعرُّضُ التدريجيُّ اللطيف.',en:'Children\'s fears (dark, being alone, noises) are normal at developmental stages. Mocking or forcing increases them. The solution: accept the feeling, instill security in Allah, and gentle gradual exposure.'},
     rooted:[
-      {icon:'📖',ar:'القرآن: ﴿أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾ — الذِّكرُ يَطرُدُ الخوف.',en:'Qur\'an: "In the remembrance of Allah hearts find peace" — remembrance drives out fear.'},
+      {icon:'📖',ar:'القرآن: ﴿أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾ [الرعد: ٢٨] — الذِّكرُ يَطرُدُ الخوف.',en:'Qur\'an: "In the remembrance of Allah hearts find peace" — remembrance drives out fear.'},
       {icon:'🕌',ar:'السنّة: علّمَ النبيُّ ﷺ أذكارَ النومِ والمعوِّذاتِ للأمانِ من الفزع.',en:'Sunnah: the Prophet ﷺ taught sleep-adhkar and the protective surahs for safety from fright.'},
       {icon:'🔬',ar:'علمُ النفس: التعرُّضُ التدريجيُّ للمخوفِ مع وجودِ الأهلِ يُطفئُ الخوفَ نهائيّاً.',en:'Psychology: gradual exposure to the feared thing with a parent present extinguishes the fear for good.'},
     ],
@@ -135,7 +135,7 @@ window.PARENTS_PROGRAMS = [
     blurb:{ar:'كذبُ الطفلِ غالباً خوفٌ من العقابِ أو خيالٌ أو طلبُ انتباه. نبني الصِّدقَ بالأمانِ لا بالترهيب.',en:'A child\'s lying is often fear of punishment, imagination, or attention-seeking. We build honesty with safety, not intimidation.'},
     understand:{ar:'قبل ٤ سنواتٍ قد يخلِطُ الطفلُ بين الخيالِ والواقع. بعدها يكذبُ غالباً خوفاً من العقاب. العقابُ الشديدُ يُعلِّمُ إتقانَ الكذبِ لا تركَه. الحلُّ: بيئةٌ آمنةٌ للصِّدقِ وقدوةٌ ومدحُ الاعتراف.',en:'Before age 4, a child may blur fantasy and reality. After, he often lies out of fear of punishment. Harsh punishment teaches better lying, not honesty. The solution: a safe environment for truth, modeling, and praising confession.'},
     rooted:[
-      {icon:'📖',ar:'القرآن: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ﴾.',en:'Qur\'an: "O you who believe, fear Allah and be with the truthful."'},
+      {icon:'📖',ar:'القرآن: ﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ﴾ [التوبة: ١١٩].',en:'Qur\'an: "O you who believe, fear Allah and be with the truthful."'},
       {icon:'🕌',ar:'السنّة: «عليكم بالصِّدقِ فإنّ الصِّدقَ يهدي إلى البِرّ» — والنبيُّ ﷺ كرِهَ أن يُكذَبَ الطفلُ ولو مزاحاً.',en:'Sunnah: "Hold to truthfulness, for it leads to righteousness" — and the Prophet ﷺ disliked even joking-lies to children.'},
       {icon:'🔬',ar:'علمُ النفس: حين يأمنُ الطفلُ العقابَ القاسي يصدُق؛ ومدحُ الاعترافِ يقوّي الصِّدق.',en:'Psychology: when a child is safe from harsh punishment he tells the truth; praising confession strengthens honesty.'},
     ],
@@ -177,7 +177,7 @@ window.PARENTS_PROGRAMS = [
     blurb:{ar:'الصلاةُ تُحبَّبُ قبل أن تُفرَض. نُربّي عليها بالقدوةِ والحبِّ والتدرُّجِ لا بالإكراهِ والنفور.',en:'Prayer is made beloved before it\'s required. We nurture it through example, love, and gradual steps — not force and aversion.'},
     understand:{ar:'هديُ النبيِّ ﷺ التدرُّجُ: «مُروا أولادَكم بالصلاةِ لسبع». الطفلُ يقلِّدُ مَن يحبّ، فإذا رأى أبويه يصلّيانِ بحبٍّ أحبَّها. الإكراهُ المبكِّرُ القاسي يُنفِّر. الحلُّ: قدوةٌ وأجواءٌ جميلةٌ وتدرُّجٌ ومكافأةٌ معنويّة.',en:'The Prophet\'s ﷺ guidance is gradual: "Command your children to pray at seven." A child imitates whom he loves; seeing parents pray lovingly makes him love it. Harsh early force repels. The solution: example, beautiful atmosphere, gradual steps, and emotional reward.'},
     rooted:[
-      {icon:'📖',ar:'القرآن: ﴿وَأْمُرْ أَهْلَكَ بِالصَّلَاةِ وَاصْطَبِرْ عَلَيْهَا﴾ — الأمرُ مع الصبر.',en:'Qur\'an: "Enjoin prayer upon your family and be steadfast in it" — command with patience.'},
+      {icon:'📖',ar:'القرآن: ﴿وَأْمُرْ أَهْلَكَ بِالصَّلَاةِ وَاصْطَبِرْ عَلَيْهَا﴾ [طه: ١٣٢] — الأمرُ مع الصبر.',en:'Qur\'an: "Enjoin prayer upon your family and be steadfast in it" — command with patience.'},
       {icon:'🕌',ar:'السنّة: «مُروا أولادَكم بالصلاةِ وهم أبناءُ سبع» — تدرُّجٌ يبدأُ بالتعويدِ لا الإلزامِ التام.',en:'Sunnah: "Command your children to pray at seven" — a gradual start with habituation, not full obligation.'},
       {icon:'🔬',ar:'علمُ النفس: العادةُ تُبنى بالتكرارِ اللطيفِ والقدوةِ والربطِ بمشاعرَ إيجابيّة.',en:'Psychology: habits form through gentle repetition, modeling, and linking to positive emotions.'},
     ],
@@ -219,7 +219,7 @@ window.PARENTS_PROGRAMS = [
     blurb:{ar:'الانتباهُ مهارةٌ تُدرَّب. نقلِّلُ المشتّتات، ونقسِّمُ المهامّ، ونبني التركيزَ خطوةً خطوة.',en:'Attention is a trainable skill. We reduce distractions, break down tasks, and build focus step by step.'},
     understand:{ar:'انتباهُ الطفلِ قصيرٌ بطبعِه ويطولُ مع العُمر. الشاشاتُ الكثيرةُ والنومُ القليلُ والمهامُّ الكبيرةُ تُشتِّتُه. الحلُّ: روتينٌ ثابت، تقليلُ الشاشات، تقسيمُ المهامّ، وحركةٌ ولعبٌ منظَّم.',en:'A child\'s attention is naturally short and grows with age. Too many screens, little sleep, and big tasks scatter it. The solution: steady routine, fewer screens, breaking tasks down, and structured movement and play.'},
     rooted:[
-      {icon:'📖',ar:'القرآن: ﴿الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ﴾ — الخشوعُ تدريبٌ على حضورِ القلب.',en:'Qur\'an: "those who are humbly focused in their prayer" — devotion trains presence of heart.'},
+      {icon:'📖',ar:'القرآن: ﴿الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ﴾ [المؤمنون: ٢] — الخشوعُ تدريبٌ على حضورِ القلب.',en:'Qur\'an: "those who are humbly focused in their prayer" — devotion trains presence of heart.'},
       {icon:'🕌',ar:'السنّة: حثَّ النبيُّ ﷺ على الإتقانِ والترتيبِ: «إنّ اللهَ يحبُّ إذا عمِلَ أحدُكم عملاً أن يُتقِنَه».',en:'Sunnah: the Prophet ﷺ urged excellence and order: "Allah loves that when one of you does a task, he does it well."'},
       {icon:'🔬',ar:'علمُ النفس: تقسيمُ المهمّةِ وفتراتُ التركيزِ القصيرةُ مع راحةٍ تبني الانتباهَ تدريجيّاً.',en:'Psychology: chunking tasks and short focus intervals with breaks build attention gradually.'},
     ],
